@@ -1,42 +1,8 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T20:13:31Z",
-  "commit": "f0c4fe95142286bd949389c60aff6441225b58f5",
+  "generated": "2026-12-09T20:21:07Z",
+  "commit": "bef4d93e1e59a5787b5bec4db60d421bc35cf0b6",
   "themes": [
-    {
-      "id": "com.zongzhu.telegram-blue",
-      "name": "电报蓝",
-      "author": "宗主",
-      "version": "1.5",
-      "description": "电报蓝配未读绿。v1.5 头图直接去掉（静态图做不出真玻璃）；下拉刷新灰胶囊＋上箭头；玻璃只在底栏，卡片实心；无壁纸纯色底。",
-      "sha256": "51c19825d7b8b665d75263964e5cd03e197f8ac1ab07c875cda54ec6d889e467",
-      "size": 228985,
-      "created": "2026-12-09T19:28:07Z",
-      "updated": "2026-12-09T20:13:06Z",
-      "uploader": {
-        "mid": 306397546,
-        "name": "風神秀异",
-        "face": "https://i1.hdslb.com/bfs/face/f2af74d911917772395250945644ec301d9ea4e2.jpg",
-        "level": 6
-      },
-      "hidden": false,
-      "layout": {
-        "tabLabels": "shown",
-        "font": "default"
-      },
-      "accent": {
-        "light": "#006EA6",
-        "dark": "#2AABEE"
-      },
-      "page": {
-        "light": "#EFF6FC",
-        "dark": "#0E1621"
-      },
-      "hasPreview": true,
-      "pack": "themes/com.zongzhu.telegram-blue/pack.lilitetheme",
-      "preview": "themes/com.zongzhu.telegram-blue/preview.png",
-      "downloads": 0
-    },
     {
       "id": "lilite.theme.chiikawa.bleedtest",
       "name": "Chiikawa·通顶测试",
