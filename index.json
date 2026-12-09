@@ -1,6 +1,37 @@
 {
   "schema": 1,
-  "generated": "1970-01-01T00:00:00Z",
-  "commit": "",
-  "themes": []
+  "generated": "2026-12-09T15:50:30Z",
+  "commit": "a0e6488b94ffedfd5af803a1dc22f8f2e9ae3b76",
+  "themes": [
+    {
+      "id": "org.lilite.example.mint-soda",
+      "name": "薄荷汽水",
+      "author": "轻哩示例",
+      "version": "1.0",
+      "description": "薄荷绿配柠檬黄，气泡往上冒。浅色清爽，深色像夜里的冰镇汽水。",
+      "sha256": "466adc10638c22707ff166d93e451897b6d4e1f400946ed26d3d9c8c1b40f486",
+      "size": 294528,
+      "created": "2026-12-09T15:50:11Z",
+      "updated": "2026-12-09T15:50:11Z",
+      "uploader": {
+        "mid": 504776181,
+        "name": "柳柳lalue",
+        "face": "https://i0.hdslb.com/bfs/face/074f95be086b1d6b7abe1ce74ecdcdc3ba1f82f1.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "accent": {
+        "light": "#0E7C66",
+        "dark": "#5FD6B4"
+      },
+      "page": {
+        "light": "#F1FAF6",
+        "dark": "#0C1A17"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.example.mint-soda/pack.lilitetheme",
+      "preview": "themes/org.lilite.example.mint-soda/preview.png",
+      "downloads": 0
+    }
+  ]
 }
