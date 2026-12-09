@@ -1,0 +1,50 @@
+{
+  "formatVersion": 1,
+  "id": "org.lilite.example.lighthouse",
+  "name": "夜航灯塔",
+  "author": "轻哩示例",
+  "version": "1.0",
+  "description": "清晨是暖沙色的海岸，夜里灯塔的光扫过海面。我的页是从屏幕顶端铺满的大图，底栏只显示图标。",
+  "colors": {
+    "light": {
+      "accent": "#B45309", "page": "#F6F3EC", "card": "#FFFFFF99", "commentPage": "#FAF8F3",
+      "separator": "#1B24401F", "text": "#1B2440", "secondaryText": "#56607A",
+      "tabBackground": "#FFFFFFE6", "tabIcon": "#5D6782", "tabSelectedIcon": "#B45309",
+      "tabText": "#5D6782", "tabSelectedText": "#B45309",
+      "navigationBackground": "#F6F3EC", "navigationText": "#1B2440",
+      "homeForeground": "#1B2440", "homeSearchText": "#56607A", "homeSearchBackground": "#FFFFFFB3",
+      "homeChannelText": "#56607A", "homeChannelSelectedText": "#1B2440", "homeChannelIndicator": "#B45309",
+      "playerPlayed": "#E07B2E", "playerPlayedEnd": "#F6C453", "playerBuffered": "#FFFFFF66", "playerThumb": "#FFFFFF"
+    },
+    "dark": {
+      "accent": "#FDBA74", "page": "#0B1222", "card": "#24304D99", "commentPage": "#10182B",
+      "separator": "#E8ECF71F", "text": "#E8ECF7", "secondaryText": "#A3ADC6",
+      "tabBackground": "#151E33E6", "tabIcon": "#98A3BE", "tabSelectedIcon": "#FDBA74",
+      "tabText": "#98A3BE", "tabSelectedText": "#FDBA74",
+      "navigationBackground": "#0B1222", "navigationText": "#E8ECF7",
+      "homeForeground": "#E8ECF7", "homeSearchText": "#A3ADC6", "homeSearchBackground": "#FFFFFF1F",
+      "homeChannelText": "#A3ADC6", "homeChannelSelectedText": "#FFE29A", "homeChannelIndicator": "#FDBA74",
+      "playerPlayed": "#FDBA74", "playerPlayedEnd": "#FFE29A", "playerBuffered": "#FFFFFF55", "playerThumb": "#FFFFFF"
+    }
+  },
+  "icons": {
+    "tab.home.normal": {"file": "art/tab-home.svg"},
+    "tab.home.selected": {"file": "art/tab-home-on.svg"},
+    "tab.search.normal": {"file": "art/tab-search.svg"},
+    "tab.search.selected": {"file": "art/tab-search-on.svg"},
+    "tab.dynamics.normal": {"file": "art/tab-dynamics.svg"},
+    "tab.dynamics.selected": {"file": "art/tab-dynamics-on.svg"},
+    "tab.mine.normal": {"file": "art/tab-mine.svg"},
+    "tab.mine.selected": {"file": "art/tab-mine-on.svg"},
+    "tab.messages.normal": {"file": "art/tab-messages.svg"},
+    "tab.messages.selected": {"file": "art/tab-messages-on.svg"}
+  },
+  "images": {
+    "home.header": {"light": "art/header.svg", "dark": "art/header-dark.svg"},
+    "mine.header": {"light": "art/mine.svg", "dark": "art/mine-dark.svg"},
+    "state.empty": "art/empty.svg",
+    "state.loadingStrip": "art/loading.svg",
+    "player.thumb": "art/thumb.svg"
+  },
+  "layout": {"tabLabels": "hidden", "mineHeader": "fullBleed", "cards": "glass"}
+}

@@ -1,0 +1,48 @@
+{
+  "formatVersion": 1,
+  "id": "org.lilite.example.mint-soda",
+  "name": "薄荷汽水",
+  "author": "轻哩示例",
+  "version": "1.0",
+  "description": "薄荷绿配柠檬黄，气泡往上冒。浅色清爽，深色像夜里的冰镇汽水。",
+  "colors": {
+    "light": {
+      "accent": "#0E7C66", "page": "#F1FAF6", "card": "#FFFFFF", "commentPage": "#F7FCFA",
+      "separator": "#10302A1F", "text": "#10302A", "secondaryText": "#4F6F67",
+      "tabBackground": "#FFFFFFE6", "tabIcon": "#5B7A72", "tabSelectedIcon": "#0E7C66",
+      "tabText": "#5B7A72", "tabSelectedText": "#0E7C66",
+      "navigationBackground": "#F1FAF6", "navigationText": "#10302A",
+      "homeForeground": "#10302A", "homeSearchText": "#4F6F67", "homeSearchBackground": "#FFFFFFB3",
+      "homeChannelText": "#3E5F57", "homeChannelSelectedText": "#0B6654", "homeChannelIndicator": "#E0A800",
+      "playerPlayed": "#1FA483", "playerPlayedEnd": "#F4D23F", "playerBuffered": "#FFFFFF66", "playerThumb": "#FFFFFF"
+    },
+    "dark": {
+      "accent": "#5FD6B4", "page": "#0C1A17", "card": "#132621", "commentPage": "#10201C",
+      "separator": "#E4F5EF1F", "text": "#E4F5EF", "secondaryText": "#9CBFB5",
+      "tabBackground": "#16302AE6", "tabIcon": "#8FB3A9", "tabSelectedIcon": "#5FD6B4",
+      "tabText": "#8FB3A9", "tabSelectedText": "#5FD6B4",
+      "navigationBackground": "#0C1A17", "navigationText": "#E4F5EF",
+      "homeForeground": "#E4F5EF", "homeSearchText": "#A9CBC1", "homeSearchBackground": "#FFFFFF1F",
+      "homeChannelText": "#A9CBC1", "homeChannelSelectedText": "#7FE3C4", "homeChannelIndicator": "#F4D23F",
+      "playerPlayed": "#5FD6B4", "playerPlayedEnd": "#F4D23F", "playerBuffered": "#FFFFFF55", "playerThumb": "#FFFFFF"
+    }
+  },
+  "icons": {
+    "tab.home.normal": {"file": "art/tab-home.svg"},
+    "tab.home.selected": {"file": "art/tab-home-on.svg"},
+    "tab.search.normal": {"file": "art/tab-search.svg"},
+    "tab.search.selected": {"file": "art/tab-search-on.svg"},
+    "tab.dynamics.normal": {"file": "art/tab-dynamics.svg"},
+    "tab.dynamics.selected": {"file": "art/tab-dynamics-on.svg"},
+    "tab.mine.normal": {"file": "art/tab-mine.svg"},
+    "tab.mine.selected": {"file": "art/tab-mine-on.svg"},
+    "tab.messages.normal": {"file": "art/tab-messages.svg"},
+    "tab.messages.selected": {"file": "art/tab-messages-on.svg"}
+  },
+  "images": {
+    "home.header": {"light": "art/header.svg", "dark": "art/header-dark.svg"},
+    "mine.header": {"light": "art/mine.svg", "dark": "art/mine-dark.svg"},
+    "state.empty": "art/empty.svg",
+    "state.loadingStrip": "art/loading.svg"
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 465">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123A31"/>
+      <stop offset="0.6" stop-color="#0F2620"/>
+      <stop offset="1" stop-color="#0C1A17"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3FBF98" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3FBF98" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="465" fill="url(#sky)"/>
+  <ellipse cx="320" cy="70" rx="260" ry="120" fill="url(#glow)"/>
+  <ellipse cx="900" cy="50" rx="220" ry="100" fill="url(#glow)"/>
+  <g transform="translate(318 92)" opacity="0.85">
+    <circle r="54" fill="#B9A443"/>
+    <circle r="46" fill="#3C4A2E"/>
+    <g fill="#D8BF4A" opacity="0.8">
+      <path d="M0 -40 L9 -8 L-9 -8 Z"/><path d="M0 40 L9 8 L-9 8 Z"/>
+      <path d="M-40 0 L-8 -9 L-8 9 Z"/><path d="M40 0 L8 -9 L8 9 Z"/>
+      <path d="M-28 -28 L-3 -11 L-11 -3 Z"/><path d="M28 28 L3 11 L11 3 Z"/>
+      <path d="M28 -28 L11 -3 L3 -11 Z"/><path d="M-28 28 L-11 3 L-3 11 Z"/>
+    </g>
+  </g>
+  <g transform="translate(250 150) rotate(-25)" opacity="0.8">
+    <path d="M0 0 C18 -26 52 -26 64 0 C52 24 18 24 0 0 Z" fill="#2F7D5E"/>
+    <path d="M4 0 L58 0" stroke="#43A07B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#7FE3C4" fill-opacity="0.12" stroke="#7FE3C4" stroke-opacity="0.55" stroke-width="3">
+    <circle cx="870" cy="70" r="26"/>
+    <circle cx="920" cy="130" r="14"/>
+    <circle cx="835" cy="140" r="9"/>
+    <circle cx="455" cy="40" r="12"/>
+    <circle cx="190" cy="40" r="8"/>
+  </g>
+  <path d="M0 440 C150 420 260 450 420 436 C600 420 720 452 900 438 C1030 428 1120 440 1200 432 L1200 465 L0 465 Z" fill="#10221D"/>
+</svg>

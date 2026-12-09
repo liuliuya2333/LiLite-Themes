@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 465">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBDDC2"/>
+      <stop offset="0.5" stop-color="#F9EADA"/>
+      <stop offset="1" stop-color="#F6F3EC"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF4DD"/>
+      <stop offset="0.45" stop-color="#FFE3B8" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#FFE3B8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="465" fill="url(#sky)"/>
+  <circle cx="330" cy="110" r="150" fill="url(#sun)"/>
+  <circle cx="330" cy="110" r="44" fill="#FFF6E6"/>
+  <g fill="#FFFFFF" fill-opacity="0.55">
+    <ellipse cx="190" cy="60" rx="70" ry="16"/>
+    <ellipse cx="560" cy="150" rx="90" ry="14"/>
+    <ellipse cx="1060" cy="140" rx="80" ry="15"/>
+  </g>
+  <g transform="translate(806 30)">
+    <path d="M18 150 L26 40 L46 40 L54 150 Z" fill="#F6F3EC"/>
+    <path d="M22 96 L50 96 L52 120 L20 120 Z" fill="#D9734A"/>
+    <path d="M24 62 L48 62 L49 80 L23 80 Z" fill="#D9734A"/>
+    <rect x="24" y="22" width="24" height="18" rx="4" fill="#FFD27A"/>
+    <path d="M20 22 L36 8 L52 22 Z" fill="#2F4A8A"/>
+    <path d="M10 150 L62 150 L70 160 L2 160 Z" fill="#9AA6B8"/>
+  </g>
+  <g fill="none" stroke="#2F4A8A" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round">
+    <path d="M620 60 L632 68 L644 60"/>
+    <path d="M660 90 L670 97 L680 90"/>
+  </g>
+  <path d="M0 438 C120 430 240 446 400 438 C560 430 700 448 860 440 C1000 433 1100 444 1200 438 L1200 465 L0 465 Z" fill="#E9E6DE"/>
+</svg>

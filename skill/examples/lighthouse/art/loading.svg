@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" data-frames="8">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FDBA74" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FDBA74" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate({{t*360}} 48 48)">
+    <path d="M48 48 L94 34 L94 62 Z" fill="url(#beam)"/>
+  </g>
+  <circle cx="48" cy="48" r="15" fill="#F59E0B"/>
+  <circle cx="48" cy="48" r="{{8 + 2*sin(t*2*pi)}}" fill="#FFF3D6"/>
+</svg>

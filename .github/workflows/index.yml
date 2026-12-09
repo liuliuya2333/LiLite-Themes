@@ -1,0 +1,97 @@
+name: 校验主题并更新索引
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "themes/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+# 默认不给任何权限；只有下面的 job 申请写 contents。
+permissions: {}
+
+concurrency:
+  group: themes-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: 检出 main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 提交者身份
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: 校验、规范 meta.json、重建 index.json 并推送
+        id: build
+        run: |
+          set -uo pipefail
+          check_status=0
+          for attempt in 1 2 3; do
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+
+            # 1. 逐个校验主题包；不合格的写入 hidden / hiddenReason / hiddenBy: "ci"，合格的按主题包补全 meta.json 和 preview.png。
+            python3 -I scripts/check_packs.py --root . --write
+            check_status=$?
+            if [ "$check_status" -ge 2 ]; then
+              echo "::error::check_packs.py 无法运行（退出码 $check_status）"
+              exit 1
+            fi
+            git add -A themes
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "规范主题元数据 [skip ci]"
+            fi
+
+            # 2. 用已经包含上面修正的提交重建索引（index.json 里的 commit 必须含有所有列出的文件）。
+            python3 -I scripts/build_index.py --root . --commit "$(git rev-parse HEAD)"
+            git add index.json
+            if ! git diff --cached --quiet; then
+              git commit --quiet -m "更新主题索引 [skip ci]"
+            fi
+
+            if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+              echo "没有需要提交的改动"
+              echo "pushed=false" >> "$GITHUB_OUTPUT"
+              break
+            fi
+            if git push --quiet origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::推送三次都被拒绝（main 一直在变化），请稍后重新运行"
+              exit 1
+            fi
+            echo "main 在构建期间有新提交，重新开始（第 $attempt 次）"
+            sleep $((attempt * 5))
+          done
+          echo "check_status=$check_status" >> "$GITHUB_OUTPUT"
+
+      - name: 刷新 jsDelivr 缓存
+        if: steps.build.outputs.pushed == 'true'
+        run: |
+          curl -fsS --retry 3 --max-time 30 "https://purge.jsdelivr.net/gh/liuliuya2333/LiLite-Themes@main/index.json" \
+            || echo "::warning::jsDelivr 缓存刷新失败，镜像最多 12 小时后自然更新（中转服务不受影响）"
+
+      - name: 有主题目录无法处理时让这次运行失败
+        if: steps.build.outputs.check_status == '1'
+        run: |
+          echo "::error::有主题目录缺少可读的 meta.json 或目录名不是主题 ID，已跳过，请查看上面的错误"
+          exit 1

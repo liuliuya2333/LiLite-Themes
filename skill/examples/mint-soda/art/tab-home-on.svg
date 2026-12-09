@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90">
+  <defs>
+    <mask id="cut">
+      <rect width="90" height="90" fill="#fff"/>
+      <path d="M39 37 L56 48 L39 59 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="9" y="21" width="72" height="54" rx="15" fill="#000" mask="url(#cut)"/>
+  <path d="M34 11 L45 21 L56 11" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="74" cy="14" r="6" fill="#000"/>
+</svg>

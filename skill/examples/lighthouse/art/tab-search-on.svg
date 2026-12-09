@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90">
+  <defs>
+    <mask id="cut">
+      <rect width="90" height="90" fill="#fff"/>
+      <path d="M40 27 L43 37 L53 40 L43 43 L40 53 L37 43 L27 40 L37 37 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="40" cy="40" r="27" fill="#000" mask="url(#cut)"/>
+  <path d="M59 59 L77 77" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+</svg>

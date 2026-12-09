@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 465">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2A52"/>
+      <stop offset="0.55" stop-color="#121B33"/>
+      <stop offset="1" stop-color="#0B1222"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFD27A" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFD27A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="465" fill="url(#sky)"/>
+  <path d="M842 60 L360 10 L360 150 Z" fill="url(#beam)"/>
+  <circle cx="300" cy="90" r="34" fill="#E8ECF7" fill-opacity="0.9"/>
+  <circle cx="316" cy="80" r="30" fill="#1A284E"/>
+  <g fill="#E8ECF7">
+    <circle cx="120" cy="40" r="3"/><circle cx="210" cy="130" r="2"/><circle cx="380" cy="160" r="2.5"/>
+    <circle cx="830" cy="150" r="2"/><circle cx="1000" cy="40" r="3"/><circle cx="1120" cy="110" r="2"/>
+    <circle cx="700" cy="170" r="2"/><circle cx="560" cy="30" r="2"/>
+  </g>
+  <g transform="translate(806 30)">
+    <path d="M18 150 L26 40 L46 40 L54 150 Z" fill="#3A4A70"/>
+    <path d="M22 96 L50 96 L52 120 L20 120 Z" fill="#7A3E36"/>
+    <path d="M24 62 L48 62 L49 80 L23 80 Z" fill="#7A3E36"/>
+    <rect x="24" y="22" width="24" height="18" rx="4" fill="#FFD27A"/>
+    <path d="M20 22 L36 8 L52 22 Z" fill="#26355F"/>
+    <path d="M10 150 L62 150 L70 160 L2 160 Z" fill="#26355F"/>
+  </g>
+  <path d="M0 438 C120 430 240 446 400 438 C560 430 700 448 860 440 C1000 433 1100 444 1200 438 L1200 465 L0 465 Z" fill="#0E1628"/>
+</svg>

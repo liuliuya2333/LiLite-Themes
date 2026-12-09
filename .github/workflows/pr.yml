@@ -1,0 +1,55 @@
+name: 校验主题 PR
+
+on:
+  pull_request:
+    branches: [main]
+
+# 只读：不提交、不评论、不接触任何密钥。校验脚本取自目标分支，PR 里对 scripts/ 的改动不会在这里执行。
+permissions:
+  contents: read
+
+concurrency:
+  group: themes-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: 检出目标分支（可信的校验脚本）
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: 检出 PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 改动范围
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          cd pr
+          git fetch --quiet --depth=1 origin "$BASE_SHA" || true
+          outside="$(git diff --name-only "$BASE_SHA" HEAD -- . ':(exclude)themes/**' || true)"
+          if [ -n "$outside" ]; then
+            echo "::warning::此 PR 修改了 themes/ 以外的文件，需要人工审查（这些改动不会在本次校验中运行）："
+            echo "$outside"
+          fi
+
+      - name: 校验有改动的主题
+        run: |
+          python3 -I base/scripts/check_packs.py --root pr --base base --validator base/scripts/validate_pack.py
