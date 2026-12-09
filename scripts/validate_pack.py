@@ -40,10 +40,14 @@ COLOR_KEYS = ["accent", "page", "card", "separator", "text", "secondaryText",
               "homeChannelText", "homeChannelSelectedText", "homeChannelIndicator", "playerPlayedEnd",
               "navigationBackground", "navigationText", "playerPlayed", "playerBuffered", "playerThumb",
               "commentPage"]
+# The builder uses the same keys and recommended (frame side, count).
+LIKE_STRIPS = {"video.like.selectedStrip": (128, 6), "player.doubleTapLikeStrip": (128, 10),
+               "video.triple.burstStrip": (128, 8), "dynamic.like.selectedStrip": (96, 6),
+               "comment.like.selectedStrip": (96, 4)}
 STRIP_KEYS = ["state.loadingStrip", "state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshStrip",
               "state.refreshFinishStrip", "player.thumbStrip", "player.loadingStrip",
               "tab.home.selectedStrip", "tab.search.selectedStrip", "tab.dynamics.selectedStrip",
-              "tab.mine.selectedStrip", "tab.messages.selectedStrip"]
+              "tab.mine.selectedStrip", "tab.messages.selectedStrip"] + list(LIKE_STRIPS)
 IMAGE_KEYS = ["home.header", "mine.header", "tab.background", "page.background", "state.empty", "state.loading",
               "player.thumb", "state.empty.search", "state.empty.comments", "state.failure"] + STRIP_KEYS
 LAYOUT_VALUES = {"tabLabels": ["shown", "hidden"], "mineHeader": ["card", "fullBleed"],
@@ -315,7 +319,7 @@ def parse_manifest(raw, errors):
                 fail("layout.%s 只能是 %s" % (k, " 或 ".join('"%s"' % v for v in values)))
             else:
                 out.layout[k] = arrangement[k]
-    out.uses_new = "layout" in m or "page.background" in images or any(
+    out.uses_new = any(k in images for k in LIKE_STRIPS) or "layout" in m or "page.background" in images or any(
         k in images for k in ("state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshFinishStrip")) or any(
         isinstance(p, dict) and "commentPage" in p for p in (colors.get("light"), colors.get("dark")))
     return out
@@ -853,7 +857,9 @@ def manifest_warnings(manifest, warnings):
     if manifest.layout.get("mineHeader") == "fullBleed" and "mine.header" not in manifest.images:
         warnings.append("layout.mineHeader 为 fullBleed 但没有 mine.header 图片，这个选项不起作用")
     if manifest.uses_new:
-        warnings.append("用到了 layout、commentPage、page.background 或新的下拉刷新帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
+        warnings.append("用到了 layout、commentPage、page.background 或新版刷新、点赞帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
+    elif "video.like.selected" in manifest.icons:
+        warnings.append("已赞图标需要轻哩 1.0.70 及以上才会显示，更早的版本会忽略这个图标键")
     if not manifest.preview and "home.header" not in manifest.images:
         warnings.append("没有 preview 也没有 home.header：主题列表里只显示色块")
 

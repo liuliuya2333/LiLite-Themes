@@ -261,7 +261,9 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 字段规则：
 - `id`：全小写，像 `com.你的拼音.主题英文名`，至少两段，每段以字母开头，只用 `a-z 0-9 -`。
 - `name`、`author`、`version` 必填，是非空字符串；`version` 写成 `"1.0"`（带引号）。
-- `images` 只能用这些键：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`；下拉刷新还可以分阶段给 `state.refreshPullStrip state.refreshReadyStrip state.refreshFinishStrip`（见 docs/theme-pack.md「动画帧条」，需要 1.0.70），不做就不写。
+- `images` 的插图及播放器键包括：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`；下拉刷新还可以分阶段给 `state.refreshPullStrip state.refreshReadyStrip state.refreshFinishStrip`（见 docs/theme-pack.md「动画帧条」，需要 1.0.70），不做就不写。
+- 点赞特效放在 `images`，按需给 `video.like.selectedStrip`、`player.doubleTapLikeStrip`、`video.triple.burstStrip`、`dynamic.like.selectedStrip`、`comment.like.selectedStrip`，建议分别画 6、10、8、6、4 帧。视频加赞条要画完整拇指，中心在 (50%, 66⅔%)；双击条画在手指上方，三连、动态和评论只画透明粒子。固定 8 fps，具体留白和锚点见 docs/theme-pack.md「动画帧条」。含这些帧条的包需要轻哩 1.0.70 及以上，旧版拒绝导入。
+- 已赞收尾可在 `icons` 中单独给 `video.like.selected`，建议 72 × 72 px。原色图设 `template: false`，单色图可继承按钮颜色。只给此图标的旧版兼容包可以导入，旧版忽略这个键。
 - 不写 `preview`（会自动用首页头图）。没有某个文件就删掉对应的键，不要留空字符串或 null。
 - `layout` 可选，只能有这四个键：`"tabLabels": "hidden"` 只显示图标不显示文字（图标必须非常好认）；`"mineHeader": "fullBleed"` 见 3.3；`"cards": "glass"` 和 `"font": "rounded"`/`"serif"` 见 3.6。值只能取文中列出的字符串，用不到就整个不写。
 

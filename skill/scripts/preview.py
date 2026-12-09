@@ -652,7 +652,7 @@ def detail(theme, mode, fonts, scale):
         c.paste(shown[1], W / 2 - 90, y, W / 2 + 90, y + 132, mode="fit")
         c.text(W / 2, y + 146, "还没有评论（%s）" % shown[0], 12, secondary, anchor="mm")
         y += 164
-    strips = [k for k in V.STRIP_KEYS if theme.image(k, mode) is not None]
+    strips = [k for k in V.STRIP_KEYS if k not in V.LIKE_STRIPS and theme.image(k, mode) is not None]
     for key in strips[:3]:
         strip = theme.image(key, mode)
         frames = max(1, strip.size[0] // max(1, strip.size[1]))
@@ -676,8 +676,40 @@ def detail(theme, mode, fonts, scale):
     return c.im
 
 
+def like_artwork(theme, mode, fonts, scale):
+    strips = [(key, theme.image(key, mode)) for key in V.LIKE_STRIPS]
+    selected, _ = theme.icon("video.like.selected")
+    if selected is None and not any(strip is not None for _, strip in strips):
+        return None
+    ground = solid(theme.color(mode, "page", "page"), mode)
+    ink = theme.color(mode, "text", "text")
+    c = Canvas(W, H, scale, fonts, ground)
+    c.text(24, 50, "点赞特效", 22, ink, bold=True, anchor="lm")
+    y = 90
+    if selected is not None:
+        c.text(24, y, "video.like.selected", 14, ink, anchor="lm")
+        draw_icon(c, theme, "video.like.selected", None, W - 48, y, 24, theme.color(mode, "accent", "accent"))
+        y += 60
+    for key, strip in strips:
+        if strip is None:
+            continue
+        frame = strip.height
+        count = strip.width // frame
+        side = min(56, (W - 48) / count)
+        c.text(24, y, key, 14, ink, anchor="lm")
+        for i in range(count):
+            x = 24 + i * side
+            c.paste(strip.crop((i * frame, 0, (i + 1) * frame, frame)),
+                    x, y + 16, x + side, y + 16 + side, mode="fit")
+        y += side + 48
+    return c.im
+
+
 def sheet(theme, mode, fonts, scale):
     pages = [home(theme, mode, fonts, scale), mine(theme, mode, fonts, scale), detail(theme, mode, fonts, scale)]
+    likes = like_artwork(theme, mode, fonts, scale)
+    if likes is not None:
+        pages.append(likes)
     gap = int(24 * scale)
     caption = int(40 * scale)
     width = sum(p.size[0] for p in pages) + gap * (len(pages) + 1)

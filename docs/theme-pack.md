@@ -220,6 +220,11 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 | tab.dynamics.selectedStrip | 切入动态时播一次，结束回到选中图标 | 576 × 72，8 帧 |
 | tab.mine.selectedStrip | 切入我的时播一次，结束回到选中图标 | 576 × 72，8 帧 |
 | tab.messages.selectedStrip | 切入消息时播一次，结束回到选中图标 | 576 × 72，8 帧 |
+| video.like.selectedStrip | 视频详情、剧集、全屏紧凑行和竖屏右栏直接加赞时播一轮。设字形边长为 g，画在 3g 方框内，框中心高于字形中心 0.5g。拇指中心放在帧的 (50%, 66⅔%)，宽约帧的 ⅓，首末帧分别对齐未赞、已赞图标。播放时只替换字形，结束后显示真实状态；省略时沿用按钮缩放 | 768 × 128，6 帧，0.75 秒 |
+| player.doubleTapLikeStrip | 竖屏画面双击点赞时播一轮，已赞也可播放。96 pt 方框底边中点贴触点，上方不足时以触点为中心，限制在画面内。右栏同步选中；省略时沿用右栏反馈 | 1280 × 128，10 帧，1.25 秒 |
+| video.triple.burstStrip | 长按三连完整成功后，在可见的赞、币、收藏字形中心同时播一轮粒子，各框边长为锚点长边的 2.25 倍，最多 96 pt。中心留透明，保留原字形；省略时显示原生冲击波和火花。蓄力和提前松手沿用原来的进度环 | 1024 × 128，8 帧，1 秒 |
+| dynamic.like.selectedStrip | 动态卡和动态详情直接加赞时播一轮。48 pt 方框中心在拇指正上方 8 pt，中心留透明；下方图标和计数照常更新 | 576 × 96，6 帧，0.75 秒 |
+| comment.like.selectedStrip | 评论、楼中楼和竖屏评论抽屉直接加赞时播一轮，替换本次字形缩放。36 pt 方框中心在拇指正上方 6 pt，中心留透明；省略时沿用字形缩放 | 384 × 96，4 帧，0.5 秒 |
 
 规则：
 - 2 至 12 个等大的正方形帧，每帧边长 1 至 128 px，宽度等于帧高乘以帧数。
@@ -228,6 +233,10 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 - 加载动画在加载期间循环；开启「减弱动态效果」时加载和拖动停在首帧，底栏不播动画。
 - 底栏动画首次出现、重复点当前栏目、拖动未选定时不播。系统会自行决定搜索栏目和侧栏的呈现。
 - 每帧的主体重心和透明留白保持一致，切帧时就不会跳。
+
+以上五个点赞和三连帧条均可独立省略，也可分别提供浅色和深色版本。含任一新帧条的主题包需要**轻哩 1.0.70 及以上**，旧版会因未知图片键拒绝导入。仅添加静态图标 `icons.video.like.selected` 时，旧版允许导入并忽略此键，1.0.70 起显示已赞图标。
+
+直接加赞时，图标与计数先更新，失败立即撤掉动画并恢复状态。取消点赞、回滚和其他页面同步状态时都不播加赞帧条。开启「减弱动态效果」时直接显示最终状态；触发时资源仍在加载，本次沿用原反馈。竖屏设置为双击暂停时仍执行暂停。
 
 下拉刷新的四个键都写在 `images` 中，各自可省略，也可以分别提供 `light` / `dark`。想让达到阈值和松手后的动作连贯，可以让两个键共用一张 PNG：
 
@@ -283,6 +292,7 @@ magick frame-0*.png +append -depth 8 PNG32:assets/tab-home-strip.png
 | `inbox.hand.thumbsup.fill` | 消息中心及会话 | `hand.thumbsup.fill` |
 | `inbox.bell.fill` | 消息中心及会话 | `bell.fill` |
 | `video.like` | 视频详情互动行、竖屏视频右侧按钮 | `hand.thumbsup` |
+| `video.like.selected` | 视频已赞静态图。推荐单张 72 × 72 px，可用单页 PDF；居中适配原字形框，按 template 着色。用于已赞、帧条收尾和减弱动态效果；省略时取 video.like，再回落到本入口已赞字形 | `hand.thumbsup.fill` |
 | `video.dislike` | 视频详情互动行、竖屏视频右侧按钮 | `hand.thumbsdown` |
 | `video.coin` | 视频详情互动行、竖屏视频右侧按钮 | `bitcoinsign.circle` |
 | `video.favorite` | 视频详情互动行、竖屏视频右侧按钮 | `star` |

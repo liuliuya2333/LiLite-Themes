@@ -49,7 +49,7 @@ STRIPS = {"state.loadingStrip": (96, 8), "state.refreshStrip": (72, 6), "player.
           "state.refreshPullStrip": (120, 8), "state.refreshReadyStrip": (120, 4), "state.refreshFinishStrip": (120, 4),
           "player.thumbStrip": (60, 6), "tab.home.selectedStrip": (72, 8), "tab.search.selectedStrip": (72, 8),
           "tab.dynamics.selectedStrip": (72, 8), "tab.mine.selectedStrip": (72, 8),
-          "tab.messages.selectedStrip": (72, 8)}
+          "tab.messages.selectedStrip": (72, 8), **V.LIKE_STRIPS}
 
 
 class BuildError(Exception):
@@ -247,6 +247,8 @@ def usages(manifest):
 
 
 def target_for(key, manifest):
+    if key == "icon:video.like.selected":
+        return ("icon", 72, 72)
     if key.startswith("icon:"):
         return ("icon",) + ICON
     if key in STRIPS:
