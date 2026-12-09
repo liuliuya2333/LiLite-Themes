@@ -2,12 +2,12 @@
     "id": "com.zongzhu.telegram-blue",
     "name": "电报蓝",
     "author": "宗主",
-    "version": "1.1",
-    "description": "电报蓝配未读绿，聊天气泡浮在海面上。v1.1 按 iOS 27 规范：玻璃只在底栏，卡片实心；电报 1:1 配色，点赞与下拉全套动画。",
-    "sha256": "665121c16cd38b67a36f9d03778ee901f9667f38d0c18b8ce13baad5548f247e",
-    "size": 485725,
+    "version": "1.2",
+    "description": "电报蓝配未读绿。v1.2 按 iOS 27 规范：玻璃只在底栏，卡片实心；电报 1:1 配色，点赞与下拉全套动画，无壁纸纯色底。",
+    "sha256": "86dbf376381741a89166b0e6356e43ee18608cb723a19eee2bf03b5f6e2d27cc",
+    "size": 394247,
     "created": "2026-12-09T19:28:07Z",
-    "updated": "2026-12-09T19:41:40Z",
+    "updated": "2026-12-09T19:45:02Z",
     "uploader": {
         "mid": 306397546,
         "name": "風神秀异",
@@ -25,8 +25,8 @@
         "dark": "#2AABEE"
     },
     "page": {
-        "light": "#EFF6FCCC",
-        "dark": "#0E1621CC"
+        "light": "#EFF6FC",
+        "dark": "#0E1621"
     },
     "hasPreview": true
 }
