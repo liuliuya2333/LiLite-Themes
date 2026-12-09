@@ -1,8 +1,38 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T16:57:00Z",
-  "commit": "2ec0f8f30fbad9e2d0798425459945841a43ed25",
+  "generated": "2026-12-09T19:28:25Z",
+  "commit": "1c1cb91f4b02c87bdfd835e5403d44bb3c5c81dc",
   "themes": [
+    {
+      "id": "com.zongzhu.telegram-blue",
+      "name": "电报蓝",
+      "author": "宗主",
+      "version": "1.0",
+      "description": "电报蓝配未读绿，聊天气泡浮在海面上。浅色清爽，深色像深夜的电报。",
+      "sha256": "fbde264441af0d46d08fc98945014b5ba6db28502b8621941edc11d7da875c42",
+      "size": 169560,
+      "created": "2026-12-09T19:28:07Z",
+      "updated": "2026-12-09T19:28:07Z",
+      "uploader": {
+        "mid": 306397546,
+        "name": "風神秀异",
+        "face": "https://i1.hdslb.com/bfs/face/f2af74d911917772395250945644ec301d9ea4e2.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "accent": {
+        "light": "#006EA6",
+        "dark": "#2AABEE"
+      },
+      "page": {
+        "light": "#EFF6FC",
+        "dark": "#0E1621"
+      },
+      "hasPreview": true,
+      "pack": "themes/com.zongzhu.telegram-blue/pack.lilitetheme",
+      "preview": "themes/com.zongzhu.telegram-blue/preview.png",
+      "downloads": 0
+    },
     {
       "id": "lilite.theme.chiikawa.bleedtest",
       "name": "Chiikawa·通顶测试",
