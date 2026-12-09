@@ -40,7 +40,8 @@ COLOR_KEYS = ["accent", "page", "card", "separator", "text", "secondaryText",
               "homeChannelText", "homeChannelSelectedText", "homeChannelIndicator", "playerPlayedEnd",
               "navigationBackground", "navigationText", "playerPlayed", "playerBuffered", "playerThumb",
               "commentPage"]
-STRIP_KEYS = ["state.loadingStrip", "state.refreshStrip", "player.thumbStrip", "player.loadingStrip",
+STRIP_KEYS = ["state.loadingStrip", "state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshStrip",
+              "state.refreshFinishStrip", "player.thumbStrip", "player.loadingStrip",
               "tab.home.selectedStrip", "tab.search.selectedStrip", "tab.dynamics.selectedStrip",
               "tab.mine.selectedStrip", "tab.messages.selectedStrip"]
 IMAGE_KEYS = ["home.header", "mine.header", "tab.background", "page.background", "state.empty", "state.loading",
@@ -55,7 +56,8 @@ RECOMMENDED = {"home.header": (1200, 465), "mine.header": (1200, 1000), "tab.bac
                "state.failure": (360, 264), "state.loading": (288, 216), "player.thumb": (60, 60)}
 MINE_BLEED = (1290, 1200)
 VISIBLE_KEYS = ["state.empty", "state.empty.search", "state.empty.comments", "state.failure", "state.loading",
-                "state.loadingStrip", "state.refreshStrip", "player.loadingStrip"]
+                "state.loadingStrip", "state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshStrip",
+                "state.refreshFinishStrip", "player.loadingStrip"]
 PREVIEW = (900, 240)
 
 ASSET_RE = re.compile(r"assets/[a-zA-Z0-9][a-zA-Z0-9_@.-]*\.(png|pdf)")
@@ -314,6 +316,7 @@ def parse_manifest(raw, errors):
             else:
                 out.layout[k] = arrangement[k]
     out.uses_new = "layout" in m or "page.background" in images or any(
+        k in images for k in ("state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshFinishStrip")) or any(
         isinstance(p, dict) and "commentPage" in p for p in (colors.get("light"), colors.get("dark")))
     return out
 
@@ -850,7 +853,7 @@ def manifest_warnings(manifest, warnings):
     if manifest.layout.get("mineHeader") == "fullBleed" and "mine.header" not in manifest.images:
         warnings.append("layout.mineHeader 为 fullBleed 但没有 mine.header 图片，这个选项不起作用")
     if manifest.uses_new:
-        warnings.append("用到了 layout、commentPage 或 page.background：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
+        warnings.append("用到了 layout、commentPage、page.background 或新的下拉刷新帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
     if not manifest.preview and "home.header" not in manifest.images:
         warnings.append("没有 preview 也没有 home.header：主题列表里只显示色块")
 

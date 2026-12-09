@@ -261,7 +261,7 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 字段规则：
 - `id`：全小写，像 `com.你的拼音.主题英文名`，至少两段，每段以字母开头，只用 `a-z 0-9 -`。
 - `name`、`author`、`version` 必填，是非空字符串；`version` 写成 `"1.0"`（带引号）。
-- `images` 只能用这些键：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`。
+- `images` 只能用这些键：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`；下拉刷新还可以分阶段给 `state.refreshPullStrip state.refreshReadyStrip state.refreshFinishStrip`（见 docs/theme-pack.md「动画帧条」，需要 1.0.70），不做就不写。
 - 不写 `preview`（会自动用首页头图）。没有某个文件就删掉对应的键，不要留空字符串或 null。
 - `layout` 可选，只能有这四个键：`"tabLabels": "hidden"` 只显示图标不显示文字（图标必须非常好认）；`"mineHeader": "fullBleed"` 见 3.3；`"cards": "glass"` 和 `"font": "rounded"`/`"serif"` 见 3.6。值只能取文中列出的字符串，用不到就整个不写。
 

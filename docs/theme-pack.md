@@ -177,7 +177,7 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 
 ### 排布选项
 
-`layout` 里的键都可以省略，省略时是轻哩原来的样子。含有 `layout`、`commentPage` 或 `page.background` 的包需要轻哩 1.0.70 及以上，更早的版本会拒绝导入。
+`layout` 里的键都可以省略，省略时是轻哩原来的样子。含有 `layout`、`commentPage`、`page.background` 或 `state.refreshPullStrip`、`state.refreshReadyStrip`、`state.refreshFinishStrip` 的包需要轻哩 1.0.70 及以上，更早的版本会拒绝导入。
 
 | 键 | 取值 | 说明 |
 |---|---|---|
@@ -209,7 +209,10 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 | 键 | 位置及省略时的表现 | 推荐尺寸 |
 |---|---|---|
 | state.loadingStrip | 整页加载，延迟出现后循环，显示在 72 pt 方框；省略时依次用 state.loading、系统加载指示 | 768 × 96，8 帧 |
-| state.refreshStrip | 下拉刷新进行时替换转圈；下拉过程和完成勾仍用原控件 | 432 × 72，6 帧 |
+| state.refreshPullStrip | 列表顶部，随手指下拉从左到右选帧，往回推则倒退。末帧表示可以松手。省略时用原来的圆环和箭头 | 960 × 120，8 帧 |
+| state.refreshReadyStrip | 拉够距离、还没松手时循环，往回推即退出。省略时停在下拉条末帧；也没给下拉条时用原来的满环 | 480 × 120，4 帧 |
+| state.refreshStrip | 触发刷新后循环，直到请求结束。省略时用原来的转圈 | 432 × 72，6 帧；与新阶段配套可用 720 × 120，6 帧 |
+| state.refreshFinishStrip | 刷新成功后从头播一次，末帧随列表收起。省略时用原来的完成勾；请求失败直接收起 | 480 × 120，4 帧 |
 | player.loadingStrip | 视频详情、竖屏视频和直播等待画面，或播放中缓冲时，在原有延迟后循环，显示在 32 pt 方框；省略时用原加载指示 | 576 × 72，8 帧 |
 | player.thumbStrip | 拖动进度条时滑块循环播放；静止时用 player.thumb，没给静态图则停在首帧 | 360 × 60，6 帧 |
 | tab.home.selectedStrip | 切入首页时播一次，结束回到选中图标 | 576 × 72，8 帧 |
@@ -221,10 +224,25 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 规则：
 - 2 至 12 个等大的正方形帧，每帧边长 1 至 128 px，宽度等于帧高乘以帧数。
 - 只接受每通道 8 位 RGB/RGBA 的静态 PNG，不接受 GIF、APNG、PDF。透明底能让动画融入页面。
-- 固定每秒 8 帧，一轮 0.25 至 1.5 秒。一张帧条解码后最多 1 MiB。
+- 按时间播放的帧条固定每秒 8 帧，一轮 0.25 至 1.5 秒。跟手的下拉条按距离选帧，没有固定帧率。一张帧条解码后最多 1 MiB。
 - 加载动画在加载期间循环；开启「减弱动态效果」时加载和拖动停在首帧，底栏不播动画。
 - 底栏动画首次出现、重复点当前栏目、拖动未选定时不播。系统会自行决定搜索栏目和侧栏的呈现。
 - 每帧的主体重心和透明留白保持一致，切帧时就不会跳。
+
+下拉刷新的四个键都写在 `images` 中，各自可省略，也可以分别提供 `light` / `dark`。想让达到阈值和松手后的动作连贯，可以让两个键共用一张 PNG：
+
+```json
+"images": {
+  "state.refreshPullStrip": "assets/pull.png",
+  "state.refreshReadyStrip": "assets/loop.png",
+  "state.refreshStrip": "assets/loop.png",
+  "state.refreshFinishStrip": "assets/done.png"
+}
+```
+
+提供下拉条或可松手条时，列表顶部拉开 60 pt 即可松手，回推到阈值以下就取消待刷新。提供任一新阶段时，主题图显示在首行正上方水平居中的 60 × 60 pt 方框内，不额外加边。主体所需的留白画进每帧。只提供旧的 `state.refreshStrip` 时，仍按原来的 70 pt 触发，循环图仍占 30 × 30 pt。
+
+开启「减弱动态效果」时，下拉用首帧，可松手用该段首帧（只给下拉条则用其末帧），刷新中停在首帧，成功直接显示收尾末帧约 0.2 秒。普通播放时，4 帧收尾会在 0.5 秒后开始收起，无需另加停顿。新键沿用 `formatVersion: 1`，需要轻哩 1.0.70 及以上；更早的版本不认识这些键，会拒绝导入。
 
 用 ImageMagick 拼帧条（帧文件名补零，保证排序正确）：
 

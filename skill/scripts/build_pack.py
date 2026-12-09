@@ -46,6 +46,7 @@ SIZES = {"home.header": (1200, 465), "mine.header": (1200, 1000), "tab.backgroun
 MINE_BLEED = (1290, 1200)
 # Strip keys: (frame side in px, default frame count).
 STRIPS = {"state.loadingStrip": (96, 8), "state.refreshStrip": (72, 6), "player.loadingStrip": (72, 8),
+          "state.refreshPullStrip": (120, 8), "state.refreshReadyStrip": (120, 4), "state.refreshFinishStrip": (120, 4),
           "player.thumbStrip": (60, 6), "tab.home.selectedStrip": (72, 8), "tab.search.selectedStrip": (72, 8),
           "tab.dynamics.selectedStrip": (72, 8), "tab.mine.selectedStrip": (72, 8),
           "tab.messages.selectedStrip": (72, 8)}
