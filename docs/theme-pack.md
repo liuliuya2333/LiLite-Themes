@@ -144,7 +144,7 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 | tabBackground | 底栏材质底色，默认系统或玻璃材质 | #D6EEEBDD |
 | tabIcon / tabSelectedIcon | 未选中 / 选中图标，默认原底栏图标色 / 强调色 | #53656A / #005C69 |
 | tabText / tabSelectedText | 未选中 / 选中文字，默认原底栏文字色 / 强调色 | #53656A / #005C69 |
-| navigationBackground / navigationText | 导航栏底色 / 标题与按钮文字，默认系统导航栏样式 | #D6EEEB / #123E42 |
+| navigationBackground / navigationText | 导航栏底色 / 标题与按钮文字，默认系统导航栏样式。iOS 26 起二级页的导航栏用系统的玻璃样式，滚动时顶边渐变模糊，不画这个底色（「我的」页顶上照旧用它） | #D6EEEB / #123E42 |
 | homeForeground | 首页消息铃铛和头像占位图的前景，默认分别为主色文字和次色文字，原色图标保留原色 | #163C43 |
 | homeSearchText | 首页搜索入口的放大镜与提示词，默认次色文字 | #184448 |
 | homeSearchBackground | 搜索胶囊内的底色，默认透明，沿用材质 | #EDF8F1CC |
