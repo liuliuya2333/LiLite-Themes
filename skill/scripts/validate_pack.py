@@ -30,7 +30,7 @@ IMAGE_PIXELS = 4_194_304
 TOTAL_PIXELS = 16_777_216
 IMAGE_DECODED = 16 * MiB
 TOTAL_DECODED = 64 * MiB
-STRIP_DECODED = 1 * MiB
+STRIP_BUDGET = 8 * MiB
 
 TOP_KEYS = ["formatVersion", "id", "name", "author", "version", "description", "preview",
             "colors", "icons", "images", "layout"]
@@ -291,14 +291,50 @@ def parse_manifest(raw, errors):
             out.icons[k] = (path, template)
 
     out.images, out.dark_images = {}, {}
+    out.frame_counts = {}
+    out.extended_strips = False
+
+    def integer(value, low, high, path):
+        if type(value) not in (int, float) or not low <= value <= high or int(value) != value:
+            fail("%s 应为 %d 至 %d 的整数" % (path, low, high))
+            return low
+        return int(value)
+
     images = obj(m.get("images", {}), "images", IMAGE_KEYS) or {}
     for k, v in images.items():
         if k not in IMAGE_KEYS:
             continue
         path = "images.%s" % k
         if isinstance(v, dict):
-            pair = obj(v, path, ["light", "dark"])
-            if not pair:
+            single = k == "state.refreshStrip" and "loop" in v
+            keys = ["loop", "height", "size", "pull"] if single else ["light", "dark"]
+            if k in STRIP_KEYS and k != "state.refreshPullStrip":
+                keys += ["fps", "frameMs"]
+            pair = obj(v, path, keys)
+            if "fps" in pair:
+                out.extended_strips = True
+                integer(pair["fps"], 1, 60, path + ".fps")
+                if "frameMs" in pair:
+                    fail("%s 的 fps 和 frameMs 只能选一个" % path)
+            if "frameMs" in pair:
+                out.extended_strips = True
+                times = pair["frameMs"]
+                if not isinstance(times, list) or len(times) < 2:
+                    fail("%s.frameMs 需要每帧的毫秒数" % path)
+                else:
+                    for ms in times:
+                        integer(ms, 16, 2000, path + ".frameMs")
+                    out.frame_counts[k] = len(times)
+            if single:
+                out.extended_strips = True
+                height = integer(pair.get("height", 60), 24, 60, path + ".height")
+                if "size" in pair:
+                    integer(pair["size"], 16, height, path + ".size")
+                if pair.get("pull", "still") not in ("still", "play"):
+                    fail("%s.pull 只能是 still 或 play" % path)
+                source = pair["loop"]
+                pair = obj(source, path + ".loop", ["light", "dark"]) if isinstance(source, dict) else {"light": source}
+            if "light" not in pair and "dark" not in pair:
                 fail("%s 至少需要一个外观版本" % path)
                 continue
             light = file(pair["light"], path + ".light") if "light" in pair else None
@@ -349,8 +385,8 @@ def png_info(data, path):
         raise Issue("需要完整的静态 PNG：%s（文件头不是 PNG）" % path)
     pos, chunks, idat, first = 8, [], [], True
     width = height = depth = color = interlace = None
-    has_plte = has_trns = False
-    frames = 1
+    palette_entries = 0
+    has_trns = False
     while True:
         if pos + 8 > len(data):
             raise Issue("需要完整的静态 PNG：%s（文件被截断）" % path)
@@ -370,20 +406,19 @@ def png_info(data, path):
                 raise Issue("PNG 解码失败：%s（IHDR 参数无效）" % path)
             first = False
         elif kind == b"PLTE":
-            has_plte = True
+            if not idat and length % 3 == 0:
+                palette_entries = length // 3
         elif kind == b"tRNS":
             has_trns = True
-        elif kind == b"acTL" and length >= 4:
-            frames = struct.unpack(">I", body[:4])[0]
+        elif kind == b"acTL":
+            raise Issue("需要完整的静态 PNG：%s（这是 APNG 动图；动画请用帧条）" % path)
         elif kind == b"IDAT":
             idat.append(body)
         elif kind == b"IEND":
             break
         pos += 12 + length
-    if frames > 1:
-        raise Issue("需要完整的静态 PNG：%s（这是 %d 帧的 APNG 动图；动画请用帧条）" % (path, frames))
-    if color == 3 and not has_plte:
-        raise Issue("PNG 解码失败：%s（调色板图缺少 PLTE）" % path)
+    if color == 3 and not 1 <= palette_entries <= 1 << depth:
+        raise Issue("PNG 解码失败：%s（调色板缺失或无效）" % path)
     if not idat:
         raise Issue("PNG 解码失败：%s（没有图像数据）" % path)
     bits = CHANNELS[color] * depth
@@ -725,15 +760,15 @@ def check_resources(manifest, files, errors, warnings, stats):
     if manifest.preview:
         uses.setdefault(manifest.preview, []).append(("preview", "preview", None))
 
-    pixels = decoded = 0
+    pixels = decoded = strip_bytes = 0
     infos = {}
     for path in sorted(referenced & assets):
         data = files[path]
         max_side = 512 if path in small else 4096
         strip = path in strips
         try:
-            if strip and (not path.endswith(".png") or len(data) < 26 or data[24] != 8 or data[25] not in (2, 6)):
-                raise Issue("动画条需要 8 位 RGB 或 RGBA 静态 PNG：%s" % path)
+            if strip and (not path.endswith(".png") or len(data) < 26 or data[24] != 8 or data[25] not in (2, 3, 6)):
+                raise Issue("动画条需要 8 位 RGB、RGBA 或索引色静态 PNG：%s" % path)
             if path.endswith(".pdf"):
                 info = pdf_info(data, path, 2 if "@2x." in path else 3)
             else:
@@ -742,8 +777,16 @@ def check_resources(manifest, files, errors, warnings, stats):
             if not (1 <= w <= max_side and 1 <= h <= max_side and w * h <= IMAGE_PIXELS):
                 raise Issue("图片尺寸超限：%s（%s；最长边 %d，最多 4194304 像素%s）"
                             % (path, describe(info), max_side, "，图标和滑块最长边 512" if max_side == 512 else ""))
-            if strip and not (h <= 128 and w % h == 0 and 2 <= w // h <= 12):
-                raise Issue("动画条需要横排 2 至 12 个等大正方形，每帧最长 128 像素：%s（%s）" % (path, describe(info)))
+            if strip:
+                if w % h or w // h < 2:
+                    raise Issue("动画条需要横排至少 2 个等大正方形：%s" % path)
+                frames = w // h
+                for _, key, _ in uses[path]:
+                    if key in manifest.frame_counts and manifest.frame_counts[key] != frames:
+                        raise Issue("frameMs 数量与帧数不符：%s（%s）" % (path, key))
+                strip_bytes += ((w * 4 + 63) // 64 * 64) * h
+                if h > 128 or frames > 12 or data[25] == 3:
+                    manifest.extended_strips = True
         except Issue as issue:
             errors.append(str(issue))
             continue
@@ -756,7 +799,7 @@ def check_resources(manifest, files, errors, warnings, stats):
         cost_low = w * low_bpp * h
         cost_high = ((w * high_bpp + 63) // 64 * 64) * h
         decoded += cost_low
-        limit = STRIP_DECODED if strip else IMAGE_DECODED
+        limit = IMAGE_DECODED
         if cost_low > limit or decoded > TOTAL_DECODED:
             errors.append("图片解码内存超过主题限额：%s（%s%s）" % (
                 path, describe(info), "，请改用 8 位 PNG" if info.depth == 16 else ""))
@@ -765,6 +808,8 @@ def check_resources(manifest, files, errors, warnings, stats):
         if info.kind == "png" and info.depth == 16:
             warnings.append("%s 是 16 位 PNG：解码占双倍内存，建议导出 8 位" % path)
         pixels += w * h
+    if manifest.extended_strips and strip_bytes > STRIP_BUDGET:
+        errors.append("主题动画条解码合计超过 8 MiB")
     if pixels > TOTAL_PIXELS:
         errors.append("主题全部图片合计超过 16777216 像素（现在 %d）" % pixels)
     stats["pixels"] = pixels
@@ -856,7 +901,9 @@ def manifest_warnings(manifest, warnings):
         warnings.append("layout.tabLabels 为 hidden 但没有自绘底栏图标：只剩系统图标，不好认")
     if manifest.layout.get("mineHeader") == "fullBleed" and "mine.header" not in manifest.images:
         warnings.append("layout.mineHeader 为 fullBleed 但没有 mine.header 图片，这个选项不起作用")
-    if manifest.uses_new:
+    if manifest.extended_strips:
+        warnings.append("用到了帧条节奏、单动画刷新头或超出原规格的帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
+    elif manifest.uses_new:
         warnings.append("用到了 layout、commentPage、page.background 或新版刷新、点赞帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
     elif "video.like.selected" in manifest.icons:
         warnings.append("已赞图标需要轻哩 1.0.70 及以上才会显示，更早的版本会忽略这个图标键")

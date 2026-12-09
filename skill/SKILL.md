@@ -174,7 +174,7 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 
 ### 3.5 加载动画（loading.svg，viewBox 0 0 96 96，推荐）
 
-这是**一帧的模板**：脚本把 `{{表达式}}` 按帧算出来，渲染 8 帧并拼成帧条。可用变量：`t`（0 到 1，不含 1，循环动画用）、`i`（帧号 0–7）、`n`（帧数）、`pi`，函数 `sin cos abs min max sqrt`，运算 `+ - * / %`。根上可写 `data-frames="8"`（2–12）。
+这是**一帧的模板**：脚本把 `{{表达式}}` 按帧算出来，渲染 8 帧并拼成帧条。可用变量：`t`（0 到 1，不含 1，循环动画用）、`i`（帧号 0–7）、`n`（帧数）、`pi`，函数 `sin cos abs min max sqrt`，运算 `+ - * / %`。根上可写 `data-frames="8"`（至少 2 帧，受横条 4096 px 和整包帧条 8 MiB 预算限制）。
 
 - 动作要能无缝循环：用 `sin(t*2*pi)`、`rotate({{t*360}} 48 48)` 或 `(t + 0.5) % 1`。
 - 背景透明，主体居中，每帧大小一致。
@@ -262,7 +262,9 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 - `id`：全小写，像 `com.你的拼音.主题英文名`，至少两段，每段以字母开头，只用 `a-z 0-9 -`。
 - `name`、`author`、`version` 必填，是非空字符串；`version` 写成 `"1.0"`（带引号）。
 - `images` 的插图及播放器键包括：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`；下拉刷新还可以分阶段给 `state.refreshPullStrip state.refreshReadyStrip state.refreshFinishStrip`（见 docs/theme-pack.md「动画帧条」，需要 1.0.70），不做就不写。
-- 点赞特效放在 `images`，按需给 `video.like.selectedStrip`、`player.doubleTapLikeStrip`、`video.triple.burstStrip`、`dynamic.like.selectedStrip`、`comment.like.selectedStrip`，建议分别画 6、10、8、6、4 帧。视频加赞条要画完整拇指，中心在 (50%, 66⅔%)；双击条画在手指上方，三连、动态和评论只画透明粒子。固定 8 fps，具体留白和锚点见 docs/theme-pack.md「动画帧条」。含这些帧条的包需要轻哩 1.0.70 及以上，旧版拒绝导入。
+- 做单动画刷新头时，只给 `"state.refreshStrip": {"loop":"art/roll.png","fps":20}` 即可。原始 PNG 直接复制；也可用 SVG 帧模板。默认 60 pt 居中，阈值前静止、越过即循环、松手续播、结束停住收起。可在同一对象中设置 `height`、`size`、`pull`，范围见格式文档。
+- 所有定时帧条可写 `fps`（整数 1–60）或 `frameMs`（每帧 16–2000 ms，项数与各外观的帧数一致），省略均为 8 fps。普通帧条对象用 `light` / `dark` 指定路径；单动画头的路径或浅深色对象写在 `loop` 中。按距离选帧的 `state.refreshPullStrip` 不填节奏。新选项需要支持新版帧条的客户端。
+- 点赞特效放在 `images`，按需给 `video.like.selectedStrip`、`player.doubleTapLikeStrip`、`video.triple.burstStrip`、`dynamic.like.selectedStrip`、`comment.like.selectedStrip`，建议分别画 6、10、8、6、4 帧。视频加赞条要画完整拇指，中心在 (50%, 66⅔%)；双击条画在手指上方，三连、动态和评论只画透明粒子。默认 8 fps，可用图片对象中的 `fps` 或 `frameMs` 调整，具体留白和锚点见 docs/theme-pack.md「动画帧条」。含这些帧条的包需要轻哩 1.0.70 及以上，旧版拒绝导入。
 - 已赞收尾可在 `icons` 中单独给 `video.like.selected`，建议 72 × 72 px。原色图设 `template: false`，单色图可继承按钮颜色。只给此图标的旧版兼容包可以导入，旧版忽略这个键。
 - 不写 `preview`（会自动用首页头图）。没有某个文件就删掉对应的键，不要留空字符串或 null。
 - `layout` 可选，只能有这四个键：`"tabLabels": "hidden"` 只显示图标不显示文字（图标必须非常好认）；`"mineHeader": "fullBleed"` 见 3.3；`"cards": "glass"` 和 `"font": "rounded"`/`"serif"` 见 3.6。值只能取文中列出的字符串，用不到就整个不写。

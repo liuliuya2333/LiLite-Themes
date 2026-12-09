@@ -237,12 +237,16 @@ def usages(manifest):
         if isinstance(row, dict) and isinstance(row.get("file"), str):
             found.append((("icons", key, "file"), "icon:" + key, row["file"]))
     for key, value in (manifest.get("images") or {}).items():
+        path = ("images", key)
+        if key == "state.refreshStrip" and isinstance(value, dict) and "loop" in value:
+            path += ("loop",)
+            value = value["loop"]
         if isinstance(value, str):
-            found.append((("images", key), key, value))
+            found.append((path, key, value))
         elif isinstance(value, dict):
             for mode in ("light", "dark"):
                 if isinstance(value.get(mode), str):
-                    found.append((("images", key, mode), key, value[mode]))
+                    found.append((path + (mode,), key, value[mode]))
     return found
 
 
@@ -275,13 +279,15 @@ def fit(target_w, target_h, vw, vh, box):
 
 def render_strip(svg_text, side, default_count, name, notes):
     from PIL import Image
+    # Reject an oversized template before allocating its canvas or rendering individual frames.
+    max_frames = min(4096 // side, V.STRIP_BUDGET // (side * side * 4))
     vw, vh = view_box(svg_text)
     root = svg_root(svg_text).group(0)
     frames = re.search(r'data-frames\s*=\s*["\'](\d+)', root)
     if EXPR_RE.search(svg_text):
         count = int(frames.group(1)) if frames else default_count
-        if not 2 <= count <= 12:
-            raise BuildError("%s：data-frames 需要 2 至 12" % name)
+        if not 2 <= count <= max_frames:
+            raise BuildError("%s：data-frames 需要 2 至 %d" % (name, max_frames))
         if abs(vw / vh - 1) > 0.01:
             raise BuildError("%s：帧模板 SVG 需要正方形 viewBox（一帧）" % name)
         strip = Image.new("RGBA", (side * count, side), (0, 0, 0, 0))
@@ -296,10 +302,10 @@ def render_strip(svg_text, side, default_count, name, notes):
             notes.append("%s：每一帧都一样，动画不会动（{{t}} 表达式要改变位置、角度或透明度）" % name)
         return strip
     count = round(vw / vh)
-    if 2 <= count <= 12 and abs(vw / vh - count) < 0.01:
+    if 2 <= count <= max_frames and abs(vw / vh - count) < 0.01:
         check_xml(svg_text, name)
         return render_svg(svg_text, side * count, side)
-    raise BuildError("%s：帧条 SVG 要么是一帧的正方形模板（含 {{t}} 等表达式），要么是 N:1 的横条（N 为 2–12）" % name)
+    raise BuildError("%s：帧条 SVG 要么是一帧的正方形模板（含 {{t}} 等表达式），要么是 N:1 的横条（N 为 2–%d）" % (name, max_frames))
 
 
 def build(workdir, output, stage=None, quiet=False):
@@ -339,7 +345,10 @@ def build(workdir, output, stage=None, quiet=False):
             continue
         if suffix != ".svg":
             raise BuildError("%s：只支持 .svg、.png、.pdf" % ref)
-        kind, a, b = target_for(key, manifest)
+        if json_path[:3] == ("images", "state.refreshStrip", "loop"):
+            kind, a, b = "strip", 180, 20
+        else:
+            kind, a, b = target_for(key, manifest)
         svg_text = src.read_text(encoding="utf-8")
         lint_svg(svg_text, ref, notes)
         if kind == "strip":
