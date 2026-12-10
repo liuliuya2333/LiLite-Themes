@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217352201",
+    "name": "艾莉诺2024年夏日限定·蓝色派对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蓝色派对·加载动画、蓝色派对·进度条、蓝色派对·个性主题、蓝色派对·动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a5b083b7e984debae34b07c2ea7d60fff1a0325e313b671e0e1a41343ce5c80f",
+    "size": 9526367,
+    "created": "2026-12-10T19:32:48Z",
+    "updated": "2026-12-10T19:32:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#857405",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

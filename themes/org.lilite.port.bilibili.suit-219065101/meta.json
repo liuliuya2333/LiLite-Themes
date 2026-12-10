@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-219065101",
+    "name": "白椰椰夏日限定",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白椰椰夏日限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7057922ccba8bfa49a781da88437b22412cda1a9d8283ad1439465884aabffc3",
+    "size": 1219217,
+    "created": "2026-12-10T19:32:54Z",
+    "updated": "2026-12-10T19:32:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#33969B",
+        "dark": "#9BDBDE"
+    },
+    "hasPreview": true
+}

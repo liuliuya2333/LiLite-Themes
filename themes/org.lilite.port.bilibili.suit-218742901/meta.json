@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-218742901",
+    "name": "Animal萌萌第四弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Animal第四弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a8994017efe13b385ffa843e28940c17e3e41b1779805bc86c1163ccf1d14cf0",
+    "size": 1132352,
+    "created": "2026-12-10T19:32:53Z",
+    "updated": "2026-12-10T19:32:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F32376",
+        "dark": "#F584B1"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-109448601",
+    "name": "早凉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（早凉、早凉、早凉、早凉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f21c9b3f4bfe59be9ecea432aa88ef7f34ade2f0d6db075693a142d5cd76d5e3",
+    "size": 4949744,
+    "created": "2026-12-10T19:32:32Z",
+    "updated": "2026-12-10T19:32:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F2008D",
+        "dark": "#F695CE"
+    },
+    "hasPreview": true
+}

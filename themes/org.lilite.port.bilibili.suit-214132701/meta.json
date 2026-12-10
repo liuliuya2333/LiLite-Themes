@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-214132701",
+    "name": "E-ZOO乐园",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（E-ZOO乐园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9386d0f0d1f94e877ba3ca011eab4baae1770c7b03289d939da416b52675b68c",
+    "size": 3405034,
+    "created": "2026-12-10T19:32:37Z",
+    "updated": "2026-12-10T19:32:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#547AFF",
+        "dark": "#C8D3FB"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-221946501",
+    "name": "集合啦颜文字",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（集合啦颜文字）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9f7813999d107443dfa79984f8d1b729657b1257433b86ef2383073d7d2715e1",
+    "size": 4429855,
+    "created": "2026-12-10T19:33:04Z",
+    "updated": "2026-12-10T19:33:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AD7D05",
+        "dark": "#F5D584"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-214144901",
+    "name": "林中蝶舞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呼呼大睡加载条、玖璐深雪进度条、深雪个性主题、深雪点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9ba21fe1fcea0ec40b613fbcfb070056146f543fb93aa3c62e861a3f8c3cf2f4",
+    "size": 6236010,
+    "created": "2026-12-10T19:32:37Z",
+    "updated": "2026-12-10T19:32:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4A30F3",
+        "dark": "#9384F5"
+    },
+    "hasPreview": true
+}

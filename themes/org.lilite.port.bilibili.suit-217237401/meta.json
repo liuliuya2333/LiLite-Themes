@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217237401",
+    "name": "起氏双子-忆起鸿裳",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（起氏双子-忆起鸿裳、起氏双子-忆起鸿裳、起氏双子-忆起鸿裳、起氏双子-忆起鸿裳）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0f18f66d8044b2114e72435f9d7a8f7bdb462d91c6629465fb1460ed402e6d83",
+    "size": 8732866,
+    "created": "2026-12-10T19:32:47Z",
+    "updated": "2026-12-10T19:32:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#920064",
+        "dark": "#F584D2"
+    },
+    "hasPreview": true
+}

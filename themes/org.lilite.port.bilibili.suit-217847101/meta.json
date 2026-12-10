@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217847101",
+    "name": "土豆服务器",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（土豆服务器）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8bd8dea1ba1fdf5747155f3bf561e2e3199dacde921f54ae7e0e4378849c8a4b",
+    "size": 420865,
+    "created": "2026-12-10T19:32:49Z",
+    "updated": "2026-12-10T19:32:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9B6D42",
+        "dark": "#D7BCA2"
+    },
+    "hasPreview": true
+}

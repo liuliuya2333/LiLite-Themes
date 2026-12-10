@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-222070301",
+    "name": "草莓假日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（草莓假日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "23af04a80ca1fc4fc4ea7c6761702e6a7fc4b92ff68f43015fa6139ac60d4c8b",
+    "size": 3846058,
+    "created": "2026-12-10T19:33:05Z",
+    "updated": "2026-12-10T19:33:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#950000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

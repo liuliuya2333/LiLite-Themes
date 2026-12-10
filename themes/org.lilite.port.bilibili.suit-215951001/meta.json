@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215951001",
+    "name": "粥粥的奇妙冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（粥粥的奇妙冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1eb68c58cc1712ae20c18fa8303b19b097376cae19247c78a55ef692ecc3666c",
+    "size": 2828375,
+    "created": "2026-12-10T19:32:42Z",
+    "updated": "2026-12-10T19:32:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AD8200",
+        "dark": "#F5D984"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217150001",
+    "name": "章鱼哥",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（章鱼哥）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "17e2a838c91e26fb61a20a453609cb047831e8f52ea6eb83b41b05d918d9f581",
+    "size": 1164477,
+    "created": "2026-12-10T19:32:46Z",
+    "updated": "2026-12-10T19:32:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#009F77",
+        "dark": "#FBFFFE"
+    },
+    "hasPreview": true
+}

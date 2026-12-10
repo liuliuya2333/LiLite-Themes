@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-219250601",
+    "name": "魔法星座少女·天蝎",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔法星座少女·天蝎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a50866351ababb5e540ceffeedc3d14f464f5925e017a62cfb518e2c26539aff",
+    "size": 4073445,
+    "created": "2026-12-10T19:32:56Z",
+    "updated": "2026-12-10T19:32:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

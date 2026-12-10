@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215144301",
+    "name": "九丸叽",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（九丸叽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e85a6c35ecb3bb268f99fe60122396092e1be241cb5623af9eb56d4117962d3b",
+    "size": 3899681,
+    "created": "2026-12-10T19:32:39Z",
+    "updated": "2026-12-10T19:32:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8569A2",
+        "dark": "#BCADCC"
+    },
+    "hasPreview": true
+}

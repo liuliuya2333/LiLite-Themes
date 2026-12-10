@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215555401",
+    "name": "理想ideal夏日主题装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（理想ideal夏日主题装扮、理想ideal夏日装扮、理想ideal夏日主题装扮、理想ideal夏日主题装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "287a6bc9c2d86574f254b592a25681dec2d6786811bf70277e400ad673fbde3a",
+    "size": 4550743,
+    "created": "2026-12-10T19:32:41Z",
+    "updated": "2026-12-10T19:32:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2973FC",
+        "dark": "#84ACF5"
+    },
+    "hasPreview": true
+}

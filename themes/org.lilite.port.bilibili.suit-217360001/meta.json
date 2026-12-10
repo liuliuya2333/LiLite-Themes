@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217360001",
+    "name": "顾晓Khaos·天鹅湖夏日派对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（加载-顾晓Khaos·天鹅湖夏日派对、进度条-顾晓Khaos·天鹅湖夏日派对、封面-顾晓Khaos·天鹅湖夏日派对、点赞-顾晓Khaos·天鹅湖夏日派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d0ab5aea8f4feadd1e6166c6c1c77a3866b7779c230f3b73b21ec5005f4b70d5",
+    "size": 10321085,
+    "created": "2026-12-10T19:32:48Z",
+    "updated": "2026-12-10T19:32:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AF1548",
+        "dark": "#F294B3"
+    },
+    "hasPreview": true
+}

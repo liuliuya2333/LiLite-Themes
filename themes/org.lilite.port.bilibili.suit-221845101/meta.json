@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-221845101",
+    "name": "包爽-熊人族嗷非秀",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（熊人族个性装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bccd8f1108a41da6f9f7ef4668a186ead905f2e4f1c4249772a3cc25007d482e",
+    "size": 6055887,
+    "created": "2026-12-10T19:33:04Z",
+    "updated": "2026-12-10T19:33:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F6B0C",
+        "dark": "#F4E086"
+    },
+    "hasPreview": true
+}

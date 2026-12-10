@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215246301",
+    "name": "骑上我心爱的小摩托",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（骑上我心爱的小摩托）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f3d2842e9946d1c78aaf0d543da15e52896ba11f66b890ba52067887423da1e7",
+    "size": 2993691,
+    "created": "2026-12-10T19:32:40Z",
+    "updated": "2026-12-10T19:32:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#987F00",
+        "dark": "#F7E696"
+    },
+    "hasPreview": true
+}

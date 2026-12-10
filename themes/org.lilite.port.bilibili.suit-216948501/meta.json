@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-216948501",
+    "name": "敬业狐",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（HeWu狐、HeWu狐、HeWu狐、HeWu狐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a902526185a8f58c677d57aa1f54b827414746b385ca5e93e328ef4799bc5e62",
+    "size": 6985493,
+    "created": "2026-12-10T19:32:45Z",
+    "updated": "2026-12-10T19:32:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AE5B00",
+        "dark": "#F5BF84"
+    },
+    "hasPreview": true
+}

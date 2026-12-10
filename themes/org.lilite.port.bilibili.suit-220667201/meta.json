@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-220667201",
+    "name": "Saru装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Saru装扮、Saru装扮、Saru-装扮、Saru装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2a87753f2abd46469adc0bd35796710172b1514c7cb02a6f1e69fe0b591654cf",
+    "size": 6358234,
+    "created": "2026-12-10T19:32:59Z",
+    "updated": "2026-12-10T19:32:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF427B",
+        "dark": "#F584A6"
+    },
+    "hasPreview": true
+}

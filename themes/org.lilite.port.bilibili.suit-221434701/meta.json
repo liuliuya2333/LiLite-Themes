@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-221434701",
+    "name": "牛马打工日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（牛马打工日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c75521af58bfd87b9fc9a31b0327154ce1417fc82450651df7a6b61d43898104",
+    "size": 2862880,
+    "created": "2026-12-10T19:33:03Z",
+    "updated": "2026-12-10T19:33:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D85394",
+        "dark": "#E793BC"
+    },
+    "hasPreview": true
+}

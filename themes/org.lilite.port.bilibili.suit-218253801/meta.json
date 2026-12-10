@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-218253801",
+    "name": "我的可爱小狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我的可爱小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b88190f863d0bad911936ce14a5c3bc8d737c97e2dac68752cda34b42a02062",
+    "size": 1204480,
+    "created": "2026-12-10T19:32:51Z",
+    "updated": "2026-12-10T19:32:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2172A7",
+        "dark": "#90C6E9"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-212056001",
+    "name": "Hangfook 彩色星球",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Hangfook 彩色星球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bf0b5a9e9ebfd9560e11e9256dccc0ec4e6e029310d4d9f4739e59566a6d86f2",
+    "size": 2851057,
+    "created": "2026-12-10T19:32:33Z",
+    "updated": "2026-12-10T19:32:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C86500",
+        "dark": "#F5BD84"
+    },
+    "hasPreview": true
+}

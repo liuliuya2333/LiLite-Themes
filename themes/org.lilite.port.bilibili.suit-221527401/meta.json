@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-221527401",
+    "name": "标牌小人3",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4a63b219211a2a9039d0be33efbf7f80e142c9c36de708cf29992ed2d304fcac",
+    "size": 530298,
+    "created": "2026-12-10T19:33:03Z",
+    "updated": "2026-12-10T19:33:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DA1515",
+        "dark": "#F38686"
+    },
+    "hasPreview": true
+}

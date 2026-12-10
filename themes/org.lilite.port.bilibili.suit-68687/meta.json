@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-68687",
+    "name": "BW2024",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（BW2024、BW2024、BW2024、BW2024）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6d0975f4a350332905e36034a20332c9e1796b57083cea6b1f538d9fde456de1",
+    "size": 10947232,
+    "created": "2026-12-10T19:33:07Z",
+    "updated": "2026-12-10T19:33:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#474CFF",
+        "dark": "#8487F5"
+    },
+    "hasPreview": true
+}

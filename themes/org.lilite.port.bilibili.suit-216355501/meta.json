@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-216355501",
+    "name": "昭唏",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（昭唏唏唏、昭唏唏唏、昭唏唏唏、昭唏唏唏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "85f498a455802043684649a0d5808659e43cb5e70b81a203f7bf3f50c88dc769",
+    "size": 10482899,
+    "created": "2026-12-10T19:32:43Z",
+    "updated": "2026-12-10T19:32:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6A6D00",
+        "dark": "#FCFCE0"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-219950001",
+    "name": "爱神·兔兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱神·兔兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a4cf27ce44f8909edec484a2d538884b11b708f85089545a8d3ae478a41b9533",
+    "size": 2102745,
+    "created": "2026-12-10T19:32:56Z",
+    "updated": "2026-12-10T19:32:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DC4284",
+        "dark": "#EA8FB6"
+    },
+    "hasPreview": true
+}

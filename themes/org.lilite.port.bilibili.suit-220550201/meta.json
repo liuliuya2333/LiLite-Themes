@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-220550201",
+    "name": "暴力熊猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暴力熊猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6588b195aa6ab5a1662441599a349165b069ddfa8c1cde3509fbfa7127a112a0",
+    "size": 1781499,
+    "created": "2026-12-10T19:32:58Z",
+    "updated": "2026-12-10T19:32:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#676800",
+        "dark": "#F9FABF"
+    },
+    "hasPreview": true
+}

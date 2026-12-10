@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215527902",
+    "name": "鸭梨牛马",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鸭梨牛马）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8bbd494f74e4ab6fa530f46e6c224b6e3a59304f874ed9d1abab9fabc0a5f499",
+    "size": 2583293,
+    "created": "2026-12-10T19:32:40Z",
+    "updated": "2026-12-10T19:32:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00507A",
+        "dark": "#84CEF5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-217629801",
+    "name": "鹅鹅的小情绪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹅鹅的小情绪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "75dd84dd33d4f7e76cf5d3aec18d0b5f522e3bc398f1fd146f676ce6a51d9e17",
+    "size": 794871,
+    "created": "2026-12-10T19:32:49Z",
+    "updated": "2026-12-10T19:32:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AA5C04",
+        "dark": "#F5C084"
+    },
+    "hasPreview": true
+}

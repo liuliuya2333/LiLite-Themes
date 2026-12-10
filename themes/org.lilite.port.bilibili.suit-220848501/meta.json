@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-220848501",
+    "name": "小刘鸭春日郊游",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小刘鸭春日郊游）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "77016ec56c3da50bc2402c62350de7968087084034044c788a639b23c7de0a72",
+    "size": 1352997,
+    "created": "2026-12-10T19:33:01Z",
+    "updated": "2026-12-10T19:33:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#567453",
+        "dark": "#B3C8B2"
+    },
+    "hasPreview": true
+}

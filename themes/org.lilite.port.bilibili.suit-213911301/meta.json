@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213911301",
+    "name": "小丸Official-草莓小蛋糕",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（520装扮UI）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3d0cb37f28b975b9dd987f259b5969a8cee2f709040b105e32f31b460293fb33",
+    "size": 3042482,
+    "created": "2026-12-10T19:32:36Z",
+    "updated": "2026-12-10T19:32:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#370000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

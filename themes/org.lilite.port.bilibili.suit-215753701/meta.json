@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-215753701",
+    "name": "炸毛小黑球",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（炸毛小黑球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d55e296d4f382957e4596d5ec8f2d2b9fca3980595de91a574b72fa3faf59049",
+    "size": 2321071,
+    "created": "2026-12-10T19:32:42Z",
+    "updated": "2026-12-10T19:32:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B57F17",
+        "dark": "#F0CD8A"
+    },
+    "hasPreview": true
+}

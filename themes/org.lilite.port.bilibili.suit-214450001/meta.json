@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-214450001",
+    "name": "甲鱼班班 · 鱼你童行",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甲鱼班班 · 鱼你童行）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01493c9ba5c966d59327a6962efa5d56e1609b3998531e4ba78dad378b4b10f9",
+    "size": 1486607,
+    "created": "2026-12-10T19:32:37Z",
+    "updated": "2026-12-10T19:32:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5C5C5C",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-221233201",
+    "name": "修勾吃一口",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（修勾吃一口）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bf1be0c2e0f7b57c1024b5411d2648251565380b867914f87451d53497e77659",
+    "size": 2167239,
+    "created": "2026-12-10T19:33:01Z",
+    "updated": "2026-12-10T19:33:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB6C88",
+        "dark": "#DC9DAF"
+    },
+    "hasPreview": true
+}
