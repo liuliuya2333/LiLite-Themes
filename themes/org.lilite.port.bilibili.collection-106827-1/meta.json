@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106827-1",
+    "name": "深空之眼三周年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（深空之眼三周年、深空之眼三周年、深空之眼三周年、深空之眼三周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0567ee9a0c5455c32f8c42f46e7961a99e2cc41e1c520407690f95456582ed74",
+    "size": 6279819,
+    "created": "2026-12-10T23:12:31Z",
+    "updated": "2026-12-10T23:12:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F31458",
+        "dark": "#F584A6"
+    },
+    "hasPreview": true
+}

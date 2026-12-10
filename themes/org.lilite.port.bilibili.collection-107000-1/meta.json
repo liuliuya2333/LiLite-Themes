@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107000-1",
+    "name": "亦初Rain",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（亦如初见个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1c698c20e0fb562a6533bceef135731c27a638e289181355f3267c099fbcaae3",
+    "size": 3833915,
+    "created": "2026-12-10T23:12:35Z",
+    "updated": "2026-12-10T23:12:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB4D09",
+        "dark": "#F5AC84"
+    },
+    "hasPreview": true
+}

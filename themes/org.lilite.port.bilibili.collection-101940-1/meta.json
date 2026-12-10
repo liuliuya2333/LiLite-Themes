@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101940-1",
+    "name": "《蜡笔小新》-晚安小新",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（晚安小新、晚安小新、晚安小新、晚安小新）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a3334eff5c98074011a8b025bff334d8bd0ed0bae14dc95f1db0c387b29d2e61",
+    "size": 6288420,
+    "created": "2026-12-10T23:12:27Z",
+    "updated": "2026-12-10T23:12:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#325E39",
+        "dark": "#A8D1AF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104978-1",
+    "name": "少女乐队的呐喊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少女乐队的呐喊个性主题、MOMOKA、NINA、SUBARU）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4441d791af258ebce2efc51ac07651b5f70e421c00f3733e083929b9f47869fc",
+    "size": 6577158,
+    "created": "2026-12-10T23:12:28Z",
+    "updated": "2026-12-10T23:12:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#262127",
+        "dark": "#C0B7C2"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106897-1",
+    "name": "魔卡少女樱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔卡少女樱、魔卡少女樱、魔卡少女樱、魔卡少女樱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "49f854fe6750f41699c3f8314ee2dccbdfe58b741eb2caf3b8cd11cd0599f76d",
+    "size": 4233768,
+    "created": "2026-12-10T23:12:32Z",
+    "updated": "2026-12-10T23:12:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C2003F",
+        "dark": "#F584A9"
+    },
+    "hasPreview": true
+}

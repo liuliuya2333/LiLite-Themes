@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107185-1",
+    "name": "卡米莉娅的影集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡米个性主题、卡米动态点赞、卡米加载动画、卡米进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "08cd7e88f2eebaa566e269a9f1821d81b9029e6b5e7769da8e97aad433f4c560",
+    "size": 4382653,
+    "created": "2026-12-10T23:12:37Z",
+    "updated": "2026-12-10T23:12:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C32BCD",
+        "dark": "#E391E8"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104867-1",
+    "name": "菌子宝宝丶收藏集2.0",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菌子宝宝丶收藏集2.0个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "36ca8e68b9a965dd4efbe4ccb290e49982688346b717c90f977fcb4ec01f0fc5",
+    "size": 3830457,
+    "created": "2026-12-10T23:12:28Z",
+    "updated": "2026-12-10T23:12:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E0007F",
+        "dark": "#F584C4"
+    },
+    "hasPreview": true
+}

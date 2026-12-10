@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107336-1",
+    "name": "闪耀日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（闪耀日记个性主题、闪耀日记动态点赞、闪耀日记加载动画、闪耀日记进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "abe9de166edc94a0d30e82075f0cee0460b5a81539bf24defba1108bc5308e93",
+    "size": 5572004,
+    "created": "2026-12-10T23:12:38Z",
+    "updated": "2026-12-10T23:12:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

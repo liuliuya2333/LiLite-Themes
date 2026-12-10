@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107387-1",
+    "name": "桃星Tocci·诞生的初愿",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（桃星收藏集个性主题、桃星收藏集动态点赞、桃星收藏集加载动画v2、桃星收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "16acfe5bb482dbb5df32cd524624140963426a68b6079e3d132817567ae42dac",
+    "size": 5139723,
+    "created": "2026-12-10T23:12:39Z",
+    "updated": "2026-12-10T23:12:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#573249",
+        "dark": "#CFABC1"
+    },
+    "hasPreview": true
+}

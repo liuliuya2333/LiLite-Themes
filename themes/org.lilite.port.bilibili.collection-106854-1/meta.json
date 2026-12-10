@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106854-1",
+    "name": "小花罗梦拾光童话",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小花罗梦拾光童话个性主题、小花罗梦拾光童话动态点赞、小花罗梦拾光童话加载动画、小花罗梦拾光童话进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e60c1f97bf14980031eddf8bc5787a43751b6cfe4c3f076f24644ccbd576ccc2",
+    "size": 5830599,
+    "created": "2026-12-10T23:12:31Z",
+    "updated": "2026-12-10T23:12:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#003995",
+        "dark": "#84AFF5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107174-1",
+    "name": "五维介质-启程之音",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（五维介质启程之音动态主题2、五维介质启程之音动态点赞、五维介质启程之音加载动画、五维介质启程之音进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "247594e5f37d1e6e50f1bb02f375d753d648aaeeb1c8f4d11b6e182dc2f1c395",
+    "size": 6283119,
+    "created": "2026-12-10T23:12:36Z",
+    "updated": "2026-12-10T23:12:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}
