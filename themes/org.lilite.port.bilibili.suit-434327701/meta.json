@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-434327701",
     "name": "外星猫联盟",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（外星猫联盟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "d40e5f22068df47269b93b868d59ea68ce04bfea60dee473c64eeacaca2a5bf2",
-    "size": 1814109,
+    "sha256": "4331cfcaabeda3aa03bbea1d2e5f001b4028e6d26113bfcf6f4db49d1c40883b",
+    "size": 1814046,
     "created": "2026-12-10T16:59:25Z",
-    "updated": "2026-12-10T17:00:42Z",
+    "updated": "2026-12-10T17:10:19Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#407FFF",
         "dark": "#9AB9F7"
-    },
-    "page": {
-        "light": "#E7E8EE",
-        "dark": "#0C1017"
     },
     "hasPreview": true
 }

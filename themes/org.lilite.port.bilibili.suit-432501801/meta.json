@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-432501801",
     "name": "全是三文鱼",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（全是三文鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "8a3a077c4c1354523504e67db5e45ca3b2e26bb13dc8bfb0b8333cd5c0bea7bd",
-    "size": 2425404,
+    "sha256": "ada934268e8befe466bf14d5a6ad752c9d03cf7c8fd954209b943ba1e236b843",
+    "size": 2425345,
     "created": "2026-12-10T16:59:23Z",
-    "updated": "2026-12-10T16:59:23Z",
+    "updated": "2026-12-10T17:10:17Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#000000",
         "dark": "#BDBDBD"
-    },
-    "page": {
-        "light": "#98DBFF",
-        "dark": "#121212"
     },
     "hasPreview": true
 }

@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.daimao-113037",
     "name": "呆猫八条（官方装扮移植）",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.1",
+    "version": "1.2",
     "description": "呆猫八条动态主题套装，含底栏图标、加载动画、进度条和动态点赞。iPhone 浅色模式支持「我的」页视频背景。素材版权归哔哩哔哩及相应版权方。",
-    "sha256": "dcb6b481cafa723ec716749a2de4d673caad7699560bf9ee865d49c28c9b200e",
-    "size": 4138869,
+    "sha256": "570514ccbfaaa9c17bd89b0a5e802287123a0a75162976fcc6f28366cb5e3bef",
+    "size": 4138810,
     "created": "2026-12-10T16:08:54Z",
-    "updated": "2026-12-10T16:46:23Z",
+    "updated": "2026-12-10T17:10:15Z",
     "uploader": {
         "mid": 504776181,
         "name": "柳柳lalue",
@@ -22,10 +22,6 @@
     "accent": {
         "light": "#DC5889",
         "dark": "#E891B2"
-    },
-    "page": {
-        "light": "#FDEBF2",
-        "dark": "#170C10"
     },
     "hasPreview": true
 }

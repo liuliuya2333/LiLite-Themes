@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-433127301",
     "name": "蓝粉少女",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（蓝粉少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "b37f7e2c39945994172d32abc3a83b3911d07dfdf25569c8834adb1e5f4f0340",
-    "size": 2388545,
+    "sha256": "5cd9ec6e4e0db63a9c2b8add36c392d9121c0364922acd7573b11c5426dbcb61",
+    "size": 2388483,
     "created": "2026-12-10T16:59:24Z",
-    "updated": "2026-12-10T16:59:24Z",
+    "updated": "2026-12-10T17:10:18Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#FF2389",
         "dark": "#F589BB"
-    },
-    "page": {
-        "light": "#D5F1FE",
-        "dark": "#170C11"
     },
     "hasPreview": true
 }

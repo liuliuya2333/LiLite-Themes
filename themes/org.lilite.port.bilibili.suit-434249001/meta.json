@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-434249001",
     "name": "社畜兔",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（社畜兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "ed1e66300cc1ef7a5a416e0b45c8936ff8f8b04784f3fa72d5817cf6d564d4df",
-    "size": 1922559,
+    "sha256": "1ef6611826863321eca4635ecfe95a936f72596e89c8c9e1e8379ca8e23085b4",
+    "size": 1922503,
     "created": "2026-12-10T16:59:25Z",
-    "updated": "2026-12-10T16:59:25Z",
+    "updated": "2026-12-10T17:10:19Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#7A7A7A",
         "dark": "#FFFFFF"
-    },
-    "page": {
-        "light": "#C7DBFF",
-        "dark": "#121212"
     },
     "hasPreview": true
 }

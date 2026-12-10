@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-433555401",
     "name": "小蓝兔女仆",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（小蓝兔女仆主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "5a9354f7bb57f383a25f496d1f175b80a855537235802b02ed7d6859c7a4d70a",
-    "size": 1804181,
+    "sha256": "4826f057ca8facb412a43c37ee0579f0bcd515a2a33936a1ecffd365becb1811",
+    "size": 1804135,
     "created": "2026-12-10T16:59:24Z",
-    "updated": "2026-12-10T16:59:24Z",
+    "updated": "2026-12-10T17:10:18Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#2C3861",
         "dark": "#A4AFD6"
-    },
-    "page": {
-        "light": "#FFFFFF",
-        "dark": "#0C0F17"
     },
     "hasPreview": true
 }

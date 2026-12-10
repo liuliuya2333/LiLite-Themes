@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-433845201",
     "name": "呆呆蝾螈2",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（呆呆蝾螈2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "3852a9611ace73f17575dbaae9b92280a993fb1fc3147b2d167f188524143d47",
-    "size": 1434756,
+    "sha256": "714e65af08a2787cbd3dd29eaf304b4af68f2c5e8107d7f56aa7132e7b389c6b",
+    "size": 1434693,
     "created": "2026-12-10T16:59:25Z",
-    "updated": "2026-12-10T16:59:25Z",
+    "updated": "2026-12-10T17:10:19Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#D55B68",
         "dark": "#E4959E"
-    },
-    "page": {
-        "light": "#E2E7F6",
-        "dark": "#170C0E"
     },
     "hasPreview": true
 }

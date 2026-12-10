@@ -2,12 +2,12 @@
     "id": "org.lilite.port.bilibili.suit-311101701",
     "name": "阿豚的夏日幻想",
     "author": "哔哩哔哩装扮 · 轻哩移植",
-    "version": "1.0",
+    "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（阿豚的夏日幻想）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
-    "sha256": "5f9dcf90249b7e8412eaa495cdd88a5500093687c88ff206c039a178e695f15f",
-    "size": 4316723,
+    "sha256": "54063116c965a29930172e2315b5cfa24b734b8915b03c7dbfb7a728a42829bd",
+    "size": 4316665,
     "created": "2026-12-10T16:59:22Z",
-    "updated": "2026-12-10T16:59:22Z",
+    "updated": "2026-12-10T17:10:16Z",
     "uploader": null,
     "hidden": false,
     "layout": {
@@ -16,10 +16,6 @@
     "accent": {
         "light": "#3E0E0E",
         "dark": "#E79393"
-    },
-    "page": {
-        "light": "#7ABFFF",
-        "dark": "#170C0C"
     },
     "hasPreview": true
 }
