@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-45485",
+    "name": "柿柿如意",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（柿柿如意）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4c4125798f0abb6011f39d25406de26ef825c8013f790afeee3be0a8b0931b7a",
+    "size": 2147214,
+    "created": "2026-12-10T23:10:47Z",
+    "updated": "2026-12-10T23:10:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BF5859",
+        "dark": "#DA9FA0"
+    },
+    "hasPreview": true
+}

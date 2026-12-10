@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-44978",
+    "name": "小铃久绘",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小铃久绘、小铃久绘、小铃久绘、小铃久绘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8a21a3831ed34f9e8f6d0d2a168311cddf63f7ab8fefe60cc559d81ff5444f4c",
+    "size": 7314585,
+    "created": "2026-12-10T23:10:45Z",
+    "updated": "2026-12-10T23:10:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#555ED3",
+        "dark": "#969CE4"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-106169601",
+    "name": "爱意此刻弥散",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱意此刻弥散）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e3c618edff14d7fa48ca0d548a9ae5c04070d09d69664873851b691853c4f1ad",
+    "size": 3407170,
+    "created": "2026-12-10T23:10:38Z",
+    "updated": "2026-12-10T23:10:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3243",
+        "dark": "#F5848E"
+    },
+    "hasPreview": true
+}

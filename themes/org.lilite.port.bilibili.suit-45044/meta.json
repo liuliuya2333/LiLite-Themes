@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-45044",
+    "name": "决战！平安京-灯影戏梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（决战平安京灯影戏梦、决战平安京灯影戏梦、决战平安京灯影戏梦、决战平安京灯影戏梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "82c455daf028377251673a300034647a233f3b8d9e00cdc49ee887ab0e5ea534",
+    "size": 5526383,
+    "created": "2026-12-10T23:10:46Z",
+    "updated": "2026-12-10T23:10:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AB8400",
+        "dark": "#F9EBBB"
+    },
+    "hasPreview": true
+}

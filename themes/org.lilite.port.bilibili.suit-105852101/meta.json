@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105852101",
+    "name": "眠眠少女漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（眠眠少女漫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "51b254bbd2190cfc0be021493f58d1a8212e7d2f2ef54b26d328d37d3968c9e8",
+    "size": 2131365,
+    "created": "2026-12-10T23:10:36Z",
+    "updated": "2026-12-10T23:10:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DC7373",
+        "dark": "#E49595"
+    },
+    "hasPreview": true
+}

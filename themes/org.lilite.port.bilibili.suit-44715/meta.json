@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-44715",
+    "name": "折原露露-向日葵的约定",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（折原露露向日葵的约定、折原露露向日葵的约定、折原露露向日葵的约定、折原露露-向日葵的约定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1f8fae8054c8700663f26e37de5fa8acd87faf5e05f2813aeeb44aaf28aea885",
+    "size": 4666799,
+    "created": "2026-12-10T23:10:45Z",
+    "updated": "2026-12-10T23:10:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B84100",
+        "dark": "#F5AC84"
+    },
+    "hasPreview": true
+}

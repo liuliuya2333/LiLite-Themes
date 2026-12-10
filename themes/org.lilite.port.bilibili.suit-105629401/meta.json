@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105629401",
+    "name": "晚安小猫 膨胀版",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（晚安小猫 膨胀版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "19c9fac3d93892d352953b2afa98554eb6cd387e4843fa9eace397c97ba09773",
+    "size": 2428687,
+    "created": "2026-12-10T23:10:34Z",
+    "updated": "2026-12-10T23:10:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0E0E",
+        "dark": "#F79B9B"
+    },
+    "hasPreview": true
+}

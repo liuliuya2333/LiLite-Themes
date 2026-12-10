@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-46779",
+    "name": "奈奈莉娅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奈奈莉娅、奈奈莉娅、奈奈莉娅、奈奈莉娅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2be209998f21f55dccdc8d9e2c6afe1c0515bc2962037d9e397afafd8ebddc33",
+    "size": 9471265,
+    "created": "2026-12-10T23:10:54Z",
+    "updated": "2026-12-10T23:10:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#827100",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

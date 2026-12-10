@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-45553",
+    "name": "杜松子_Gin",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（杜松子_Gin、杜松子_Gin、杜松子_Gin、杜松子_Gin）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c58d638c1dec746ff3dd4503195f3b352bc77fb5779211bef2ed9793cbd49ea8",
+    "size": 6752980,
+    "created": "2026-12-10T23:10:47Z",
+    "updated": "2026-12-10T23:10:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C00550",
+        "dark": "#F584B1"
+    },
+    "hasPreview": true
+}

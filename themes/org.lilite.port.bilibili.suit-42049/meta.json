@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-42049",
+    "name": "黑猫大少爷",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黑猫大少爷、黑猫大少爷、黑猫大少爷、黑猫大少爷）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1bb33ab22db882c7b81ad577ae1566d3e86d761af17d9283492f372d906ef6fe",
+    "size": 10862990,
+    "created": "2026-12-10T23:10:39Z",
+    "updated": "2026-12-10T23:10:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D7D0B",
+        "dark": "#F5DD84"
+    },
+    "hasPreview": true
+}

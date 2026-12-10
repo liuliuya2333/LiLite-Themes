@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-44287",
+    "name": "黄油小狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黄油小狗、黄油小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "07000913c751818cc9fdd337230719639391e451ff45033540af0e3186fa39c6",
+    "size": 1304842,
+    "created": "2026-12-10T23:10:44Z",
+    "updated": "2026-12-10T23:10:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EB6300",
+        "dark": "#F5B484"
+    },
+    "hasPreview": true
+}

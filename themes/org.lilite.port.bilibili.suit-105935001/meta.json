@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105935001",
+    "name": "软糯喵喵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（软糯喵喵-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2b9e4484a009cee8864f7aac70b06e97092a95b3b0fe3535a5547837fedf2d89",
+    "size": 1354110,
+    "created": "2026-12-10T23:10:36Z",
+    "updated": "2026-12-10T23:10:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AF7C7C",
+        "dark": "#CDACAC"
+    },
+    "hasPreview": true
+}

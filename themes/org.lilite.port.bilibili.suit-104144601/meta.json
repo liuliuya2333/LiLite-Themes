@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104144601",
+    "name": "牧牧白-万有引力",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（牧牧白-万有引力、牧牧白-万有引力、牧牧白-万有引力、牧牧白-万有引力）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aadb90db978ae61cc29a4d021bc92d9513e3a9f0c74d8c34b429fdc8b3e39147",
+    "size": 7278528,
+    "created": "2026-12-10T23:10:29Z",
+    "updated": "2026-12-10T23:10:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-44630",
+    "name": "我的世界",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我的世界、我的世界、我的世界1、我的世界）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d413fda6963d5d7a6c88fa1bd4227664f16a9ff3ab1399c3ac9492cc67fe3dff",
+    "size": 2017947,
+    "created": "2026-12-10T23:10:44Z",
+    "updated": "2026-12-10T23:10:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#216AA9",
+        "dark": "#90C0EA"
+    },
+    "hasPreview": true
+}

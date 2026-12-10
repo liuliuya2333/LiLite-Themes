@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105134701",
+    "name": "手写情书漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（手写情书）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c51eb850b32966b84ccc9d347925e7573e5d6d862edc33adc3f13c4a50752d45",
+    "size": 2439887,
+    "created": "2026-12-10T23:10:32Z",
+    "updated": "2026-12-10T23:10:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A8686F",
+        "dark": "#CEABAF"
+    },
+    "hasPreview": true
+}

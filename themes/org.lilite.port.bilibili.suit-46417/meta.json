@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-46417",
+    "name": "洛少爷",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（洛少爷、洛少爷、洛少爷、洛少爷）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8166ffe0af80191d1f6b7e985c408dfb19b673ae1ef35e4938d0ac882a1027e7",
+    "size": 5129789,
+    "created": "2026-12-10T23:10:51Z",
+    "updated": "2026-12-10T23:10:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0080F9",
+        "dark": "#84BEF5"
+    },
+    "hasPreview": true
+}

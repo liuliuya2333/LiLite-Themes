@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-106062201",
+    "name": "寒冬的小狐狸",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（许愿的小狐狸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b5d5d7d0c8eb07b9e5555e3e686bb23fd14ebfa3d59a8d460d1fdcde35ab878a",
+    "size": 2001188,
+    "created": "2026-12-10T23:10:37Z",
+    "updated": "2026-12-10T23:10:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#428EBC",
+        "dark": "#9DC4DC"
+    },
+    "hasPreview": true
+}

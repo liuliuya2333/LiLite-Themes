@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104745401",
+    "name": "Tusaml微笑兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Tusaml微笑兔主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2013c642a70a66e4596c446709410c8fc7cd4886d06deff128bdc28d3855758f",
+    "size": 697500,
+    "created": "2026-12-10T23:10:32Z",
+    "updated": "2026-12-10T23:10:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5D93F3",
+        "dark": "#84ACF5"
+    },
+    "hasPreview": true
+}

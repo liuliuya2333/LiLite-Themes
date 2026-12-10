@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-47664",
+    "name": "黑泽诺亚NOIR",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黑泽诺亚NOIR、黑泽诺亚NOIR、黑泽诺亚NOIR、黑泽诺亚NOIR）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "584ed87dca98baf32ba18f1dc7967218a06f6f0858f854e32b601f346f5c07f5",
+    "size": 7521455,
+    "created": "2026-12-10T23:10:55Z",
+    "updated": "2026-12-10T23:10:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

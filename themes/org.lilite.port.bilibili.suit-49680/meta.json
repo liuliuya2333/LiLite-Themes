@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-49680",
+    "name": "提摩西小队第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（提摩西小队第二弹、提摩西小队第二弹、提摩西小队第二弹、提摩西小队第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8c403048b3f2855b584d19360b5dae236ed2cf1ef6b65a4ac5d28ecea79cb975",
+    "size": 1211234,
+    "created": "2026-12-10T23:10:57Z",
+    "updated": "2026-12-10T23:10:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#789200",
+        "dark": "#E4F691"
+    },
+    "hasPreview": true
+}

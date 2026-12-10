@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-44651",
+    "name": "喵来啦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵来啦、喵来啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "813aed6f9571a8c3afe610627a52eb8da8af73281c4c53edb36d42ed55fd5554",
+    "size": 1406503,
+    "created": "2026-12-10T23:10:45Z",
+    "updated": "2026-12-10T23:10:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9E5C48",
+        "dark": "#D5AFA4"
+    },
+    "hasPreview": true
+}

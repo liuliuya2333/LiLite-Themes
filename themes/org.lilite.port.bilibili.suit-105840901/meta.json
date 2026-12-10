@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105840901",
+    "name": "小呀小辣鸡",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小呀小辣鸡-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "69b3c030422add0b7e5f9e619eae699d66aece8acd7a3a4741fc5170d7979934",
+    "size": 2254584,
+    "created": "2026-12-10T23:10:35Z",
+    "updated": "2026-12-10T23:10:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5D2929",
+        "dark": "#D6A3A3"
+    },
+    "hasPreview": true
+}

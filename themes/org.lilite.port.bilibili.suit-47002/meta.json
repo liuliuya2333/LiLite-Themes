@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-47002",
+    "name": "蜡笔小新",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蜡笔小新、蜡笔小新、蜡笔小新、蜡笔小新）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "74c4476c0a6156d73577f93b539e316cf773e94efb5e864ffe0ae0d3815a29b3",
+    "size": 3116898,
+    "created": "2026-12-10T23:10:54Z",
+    "updated": "2026-12-10T23:10:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B9622D",
+        "dark": "#E5B394"
+    },
+    "hasPreview": true
+}

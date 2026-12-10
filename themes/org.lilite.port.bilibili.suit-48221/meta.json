@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-48221",
+    "name": "美月もも",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（美月もも、美月もも、美月もも、美月もも）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "871dda7fa0115cb21b44838285a2da9c9c4ba456a15d5feab0934badc0f7b9fa",
+    "size": 8547942,
+    "created": "2026-12-10T23:10:56Z",
+    "updated": "2026-12-10T23:10:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C73E85",
+        "dark": "#E198BE"
+    },
+    "hasPreview": true
+}

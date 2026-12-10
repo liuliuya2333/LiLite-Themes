@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104053101",
+    "name": "糖粽兔兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（糖粽兔兔主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b876f1e82aa4875dc549fe401f042277690984878d56567dba03c6648f8b62a9",
+    "size": 3110222,
+    "created": "2026-12-10T23:10:28Z",
+    "updated": "2026-12-10T23:10:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5C5990",
+        "dark": "#AFADCC"
+    },
+    "hasPreview": true
+}

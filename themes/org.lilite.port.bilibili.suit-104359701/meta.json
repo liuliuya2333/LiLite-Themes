@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104359701",
+    "name": "恋恋海蓝色",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恋恋海蓝色）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "24a36eb6774f736e82400c8e96d441638fa2fc0d0490873795ed8fe6663f3470",
+    "size": 3147936,
+    "created": "2026-12-10T23:10:30Z",
+    "updated": "2026-12-10T23:10:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C8ED9",
+        "dark": "#98A6E1"
+    },
+    "hasPreview": true
+}

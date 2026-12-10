@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104530001",
+    "name": "肥肥鲨情侣篇",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（肥肥鲨情侣篇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "508502ad9aabf4729648c7da246d9ea3ab5a78b7a61706e6c60fc8ea52d8ea1d",
+    "size": 1243588,
+    "created": "2026-12-10T23:10:31Z",
+    "updated": "2026-12-10T23:10:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0612",
+        "dark": "#FAC3C5"
+    },
+    "hasPreview": true
+}

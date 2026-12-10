@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-45846",
+    "name": "花卷羊  恶魔小可爱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花卷羊、花卷羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b1bc1678cb16218ea230ca905494d136adea7e5fa6dd1953379afb8381c3c1a7",
+    "size": 2540690,
+    "created": "2026-12-10T23:10:49Z",
+    "updated": "2026-12-10T23:10:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#683FD1",
+        "dark": "#AB94E5"
+    },
+    "hasPreview": true
+}

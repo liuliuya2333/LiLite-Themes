@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-48144",
+    "name": "C酱兔兔纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（C酱兔兔纪念装扮、C酱兔兔纪念装扮、C酱兔兔纪念装扮、C酱兔兔纪念装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5ac6789d31d3338865dddf0dc6ad16b4ef720d373b61abe1e07a8a006fa57388",
+    "size": 8254720,
+    "created": "2026-12-10T23:10:56Z",
+    "updated": "2026-12-10T23:10:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7071C4",
+        "dark": "#A1A2D8"
+    },
+    "hasPreview": true
+}

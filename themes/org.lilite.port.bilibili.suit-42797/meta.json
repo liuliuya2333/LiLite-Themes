@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-42797",
+    "name": "M木糖M",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（M木糖M、M木糖M、M木糖M、M木糖M）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3fba5061cd2c7b75dd60444b94e975103e133ebdc44126168c4603d423ad384c",
+    "size": 8522962,
+    "created": "2026-12-10T23:10:41Z",
+    "updated": "2026-12-10T23:10:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9F8300",
+        "dark": "#F8E9A6"
+    },
+    "hasPreview": true
+}

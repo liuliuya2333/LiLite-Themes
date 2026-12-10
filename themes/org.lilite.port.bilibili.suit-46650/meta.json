@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-46650",
+    "name": "五橙喵 · 玉兔迎春",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（五橙喵 · 玉兔迎春、五橙喵 · 玉兔迎春、五橙喵 · 玉兔迎春、五橙喵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4ea7ee1f1e19bff0f3dc209978d4d049367387ecc14b1391f39b4a882b15e909",
+    "size": 4383870,
+    "created": "2026-12-10T23:10:52Z",
+    "updated": "2026-12-10T23:10:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E10D0F",
+        "dark": "#F58485"
+    },
+    "hasPreview": true
+}

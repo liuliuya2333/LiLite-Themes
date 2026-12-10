@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-46712",
+    "name": "Merry",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Merry、Merry、Merry、Merry）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "011f1f67ec4b47e3919212e34e498fd7b883dd8f4c931aa13ed22d0871a6cb03",
+    "size": 8080949,
+    "created": "2026-12-10T23:10:53Z",
+    "updated": "2026-12-10T23:10:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

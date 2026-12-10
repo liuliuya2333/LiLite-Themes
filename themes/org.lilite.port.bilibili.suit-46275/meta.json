@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-46275",
+    "name": "崩坏3·终焉归始",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（崩坏3、崩坏3、崩坏3·终焉归始、崩坏3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b91e230c64a2d3ae5688f6ac30913eac7ff2b15def31f1122cccb3b575326f49",
+    "size": 9677632,
+    "created": "2026-12-10T23:10:51Z",
+    "updated": "2026-12-10T23:10:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0081E7",
+        "dark": "#BADDF9"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-104139901",
+    "name": "敷衍熊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（敷衍熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ab1277b936d53e146e06761cc58d1767e697c28b27919731eaea14bb5e0f6a7e",
+    "size": 1378564,
+    "created": "2026-12-10T23:10:29Z",
+    "updated": "2026-12-10T23:10:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E56100",
+        "dark": "#F5B484"
+    },
+    "hasPreview": true
+}
