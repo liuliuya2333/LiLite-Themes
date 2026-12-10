@@ -1,8 +1,1064 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T17:30:42Z",
-  "commit": "f8fac8b110d64d3ff8741ba17ed1ed772cdec98f",
+  "generated": "2026-12-10T17:44:10Z",
+  "commit": "e6ae9f4bda4fca08244ad4d2cfc04c3cbc43ec54",
   "themes": [
+    {
+      "id": "org.lilite.port.bilibili.suit-419045501",
+      "name": "汐玥酱的登月漫想",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（月球小猫、月球进度条、九课宇航员、包子点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "a072c5e36c3a3bdda4f66df28d6cdc87f3548a9f39396a8753320cae876fecc4",
+      "size": 6873687,
+      "created": "2026-12-10T17:37:50Z",
+      "updated": "2026-12-10T17:37:50Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#A17B00",
+        "dark": "#F5DB84"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-419045501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-419045501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-419149901",
+      "name": "来电告白",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（来电告白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "b3f6d8f0ad433fea5337fd0a2cf66f64450525e26e0266919f334bcd149d89c2",
+      "size": 2230586,
+      "created": "2026-12-10T17:37:50Z",
+      "updated": "2026-12-10T17:37:50Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-419149901/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-419149901/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418345701",
+      "name": "绣球小黑猫",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（绣球花小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "f6a8b645542942acbe7976c74e0f28ef60167d08476d31dd5a6c75aa833e71b2",
+      "size": 1307813,
+      "created": "2026-12-10T17:37:49Z",
+      "updated": "2026-12-10T17:37:49Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#9A7DD6",
+        "dark": "#B8A4E2"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418345701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418345701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418348001",
+      "name": "小苍兰·雨",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（小苍个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "4b96ae982a144487955fe797d63c625bf207f8f8e36c5b950a1a3c21fef8c434",
+      "size": 3899212,
+      "created": "2026-12-10T17:37:49Z",
+      "updated": "2026-12-10T17:37:49Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#A62ABE",
+        "dark": "#D993E7"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418348001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418348001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418452601",
+      "name": "黑猫女仆",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（黑猫女仆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "42b9f368530c331d6cca4da647b8c0a9ddb146fe5c1a135ac1792a396eebec95",
+      "size": 2261483,
+      "created": "2026-12-10T17:37:49Z",
+      "updated": "2026-12-10T17:37:49Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#9C0505",
+        "dark": "#F58484"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418452601/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418452601/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418853301",
+      "name": "神行少女妮娜专辑",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（个性主题妮娜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "149fea2ceac8e5ac160a1446ac7676459e2a0d6661bb3dfe5b6a1e5be7ab443a",
+      "size": 4241836,
+      "created": "2026-12-10T17:37:49Z",
+      "updated": "2026-12-10T17:37:49Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#FF245D",
+        "dark": "#F79CB4"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418853301/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418853301/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418048701",
+      "name": "奥拉维尔的新日记",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（奥拉维尔_OoOoOlavil）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "dd5a86145bc266fce4efc7f54a6dc1b1359af51a700df97b0bca7974e51f3fe7",
+      "size": 4963746,
+      "created": "2026-12-10T17:37:48Z",
+      "updated": "2026-12-10T17:37:48Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#BD7800",
+        "dark": "#F5CC84"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418048701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418048701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418048801",
+      "name": "鹭鹭泥得",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（鹭鹭泥得）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "5f565db40fbd1af95e55bb367a85ab46091bdcb197e7818ff10d3f97625397c6",
+      "size": 3835954,
+      "created": "2026-12-10T17:37:48Z",
+      "updated": "2026-12-10T17:37:48Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418048801/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418048801/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418105101",
+      "name": "下雨天",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（下雨天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "15bacd83e98480474d2f35eb850fb02da084bd5be0fae7f93df5fd0eb7f9ec34",
+      "size": 3617124,
+      "created": "2026-12-10T17:37:48Z",
+      "updated": "2026-12-10T17:37:48Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#4F93B0",
+        "dark": "#A3C7D6"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418105101/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418105101/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418134701",
+      "name": "狸酱lino装扮",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（·狸酱lino·）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "e17fc711000dc2169db730ba3d7ed0f638cb8550dddc9fff560e240c665b9b05",
+      "size": 3475981,
+      "created": "2026-12-10T17:37:48Z",
+      "updated": "2026-12-10T17:37:48Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#261A30",
+        "dark": "#BEA9D0"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418134701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418134701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417808301",
+      "name": "zero3",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（zero3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "87516a822a11f223139cf254f2af67f6046463cd18e837dd902ad0c4055647f8",
+      "size": 4299886,
+      "created": "2026-12-10T17:37:47Z",
+      "updated": "2026-12-10T17:37:47Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#DA008E",
+        "dark": "#F588CF"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417808301/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417808301/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417962901",
+      "name": "畔·望",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（畔·望）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "8f1c3939c48e88bb0a9f2601bdfa5154f1e72474ce69a59b145a11a5a3fc6bfd",
+      "size": 8232597,
+      "created": "2026-12-10T17:37:47Z",
+      "updated": "2026-12-10T17:37:47Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#575757",
+        "dark": "#FFFFFF"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417962901/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417962901/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-418045301",
+      "name": "姬月樱·月下樱之梦",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（姬月樱、姬月樱、姬月樱、姬月樱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "2fae9cb09b11b5f0d9253a0cc4f863c52ee0264331db7893bbec19eb51348636",
+      "size": 4836370,
+      "created": "2026-12-10T17:37:47Z",
+      "updated": "2026-12-10T17:37:47Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#A73850",
+        "dark": "#DE9CAA"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-418045301/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-418045301/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417637901",
+      "name": "哈基米露2",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（哈基米露2 个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "c88f6f7cf9c490e25f30c4b18396ed4ba6cc259d403d6f741526d3a85f317909",
+      "size": 4232869,
+      "created": "2026-12-10T17:37:46Z",
+      "updated": "2026-12-10T17:37:46Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#413C3C",
+        "dark": "#BFBABA"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417637901/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417637901/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417639801",
+      "name": "弥弥星空",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（弥赛亚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "0fd0f49ef350646ec5bfc7d5b67e3ab8fd4240adfe8d2666de71674f8bd5dbdb",
+      "size": 3838736,
+      "created": "2026-12-10T17:37:46Z",
+      "updated": "2026-12-10T17:37:46Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#4B5057",
+        "dark": "#B8BCC2"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417639801/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417639801/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417655001",
+      "name": "小音在发呆·随心所欲",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（小音在发呆·随心所欲、小音在发呆·随心所欲、小音在发呆·随心所欲、小音在发呆·随心所欲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "5639b0066a3472ef2bf54f35b5a90856d7260643700cfccc31c896294737b31b",
+      "size": 4747608,
+      "created": "2026-12-10T17:37:46Z",
+      "updated": "2026-12-10T17:37:46Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#4C4676",
+        "dark": "#B0ACCE"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417655001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417655001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417660801",
+      "name": "动物青苹果乐园",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（动物青苹果乐园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "21f90074d0635cc9d2f5ec258f8e1766df31e1b93b25f99709a7b546f61f4b32",
+      "size": 2753575,
+      "created": "2026-12-10T17:37:46Z",
+      "updated": "2026-12-10T17:37:46Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#7E5762",
+        "dark": "#C9B1B7"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417660801/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417660801/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417740501",
+      "name": "猫狗快乐派对",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（猫狗快乐派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "e21532870bbb349bfd1da033bf0540f44a5a48b76fe6a97edcdb8fcbd0dc8972",
+      "size": 3237998,
+      "created": "2026-12-10T17:37:46Z",
+      "updated": "2026-12-10T17:37:46Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#095F8E",
+        "dark": "#84CDF5"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417740501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417740501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417354001",
+      "name": "kirakira的个灵装扮",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（kirakira的个灵装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "9fe82f4c5c36da9df36315ec01276fecedb2824c80ccb6f7b63ec5f69d6137c2",
+      "size": 3896561,
+      "created": "2026-12-10T17:37:45Z",
+      "updated": "2026-12-10T17:37:45Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#967D00",
+        "dark": "#F6E48B"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417354001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417354001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417356201",
+      "name": "小雪莉ovo",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（小雪莉ovo）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "598f285fd57c9132b784642ffb654c50a4cfb709c668eabb1fbce1ac1261f9cc",
+      "size": 4005833,
+      "created": "2026-12-10T17:37:45Z",
+      "updated": "2026-12-10T17:37:45Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#DE2703",
+        "dark": "#F59784"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417356201/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417356201/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417540501",
+      "name": "苹狗的幸运四叶草",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（苹狗的幸运四叶草）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "195d43c522b8e9f1f5c70657e3b42af17997b0762029f81a1e61278958a675e3",
+      "size": 4345167,
+      "created": "2026-12-10T17:37:45Z",
+      "updated": "2026-12-10T17:37:45Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#4457B2",
+        "dark": "#9FA9DA"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417540501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417540501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417554001",
+      "name": "艾鸽泰尔德·家有爱鸽",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（艾鸽·以爱之鸽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "49fbf405ae2938cca0a045a84270bd2525dbab2ba51528812b8c56f995c7ca8c",
+      "size": 3894590,
+      "created": "2026-12-10T17:37:45Z",
+      "updated": "2026-12-10T17:37:45Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#B55B57",
+        "dark": "#D6A5A3"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417554001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417554001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417330501",
+      "name": "临渊杂货铺·天幕晗光",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（临渊杂货铺·天幕晗光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "758d46decc2047e75aac3e73d865f70021b384b269d9309d89f1176599ef7bb8",
+      "size": 3983214,
+      "created": "2026-12-10T17:37:44Z",
+      "updated": "2026-12-10T17:37:44Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#008BD0",
+        "dark": "#9BD8F7"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417330501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417330501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417350401",
+      "name": "鸭荔",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（茉荔吃不饱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "47ffd9468b1b3d72e3d978c2e21f8c7b58be37be44dc55e48d9009db90de3d0a",
+      "size": 4371768,
+      "created": "2026-12-10T17:37:44Z",
+      "updated": "2026-12-10T17:37:44Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#297A9D",
+        "dark": "#96CCE4"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417350401/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417350401/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417351701",
+      "name": "V是本巨大历史机遇",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（小Bee登xbeed、小Bee登xbeed、小Bee登xbeed、小Bee登xbeed）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "c215e4d08e2e737daa80618dd97a6d9a5908c37f603d8141a630f86a362f4668",
+      "size": 9381655,
+      "created": "2026-12-10T17:37:44Z",
+      "updated": "2026-12-10T17:37:44Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#3D5365",
+        "dark": "#ACBECD"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417351701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417351701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416849501",
+      "name": "卡诺娅Kanoa个性装扮集",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（卡诺娅加载动画、卡诺娅进度条、卡诺娅个性主题、卡诺娅动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "9c5dd38268b43634bc4ff428e8460ba8d2e8944db62bbc2cae5aa8676fa5adba",
+      "size": 7158198,
+      "created": "2026-12-10T17:37:43Z",
+      "updated": "2026-12-10T17:37:43Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#CC3DE3",
+        "dark": "#F4D5F9"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416849501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416849501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416951001",
+      "name": "梦境",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（梦境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "6a2a37768ff5c79cfc5f764793679e9eeffd6ddf7f9b2d7e87f7c37ed892c9c5",
+      "size": 5182317,
+      "created": "2026-12-10T17:37:43Z",
+      "updated": "2026-12-10T17:37:43Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#01616C",
+        "dark": "#84E9F5"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416951001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416951001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417038601",
+      "name": "糖果猫童话梦",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（糖果猫童话）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "3c75de4f17b172a12daedf1f94690191f1efb86aed4372f4b1a2c9460bf00f4f",
+      "size": 4965059,
+      "created": "2026-12-10T17:37:43Z",
+      "updated": "2026-12-10T17:37:43Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#CA0024",
+        "dark": "#F58498"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417038601/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417038601/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-417168801",
+      "name": "礼墨Sumi",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（礼墨sumi、礼墨sumi、礼墨sumi、礼墨sumi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "98939954f52ff9427575c4abe671565c97b880ab172df1ab0868ad557f99b4ed",
+      "size": 5350247,
+      "created": "2026-12-10T17:37:43Z",
+      "updated": "2026-12-10T17:37:43Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#A06E04",
+        "dark": "#F7D898"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-417168801/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-417168801/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416712301",
+      "name": "长条猫猫小世子",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（长条猫猫小世子、长条猫猫小世子、长条猫猫小世子、长条猫猫小世子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "dadb46acd27f41686ed848375771bfc41b480110998728b4b426e85ab1834ac9",
+      "size": 4593921,
+      "created": "2026-12-10T17:37:42Z",
+      "updated": "2026-12-10T17:37:42Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#5F80B8",
+        "dark": "#A3B6D6"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416712301/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416712301/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416750201",
+      "name": "外星猫",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（外星猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "5b26ecefd003f9da06c8c2e4058b9ca16c48b6798d24bf1aced6f7b62154a77d",
+      "size": 1576192,
+      "created": "2026-12-10T17:37:42Z",
+      "updated": "2026-12-10T17:37:42Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#9E7600",
+        "dark": "#FAECC2"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416750201/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416750201/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416835501",
+      "name": "苹狗要当小大人",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（苹狗要当小大人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "814f159e3f17635720c1c1f769739ec56db9cc3a8b03b20a7eb615ba0291de65",
+      "size": 3542780,
+      "created": "2026-12-10T17:37:42Z",
+      "updated": "2026-12-10T17:37:42Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#B13C3C",
+        "dark": "#DD9C9C"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416835501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416835501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416848401",
+      "name": "芽以Yagi·纯白赞诗",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（芽以Yagi·纯白赞诗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "18e6d93a09c3de6d965c8645a213d043b1ce016ec433fa31cf51f79d4cdd4bb4",
+      "size": 3318375,
+      "created": "2026-12-10T17:37:42Z",
+      "updated": "2026-12-10T17:37:42Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#848484",
+        "dark": "#BDBDBD"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416848401/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416848401/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416340501",
+      "name": "麒麟之影",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（YNC小影子、YNC小影子、YNC小影子、YNC小影子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "a9fc34db866bfae1c396ad28b9ff58e63c83aa7541c66a464d9bf0399f0e8139",
+      "size": 5703996,
+      "created": "2026-12-10T17:37:41Z",
+      "updated": "2026-12-10T17:37:41Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#675100",
+        "dark": "#F7E5A2"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416340501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416340501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416637001",
+      "name": "星坠之狼",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（冬星铃Kira）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "f53bbbc56a76a4fa0ab0197d1f2676067c8489b295f1f77a47498c24fd85ecd2",
+      "size": 4515682,
+      "created": "2026-12-10T17:37:41Z",
+      "updated": "2026-12-10T17:37:41Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#1069D6",
+        "dark": "#84B7F5"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416637001/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416637001/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416638501",
+      "name": "圆梦之书",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（蝶夏Channel）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "7087c7bb0e6ffa43b6a2f856a74ba510954b767546bda2bdcc8209fab210f263",
+      "size": 3508075,
+      "created": "2026-12-10T17:37:41Z",
+      "updated": "2026-12-10T17:37:41Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#5F3FA7",
+        "dark": "#B19FDB"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416638501/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416638501/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416159201",
+      "name": "抽风Crazy·逆转推理",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（抽风Crazy装扮主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "69e27c4b5d525dd0e93bd0657a61731ced08a990ef3e1b556ad6bad74777dee3",
+      "size": 3326240,
+      "created": "2026-12-10T17:37:40Z",
+      "updated": "2026-12-10T17:37:40Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#040101",
+        "dark": "#E49595"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416159201/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416159201/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-416253401",
+      "name": "烟花恋语·夏烟Mist",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（夏烟装扮加载、夏烟装扮进度条、夏烟个性主题、夏烟装扮点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "08d1401afddcaeb015aa6f5fa676545660e442f3734c285801e63d07692d699e",
+      "size": 4238196,
+      "created": "2026-12-10T17:37:40Z",
+      "updated": "2026-12-10T17:37:40Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#C84FDD",
+        "dark": "#DC90E9"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-416253401/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-416253401/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-415755701",
+      "name": "雪野时雨",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（雪野时雨、雪野时雨、雪野时雨、雪野时雨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "1fafd7cf0029378b31981e2ef207a27aca5a6fac805c26bd54129307ad25b056",
+      "size": 4133593,
+      "created": "2026-12-10T17:37:39Z",
+      "updated": "2026-12-10T17:37:39Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#0F1218",
+        "dark": "#ADB8CC"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-415755701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-415755701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-415842601",
+      "name": "茳枫RiverWind",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（茳枫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "f3735b14edb944733e3a8f6fbb152ad0f1e1013f5907212a6c582746fb151375",
+      "size": 2980610,
+      "created": "2026-12-10T17:37:39Z",
+      "updated": "2026-12-10T17:37:39Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#212020",
+        "dark": "#BEBCBC"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-415842601/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-415842601/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-115833402",
+      "name": "无狐神社的伊狸-如狐添翼",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "faced2a2907e4179c79216994b550c5ed4fdb2e41a9c156af415d5a5f147cb40",
+      "size": 2395050,
+      "created": "2026-12-10T17:37:38Z",
+      "updated": "2026-12-10T17:37:38Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#706C00",
+        "dark": "#F7F397"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-115833402/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-115833402/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-410746701",
+      "name": "鹿晴_Lu",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（鹿晴_Lu）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "076c2609052f764bda3fa9b85d9307f485712170cae0d38af8e3abde590ff646",
+      "size": 3891204,
+      "created": "2026-12-10T17:37:38Z",
+      "updated": "2026-12-10T17:37:38Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#31495D",
+        "dark": "#A8BFD1"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-410746701/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-410746701/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-415171901",
+      "name": "恋恋日常",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（雪间恋恋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "fdf167b5a6afdbb93dfcd71470f8bb9b761177da33641c84c77bf08ac9c5b787",
+      "size": 3565668,
+      "created": "2026-12-10T17:37:38Z",
+      "updated": "2026-12-10T17:37:38Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#506788",
+        "dark": "#ACBACE"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-415171901/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-415171901/preview.png",
+      "downloads": 0
+    },
+    {
+      "id": "org.lilite.port.bilibili.suit-415650201",
+      "name": "萱萱卡娅的秘密之旅",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（萱萱卡娅、萱萱卡娅、萱萱卡娅、萱萱卡娅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+      "sha256": "e7f872362244c2a1de25d0fe7bcd2effbef8d1417e057c10e2c2c770d60dad5b",
+      "size": 5390526,
+      "created": "2026-12-10T17:37:38Z",
+      "updated": "2026-12-10T17:37:38Z",
+      "uploader": null,
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#AF2F05",
+        "dark": "#F5A084"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.suit-415650201/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.suit-415650201/preview.png",
+      "downloads": 0
+    },
     {
       "id": "org.lilite.port.bilibili.suit-422351401",
       "name": "粉桃小兔集",
