@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-208834801",
+    "name": "fufo愚乐一下",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（fufo愚乐一下）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b163ca04f279f8e22f94a1f5aaa073cd2d3dc2fb884bae9da9caca0fd5fe5b08",
+    "size": 1704069,
+    "created": "2026-12-10T19:56:13Z",
+    "updated": "2026-12-10T19:56:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF046E",
+        "dark": "#F584B4"
+    },
+    "hasPreview": true
+}

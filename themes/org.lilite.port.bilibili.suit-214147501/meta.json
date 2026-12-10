@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-214147501",
+    "name": "豚豚的夏天",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Capybara夏日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "31d0bf3cee57f1f175a65ef7cccb3cfea5d2621b70a8ecb10ae724afbd2bf4a3",
+    "size": 2023822,
+    "created": "2026-12-10T19:56:30Z",
+    "updated": "2026-12-10T19:56:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#704A01",
+        "dark": "#F5CE84"
+    },
+    "hasPreview": true
+}

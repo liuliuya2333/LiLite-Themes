@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-207452301",
+    "name": "暗黑地雷系少女",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暗黑地雷系少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c427ab3fd70c24dcaa550b1cde9ce65b75859ad4a302d326bc6fb7be7c5573a4",
+    "size": 4155101,
+    "created": "2026-12-10T19:56:07Z",
+    "updated": "2026-12-10T19:56:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#027D88",
+        "dark": "#84ECF5"
+    },
+    "hasPreview": true
+}

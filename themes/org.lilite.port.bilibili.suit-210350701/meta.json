@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-210350701",
+    "name": "怪可爱的oddcutiy",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（怪可爱的oddcutiy）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "066a02624c2cc4a1671f60e8415a3e80320fe335470f502a5388ab86b1c693b5",
+    "size": 1968398,
+    "created": "2026-12-10T19:56:18Z",
+    "updated": "2026-12-10T19:56:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F14464",
+        "dark": "#F58499"
+    },
+    "hasPreview": true
+}

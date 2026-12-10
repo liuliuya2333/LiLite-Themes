@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200240501",
+    "name": "海豹良小宝friends-粉米花叫醒服务",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（粉米花叫醒服务）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "53b5252a4f76f5c147155e8c50cb563d282875dec6abb858900dffaa44836bb8",
+    "size": 1849916,
+    "created": "2026-12-10T19:56:00Z",
+    "updated": "2026-12-10T19:56:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D8500",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

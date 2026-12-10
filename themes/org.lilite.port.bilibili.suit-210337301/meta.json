@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-210337301",
+    "name": "樱花少女",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（樱花少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5f84ab9da1564a7e90b1750a677e41f737dabc5927d92c5234b0ac677ecd5fd7",
+    "size": 4442115,
+    "created": "2026-12-10T19:56:18Z",
+    "updated": "2026-12-10T19:56:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E52C2C",
+        "dark": "#F08989"
+    },
+    "hasPreview": true
+}

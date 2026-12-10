@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213610101",
+    "name": "MDY.W-FTJ首发主题装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（FTJ）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b53fb4a2a60139d99fe9fda12c66e392da68c938bbe6b391bacdb77aa3167e31",
+    "size": 2408624,
+    "created": "2026-12-10T19:56:28Z",
+    "updated": "2026-12-10T19:56:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#585858",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

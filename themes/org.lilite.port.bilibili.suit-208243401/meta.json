@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-208243401",
+    "name": "国风小青龙",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（国风小青龙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "98c03667abd69f1d80601b2d3a2e5e5367d03c7b35ba76f529cb4c7aee3ee722",
+    "size": 2435332,
+    "created": "2026-12-10T19:56:09Z",
+    "updated": "2026-12-10T19:56:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1C340A",
+        "dark": "#B6EA90"
+    },
+    "hasPreview": true
+}

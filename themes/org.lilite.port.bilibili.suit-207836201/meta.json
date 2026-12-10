@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-207836201",
+    "name": "猫猫劝学计划",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫猫劝学计划）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4f178c6dab3fd9d606e693819d66ff0e58da3ed30c03d79c4f7a2bdd467d00fd",
+    "size": 2453043,
+    "created": "2026-12-10T19:56:07Z",
+    "updated": "2026-12-10T19:56:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F1F0C",
+        "dark": "#F49886"
+    },
+    "hasPreview": true
+}

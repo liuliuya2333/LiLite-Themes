@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213256801",
+    "name": "蟹佬海鲜餐",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蟹佬海鲜餐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bae6ef832912790a4ca3133cf822cf1eb031f2b3a7f6089e32cf92e793688ce1",
+    "size": 2461242,
+    "created": "2026-12-10T19:56:28Z",
+    "updated": "2026-12-10T19:56:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AE770B",
+        "dark": "#F5CF84"
+    },
+    "hasPreview": true
+}

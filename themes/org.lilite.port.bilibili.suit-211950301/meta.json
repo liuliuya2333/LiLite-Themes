@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211950301",
+    "name": "你的强来了",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（你的强来了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c2231ed31b0df26951b11fd840058a85ce72b5a8c0047ecf898e46c59f69742e",
+    "size": 1731403,
+    "created": "2026-12-10T19:56:24Z",
+    "updated": "2026-12-10T19:56:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF1818",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

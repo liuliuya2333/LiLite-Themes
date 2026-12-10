@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211153401",
+    "name": "卡皮巴拉情绪图鉴",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡皮巴拉情绪图鉴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5fcfb70f84ae47e45d4e86019732825e1e4f4a1115652e1a25c0745f84e67580",
+    "size": 1689057,
+    "created": "2026-12-10T19:56:21Z",
+    "updated": "2026-12-10T19:56:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9E0505",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

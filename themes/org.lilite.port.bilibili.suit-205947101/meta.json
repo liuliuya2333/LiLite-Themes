@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205947101",
+    "name": "奇思和圆宝-春日花花",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奇思和圆宝春日花花）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b7a7b49c0bc6b6bbe04b69f4f37e8d3185fabf0ee8e03f69e703958df4f35d8c",
+    "size": 2035635,
+    "created": "2026-12-10T19:56:02Z",
+    "updated": "2026-12-10T19:56:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#644034",
+        "dark": "#D2B2A8"
+    },
+    "hasPreview": true
+}

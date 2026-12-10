@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213248801",
+    "name": "清清凉凉一起玩水呀",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（清清凉凉一起玩水呀）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c140451a090ba776cd1feb7468c0afee7a6821b74b0419aad9e249e1f29a3f8a",
+    "size": 4322254,
+    "created": "2026-12-10T19:56:27Z",
+    "updated": "2026-12-10T19:56:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#707070",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

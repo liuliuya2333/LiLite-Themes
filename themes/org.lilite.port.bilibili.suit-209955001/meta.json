@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-209955001",
+    "name": "满屏可爱修狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（满屏可爱修狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5baf32cf40f5ec399e024ae21727cfb3356b587e92cda7f61cc8427ae1de16c4",
+    "size": 3782012,
+    "created": "2026-12-10T19:56:16Z",
+    "updated": "2026-12-10T19:56:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5C0E52",
+        "dark": "#ED8CE1"
+    },
+    "hasPreview": true
+}

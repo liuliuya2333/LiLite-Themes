@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-208644701",
+    "name": "黄油小熊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黄油小熊_）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dacd7ae31aa76ade35336d8d9c92f2764ee2fe99fdf19bcc1314abafbe38edcb",
+    "size": 4909256,
+    "created": "2026-12-10T19:56:12Z",
+    "updated": "2026-12-10T19:56:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#987D00",
+        "dark": "#FEFCF5"
+    },
+    "hasPreview": true
+}

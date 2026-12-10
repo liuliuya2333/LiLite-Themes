@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-212739601",
+    "name": "主力犬Juriken",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（主力犬Juriken）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7efe45f98fb7b4e3fd6d671f7db478fd4fae9cc5d86f790692e8b9bfe05f935a",
+    "size": 3600431,
+    "created": "2026-12-10T19:56:26Z",
+    "updated": "2026-12-10T19:56:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

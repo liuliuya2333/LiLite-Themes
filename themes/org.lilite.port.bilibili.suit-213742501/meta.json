@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213742501",
+    "name": "被画画霸凌的一生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（被画画霸凌的一生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5ac2576f32c688463c5decda1ab34f095cb1c2bcd9b347fc9e07ced05ea1a89c",
+    "size": 4363326,
+    "created": "2026-12-10T19:56:29Z",
+    "updated": "2026-12-10T19:56:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E9439D",
+        "dark": "#F188C1"
+    },
+    "hasPreview": true
+}

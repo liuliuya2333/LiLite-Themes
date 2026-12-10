@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211735001",
+    "name": "叶罗丽仙子游记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（叶罗丽仙子游记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d262d74b9e7b09e046e3ba3fa126ae6ad5c793db6658bef9a14f33a4a556a118",
+    "size": 4246782,
+    "created": "2026-12-10T19:56:23Z",
+    "updated": "2026-12-10T19:56:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A15277",
+        "dark": "#D2A7BB"
+    },
+    "hasPreview": true
+}

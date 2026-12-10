@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213442801",
+    "name": "超撅卡皮巴拉打工记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（超撅卡皮巴拉打工记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c6b3c3456e9065275c296b6b356c41e86fdca5f3cd3b3713222c2dccc6f5e255",
+    "size": 1761053,
+    "created": "2026-12-10T19:56:28Z",
+    "updated": "2026-12-10T19:56:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5F823F",
+        "dark": "#BCD4A6"
+    },
+    "hasPreview": true
+}

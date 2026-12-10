@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-212054401",
+    "name": "我滴个龟龟2.0",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我滴个龟龟2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dc1952362e0ecd2cc87b147f2624cc3490849e071e9045b48291b5ee2d5b5815",
+    "size": 763060,
+    "created": "2026-12-10T19:56:24Z",
+    "updated": "2026-12-10T19:56:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#007B6F",
+        "dark": "#84F5EA"
+    },
+    "hasPreview": true
+}

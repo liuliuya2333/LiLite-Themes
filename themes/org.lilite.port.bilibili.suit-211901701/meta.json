@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211901701",
+    "name": "Mokuji的日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Mokuji的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "be6ebe0e62c26d4052fac367f3c545a040b8ffc3010e8233907f8c6deb2f99a2",
+    "size": 3354826,
+    "created": "2026-12-10T19:56:23Z",
+    "updated": "2026-12-10T19:56:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#22033D",
+        "dark": "#C184F5"
+    },
+    "hasPreview": true
+}

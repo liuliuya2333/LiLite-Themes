@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-208228701",
+    "name": "小美人鱼的抉择",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小美人鱼的抉择）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "85997c7b129241ebc55b00394e789f69713a405f56b1588bf7613791e8a6bc21",
+    "size": 3776997,
+    "created": "2026-12-10T19:56:09Z",
+    "updated": "2026-12-10T19:56:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3A7BFF",
+        "dark": "#E9F0FD"
+    },
+    "hasPreview": true
+}

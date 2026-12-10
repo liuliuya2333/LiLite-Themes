@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111644301",
+    "name": "粉兔小恶魔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（粉兔小恶魔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "363413b91bcacd2c2b85de0f39fd6980e5b01c460ab6bff5c99f388e594096cd",
+    "size": 3223492,
+    "created": "2026-12-10T19:55:59Z",
+    "updated": "2026-12-10T19:55:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B5000B",
+        "dark": "#FAC4C7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211442701",
+    "name": "胖胖弟弟",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（胖胖弟弟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "03e6a8f63350c670963485855f0e3c4ee1fc10258ecc8ce826c008aec97290a1",
+    "size": 1850190,
+    "created": "2026-12-10T19:56:21Z",
+    "updated": "2026-12-10T19:56:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DA494D",
+        "dark": "#E99193"
+    },
+    "hasPreview": true
+}

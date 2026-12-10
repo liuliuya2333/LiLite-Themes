@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-211551401",
+    "name": "一条大香蕉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一条大香蕉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f8c47f75b2754633bb61511574b1ea1443408b7ab5e5b1715bb930700f3bfc28",
+    "size": 2444106,
+    "created": "2026-12-10T19:56:22Z",
+    "updated": "2026-12-10T19:56:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#808500",
+        "dark": "#F2F584"
+    },
+    "hasPreview": true
+}

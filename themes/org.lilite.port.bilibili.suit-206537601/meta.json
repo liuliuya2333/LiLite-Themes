@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-206537601",
+    "name": "-Yu酱-婚纱主题装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（-Yu酱-个性装扮加载动画、-Yu酱-个性装扮-白色誓约、-Yu酱-个性装扮封面图、-Yu酱-动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c33cf0bca68c1ab1694684ec36c0dbcb9f6814d9493f59441dce546fa533df95",
+    "size": 2556220,
+    "created": "2026-12-10T19:56:03Z",
+    "updated": "2026-12-10T19:56:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B5284",
+        "dark": "#AAAFCF"
+    },
+    "hasPreview": true
+}

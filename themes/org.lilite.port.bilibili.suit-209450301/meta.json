@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-209450301",
+    "name": "云上动物园",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（云上动物园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "256302d4fb40c06ee7a43779fa92280f2c2eff98a071b6b50ba1c47523a8a665",
+    "size": 4581882,
+    "created": "2026-12-10T19:56:15Z",
+    "updated": "2026-12-10T19:56:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#245B80",
+        "dark": "#98C4E2"
+    },
+    "hasPreview": true
+}

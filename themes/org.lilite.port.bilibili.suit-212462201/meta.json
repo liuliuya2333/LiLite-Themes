@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-212462201",
+    "name": "永恒花嫁",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（椿屋小奈Yomi·永恒花嫁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8cc3d489e0ccc013471a15be896aa804face0bc5955fce55d83530844c4cc487",
+    "size": 3646268,
+    "created": "2026-12-10T19:56:26Z",
+    "updated": "2026-12-10T19:56:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D32A08",
+        "dark": "#F59784"
+    },
+    "hasPreview": true
+}

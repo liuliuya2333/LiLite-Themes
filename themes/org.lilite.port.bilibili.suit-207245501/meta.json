@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-207245501",
+    "name": "装扮小姐姐·心动告白",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（装扮小姐姐·心动告白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d98acd64655c29070db627ab904908a35c4d4f9d8bfcd810661781e0cf5ca0f3",
+    "size": 5478089,
+    "created": "2026-12-10T19:56:05Z",
+    "updated": "2026-12-10T19:56:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#ED0388",
+        "dark": "#F584C4"
+    },
+    "hasPreview": true
+}

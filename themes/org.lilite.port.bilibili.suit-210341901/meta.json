@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-210341901",
+    "name": "初见永恒",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（阿黛不太呆个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "30aa66d76f08edd70391b2413cb844dda3086b92abb9f5fab91d8ae24c93fa7a",
+    "size": 3543536,
+    "created": "2026-12-10T19:56:18Z",
+    "updated": "2026-12-10T19:56:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C62249",
+        "dark": "#EC8EA4"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-212053101",
+    "name": "甩头小狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甩头小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d7e8e446d8f801faa25dccc162ecd9b8b6b804e3f299e83ff2500ddc16d13b8f",
+    "size": 2415301,
+    "created": "2026-12-10T19:56:24Z",
+    "updated": "2026-12-10T19:56:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0864D6",
+        "dark": "#84B7F5"
+    },
+    "hasPreview": true
+}

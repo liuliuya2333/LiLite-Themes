@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-208551501",
+    "name": "名画-带珍珠耳环的猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（名画-带珍珠耳环的猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f6cfc1ff1d5c244c2e0b1c0d0be76f621f294284320268813d776a852b1818d3",
+    "size": 5943342,
+    "created": "2026-12-10T19:56:11Z",
+    "updated": "2026-12-10T19:56:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#99882B",
+        "dark": "#E2D698"
+    },
+    "hasPreview": true
+}

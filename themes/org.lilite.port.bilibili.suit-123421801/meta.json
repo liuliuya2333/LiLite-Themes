@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-123421801",
+    "name": "断手猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（断手猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7b5a2530b8c9ea1cbb9d8df7e21ab6509e5dea93a3b9fdb5f76d0378d91ae7a1",
+    "size": 2944697,
+    "created": "2026-12-10T19:56:00Z",
+    "updated": "2026-12-10T19:56:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008A99",
+        "dark": "#8EECF6"
+    },
+    "hasPreview": true
+}

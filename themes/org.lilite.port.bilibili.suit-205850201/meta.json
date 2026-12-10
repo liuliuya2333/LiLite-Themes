@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205850201",
+    "name": "法信Faxina",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（法信Faxina主题封面）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b92fa3f2bb6aa7d01bbb69ad865a817b92cbaac44f69378d1fb4a501fcc8162e",
+    "size": 3761978,
+    "created": "2026-12-10T19:56:01Z",
+    "updated": "2026-12-10T19:56:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#765A97",
+        "dark": "#BBACCD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213749701",
+    "name": "减肥小狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（减肥小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ff9f8048cf9a53893ae8fa5ca15922af79601e9c42db96577513acc387eabe7b",
+    "size": 2380443,
+    "created": "2026-12-10T19:56:29Z",
+    "updated": "2026-12-10T19:56:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#643619",
+        "dark": "#E4B495"
+    },
+    "hasPreview": true
+}

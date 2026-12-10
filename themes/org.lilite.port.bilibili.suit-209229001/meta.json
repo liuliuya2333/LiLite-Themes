@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-209229001",
+    "name": "星星的孩子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星星的孩子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "86572e72e129632efa0023f5d81ed80f95bbe0a04b3f951042fd26be71cd077f",
+    "size": 2586601,
+    "created": "2026-12-10T19:56:14Z",
+    "updated": "2026-12-10T19:56:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D380A",
+        "dark": "#F5A884"
+    },
+    "hasPreview": true
+}
