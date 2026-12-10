@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101425-1",
+    "name": "完蛋！我被美女包围了！-前传",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（完蛋前传、完蛋前传、完蛋前传、完蛋前传）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "175a49382e8a885617f67e6e40f3a42b6267443764bda0116f7198c33f555997",
+    "size": 6142549,
+    "created": "2026-12-10T23:17:34Z",
+    "updated": "2026-12-10T23:17:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#950097",
+        "dark": "#F384F5"
+    },
+    "hasPreview": true
+}

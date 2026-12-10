@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104172-1",
+    "name": "呜宝收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呜宝、呜宝动态点赞、呜宝加载动画、呜宝进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b42865239b5186a1b7cf3dfebd532dcc39c330848a0872c4d9f0f20480b8375c",
+    "size": 11854340,
+    "created": "2026-12-10T23:17:39Z",
+    "updated": "2026-12-10T23:17:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#474661",
+        "dark": "#B3B2C7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104579-1",
+    "name": "CS 上海Major收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（CS上海Major收藏集、CS上海Major收藏集、CS上海Major收藏集、CS上海Major收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "595a42bdf9d97dc0afe32d444b3b49c95c4e4b19939142709c69992043a33715",
+    "size": 3711890,
+    "created": "2026-12-10T23:17:42Z",
+    "updated": "2026-12-10T23:17:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#565500",
+        "dark": "#F5F384"
+    },
+    "hasPreview": true
+}
