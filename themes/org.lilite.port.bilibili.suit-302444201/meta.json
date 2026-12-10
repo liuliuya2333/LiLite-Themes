@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-302444201",
+    "name": "包浆抽象猫猫合集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（包浆抽象猫猫合集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e87dc2e61f20d1859c29158c49bacb8414224434b50ef104ea5c140ce2c298b6",
+    "size": 4097482,
+    "created": "2026-12-10T18:28:16Z",
+    "updated": "2026-12-10T18:28:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#130B01",
+        "dark": "#F5C384"
+    },
+    "hasPreview": true
+}

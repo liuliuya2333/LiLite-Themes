@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-306230101",
+    "name": "兔子星球",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔子星球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "641df0746013894e2a2e1315f69bfd60831dc629716805d6d5875c2eceaa354b",
+    "size": 1451239,
+    "created": "2026-12-10T18:28:24Z",
+    "updated": "2026-12-10T18:28:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD8429",
+        "dark": "#E7C692"
+    },
+    "hasPreview": true
+}

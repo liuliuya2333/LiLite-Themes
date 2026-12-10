@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-314047801",
+    "name": "命运戏弄大馋猪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（命运戏弄大馋猪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b6bef8492c7d8b94397c2875e4409a8467697ca47837c151cbbf9f83cddd5f21",
+    "size": 1885144,
+    "created": "2026-12-10T18:28:43Z",
+    "updated": "2026-12-10T18:28:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD861C",
+        "dark": "#F1D59F"
+    },
+    "hasPreview": true
+}

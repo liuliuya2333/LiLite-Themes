@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-313230401",
+    "name": "卸下圣体",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卸下圣体）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "89e4dea4963210e882cc06fdbebf53331c79c72afeab3a85e266478828c43d28",
+    "size": 4496943,
+    "created": "2026-12-10T18:28:41Z",
+    "updated": "2026-12-10T18:28:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#667D25",
+        "dark": "#CEE198"
+    },
+    "hasPreview": true
+}

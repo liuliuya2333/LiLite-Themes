@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-309139601",
+    "name": "海豹良小宝Friends夜间咖啡馆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（海豹良小宝Friends夜间咖啡馆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "257260ae7e1d4bb20200c6e6c3ea5690fb9d8de85ae9da2570181a921617f307",
+    "size": 3495658,
+    "created": "2026-12-10T18:28:33Z",
+    "updated": "2026-12-10T18:28:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#364389",
+        "dark": "#A0A9DA"
+    },
+    "hasPreview": true
+}

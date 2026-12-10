@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-314261501",
+    "name": "妖精管理局第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（妖精管理局第二弹·加载、妖精管理局第二弹·进度条、妖精管理局第二弹·个性主题、妖精管理局第二弹·点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0cba230b3f6d4c4957eb1a20673d41484660e2c6b20eb6fd9f88c2e673e9ed60",
+    "size": 5505572,
+    "created": "2026-12-10T18:28:44Z",
+    "updated": "2026-12-10T18:28:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#584E58",
+        "dark": "#C1B9C1"
+    },
+    "hasPreview": true
+}

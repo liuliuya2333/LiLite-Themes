@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-301448401",
+    "name": "星河Sagi装扮 童话世界",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星河Sagi加载动画、星河Sagi进度条、星河Sagi个性主题、星河Sagi动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "56015a52f648201b3b8d88ce33222850877f9bf2e05c322a140b4807e21b4ae6",
+    "size": 4965686,
+    "created": "2026-12-10T18:28:14Z",
+    "updated": "2026-12-10T18:28:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#781691",
+        "dark": "#DA8CEE"
+    },
+    "hasPreview": true
+}

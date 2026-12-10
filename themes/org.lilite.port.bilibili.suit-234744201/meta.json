@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-234744201",
+    "name": "烛宝哒·甜心宝贝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（烛宝哒 甜心宝贝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3cc173d3005b35bd5a671b6722bfaa4773d895c2f9188b36efb03540694696a3",
+    "size": 4258010,
+    "created": "2026-12-10T18:28:13Z",
+    "updated": "2026-12-10T18:28:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#161517",
+        "dark": "#BDBAC0"
+    },
+    "hasPreview": true
+}

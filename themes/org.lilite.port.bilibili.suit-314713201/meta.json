@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-314713201",
+    "name": "猫鸟聚会",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫鸟聚会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "52abbdde9bbda63119e8368e8d368ec2bda7d4b73e8a7223d4822782d222cd16",
+    "size": 4099068,
+    "created": "2026-12-10T18:28:44Z",
+    "updated": "2026-12-10T18:28:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7E93A8",
+        "dark": "#B0BDCA"
+    },
+    "hasPreview": true
+}

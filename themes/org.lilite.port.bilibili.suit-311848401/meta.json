@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-311848401",
+    "name": "栗妮亚·春日来信",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（栗妮亚_nini、栗妮亚_nini、栗妮亚_nini、栗妮亚_nini）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ba1cf1ca356335ed4de3c1571ea9b8ba436cf6fbf8579aaaa9f2c387d3975d49",
+    "size": 5090556,
+    "created": "2026-12-10T18:28:38Z",
+    "updated": "2026-12-10T18:28:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B05E66",
+        "dark": "#D3A6AA"
+    },
+    "hasPreview": true
+}

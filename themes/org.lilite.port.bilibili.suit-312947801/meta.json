@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-312947801",
+    "name": "Fulaco茵果·紫藤树下装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（茵果个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "29f17778f4de665b21923226a9906ffcfca8faab42c386cbe4571a5ab89cdcdf",
+    "size": 4389245,
+    "created": "2026-12-10T18:28:41Z",
+    "updated": "2026-12-10T18:28:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

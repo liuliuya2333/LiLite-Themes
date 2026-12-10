@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-304343701",
+    "name": "粉樱萌芽熊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌芽熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "749201a19893fbb8f48769c1b87959cfc8fcc5e6a98780e0ba6e0312f56808a4",
+    "size": 1315919,
+    "created": "2026-12-10T18:28:20Z",
+    "updated": "2026-12-10T18:28:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CA3434",
+        "dark": "#E49696"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-305952101",
+    "name": "小钵子的日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小钵子的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "93b4a2d1e955a6aeaf554cd28e52490d89d94a43efef572ce728b16dadd31abf",
+    "size": 840800,
+    "created": "2026-12-10T18:28:24Z",
+    "updated": "2026-12-10T18:28:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9A8EB8",
+        "dark": "#B6AECC"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-307270901",
+    "name": "芽衣子OwO·软软甜心鸭",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（芽衣子OwO）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "98e2c475de376e04ca2243f1d1d7e662938b5611fb188fa341946af82507b0ca",
+    "size": 3645609,
+    "created": "2026-12-10T18:28:29Z",
+    "updated": "2026-12-10T18:28:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CF5981",
+        "dark": "#E198B1"
+    },
+    "hasPreview": true
+}

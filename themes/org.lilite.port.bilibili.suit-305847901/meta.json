@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-305847901",
+    "name": "危险卡带",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（危险卡带）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "997a093581e35b1268a32ae56acfc27a3e98bdf86fa2e64a1917c62d81408a57",
+    "size": 800635,
+    "created": "2026-12-10T18:28:23Z",
+    "updated": "2026-12-10T18:28:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB2187",
+        "dark": "#EC8DC6"
+    },
+    "hasPreview": true
+}

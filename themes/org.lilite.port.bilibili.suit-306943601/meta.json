@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-306943601",
+    "name": "小黑猫·苹果蛋糕",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小黑猫·苹果蛋糕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "21b1b9f0fd1bc10409f2e6059a06414c94d1b0f89ff5b857ed26c0ebc8eecabf",
+    "size": 1493402,
+    "created": "2026-12-10T18:28:26Z",
+    "updated": "2026-12-10T18:28:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D74437",
+        "dark": "#E99890"
+    },
+    "hasPreview": true
+}

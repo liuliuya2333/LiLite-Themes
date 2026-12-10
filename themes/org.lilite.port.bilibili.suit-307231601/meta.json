@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-307231601",
+    "name": "春日桃桃",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（春日桃桃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "02733b88b55a716ab69c5899d87e1e5bb9383bc02a1b59d6bfba6f42d85600b5",
+    "size": 2959215,
+    "created": "2026-12-10T18:28:27Z",
+    "updated": "2026-12-10T18:28:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BA0D5B",
+        "dark": "#F584B7"
+    },
+    "hasPreview": true
+}

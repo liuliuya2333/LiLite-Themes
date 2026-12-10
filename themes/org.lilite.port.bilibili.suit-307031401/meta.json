@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-307031401",
+    "name": "苦命画画人",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（画画人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "128871c08224c58ac2cbd7b095033ecc284262e7c11c96b60200cc9ff52bae7d",
+    "size": 3156022,
+    "created": "2026-12-10T18:28:27Z",
+    "updated": "2026-12-10T18:28:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F53D3D",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}
