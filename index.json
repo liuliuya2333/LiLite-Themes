@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T08:24:38Z",
-  "commit": "5d77de162b122ec8775da0a6629ace5b68d65b90",
+  "generated": "2026-12-10T08:42:30Z",
+  "commit": "41202726b24a61ecd20f08a2f5507a32a3d507a2",
   "themes": [
     {
       "id": "com.pythonide.seaside-local",
       "name": "海边慢车",
-      "author": "PythonIDE Agent",
-      "version": "1.1",
-      "description": "用你提供的海景车厢与小伙伴素材制作。奶油黄、薄荷绿，乘一班慢车去看海。",
-      "sha256": "b95b7c82d65796e45b8cc1df920bc163596ee6a509a443e52b188be3e59ad4a8",
-      "size": 1820861,
+      "author": "波泡果奶",
+      "version": "1.2",
+      "description": "暹罗厘普五小只们乘坐海边慢车出游。奶油黄、薄荷绿，乘一班慢车去看海。",
+      "sha256": "44268d2fae4d0930ab7dc2cdb693ecfdd76e1f7ecc83d321e08a64007883e5eb",
+      "size": 1855622,
       "created": "2026-12-10T08:24:17Z",
-      "updated": "2026-12-10T08:24:17Z",
+      "updated": "2026-12-10T08:42:06Z",
       "uploader": {
         "mid": 305647333,
         "name": "波泡果奶",
