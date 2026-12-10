@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-119347101",
+    "name": "希腊雄狮雷柏磷",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（希腊雄狮雷柏磷、希腊雄狮雷柏磷、希腊雄狮雷柏磷、希腊雄狮雷柏磷）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8d39502d3afe90d26ca065168833cdd9e96b849d2b9b3a585fec41e0e8045777",
+    "size": 5986957,
+    "created": "2026-12-10T21:22:56Z",
+    "updated": "2026-12-10T21:22:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

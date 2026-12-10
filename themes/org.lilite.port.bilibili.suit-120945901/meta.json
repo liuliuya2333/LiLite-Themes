@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120945901",
+    "name": "御龙·FoFTG",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蹦蹦跳跳FoFo酱、执剑的FoFo、FoFTG个性主题、FoFo的赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c93938e3067ff246ec4bef89a850e3685ad0aa840402cec25bba450882cf52fa",
+    "size": 3812326,
+    "created": "2026-12-10T21:23:05Z",
+    "updated": "2026-12-10T21:23:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#978300",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

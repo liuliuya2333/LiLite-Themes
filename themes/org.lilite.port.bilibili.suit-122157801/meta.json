@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-122157801",
+    "name": "韶华依依",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（韶华依依）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6a68838a243216b5a6ba5dbb7487c72d59e9af949e5f74ab7e8db3569fd97946",
+    "size": 4559063,
+    "created": "2026-12-10T21:23:10Z",
+    "updated": "2026-12-10T21:23:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#08A3B4",
+        "dark": "#84EAF5"
+    },
+    "hasPreview": true
+}

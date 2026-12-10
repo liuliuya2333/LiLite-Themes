@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120936701",
+    "name": "少女图鉴·地雷系",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少女图鉴·地雷系）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "702c1d90a3bc743204f07a66748e4641878cb9a1f973dbb1e42485acc5859444",
+    "size": 3114653,
+    "created": "2026-12-10T21:23:05Z",
+    "updated": "2026-12-10T21:23:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B88C6",
+        "dark": "#D6E4F2"
+    },
+    "hasPreview": true
+}

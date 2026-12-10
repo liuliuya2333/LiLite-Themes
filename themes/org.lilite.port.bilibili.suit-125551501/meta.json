@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125551501",
+    "name": "猫宁孜然·粉涩校林",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫宁孜然·粉涩校林）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0d0353692d94d889de6f3a5b244312c3c3429e66eb2cb9d0c1f79ebf45ba7488",
+    "size": 3688740,
+    "created": "2026-12-10T21:23:22Z",
+    "updated": "2026-12-10T21:23:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A23578",
+        "dark": "#DE9BC4"
+    },
+    "hasPreview": true
+}

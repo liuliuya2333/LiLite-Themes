@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120952301",
+    "name": "粉脸脸2 甜蜜七夕",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（粉脸脸2 甜蜜七夕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "baf7a6ff77682f6035738d738cf32ba2d973e14a05d6bb599b9a00bfe909ce65",
+    "size": 1796068,
+    "created": "2026-12-10T21:23:05Z",
+    "updated": "2026-12-10T21:23:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E62053",
+        "dark": "#F288A3"
+    },
+    "hasPreview": true
+}

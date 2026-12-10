@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118136501",
+    "name": "承影_Aerian浮生若梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（承影个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "efd550b5e768cb51c0c97e1899c3aa002bc7a05d3cf30e81c76bb0a422ad99ef",
+    "size": 3057778,
+    "created": "2026-12-10T21:22:54Z",
+    "updated": "2026-12-10T21:22:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD48EE",
+        "dark": "#D386F3"
+    },
+    "hasPreview": true
+}

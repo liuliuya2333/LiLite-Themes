@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-122028801",
+    "name": "24节气·立秋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（24节气·立秋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "260ac165b3c1f1ca983cc38ac9c38bd0b89092d1790d6796f60766396a59ffdc",
+    "size": 3072763,
+    "created": "2026-12-10T21:23:09Z",
+    "updated": "2026-12-10T21:23:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2323",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

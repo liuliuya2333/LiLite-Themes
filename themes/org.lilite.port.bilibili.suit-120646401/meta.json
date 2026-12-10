@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120646401",
+    "name": "食物语",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（食物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a404c2838c62951239f0529262bf7b6a4a41e91a92b7204ee99a7ab66d229706",
+    "size": 4028468,
+    "created": "2026-12-10T21:23:02Z",
+    "updated": "2026-12-10T21:23:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9E6C56",
+        "dark": "#D0B5A9"
+    },
+    "hasPreview": true
+}

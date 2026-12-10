@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125150001",
+    "name": "辛苦猫咪了",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（辛苦猫咪了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "222c9a3148b7399e7e01dd7a99f87aca7a09e89a9b7dd56f8079d4a015d33249",
+    "size": 2154554,
+    "created": "2026-12-10T21:23:21Z",
+    "updated": "2026-12-10T21:23:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#487705",
+        "dark": "#C7F584"
+    },
+    "hasPreview": true
+}

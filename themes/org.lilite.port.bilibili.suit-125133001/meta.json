@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125133001",
+    "name": "M属性大爆发·兔兔子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（M属性大爆发·兔兔子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4c090e812c9a3eebc300a77869d18d913968a497409e10ae284ee7f1059fd08a",
+    "size": 1829995,
+    "created": "2026-12-10T21:23:21Z",
+    "updated": "2026-12-10T21:23:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EC0082",
+        "dark": "#F584C2"
+    },
+    "hasPreview": true
+}

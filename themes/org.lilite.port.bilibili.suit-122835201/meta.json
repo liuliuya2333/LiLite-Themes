@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-122835201",
+    "name": "艺术馆-记忆的永恒",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（艺术馆-记忆的永恒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3f14b62b9ea62f2dbe67901a04356b55257137998c6bcca58498e6f4ce4eba65",
+    "size": 2830734,
+    "created": "2026-12-10T21:23:13Z",
+    "updated": "2026-12-10T21:23:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#616161",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

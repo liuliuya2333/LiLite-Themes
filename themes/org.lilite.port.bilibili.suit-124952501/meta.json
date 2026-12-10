@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-124952501",
+    "name": "狮王少女",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（狮王少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7aa45f083fd21f06b093239fbe58159897b5b86ea6b7f85017ccb5b98bf9e18a",
+    "size": 4434418,
+    "created": "2026-12-10T21:23:20Z",
+    "updated": "2026-12-10T21:23:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#585100",
+        "dark": "#F6ED8A"
+    },
+    "hasPreview": true
+}

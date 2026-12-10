@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125042101",
+    "name": "炸了吧  甲鱼班班",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（炸了吧  甲鱼班班）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0466a64bb49c11f3994685c438a0454d2f7ea961c832a2926f0fa6fb6b07bae2",
+    "size": 1882070,
+    "created": "2026-12-10T21:23:20Z",
+    "updated": "2026-12-10T21:23:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0087CD",
+        "dark": "#84CEF5"
+    },
+    "hasPreview": true
+}

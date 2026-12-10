@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-123351401",
+    "name": "赛博世界-名画蒙娜丽莎",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（赛博世界-名画蒙娜丽莎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b503e3cad28ae392fea89c8ec7b8503c756c8537f9ed8d0dbc57c38c1fb025fe",
+    "size": 2153533,
+    "created": "2026-12-10T21:23:15Z",
+    "updated": "2026-12-10T21:23:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0084E6",
+        "dark": "#84C5F5"
+    },
+    "hasPreview": true
+}

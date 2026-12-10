@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-123654301",
+    "name": "祝你好眠",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（祝你好眠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fc08cf6cce1327b0e8ed08b9fc878c3774f995b564364cde20e3118df7f52d22",
+    "size": 3584431,
+    "created": "2026-12-10T21:23:17Z",
+    "updated": "2026-12-10T21:23:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

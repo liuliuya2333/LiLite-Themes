@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121243601",
+    "name": "夏日克莱因蓝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（夏日克莱因蓝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6ac9ae8ab2920c3af591e2d99269f70698d26d9e104338f875dee24b05666f95",
+    "size": 5227860,
+    "created": "2026-12-10T21:23:06Z",
+    "updated": "2026-12-10T21:23:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#98780C",
+        "dark": "#F5DB84"
+    },
+    "hasPreview": true
+}

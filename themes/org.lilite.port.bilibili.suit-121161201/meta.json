@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121161201",
+    "name": "十二生肖·猪猪宅一夏",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（十二生肖·猪猪宅一夏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6f544bea26d1eda9e209d289d3ff3976e36ce6f52dee47d16f9840d83a251798",
+    "size": 2231696,
+    "created": "2026-12-10T21:23:05Z",
+    "updated": "2026-12-10T21:23:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F317A5",
+        "dark": "#F68ED1"
+    },
+    "hasPreview": true
+}

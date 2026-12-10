@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120530401",
+    "name": "西望长安·西安",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（西望长安·西安）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d123648f1c5a29d7c6786dff4ff5b5cbc943cc0dcfeb31ccfbe1e7640fe2805e",
+    "size": 3606211,
+    "created": "2026-12-10T21:23:01Z",
+    "updated": "2026-12-10T21:23:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EB2500",
+        "dark": "#F59684"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-55863",
+    "name": "雾山五行·犀川幻紫林",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雾山五行·犀川幻紫林、雾山五行·犀川幻紫林、雾山五行·犀川幻紫林、雾山五行·犀川幻紫林）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bb656f306618c5b5dae6eda05ef760923a8790ac48aad3c0b1c3d863ee4f55ca",
+    "size": 10272054,
+    "created": "2026-12-10T21:23:22Z",
+    "updated": "2026-12-10T21:23:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A747D9",
+        "dark": "#CA91E8"
+    },
+    "hasPreview": true
+}

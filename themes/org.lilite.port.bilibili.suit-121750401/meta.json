@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121750401",
+    "name": "花花Haya清凉夏日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花花Haya清凉夏日、花花Haya清凉夏日、花花Haya清凉夏日、花花Haya清凉夏日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5ebd809bf2881ee617bd73395099e543d8044bd47312f2802ff35dfa2a8d8c87",
+    "size": 9248380,
+    "created": "2026-12-10T21:23:09Z",
+    "updated": "2026-12-10T21:23:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5E3A66",
+        "dark": "#C8AACF"
+    },
+    "hasPreview": true
+}

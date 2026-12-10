@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120530601",
+    "name": "富喵金橙伍",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（富喵金澄伍）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fe0af11ae8fd9bef05cc5431048c772b384da115ec9b579c34a4575d7193ca2e",
+    "size": 2955609,
+    "created": "2026-12-10T21:23:01Z",
+    "updated": "2026-12-10T21:23:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#877F00",
+        "dark": "#F5EE84"
+    },
+    "hasPreview": true
+}

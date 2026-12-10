@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120631301",
+    "name": "水豚阿米勾",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（水豚阿米勾最终）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cf6a231b28ad2ef4f6c8c6f9385ff4b3f3989eb82e0c6f1d0bb86e9e5ae180a7",
+    "size": 769952,
+    "created": "2026-12-10T21:23:02Z",
+    "updated": "2026-12-10T21:23:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5B370C",
+        "dark": "#F0C18A"
+    },
+    "hasPreview": true
+}

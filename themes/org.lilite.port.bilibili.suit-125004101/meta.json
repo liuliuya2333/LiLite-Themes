@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125004101",
+    "name": "露蒂丝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（露蒂丝、露蒂丝、露蒂丝、露蒂丝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "206d266574946fab0ea1c50e476ca732e3e0f8062fc3c50da47f5b2f0f01a7c9",
+    "size": 10429880,
+    "created": "2026-12-10T21:23:20Z",
+    "updated": "2026-12-10T21:23:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#79798D",
+        "dark": "#B7B7C2"
+    },
+    "hasPreview": true
+}

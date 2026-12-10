@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-119150801",
+    "name": "新四大美女 昭君",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新四大美女 昭君）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3ad40cb045b6dd626cdb12211f315a051922ab8eaa39679fe55fe3f0aa0a75b9",
+    "size": 4001452,
+    "created": "2026-12-10T21:22:55Z",
+    "updated": "2026-12-10T21:22:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E93C0F",
+        "dark": "#F59C84"
+    },
+    "hasPreview": true
+}

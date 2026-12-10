@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-122751301",
+    "name": "开冲",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（开冲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6bf0fc065471b938bc1aa77771b98c77e40cbb54db74b94ab7fa20cc1981ccc2",
+    "size": 879408,
+    "created": "2026-12-10T21:23:13Z",
+    "updated": "2026-12-10T21:23:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C63900",
+        "dark": "#F5A584"
+    },
+    "hasPreview": true
+}

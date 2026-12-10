@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121446601",
+    "name": "栀夏微凉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（栀夏微凉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1a0471ce33210f28feb88eb62fd39017b56f2e3c02b227787c5ca823204ee6df",
+    "size": 4011115,
+    "created": "2026-12-10T21:23:07Z",
+    "updated": "2026-12-10T21:23:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#056BBC",
+        "dark": "#84C3F5"
+    },
+    "hasPreview": true
+}

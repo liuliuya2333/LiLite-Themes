@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125428101",
+    "name": "文化孔乙猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（叫窃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d8f7896297e77860068925e21bf8bf33b844f6ea39016dc6aaa42d44080790e7",
+    "size": 1615098,
+    "created": "2026-12-10T21:23:21Z",
+    "updated": "2026-12-10T21:23:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

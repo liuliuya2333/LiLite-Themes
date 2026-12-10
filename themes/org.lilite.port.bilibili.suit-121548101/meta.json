@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121548101",
+    "name": "安晴Ankii",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（安晴Ankii、安晴Ankii、安晴Ankii01、安晴Ankii）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "753e7579cd34843fad782cb0b346e1a7dffddda919d99466b10e37cb23a33199",
+    "size": 4146743,
+    "created": "2026-12-10T21:23:08Z",
+    "updated": "2026-12-10T21:23:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#614C46",
+        "dark": "#C7B7B2"
+    },
+    "hasPreview": true
+}

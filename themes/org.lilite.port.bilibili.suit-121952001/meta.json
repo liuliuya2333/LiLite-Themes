@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-121952001",
+    "name": "电子木鱼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（木鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "32c453770d6929d6b6f64f074ea0d82939bc6d856dd89616b3a176abceccd180",
+    "size": 1569542,
+    "created": "2026-12-10T21:23:09Z",
+    "updated": "2026-12-10T21:23:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CE64FF",
+        "dark": "#DB9FF7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118439201",
+    "name": "和你去旅行",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（和你去旅行）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0a4cc20299afeb94461fa3f5f49df6bb245ef12b1a6c5640ad44379fcbc58962",
+    "size": 4905006,
+    "created": "2026-12-10T21:22:54Z",
+    "updated": "2026-12-10T21:22:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#184D75",
+        "dark": "#91C3E8"
+    },
+    "hasPreview": true
+}

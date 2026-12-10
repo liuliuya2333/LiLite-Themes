@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-119953801",
+    "name": "电音蝌蚪之豹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（电音蝌蚪豹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "624b9802204f88f21de0828d65715ee659bb4ac35b8828aa232976c7175e0746",
+    "size": 2067174,
+    "created": "2026-12-10T21:22:58Z",
+    "updated": "2026-12-10T21:22:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7E6DCA",
+        "dark": "#A99EDC"
+    },
+    "hasPreview": true
+}
