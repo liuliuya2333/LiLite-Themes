@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107655001",
+    "name": "克克莉丝cocolis",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（克克莉丝个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "78bb7efcc590c5c6b6474870d2e46fb1388474c00de13c70e7c2e334f8d7d276",
+    "size": 2441319,
+    "created": "2026-12-10T23:09:06Z",
+    "updated": "2026-12-10T23:09:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4248DA",
+        "dark": "#9094E9"
+    },
+    "hasPreview": true
+}

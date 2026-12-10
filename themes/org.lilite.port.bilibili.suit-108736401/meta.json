@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108736401",
+    "name": "去折纸船吧",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（去折纸船吧）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "656bdec47d1e46fe1087ecdc1964f594e6925b98e7cc821f3638d8dd9c3b4284",
+    "size": 3006706,
+    "created": "2026-12-10T23:09:18Z",
+    "updated": "2026-12-10T23:09:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7A7A7A",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108031101",
+    "name": "我喜欢你啊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我喜欢你啊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f54e9c901fd7e7adaf1f84c08e30c0f56d202b09ade9d386c8515c83fc17ca1a",
+    "size": 3757173,
+    "created": "2026-12-10T23:09:09Z",
+    "updated": "2026-12-10T23:09:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

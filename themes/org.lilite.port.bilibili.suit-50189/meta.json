@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-50189",
+    "name": "愚人节·小妖怪大作战",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（愚人节·小妖怪大作战）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bea1dbeba6d653df3da96d3b8f2db28917e06f1d3beb94f93f9b08fb2410a9ba",
+    "size": 2024801,
+    "created": "2026-12-10T23:09:21Z",
+    "updated": "2026-12-10T23:09:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00270D",
+        "dark": "#84F5AA"
+    },
+    "hasPreview": true
+}

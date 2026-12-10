@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108242801",
+    "name": "拾光樱之少女",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（拾光樱之少女-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4e17796778d59c798f8e0d7af21947fccb3976c7d56bf8cb8ac6f3651e74e81c",
+    "size": 3495009,
+    "created": "2026-12-10T23:09:12Z",
+    "updated": "2026-12-10T23:09:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B0606",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

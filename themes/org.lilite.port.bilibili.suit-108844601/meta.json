@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108844601",
+    "name": "断罪者",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（断罪者）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ca6cef2d5ff309f513cfb7a31c5de50f1c850efc5d4c19f58bef3516218ec17e",
+    "size": 2718965,
+    "created": "2026-12-10T23:09:19Z",
+    "updated": "2026-12-10T23:09:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3636",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-106935101",
+    "name": "赫卡Tia 雪融",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（赫卡Tia、赫卡Tia进度条、赫卡Tia 雪融、赫卡Tia）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "47f38d4197bde406a2bb001c21564da4c97c32a6abdff534b5353e41aca73193",
+    "size": 9383898,
+    "created": "2026-12-10T23:08:58Z",
+    "updated": "2026-12-10T23:08:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2C2C2E",
+        "dark": "#BBBBBE"
+    },
+    "hasPreview": true
+}

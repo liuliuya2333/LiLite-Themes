@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108200901",
+    "name": "郊游啦暖暖狐",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（郊游啦暖暖狐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d35284909857c8dad418fd5986627cbe74dbe825acc2fc3907eae7ddfc84a378",
+    "size": 1510614,
+    "created": "2026-12-10T23:09:11Z",
+    "updated": "2026-12-10T23:09:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E84769",
+        "dark": "#F0899F"
+    },
+    "hasPreview": true
+}

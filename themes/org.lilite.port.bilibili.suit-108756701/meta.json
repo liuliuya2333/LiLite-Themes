@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108756701",
+    "name": "兔崽崽的春日浪漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔崽崽的春日浪慢）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "62b1c728bc30d445f05d62def8f98433d214bdb452e8c2c2b638f06505a27ce8",
+    "size": 1733667,
+    "created": "2026-12-10T23:09:18Z",
+    "updated": "2026-12-10T23:09:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B76968",
+        "dark": "#D4A6A5"
+    },
+    "hasPreview": true
+}

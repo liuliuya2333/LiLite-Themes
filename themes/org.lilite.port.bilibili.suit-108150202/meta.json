@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108150202",
+    "name": "樱海棕棕熊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（春日棕棕熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2b26e10504bfbe282f97a22762f13d289fa4a5ccf4f99c1d2d6724c662c138d0",
+    "size": 1669654,
+    "created": "2026-12-10T23:09:10Z",
+    "updated": "2026-12-10T23:09:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DE5C4A",
+        "dark": "#EB9A8F"
+    },
+    "hasPreview": true
+}

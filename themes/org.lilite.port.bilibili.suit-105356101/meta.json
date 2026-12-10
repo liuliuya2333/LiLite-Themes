@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-105356101",
+    "name": "Afaer-展麟Finn",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（展麟个性主题装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "45b7b988cbcb2c84943b32a6267da4e3a4a5b7b5a0848831a951eded08cc9cb4",
+    "size": 4182949,
+    "created": "2026-12-10T23:08:49Z",
+    "updated": "2026-12-10T23:08:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#131414",
+        "dark": "#BBBEBE"
+    },
+    "hasPreview": true
+}

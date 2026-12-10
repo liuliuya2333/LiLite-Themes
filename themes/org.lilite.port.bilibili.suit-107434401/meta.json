@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107434401",
+    "name": "笨笨猪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（笨笨猪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "15f2de8e889101c1f8a956b96b8f2ffa4f551736fc983c5d9afcd2e645389718",
+    "size": 1194503,
+    "created": "2026-12-10T23:09:02Z",
+    "updated": "2026-12-10T23:09:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A7764B",
+        "dark": "#D6BBA3"
+    },
+    "hasPreview": true
+}

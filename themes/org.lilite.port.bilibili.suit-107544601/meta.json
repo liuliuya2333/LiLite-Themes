@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107544601",
+    "name": "兔克",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔克-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d0f1f41c3e7a6746dc67cf943a649f5ff82c56005937b9847992e6ee0847ff30",
+    "size": 2323107,
+    "created": "2026-12-10T23:09:04Z",
+    "updated": "2026-12-10T23:09:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0A4465",
+        "dark": "#86CCF3"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107929401",
+    "name": "愉悦恶魔兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（愉悦恶魔兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6571136a1965c4d4b37a0d85ff55d0f923cd8894522be4e60b1531abe8ed4efa",
+    "size": 630494,
+    "created": "2026-12-10T23:09:07Z",
+    "updated": "2026-12-10T23:09:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BA5C58",
+        "dark": "#D8A3A1"
+    },
+    "hasPreview": true
+}

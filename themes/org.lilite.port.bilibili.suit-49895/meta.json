@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-49895",
+    "name": "被解雇的暗黑士兵慢生活的第二人生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暗黑士兵、被解雇的暗黑士兵慢生活的第二人生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eadf2bc25b54d97df9dde8e3fdfcb320a91ca4ecb4f0e42c004e93199b8941af",
+    "size": 3900005,
+    "created": "2026-12-10T23:09:20Z",
+    "updated": "2026-12-10T23:09:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B65600",
+        "dark": "#F5BA84"
+    },
+    "hasPreview": true
+}

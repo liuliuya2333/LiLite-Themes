@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107953101",
+    "name": "蠢萌小叽仔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蠢萌小叽仔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b1214dbf2be3daa29f0270c9b8ca9d29677bc5f2d35c8e953829fbaf91009b8b",
+    "size": 1403528,
+    "created": "2026-12-10T23:09:08Z",
+    "updated": "2026-12-10T23:09:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7492DD",
+        "dark": "#94ABE5"
+    },
+    "hasPreview": true
+}

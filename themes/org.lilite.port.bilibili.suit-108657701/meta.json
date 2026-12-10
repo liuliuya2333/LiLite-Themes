@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108657701",
+    "name": "兔若星辰花",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔若星辰花、兔若星辰花、兔若星辰花、兔若星辰花）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c5b3a5d1e8e05e213ea497b9d31f22fcc323e965d588c2df32a0a772a591bf36",
+    "size": 5622340,
+    "created": "2026-12-10T23:09:16Z",
+    "updated": "2026-12-10T23:09:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2B51",
+        "dark": "#FDE5E9"
+    },
+    "hasPreview": true
+}

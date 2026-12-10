@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-106662401",
+    "name": "虚拟小萨 · 肘丶成亲",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（加载动画·白情装扮·虚拟小萨、进度条·白情装扮·虚拟小萨、个性主题·白情装扮·虚拟小萨、动态点赞3·白情装扮·虚拟小萨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b704bf9c97bd3c74325b239173af4d030382876a51198ff095d902eec2e2180e",
+    "size": 4074688,
+    "created": "2026-12-10T23:08:54Z",
+    "updated": "2026-12-10T23:08:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#714040",
+        "dark": "#CFAAAA"
+    },
+    "hasPreview": true
+}

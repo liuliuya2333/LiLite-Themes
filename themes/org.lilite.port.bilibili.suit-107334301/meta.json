@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107334301",
+    "name": "缱绻初恋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（缱绻初恋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "165dd686e201906e194567a48cea14357f3b4d72ff905bf272e6dd161fbd09df",
+    "size": 4039203,
+    "created": "2026-12-10T23:09:01Z",
+    "updated": "2026-12-10T23:09:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AC537F",
+        "dark": "#D4A5BC"
+    },
+    "hasPreview": true
+}

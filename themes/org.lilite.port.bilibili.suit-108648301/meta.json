@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108648301",
+    "name": "子言姐姐CHANNEL",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（子言姐姐、子言姐姐、子言姐姐、子言姐姐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4844284f5b2b17178477db8c70bf51c42f4be2964c8fdfdd60155017ea325a92",
+    "size": 7100810,
+    "created": "2026-12-10T23:09:15Z",
+    "updated": "2026-12-10T23:09:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6F8909",
+        "dark": "#DFF584"
+    },
+    "hasPreview": true
+}

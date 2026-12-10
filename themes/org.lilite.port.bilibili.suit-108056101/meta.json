@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108056101",
+    "name": "萝卜棉花兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（棉花兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "93e38c9438db4f06b3dacb4cf4f76935556b4c23491abb5b4e0177e8e0220516",
+    "size": 1037526,
+    "created": "2026-12-10T23:09:10Z",
+    "updated": "2026-12-10T23:09:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#699E72",
+        "dark": "#AECBB3"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108366001",
+    "name": "momo酱不哭",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（momo酱不哭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eb10bb985a499ecc22247d44a0925dc79bee4a5840784c15fa8dc29039e1ab60",
+    "size": 2612800,
+    "created": "2026-12-10T23:09:14Z",
+    "updated": "2026-12-10T23:09:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF557C",
+        "dark": "#F5849E"
+    },
+    "hasPreview": true
+}

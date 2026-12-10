@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107564101",
+    "name": "夏日小荷",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（夏日小荷）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e6b34d95dab919c4ed57e3df822bfc68844fa8286392f3d6b7ff7257378a01fe",
+    "size": 4869315,
+    "created": "2026-12-10T23:09:05Z",
+    "updated": "2026-12-10T23:09:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#726900",
+        "dark": "#F5EB84"
+    },
+    "hasPreview": true
+}

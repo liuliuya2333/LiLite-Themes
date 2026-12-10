@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-106661301",
+    "name": "打工呆呆鲨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（打工呆呆鲨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1fd21e1de60f1c4592067d9042d496f0cfbd1b3b39429b6580bdd63cff428c93",
+    "size": 1481972,
+    "created": "2026-12-10T23:08:54Z",
+    "updated": "2026-12-10T23:08:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E45D74",
+        "dark": "#EC8D9D"
+    },
+    "hasPreview": true
+}

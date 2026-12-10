@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107443201",
+    "name": "一品芝麻狐 小情绪系列",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一品芝麻狐 小情绪系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d304b70aa8c69a55bc7f741acc3b6add9c38a00430375c6cfc6267a975653863",
+    "size": 3617264,
+    "created": "2026-12-10T23:09:02Z",
+    "updated": "2026-12-10T23:09:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#464F65",
+        "dark": "#B1B8C9"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108845101",
+    "name": "三月折柳",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（三月折柳）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bb06401dad1426f95957a38243685107adc2ed78917b5e5384ce2709058c9039",
+    "size": 3553964,
+    "created": "2026-12-10T23:09:19Z",
+    "updated": "2026-12-10T23:09:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A7200",
+        "dark": "#F5E284"
+    },
+    "hasPreview": true
+}

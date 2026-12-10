@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108153901",
+    "name": "奶蓝梦境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奶蓝梦境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "af8dbf65d07e64cb749497e29be4651f15cd42f954b917c31aea3aadb879aeea",
+    "size": 2715724,
+    "created": "2026-12-10T23:09:11Z",
+    "updated": "2026-12-10T23:09:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E4668F",
+        "dark": "#EB8EAC"
+    },
+    "hasPreview": true
+}
