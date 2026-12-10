@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-228560701",
+    "name": "给糖就不闹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（给糖就不闹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ea1e1d5d5ffa7bef54f7c992272fc03123b7dcd0d242971cb859f915c461452d",
+    "size": 2394252,
+    "created": "2026-12-10T19:11:09Z",
+    "updated": "2026-12-10T19:11:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

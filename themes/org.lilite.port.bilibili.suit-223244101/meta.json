@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-223244101",
+    "name": "暴躁小黄豆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暴躁小黄豆呀）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "17de91bbd2d4b58754b2108074113f5202193bbb21d54ad6839139f7ec6ff30b",
+    "size": 2559828,
+    "created": "2026-12-10T19:10:51Z",
+    "updated": "2026-12-10T19:10:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DF500E",
+        "dark": "#F5A884"
+    },
+    "hasPreview": true
+}

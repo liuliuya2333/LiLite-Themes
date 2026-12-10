@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-225454201",
+    "name": "全麦无糖大面包",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（全麦无糖大面包）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "70c8027450df5af7bb58bd19d8b74607e411f1615f8abded3acde2dc43a3c5e2",
+    "size": 1522670,
+    "created": "2026-12-10T19:11:01Z",
+    "updated": "2026-12-10T19:11:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CA6B15",
+        "dark": "#F3BA87"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-230454001",
+    "name": "黑白抽象漫画",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黑白抽象漫画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e96b2b6a10694544fa7e46043f5fe2bff8886cd87f2a85923492e897be26d00",
+    "size": 1545928,
+    "created": "2026-12-10T19:11:15Z",
+    "updated": "2026-12-10T19:11:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C7C7C",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

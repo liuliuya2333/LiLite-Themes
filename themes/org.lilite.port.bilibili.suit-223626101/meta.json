@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-223626101",
+    "name": "潇小雅·星夜唱晚",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星夜唱晚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01618bcef03a41724e45705954afe6eefb174cbc9e60983df1494940c892dbf9",
+    "size": 3371538,
+    "created": "2026-12-10T19:10:53Z",
+    "updated": "2026-12-10T19:10:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BA6363",
+        "dark": "#D6A3A3"
+    },
+    "hasPreview": true
+}

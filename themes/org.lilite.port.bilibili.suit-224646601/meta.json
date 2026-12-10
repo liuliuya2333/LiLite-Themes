@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-224646601",
+    "name": "浣宝成长日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（浣宝成长日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4bd2c6264bf7fdd778d7fd695cf9ce8c9bd2c4941d764dddcb34c1a0b7acade5",
+    "size": 4987548,
+    "created": "2026-12-10T19:10:58Z",
+    "updated": "2026-12-10T19:10:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#221948",
+        "dark": "#A99DDD"
+    },
+    "hasPreview": true
+}

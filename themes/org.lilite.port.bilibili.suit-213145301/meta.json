@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213145301",
+    "name": "Hangfook 大菠萝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Hangfook 大菠萝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1b7d2a81d74a30e951c114516b905501ba0cef90c6b202b2550aa351b2f23f4c",
+    "size": 1060785,
+    "created": "2026-12-10T19:10:47Z",
+    "updated": "2026-12-10T19:10:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E46B41",
+        "dark": "#EEA58B"
+    },
+    "hasPreview": true
+}

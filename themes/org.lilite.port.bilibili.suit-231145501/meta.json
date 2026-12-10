@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-231145501",
+    "name": "一路生花",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一路生花）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dcbc03a86c5ffd8ba423614365c9051b5a47eac7db1c2e88da1cdaf73ab2da81",
+    "size": 3328498,
+    "created": "2026-12-10T19:11:17Z",
+    "updated": "2026-12-10T19:11:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#002D3A",
+        "dark": "#84DCF5"
+    },
+    "hasPreview": true
+}

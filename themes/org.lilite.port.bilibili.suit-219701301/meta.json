@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-219701301",
+    "name": "菠之萝天使猫猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菠之萝天使猫猫、菠之萝天使猫猫2、菠之萝天使猫猫s、菠之萝天使猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e224398fc1101c8edb515ca481327fe866d9d1d0cf3438cd43c50f653f895bd8",
+    "size": 7040896,
+    "created": "2026-12-10T19:10:47Z",
+    "updated": "2026-12-10T19:10:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B67300",
+        "dark": "#F5CC84"
+    },
+    "hasPreview": true
+}

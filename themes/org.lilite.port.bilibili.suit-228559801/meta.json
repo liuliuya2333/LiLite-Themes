@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-228559801",
+    "name": "喵仔瑞狩创意主题套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵仔瑞狩、喵仔瑞狩、喵仔瑞狩、喵仔瑞狩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a2915028bd29a56f0a643620b832d50b24e7524fa68d3c90901280094532a5b4",
+    "size": 11702577,
+    "created": "2026-12-10T19:11:08Z",
+    "updated": "2026-12-10T19:11:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#686200",
+        "dark": "#F8F4AC"
+    },
+    "hasPreview": true
+}

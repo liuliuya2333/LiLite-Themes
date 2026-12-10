@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-225841901",
+    "name": "海绵宝宝拼漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（海绵宝宝拼漫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e9fc03aae2e47974c1f33ccb3ed467f5878aa3e0d39e31bb2d0a9cd03381ffc",
+    "size": 2456092,
+    "created": "2026-12-10T19:11:02Z",
+    "updated": "2026-12-10T19:11:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AC6005",
+        "dark": "#F5C284"
+    },
+    "hasPreview": true
+}

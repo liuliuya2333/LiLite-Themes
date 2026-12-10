@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-229956601",
+    "name": "小夜子Sayoko",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小夜子sayoko、小夜子sayoko、小夜子sayoko、小夜子Sayoko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5afd9ca3e5a2fd1e1d40892cba70927009535a7eeb8d19628d65b563b0646fbd",
+    "size": 8671242,
+    "created": "2026-12-10T19:11:14Z",
+    "updated": "2026-12-10T19:11:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CC0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-230430401",
+    "name": "燃烧南瓜头的万圣节",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（燃烧南瓜头的万圣节）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d1862a7a666a8fdbeb6cfdf0b60b07f7bc2928852f5ed57cf722690e98453bab",
+    "size": 2951363,
+    "created": "2026-12-10T19:11:15Z",
+    "updated": "2026-12-10T19:11:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#966900",
+        "dark": "#F5D384"
+    },
+    "hasPreview": true
+}

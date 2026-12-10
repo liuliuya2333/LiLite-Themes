@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-213805001",
+    "name": "不知原深",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（不知原深、不知原深、不知原深个性主题、不知原深）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "27bdc44bfbc5b17d01f1a39dd9e0cf8fbbff28257ebb7063bd6627d06eecb954",
+    "size": 8191077,
+    "created": "2026-12-10T19:10:47Z",
+    "updated": "2026-12-10T19:10:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#102811",
+        "dark": "#A0D9A3"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-225840901",
+    "name": "喜羊羊与灰太狼拼漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喜羊羊与灰太狼拼漫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b49c6c39c8a4ca02667f1ff2984df00c0502f00e48373f27883abc8e1cd3b575",
+    "size": 1480420,
+    "created": "2026-12-10T19:11:02Z",
+    "updated": "2026-12-10T19:11:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CF8113",
+        "dark": "#F4C686"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-230328301",
+    "name": "雪地小狗团",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪地小狗团）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0bac85e2eda0c21033afee5b324f9b4cb72820593b8f1650873a8e370f5ed1a6",
+    "size": 2552035,
+    "created": "2026-12-10T19:11:15Z",
+    "updated": "2026-12-10T19:11:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1590B5",
+        "dark": "#88D9F1"
+    },
+    "hasPreview": true
+}

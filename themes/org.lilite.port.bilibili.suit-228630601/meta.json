@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-228630601",
+    "name": "像素赛博",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（像素赛博）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7242bd11240b32693e2b6a019b18ed3dc6c117bac38364259766f52fd6d4444c",
+    "size": 1276777,
+    "created": "2026-12-10T19:11:10Z",
+    "updated": "2026-12-10T19:11:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D628FF",
+        "dark": "#F5D8FC"
+    },
+    "hasPreview": true
+}

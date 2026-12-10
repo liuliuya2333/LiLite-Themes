@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-229647401",
+    "name": "猫猫乐队卡牌",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫猫乐队卡牌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e0501770b6b6244f2aaf7be1bcc924738f9eaf23cb840510d44c85e33ac81f1a",
+    "size": 3936788,
+    "created": "2026-12-10T19:11:12Z",
+    "updated": "2026-12-10T19:11:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F54F65",
+        "dark": "#F58493"
+    },
+    "hasPreview": true
+}

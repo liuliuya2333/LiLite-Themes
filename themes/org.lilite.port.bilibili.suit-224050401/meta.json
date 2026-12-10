@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-224050401",
+    "name": "肥喵与兔纸-马戏团",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（肥喵与兔纸-马戏团）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e28909b2e5b2db767d4e49d464721ffd7c39b2d433d01f68b39cbc0e8fe6f05f",
+    "size": 1773935,
+    "created": "2026-12-10T19:10:54Z",
+    "updated": "2026-12-10T19:10:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#073904",
+        "dark": "#8BF584"
+    },
+    "hasPreview": true
+}

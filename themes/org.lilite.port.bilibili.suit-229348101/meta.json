@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-229348101",
+    "name": "跃动音律",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（跃动音律）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "09dfa8f72439dce863576cf2f85c67ecc161f3ff1beebc4a8f389f27a52989a8",
+    "size": 4238541,
+    "created": "2026-12-10T19:11:11Z",
+    "updated": "2026-12-10T19:11:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8666F5",
+        "dark": "#9E84F5"
+    },
+    "hasPreview": true
+}

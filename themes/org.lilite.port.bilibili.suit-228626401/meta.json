@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-228626401",
+    "name": "小黄鸭侠客江湖",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小黄鸭侠客江湖）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8cd47e97de69188399252cd3b7fe57ef030f3dd6cfc06063d1ea85e58deb4724",
+    "size": 2976229,
+    "created": "2026-12-10T19:11:09Z",
+    "updated": "2026-12-10T19:11:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#220000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-224137101",
+    "name": "中华龙娘",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（中华龙娘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ef8561651cc4fa136e33c13c97fec075903e04a4ec2e77ee747da6ee08fd99b4",
+    "size": 4426852,
+    "created": "2026-12-10T19:10:55Z",
+    "updated": "2026-12-10T19:10:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2727",
+        "dark": "#FCD7D7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-229032501",
+    "name": "萌萌冬日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌萌冬日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c535bc6a710dec8968c29d317162b33b50c1d28d544ef4423451990efdd700b0",
+    "size": 3564913,
+    "created": "2026-12-10T19:11:10Z",
+    "updated": "2026-12-10T19:11:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1D678E",
+        "dark": "#91CAE9"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-227768001",
+    "name": "星之神使",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星光神使）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22761409166f285fb4e7d13f40351922ba2d1d4eaffabad46084b729320c2b53",
+    "size": 3963173,
+    "created": "2026-12-10T19:11:07Z",
+    "updated": "2026-12-10T19:11:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0089C4",
+        "dark": "#87D4F5"
+    },
+    "hasPreview": true
+}

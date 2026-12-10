@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-223951001",
+    "name": "小小焦虑猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小小焦虑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "326e962a407849a0c7be78bb20097543b2468cd825bdc9be27f53f51df463e8a",
+    "size": 4697577,
+    "created": "2026-12-10T19:10:54Z",
+    "updated": "2026-12-10T19:10:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00842A",
+        "dark": "#84F5A8"
+    },
+    "hasPreview": true
+}

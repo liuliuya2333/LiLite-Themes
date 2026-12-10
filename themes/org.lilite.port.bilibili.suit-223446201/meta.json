@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-223446201",
+    "name": "橘味小猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（橘味小猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3793c8bce961f9860025b59e13724f05a518b1c807e99ec310525d5f95c07c86",
+    "size": 1571519,
+    "created": "2026-12-10T19:10:52Z",
+    "updated": "2026-12-10T19:10:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AC8109",
+        "dark": "#F5D784"
+    },
+    "hasPreview": true
+}

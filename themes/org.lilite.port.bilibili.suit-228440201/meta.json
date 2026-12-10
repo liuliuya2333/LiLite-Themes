@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-228440201",
+    "name": "夢冬鈴oTo主题装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（梦冬个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a58402f7b8b23e12b7a1349ddad1163835305e86668921f042a4f7d448b06cd8",
+    "size": 3780742,
+    "created": "2026-12-10T19:11:08Z",
+    "updated": "2026-12-10T19:11:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A72E2E",
+        "dark": "#E39797"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-227340801",
+    "name": "仿生兔偶学",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（仿生兔偶学）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1ba5ac8f3c9a589829092cd0edcf5c01cb9c87315b3b79645e05971964aebbd8",
+    "size": 3566090,
+    "created": "2026-12-10T19:11:06Z",
+    "updated": "2026-12-10T19:11:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#488BA4",
+        "dark": "#A4C9D7"
+    },
+    "hasPreview": true
+}

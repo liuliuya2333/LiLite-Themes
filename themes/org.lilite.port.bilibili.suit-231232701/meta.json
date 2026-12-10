@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-231232701",
+    "name": "小熊饼干",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小熊饼干）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a33c43206785f81e75c321d482f3a451c94f18e1f67f2c1caff5f34e002ec8d4",
+    "size": 3235077,
+    "created": "2026-12-10T19:11:18Z",
+    "updated": "2026-12-10T19:11:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A27502",
+        "dark": "#F9E6B4"
+    },
+    "hasPreview": true
+}

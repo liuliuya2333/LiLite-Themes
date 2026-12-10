@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-230361501",
+    "name": "HAMSTA快乐小仓鼠日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（HAMSTA快乐小仓鼠日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7fa267a8548f7f673723623cf72f6a6ae85caf9d0a36e41589132d303d85d07a",
+    "size": 571235,
+    "created": "2026-12-10T19:11:15Z",
+    "updated": "2026-12-10T19:11:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0738CB",
+        "dark": "#84A1F5"
+    },
+    "hasPreview": true
+}

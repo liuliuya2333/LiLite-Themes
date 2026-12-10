@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-223429501",
+    "name": "魔法月影猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔法月影猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b4b87b1e98e6076643fb41d6cad35b76702749f767720ff9894722d2ed4044a0",
+    "size": 3914193,
+    "created": "2026-12-10T19:10:52Z",
+    "updated": "2026-12-10T19:10:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#684A7A",
+        "dark": "#C1ACCD"
+    },
+    "hasPreview": true
+}
