@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417354001",
+    "name": "kirakira的个灵装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（kirakira的个灵装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9fe82f4c5c36da9df36315ec01276fecedb2824c80ccb6f7b63ec5f69d6137c2",
+    "size": 3896561,
+    "created": "2026-12-10T17:37:45Z",
+    "updated": "2026-12-10T17:37:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#967D00",
+        "dark": "#F6E48B"
+    },
+    "hasPreview": true
+}

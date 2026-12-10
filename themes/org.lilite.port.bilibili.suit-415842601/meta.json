@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-415842601",
+    "name": "茳枫RiverWind",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（茳枫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f3735b14edb944733e3a8f6fbb152ad0f1e1013f5907212a6c582746fb151375",
+    "size": 2980610,
+    "created": "2026-12-10T17:37:39Z",
+    "updated": "2026-12-10T17:37:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#212020",
+        "dark": "#BEBCBC"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417639801",
+    "name": "弥弥星空",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（弥赛亚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0fd0f49ef350646ec5bfc7d5b67e3ab8fd4240adfe8d2666de71674f8bd5dbdb",
+    "size": 3838736,
+    "created": "2026-12-10T17:37:46Z",
+    "updated": "2026-12-10T17:37:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B5057",
+        "dark": "#B8BCC2"
+    },
+    "hasPreview": true
+}

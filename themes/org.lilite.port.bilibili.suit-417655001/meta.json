@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417655001",
+    "name": "小音在发呆·随心所欲",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小音在发呆·随心所欲、小音在发呆·随心所欲、小音在发呆·随心所欲、小音在发呆·随心所欲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5639b0066a3472ef2bf54f35b5a90856d7260643700cfccc31c896294737b31b",
+    "size": 4747608,
+    "created": "2026-12-10T17:37:46Z",
+    "updated": "2026-12-10T17:37:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4C4676",
+        "dark": "#B0ACCE"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115833402",
+    "name": "无狐神社的伊狸-如狐添翼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-、无狐神社的伊狸-在你身边-）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "faced2a2907e4179c79216994b550c5ed4fdb2e41a9c156af415d5a5f147cb40",
+    "size": 2395050,
+    "created": "2026-12-10T17:37:38Z",
+    "updated": "2026-12-10T17:37:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#706C00",
+        "dark": "#F7F397"
+    },
+    "hasPreview": true
+}

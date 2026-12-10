@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417808301",
+    "name": "zero3",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（zero3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "87516a822a11f223139cf254f2af67f6046463cd18e837dd902ad0c4055647f8",
+    "size": 4299886,
+    "created": "2026-12-10T17:37:47Z",
+    "updated": "2026-12-10T17:37:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DA008E",
+        "dark": "#F588CF"
+    },
+    "hasPreview": true
+}

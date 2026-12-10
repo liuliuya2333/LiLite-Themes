@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-418134701",
+    "name": "狸酱lino装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（·狸酱lino·）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e17fc711000dc2169db730ba3d7ed0f638cb8550dddc9fff560e240c665b9b05",
+    "size": 3475981,
+    "created": "2026-12-10T17:37:48Z",
+    "updated": "2026-12-10T17:37:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#261A30",
+        "dark": "#BEA9D0"
+    },
+    "hasPreview": true
+}

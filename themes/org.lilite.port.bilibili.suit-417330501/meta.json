@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417330501",
+    "name": "临渊杂货铺·天幕晗光",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（临渊杂货铺·天幕晗光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "758d46decc2047e75aac3e73d865f70021b384b269d9309d89f1176599ef7bb8",
+    "size": 3983214,
+    "created": "2026-12-10T17:37:44Z",
+    "updated": "2026-12-10T17:37:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008BD0",
+        "dark": "#9BD8F7"
+    },
+    "hasPreview": true
+}
