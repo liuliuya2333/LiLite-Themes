@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-128455501",
+    "name": "西瓜条归来",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（西瓜条归来）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1dc2e11893bbbdf5f50ce72e9facd90473f2aa50f4283ae53a28ff0997c8d396",
+    "size": 1768858,
+    "created": "2026-12-10T21:02:07Z",
+    "updated": "2026-12-10T21:02:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3E4D07",
+        "dark": "#DCF485"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125151101",
+    "name": "无敌柠檬精",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（无敌柠檬精）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f30b005ec3d444cd31805dec9f6cded14efeaa556291207146e60f687ac83a5f",
+    "size": 1170553,
+    "created": "2026-12-10T21:01:58Z",
+    "updated": "2026-12-10T21:01:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D27000",
+        "dark": "#F5C084"
+    },
+    "hasPreview": true
+}

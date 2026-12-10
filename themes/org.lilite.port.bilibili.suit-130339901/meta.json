@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130339901",
+    "name": "INTP的闲暇时光",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（INTP的闲暇时光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b8b4cdd32aa63d785e37e3ed8c6f6640c300acc540b3ef5545f8ff4993348a0e",
+    "size": 4607283,
+    "created": "2026-12-10T21:02:16Z",
+    "updated": "2026-12-10T21:02:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C96584",
+        "dark": "#DC9DB0"
+    },
+    "hasPreview": true
+}

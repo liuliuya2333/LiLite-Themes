@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-132454201",
+    "name": "星座恋曲·天蝎蝎",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星座恋曲·天蝎蝎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8ab532929443098bb6a216ffc2430fda922168f9b66ec1a01b023da740c2a5d0",
+    "size": 4947120,
+    "created": "2026-12-10T21:02:24Z",
+    "updated": "2026-12-10T21:02:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008D8F",
+        "dark": "#84F3F5"
+    },
+    "hasPreview": true
+}

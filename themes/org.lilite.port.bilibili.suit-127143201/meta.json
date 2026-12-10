@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-127143201",
+    "name": "柴柴的日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（柴柴的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "13f7b3227e913178f4f30e46af4db796bc655512def41a5b91c8baab15fc5a2c",
+    "size": 2420308,
+    "created": "2026-12-10T21:02:05Z",
+    "updated": "2026-12-10T21:02:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6B6B6B",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

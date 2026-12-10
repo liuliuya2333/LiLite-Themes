@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130337601",
+    "name": "喵古拉的万圣节",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2023万圣节套装主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ddde5e0672ce722e05d3ac92eb41fa316b406377b401f53207c27feeeef09ed2",
+    "size": 3119259,
+    "created": "2026-12-10T21:02:15Z",
+    "updated": "2026-12-10T21:02:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

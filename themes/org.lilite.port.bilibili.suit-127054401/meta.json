@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-127054401",
+    "name": "芝士雪豹2.0说唱版",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（芝士雪豹2.0说唱版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1e0cc0a9460e913aecafdf3324be86cd022be4e8e2257b2f7a2508351a5c3d85",
+    "size": 2758500,
+    "created": "2026-12-10T21:02:05Z",
+    "updated": "2026-12-10T21:02:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CC4700",
+        "dark": "#F5AC84"
+    },
+    "hasPreview": true
+}

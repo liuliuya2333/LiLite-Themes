@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-131336101",
+    "name": "轮回小小酥",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（轮回小小酥、轮回小小酥进度条、轮回小小酥、轮回小小酥动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b21735b79da0da313a23fc61d782416bb3ebe9ce83b0a90c6884b13ead9ba490",
+    "size": 5776140,
+    "created": "2026-12-10T21:02:22Z",
+    "updated": "2026-12-10T21:02:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3535",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

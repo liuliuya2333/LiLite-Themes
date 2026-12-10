@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129042301",
+    "name": "INFP调停者",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（infp）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "54e712a220530139569872ed37162a320832361adf0feaa254ddc054348df7a0",
+    "size": 3079671,
+    "created": "2026-12-10T21:02:09Z",
+    "updated": "2026-12-10T21:02:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#237539",
+        "dark": "#99E1AC"
+    },
+    "hasPreview": true
+}

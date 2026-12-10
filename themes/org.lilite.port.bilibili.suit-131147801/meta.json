@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-131147801",
+    "name": "薇Steria·轻翎歌",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（薇Steria·轻翎歌、薇Steria·轻翎歌、薇Steria· 轻翎歌、薇Steria·轻翎歌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7ec56b6968d725b792d74bb01e7305593b4bc87568af52eb8d0150a08cd33842",
+    "size": 10155491,
+    "created": "2026-12-10T21:02:21Z",
+    "updated": "2026-12-10T21:02:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BC3DFF",
+        "dark": "#E9C7FA"
+    },
+    "hasPreview": true
+}

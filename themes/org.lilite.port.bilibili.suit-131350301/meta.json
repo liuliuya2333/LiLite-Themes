@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-131350301",
+    "name": "DRG专属装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（DRG个性主题1109）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d7e30346bb6fbc6e47a5cc76a120556c2ab1e5b6f380104bd4383d7083b0d0bd",
+    "size": 2879421,
+    "created": "2026-12-10T21:02:22Z",
+    "updated": "2026-12-10T21:02:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008F79",
+        "dark": "#84F5E4"
+    },
+    "hasPreview": true
+}

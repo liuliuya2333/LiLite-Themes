@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130055001",
+    "name": "可爱鬼一二",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（可爱鬼一二）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "62e8f4901380bcc57355cbd179373060409e58421e60ba40cac325e695dfc3f0",
+    "size": 1702250,
+    "created": "2026-12-10T21:02:15Z",
+    "updated": "2026-12-10T21:02:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

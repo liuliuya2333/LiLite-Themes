@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-128944001",
+    "name": "喵元",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵元）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1a82bfd654e50ec1b2b54bb615c85f8238a968ca2a757f8f2a575c4c28e73ddc",
+    "size": 3859384,
+    "created": "2026-12-10T21:02:08Z",
+    "updated": "2026-12-10T21:02:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB6E00",
+        "dark": "#F5C184"
+    },
+    "hasPreview": true
+}

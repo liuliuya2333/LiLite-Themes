@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130034501",
+    "name": "咩咩家族",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咩咩家族）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2d35528a25f95312c1b184e51e6c2d4a88982a7671fc1d6fc9c8d454045fde0b",
+    "size": 5158482,
+    "created": "2026-12-10T21:02:14Z",
+    "updated": "2026-12-10T21:02:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#988300",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

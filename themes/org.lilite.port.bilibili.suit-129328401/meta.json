@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129328401",
+    "name": "尊贵的人生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（尊贵的人生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6c7f1cbf1635d9da0fb76ce2cc56d941655dadb98618356fd74fe41047432d6d",
+    "size": 5423744,
+    "created": "2026-12-10T21:02:11Z",
+    "updated": "2026-12-10T21:02:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A27B18",
+        "dark": "#EED38E"
+    },
+    "hasPreview": true
+}

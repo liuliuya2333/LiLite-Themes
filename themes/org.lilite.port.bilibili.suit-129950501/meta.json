@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129950501",
+    "name": "快乐咕呱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（快乐咕呱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9127496099f0152997c7c1737f6426d45728d279d46d552bb2363bf538a0c0b9",
+    "size": 1865624,
+    "created": "2026-12-10T21:02:13Z",
+    "updated": "2026-12-10T21:02:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#637253",
+        "dark": "#BDC7B2"
+    },
+    "hasPreview": true
+}

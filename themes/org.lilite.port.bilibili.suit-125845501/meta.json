@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-125845501",
+    "name": "卦者灵风",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卦者灵风个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "936243a3c20e93e171f92e0770a6e411cd4f09febc77058f2a76fc3b4fb37721",
+    "size": 3595569,
+    "created": "2026-12-10T21:01:59Z",
+    "updated": "2026-12-10T21:01:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#186881",
+        "dark": "#8FD5EA"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130328801",
+    "name": "星座指示-水瓶座",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星座指示-水瓶座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f8d92fd6cc77d063d4072a9bb49f98984bc1535038ace78acb1288d043759842",
+    "size": 3871590,
+    "created": "2026-12-10T21:02:15Z",
+    "updated": "2026-12-10T21:02:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

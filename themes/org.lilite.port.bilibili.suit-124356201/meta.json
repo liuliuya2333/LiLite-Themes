@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-124356201",
+    "name": "春日宴开学季",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（春日宴 开学季）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "603af8a318a1a800b20011debf42dbce4a5be36cdb91b6af93f01112fd4ad4f2",
+    "size": 4183147,
+    "created": "2026-12-10T21:01:57Z",
+    "updated": "2026-12-10T21:01:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD3C3C",
+        "dark": "#DF9B9B"
+    },
+    "hasPreview": true
+}

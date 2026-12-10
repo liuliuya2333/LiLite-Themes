@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-132534501",
+    "name": "凸面猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（凸面猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2542c66ebdf2641f96a0f8923258e019af3ee2d90b256e18ad67b3de7cec9a8f",
+    "size": 343338,
+    "created": "2026-12-10T21:02:25Z",
+    "updated": "2026-12-10T21:02:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D60E0E",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

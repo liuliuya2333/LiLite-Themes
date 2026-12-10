@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129149001",
+    "name": "凜凜蝶凜万圣节装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（凜凜蝶凜万圣节装扮个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1f1edb6634be648c0e694b14981d31fc2577771b275e1d9ec2b21a0e0fdba940",
+    "size": 5300007,
+    "created": "2026-12-10T21:02:09Z",
+    "updated": "2026-12-10T21:02:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF1C73",
+        "dark": "#FEF3F7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-127151901",
+    "name": "黑白涂鸦水豚君",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黑白涂鸦水豚君）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d108f7aeed9e7a4422ba70a70a3b9754f5cf7430fa6005f0d64d5b7a1ae0c20b",
+    "size": 1736155,
+    "created": "2026-12-10T21:02:06Z",
+    "updated": "2026-12-10T21:02:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#383838",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

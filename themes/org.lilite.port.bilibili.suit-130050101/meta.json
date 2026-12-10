@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130050101",
+    "name": "西瓜鱼莱卡",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（莱卡加载动画、莱卡进度条、莱卡个性主题、莱卡动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aa190707b46d79ea7efdebbd031b94f0ba238a6296f8fd773fb634e3ef4a9e37",
+    "size": 5074117,
+    "created": "2026-12-10T21:02:14Z",
+    "updated": "2026-12-10T21:02:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#32405C",
+        "dark": "#A9B6D0"
+    },
+    "hasPreview": true
+}

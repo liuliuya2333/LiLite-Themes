@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129036401",
+    "name": "普通小狗万圣节之夜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（普通小狗万圣节之夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "286579812e5cb2d5714195a6e66b3346d2c050efa8ab61a5b28316ffe4658623",
+    "size": 3829277,
+    "created": "2026-12-10T21:02:09Z",
+    "updated": "2026-12-10T21:02:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A18200",
+        "dark": "#F8E9A8"
+    },
+    "hasPreview": true
+}

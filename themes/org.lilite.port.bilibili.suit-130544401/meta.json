@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130544401",
+    "name": "雪国童话",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪国童话）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "81797c36d9d7edfe78e55e711b12543463887173de20b0d6e9032febe102de17",
+    "size": 4247672,
+    "created": "2026-12-10T21:02:18Z",
+    "updated": "2026-12-10T21:02:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D75E1E",
+        "dark": "#F5CDB8"
+    },
+    "hasPreview": true
+}
