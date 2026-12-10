@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-260-1",
+    "name": "《胶囊计划 第二季》数字典藏-创作胶囊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（胶囊计划S2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2428f4a120cd9f9952c4b22a98a7a562f4a2d2b09b480ba500c0d5412d95572c",
+    "size": 6185059,
+    "created": "2026-12-10T23:28:49Z",
+    "updated": "2026-12-10T23:28:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#828400",
+        "dark": "#F4F584"
+    },
+    "hasPreview": true
+}

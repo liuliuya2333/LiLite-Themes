@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100491-1",
+    "name": "《辐射：避难所OL》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（辐射小子、辐射小子点赞、辐射小子加载动画、辐射小子进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5c4864884fd685444dec3e71d473583b056920c4d2f719da7dc5907780cfad73",
+    "size": 2720389,
+    "created": "2026-12-10T23:28:38Z",
+    "updated": "2026-12-10T23:28:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#937D00",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

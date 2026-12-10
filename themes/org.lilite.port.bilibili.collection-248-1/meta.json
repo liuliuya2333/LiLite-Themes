@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-248-1",
+    "name": "Alban Knox收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Alban个性主题、Alban点赞、Alban加载、Alban进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "897102e57b5a4b99efa5d64da674b9fade9026900a95b15b9f3ea8d5577bdaa6",
+    "size": 11196456,
+    "created": "2026-12-10T23:28:48Z",
+    "updated": "2026-12-10T23:28:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#605100",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

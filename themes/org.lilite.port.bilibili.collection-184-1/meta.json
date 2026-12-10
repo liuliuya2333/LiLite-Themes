@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-184-1",
+    "name": "B叔菩提客栈收藏集 · B叔菩提客栈个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（B叔菩提客栈个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "043ed40e98caf5c04ec26275515dd4e5bbcd5e78c08b0097bccd33453e9a7c67",
+    "size": 11707922,
+    "created": "2026-12-10T23:28:42Z",
+    "updated": "2026-12-10T23:28:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#181616",
+        "dark": "#C0BABA"
+    },
+    "hasPreview": true
+}

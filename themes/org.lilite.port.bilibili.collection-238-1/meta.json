@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-238-1",
+    "name": "幻夜魔法收藏集 · 幻夜魔法收藏集个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幻夜魔法）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c67e7b9e7ed615680219bf8d5a98df74110a7238d56a7dee995fcac44f62e5fc",
+    "size": 5519597,
+    "created": "2026-12-10T23:28:46Z",
+    "updated": "2026-12-10T23:28:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6B6B6B",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

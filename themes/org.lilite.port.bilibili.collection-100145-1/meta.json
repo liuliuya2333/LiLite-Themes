@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100145-1",
+    "name": "一念逍遥收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一念逍遥收藏集、一念逍遥收藏集、一念逍遥收藏集、一念逍遥收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2f79f41f8f71a2e6a0b71da5c15c65561c667453086e75b9b3950452e7183115",
+    "size": 5053239,
+    "created": "2026-12-10T23:28:33Z",
+    "updated": "2026-12-10T23:28:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#546398",
+        "dark": "#AAB2D0"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-132-1",
+    "name": "小只芋收藏集 · 衣柜蹁跹个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（衣柜蹁跹个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eda08aab27d5f0ba04676b267e39032923c24327e472e5b69f0ea92677c00705",
+    "size": 4767403,
+    "created": "2026-12-10T23:28:40Z",
+    "updated": "2026-12-10T23:28:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#212121",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}
