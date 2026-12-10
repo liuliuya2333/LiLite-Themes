@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-335735601",
+    "name": "Fulaco橙织·织翼回响装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（橙织个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7b827182c32a1ad721544cec28d73d934651074a2639e5414085f92e3a380768",
+    "size": 4322071,
+    "created": "2026-12-10T18:06:41Z",
+    "updated": "2026-12-10T18:06:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

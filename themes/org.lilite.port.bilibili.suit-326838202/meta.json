@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-326838202",
+    "name": "霜煦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（霜煦、霜煦、霜煦、霜煦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "25fd41c599c2a471b7e795e837cce1d8225725aebcc8cd2ba809a55ef84037fb",
+    "size": 12599520,
+    "created": "2026-12-10T18:06:26Z",
+    "updated": "2026-12-10T18:06:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#828000",
+        "dark": "#FAF9C4"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-331531101",
+    "name": "雪薇澜Viola精灵主题装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪薇澜精灵主题装扮个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dd8f214e50042df247f89d79a3c91c50b421dfc03ce1ab0be676f6215c1b256a",
+    "size": 3548970,
+    "created": "2026-12-10T18:06:31Z",
+    "updated": "2026-12-10T18:06:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E000C6",
+        "dark": "#F584E8"
+    },
+    "hasPreview": true
+}

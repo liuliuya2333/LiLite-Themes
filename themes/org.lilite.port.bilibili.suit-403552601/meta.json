@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-403552601",
+    "name": "血色魔女的诅咒",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（血色女巫的诅咒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b168e1d7d4f848ce47418b9996ca7c4bb98df35cdb9bfba4f6d475b63df1c399",
+    "size": 3170240,
+    "created": "2026-12-10T18:06:52Z",
+    "updated": "2026-12-10T18:06:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2A2A",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-331654801",
+    "name": "来份乌鸦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（来份乌鸦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1b48782035f2a299373875efa86d9caecdab853017509f7a25737e2e24e6b6d2",
+    "size": 566603,
+    "created": "2026-12-10T18:06:32Z",
+    "updated": "2026-12-10T18:06:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#666666",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

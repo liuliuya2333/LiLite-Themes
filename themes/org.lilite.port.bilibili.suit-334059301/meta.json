@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-334059301",
+    "name": "洛少爷之雪夜派送",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（洛少爷之雪夜派送）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b397b73761f865ae80bfc06279db7c17e43edd48ad73fd67977d3a9f9fc24496",
+    "size": 4406009,
+    "created": "2026-12-10T18:06:36Z",
+    "updated": "2026-12-10T18:06:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A39000",
+        "dark": "#F5E884"
+    },
+    "hasPreview": true
+}

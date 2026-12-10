@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-332901501",
+    "name": "烟花水母",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（焰火水母）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fa4201b9fc8874dd76945dd8742928e4b68cd3e4b075584854c61721010ed347",
+    "size": 3607415,
+    "created": "2026-12-10T18:06:34Z",
+    "updated": "2026-12-10T18:06:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6A6AFF",
+        "dark": "#C1C1FA"
+    },
+    "hasPreview": true
+}

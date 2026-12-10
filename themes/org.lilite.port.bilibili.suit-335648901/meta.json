@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-335648901",
+    "name": "云下兔之舞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（云下兔之舞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9f0e02f11043230ba1a484be94b5044652a50e91d527443448760a5c4ea6b489",
+    "size": 2990970,
+    "created": "2026-12-10T18:06:41Z",
+    "updated": "2026-12-10T18:06:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF5100",
+        "dark": "#F5A884"
+    },
+    "hasPreview": true
+}

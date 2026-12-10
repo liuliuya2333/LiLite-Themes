@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-336337501",
+    "name": "命中注定",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（命中注定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "83423af530df0f19e563127e133007fe83b2960b75694c2607d2973ffd421558",
+    "size": 5149249,
+    "created": "2026-12-10T18:06:44Z",
+    "updated": "2026-12-10T18:06:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C60000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

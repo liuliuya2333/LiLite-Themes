@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-336536001",
+    "name": "幸运蛙蛙小黑猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幸运蛙蛙小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aa97fc5d1b7ad1bb808044685e7b95cc68132489439174a4adf8fdc82c219691",
+    "size": 1665308,
+    "created": "2026-12-10T18:06:45Z",
+    "updated": "2026-12-10T18:06:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00A000",
+        "dark": "#84F584"
+    },
+    "hasPreview": true
+}

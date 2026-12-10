@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-333630501",
+    "name": "星座指示 射手座",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（射手座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0f77b9f03032430c99e6cf2bbc61f3578a34fe16b9f77a9e9ff8afbc1407ceab",
+    "size": 2746630,
+    "created": "2026-12-10T18:06:35Z",
+    "updated": "2026-12-10T18:06:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D57D13",
+        "dark": "#F4C285"
+    },
+    "hasPreview": true
+}

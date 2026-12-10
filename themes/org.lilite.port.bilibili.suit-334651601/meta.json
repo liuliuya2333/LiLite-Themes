@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-334651601",
+    "name": "大耳朵德文",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（大耳朵德文）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "27c1b5c0421d95d2c50880d4d3619551db2b316ab36a1d5b8c40b361344e5a38",
+    "size": 1152990,
+    "created": "2026-12-10T18:06:38Z",
+    "updated": "2026-12-10T18:06:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4387EC",
+        "dark": "#87B2F3"
+    },
+    "hasPreview": true
+}

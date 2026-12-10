@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-403354201",
+    "name": "付暔暔·羁绊名笺",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暔暔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "916fe7caf4e9d7aaf3061c5826a4e622eba353e55bcf2fab1829887de61c94bc",
+    "size": 2037209,
+    "created": "2026-12-10T18:06:51Z",
+    "updated": "2026-12-10T18:06:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E22961",
+        "dark": "#EF8AA9"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-331151001",
+    "name": "疯狂奶牛猫2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（疯狂奶牛猫2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fff0fbadc3ae1c24117ee9e768676ac3a398a187062313597b0b18ed663505f9",
+    "size": 1519890,
+    "created": "2026-12-10T18:06:30Z",
+    "updated": "2026-12-10T18:06:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-334962001",
+    "name": "小熊叮当",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小熊叮当）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e5222c965bb0dd270c88e5d5e02c25b31d1b32c9638e96988616a121eb6c522e",
+    "size": 1745840,
+    "created": "2026-12-10T18:06:39Z",
+    "updated": "2026-12-10T18:06:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C97723",
+        "dark": "#ECBD8E"
+    },
+    "hasPreview": true
+}

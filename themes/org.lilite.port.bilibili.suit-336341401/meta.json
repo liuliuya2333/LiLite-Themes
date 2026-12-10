@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-336341401",
+    "name": "西乡琴音",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（西乡琴音）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b0e977af92b280faffd29ffe3be862d46c571831720523b492347e3f83a9c80d",
+    "size": 5691918,
+    "created": "2026-12-10T18:06:44Z",
+    "updated": "2026-12-10T18:06:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D02E64",
+        "dark": "#E792AF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-329767601",
+    "name": "星临之海群星之上",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星临之海加载、星临之海进度条、星临之海、星临之海点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ab12da11da8a1767a1bd6267b4756b073853ac3c16a1aa5a266eae71713d3701",
+    "size": 7453901,
+    "created": "2026-12-10T18:06:28Z",
+    "updated": "2026-12-10T18:06:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AC7A00",
+        "dark": "#FAE8BB"
+    },
+    "hasPreview": true
+}

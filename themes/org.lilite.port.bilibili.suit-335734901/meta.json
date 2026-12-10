@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-335734901",
+    "name": "舞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（舞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "09a4f995db0974da556d0192dbba82f9ad0a29e0da3268f3f54c4e354c2e5cb8",
+    "size": 5455494,
+    "created": "2026-12-10T18:06:41Z",
+    "updated": "2026-12-10T18:06:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C82987",
+        "dark": "#E991C5"
+    },
+    "hasPreview": true
+}

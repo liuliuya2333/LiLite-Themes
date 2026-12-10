@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-329650601",
+    "name": "四叶草开开",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（四叶草开开）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "31117a052bacfc6606a3dfab09288bceabe694016eb32b8fe494db98f69eafd1",
+    "size": 2663158,
+    "created": "2026-12-10T18:06:27Z",
+    "updated": "2026-12-10T18:06:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#859500",
+        "dark": "#E9F584"
+    },
+    "hasPreview": true
+}

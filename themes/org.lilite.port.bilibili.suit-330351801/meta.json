@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-330351801",
+    "name": "深渊小黑咪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（深渊小黑咪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3aa527b2a038a73baf8a83ef1cc0096307f2bfab3fc9ad4c85d96d620d7dfc10",
+    "size": 1720447,
+    "created": "2026-12-10T18:06:29Z",
+    "updated": "2026-12-10T18:06:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D71B9",
+        "dark": "#C2A6D3"
+    },
+    "hasPreview": true
+}

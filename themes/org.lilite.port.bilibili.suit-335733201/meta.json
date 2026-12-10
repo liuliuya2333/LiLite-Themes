@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-335733201",
+    "name": "长尾山雀小肥啾",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小肥啾）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "610746ef6776c8de7387336c80004f3cce51383db24acdb627c8218acefc5d0a",
+    "size": 4451812,
+    "created": "2026-12-10T18:06:41Z",
+    "updated": "2026-12-10T18:06:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C8488",
+        "dark": "#BABEC0"
+    },
+    "hasPreview": true
+}

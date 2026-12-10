@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-336261501",
+    "name": "楽烯Roky·以心伝心",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（楽烯Roky个性装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "906131b88e4a2120897be955aa2713e0f8b971e9f8811c90b7a7492e116028c5",
+    "size": 5795681,
+    "created": "2026-12-10T18:06:43Z",
+    "updated": "2026-12-10T18:06:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E500ED",
+        "dark": "#FCE5FD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-336350701",
+    "name": "卡皮巴拉冬日毛茸茸",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡皮巴拉冬日毛茸茸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4522e68a8ea7c5c596e5967e88e5f473ad2d12f57e8f25119dfdbcec50dcff0f",
+    "size": 4421795,
+    "created": "2026-12-10T18:06:44Z",
+    "updated": "2026-12-10T18:06:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AB7700",
+        "dark": "#FCF1D7"
+    },
+    "hasPreview": true
+}

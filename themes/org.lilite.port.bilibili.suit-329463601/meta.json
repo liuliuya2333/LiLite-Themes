@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-329463601",
+    "name": "贝果生日之秋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（贝果生日之秋、贝果生日之秋、贝果生日之秋、贝果生日之秋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "991fe934158b177a0ef9cef4d4eec8dccacb88abaea6a3b95c66235318b96d14",
+    "size": 3606429,
+    "created": "2026-12-10T18:06:26Z",
+    "updated": "2026-12-10T18:06:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#74422C",
+        "dark": "#DBB19F"
+    },
+    "hasPreview": true
+}

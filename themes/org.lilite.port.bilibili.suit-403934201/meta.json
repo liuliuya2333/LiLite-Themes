@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-403934201",
+    "name": "超人马到橙弓",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（超人马到橙弓）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0b5895f791a9412d1a8504a2833f1cf31bb1e1b0769b38d758b1777c655e6ee8",
+    "size": 1971225,
+    "created": "2026-12-10T18:06:53Z",
+    "updated": "2026-12-10T18:06:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#080808",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

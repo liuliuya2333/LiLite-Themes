@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-334942101",
+    "name": "陆琛小攻猫z",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（陆琛小攻猫z）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "62adf99a8e58905581c4c9b36d6dba8171c218aebfb13b4b0318c85d41a592ed",
+    "size": 4414889,
+    "created": "2026-12-10T18:06:39Z",
+    "updated": "2026-12-10T18:06:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#855600",
+        "dark": "#F5CE84"
+    },
+    "hasPreview": true
+}
