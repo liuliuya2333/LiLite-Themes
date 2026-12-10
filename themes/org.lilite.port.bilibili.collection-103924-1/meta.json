@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103924-1",
+    "name": "恬豆发芽了收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恬豆个性主题、恬豆点赞、恬豆加载动画、恬豆进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b3b07a0afa0ee04712d9cd2f69c488173c95496b502875091efce02c6ec7dad0",
+    "size": 8009638,
+    "created": "2026-12-10T23:19:37Z",
+    "updated": "2026-12-10T23:19:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EB1A88",
+        "dark": "#F9BADB"
+    },
+    "hasPreview": true
+}

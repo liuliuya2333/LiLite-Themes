@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100868-2",
+    "name": "装扮小姐姐收藏集-百变衣橱 · 动态个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（装扮小姐姐dlc）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e2c5aaad62cd91512134447ee3520bb62094bf4e24bc3e3118f989d554349d6b",
+    "size": 11426339,
+    "created": "2026-12-10T23:19:23Z",
+    "updated": "2026-12-10T23:19:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B20040",
+        "dark": "#FCDEE9"
+    },
+    "hasPreview": true
+}

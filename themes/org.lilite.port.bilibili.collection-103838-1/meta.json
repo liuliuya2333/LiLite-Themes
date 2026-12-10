@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103838-1",
+    "name": "杜松子收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（杜松子·海滩主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "71bcad59762ebcfb74be6bf1e262262d1dfe338de21812277feccabbf6bb8976",
+    "size": 2173398,
+    "created": "2026-12-10T23:19:36Z",
+    "updated": "2026-12-10T23:19:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#333366",
+        "dark": "#A7A7D3"
+    },
+    "hasPreview": true
+}

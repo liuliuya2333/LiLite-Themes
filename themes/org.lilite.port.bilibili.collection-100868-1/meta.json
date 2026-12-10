@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100868-1",
+    "name": "装扮小姐姐收藏集-百变衣橱 · 生日庆典动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（装扮小姐姐·生日庆典）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d7d5151080a54bcd65d7a919368c50c999ddd673be5a62273d71acebf5fd8a7e",
+    "size": 7804437,
+    "created": "2026-12-10T23:19:23Z",
+    "updated": "2026-12-10T23:19:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#990005",
+        "dark": "#F58488"
+    },
+    "hasPreview": true
+}

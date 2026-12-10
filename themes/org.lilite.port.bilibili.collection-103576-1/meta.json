@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103576-1",
+    "name": "陽葉 恶魔与少女收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恶魔与少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eb099edda180579705bb857b1f81a55ece27d7682e5b4e6f4fbb449758ba7fde",
+    "size": 6552912,
+    "created": "2026-12-10T23:19:32Z",
+    "updated": "2026-12-10T23:19:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#387AB2",
+        "dark": "#9AC0DF"
+    },
+    "hasPreview": true
+}

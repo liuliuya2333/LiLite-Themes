@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103689-1",
+    "name": "赫卡特Hecate收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（赫卡特·水色玄灵、赫卡特·水色玄灵、赫卡特·水色玄灵、赫卡特·水色玄灵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "af13039dda72f5454f03726cac4386b6094dd2060afd78fd36870f4935e248c3",
+    "size": 12853990,
+    "created": "2026-12-10T23:19:33Z",
+    "updated": "2026-12-10T23:19:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#898000",
+        "dark": "#F6EF92"
+    },
+    "hasPreview": true
+}

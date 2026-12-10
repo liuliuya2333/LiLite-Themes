@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103780-1",
+    "name": "岁时集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（时岁集、岁时集、岁时集、岁时集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "95ffe8f2a9e8b1998160c71951803574bdb661662ca7834b0c76d1fca6943d12",
+    "size": 4018023,
+    "created": "2026-12-10T23:19:35Z",
+    "updated": "2026-12-10T23:19:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#356100",
+        "dark": "#C2F584"
+    },
+    "hasPreview": true
+}

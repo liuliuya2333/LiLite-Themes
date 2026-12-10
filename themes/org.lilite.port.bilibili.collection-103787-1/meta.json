@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103787-1",
+    "name": "郁小漓收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（郁小漓为你沉沦主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "21593d7f0ba58272a3e5352e3322253ab09cd0b2cea4604f99103497e1f5b4f5",
+    "size": 6498753,
+    "created": "2026-12-10T23:19:35Z",
+    "updated": "2026-12-10T23:19:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#368A95",
+        "dark": "#9DD5DC"
+    },
+    "hasPreview": true
+}
