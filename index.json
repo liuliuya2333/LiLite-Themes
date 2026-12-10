@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T16:09:25Z",
-  "commit": "0a2ccfb33949a804d9f59b0191fc02bdcc99ede2",
+  "generated": "2026-12-10T16:46:58Z",
+  "commit": "9560acf57cd2aa748b1e2326c1f2b77329714142",
   "themes": [
     {
       "id": "org.lilite.port.bilibili.daimao-113037",
       "name": "呆猫八条（官方装扮移植）",
       "author": "哔哩哔哩装扮 · 轻哩移植",
-      "version": "1.0",
-      "description": "移植自哔哩哔哩官方装扮（呆猫八条动态主题、呆猫八条动态点赞、呆猫八条加载动画、呆猫八条进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方，仅供个人使用，请勿传播或上传主题商店。",
-      "sha256": "b5da59b359dd6e0e68add8cafab77e9d9da07d95eb03a8e66817b085803c4ffb",
-      "size": 2417686,
+      "version": "1.1",
+      "description": "呆猫八条动态主题套装，含底栏图标、加载动画、进度条和动态点赞。iPhone 浅色模式支持「我的」页视频背景。素材版权归哔哩哔哩及相应版权方。",
+      "sha256": "dcb6b481cafa723ec716749a2de4d673caad7699560bf9ee865d49c28c9b200e",
+      "size": 4138869,
       "created": "2026-12-10T16:08:54Z",
-      "updated": "2026-12-10T16:08:54Z",
+      "updated": "2026-12-10T16:46:23Z",
       "uploader": {
         "mid": 504776181,
         "name": "柳柳lalue",
