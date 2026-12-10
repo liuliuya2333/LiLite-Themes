@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102806-1",
+    "name": "走路摇zly收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（摇摇·个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "880d881132f389ecb0903d31e8e76c1424e3c1c98fbd71e7b3ba988f1951769e",
+    "size": 4351060,
+    "created": "2026-12-10T23:13:21Z",
+    "updated": "2026-12-10T23:13:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#362BA2",
+        "dark": "#9D96E3"
+    },
+    "hasPreview": true
+}

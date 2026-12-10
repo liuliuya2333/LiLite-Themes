@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106644-1",
+    "name": "水光潋滟",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（水光潋滟主题、水光潋滟点赞、水光潋滟加载、水光潋滟进度）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7e7eb1b591f17018bf0a1975d52c2b9d5e2551d02b716a9969a1c4521854ee81",
+    "size": 5181678,
+    "created": "2026-12-10T23:13:29Z",
+    "updated": "2026-12-10T23:13:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9A26CC",
+        "dark": "#CF8FEA"
+    },
+    "hasPreview": true
+}

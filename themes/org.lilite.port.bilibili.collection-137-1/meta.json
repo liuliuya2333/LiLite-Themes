@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-137-1",
+    "name": "2233·异世集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（山海异志）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a4943101f039c9454920615ebc7294fd1014ec50c2a7359aac044ae565dfb202",
+    "size": 7762861,
+    "created": "2026-12-10T23:13:32Z",
+    "updated": "2026-12-10T23:13:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AE710A",
+        "dark": "#F7D397"
+    },
+    "hasPreview": true
+}
