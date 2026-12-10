@@ -1,0 +1,25 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432355901",
+    "name": "奶牛猫哞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奶牛猫哞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7c0de1b1d156f699a33fbf6b4688722a50a4c60a6046daa1bfb73b24377c2abf",
+    "size": 3405440,
+    "created": "2026-12-10T16:59:22Z",
+    "updated": "2026-12-10T17:00:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#688D00",
+        "dark": "#E6F9B2"
+    },
+    "page": {
+        "light": "#E8E9ED",
+        "dark": "#14170C"
+    },
+    "hasPreview": true
+}

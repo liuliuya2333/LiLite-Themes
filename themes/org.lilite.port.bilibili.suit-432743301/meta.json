@@ -1,0 +1,25 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432743301",
+    "name": "鼠鼠滑雪大冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鼠鼠滑雪大冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "29990226558a6c1f812cfc0f7444781b31070053806b687fee570cd579d67245",
+    "size": 2029522,
+    "created": "2026-12-10T16:59:23Z",
+    "updated": "2026-12-10T16:59:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#103B49",
+        "dark": "#92D2E7"
+    },
+    "page": {
+        "light": "#AAE8FC",
+        "dark": "#0C1517"
+    },
+    "hasPreview": true
+}

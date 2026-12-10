@@ -1,0 +1,25 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432701801",
+    "name": "包浆咸鱼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（包浆咸鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e9bcab8fab63492f8f6368f15d5ea409ae150612f83fa7824f60ee28f49a5ccf",
+    "size": 4155438,
+    "created": "2026-12-10T16:59:23Z",
+    "updated": "2026-12-10T16:59:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "page": {
+        "light": "#6BBCFF",
+        "dark": "#121212"
+    },
+    "hasPreview": true
+}

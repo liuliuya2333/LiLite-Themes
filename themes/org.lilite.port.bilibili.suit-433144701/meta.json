@@ -1,0 +1,25 @@
+{
+    "id": "org.lilite.port.bilibili.suit-433144701",
+    "name": "区宝宝日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（区宝宝日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "71342d0976895deeea718f9dac87f4805c256c1a24718eb6523e7530ed9cf430",
+    "size": 3579183,
+    "created": "2026-12-10T16:59:24Z",
+    "updated": "2026-12-10T16:59:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A78302",
+        "dark": "#F5DC84"
+    },
+    "page": {
+        "light": "#FEF2E4",
+        "dark": "#17150C"
+    },
+    "hasPreview": true
+}

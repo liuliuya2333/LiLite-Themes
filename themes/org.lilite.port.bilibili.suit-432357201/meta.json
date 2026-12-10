@@ -1,0 +1,25 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432357201",
+    "name": "淡淡思念猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（淡淡思念猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "065f8fcddfcd06103fc61d0b2e6c01461c828a0863cc8ed293f91301e8a313ab",
+    "size": 1212025,
+    "created": "2026-12-10T16:59:23Z",
+    "updated": "2026-12-10T16:59:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1C1C1C",
+        "dark": "#BDBDBD"
+    },
+    "page": {
+        "light": "#E6E4E5",
+        "dark": "#121212"
+    },
+    "hasPreview": true
+}
