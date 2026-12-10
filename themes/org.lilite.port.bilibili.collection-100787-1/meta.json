@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100787-1",
+    "name": "幻境之夜纱依收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幻境之夜个性主题、幻境之夜点赞、幻境之夜加载动画、幻境之夜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "93bb6f65a0e99ffbcbd625c202ef0d6e6dcb82b683497a4c60d5f32d3d7ed896",
+    "size": 9327760,
+    "created": "2026-12-10T23:27:46Z",
+    "updated": "2026-12-10T23:27:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

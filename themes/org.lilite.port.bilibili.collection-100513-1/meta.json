@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100513-1",
+    "name": "碳鸽收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（碳鸽小女仆个性主题、碳鸽小女仆点赞、小女仆碳鸽加载、小碳鸽进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e9067eaeaca4115a824aed7ffba71a6029ce6b59743bb9c793767031bf0c661c",
+    "size": 6475764,
+    "created": "2026-12-10T23:27:42Z",
+    "updated": "2026-12-10T23:27:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9C5E5E",
+        "dark": "#CDACAC"
+    },
+    "hasPreview": true
+}

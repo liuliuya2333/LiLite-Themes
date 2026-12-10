@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101209-1",
+    "name": "旅行日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（旅行日记1、旅行日记1、旅行日记1、旅行日记1）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "851ca36e143ae76f34e7228668b45afabd1fdb1658a09200a32e7c79525fb5ff",
+    "size": 7912718,
+    "created": "2026-12-10T23:27:51Z",
+    "updated": "2026-12-10T23:27:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#088C83",
+        "dark": "#84F5EE"
+    },
+    "hasPreview": true
+}

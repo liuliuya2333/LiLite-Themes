@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-128-2",
+    "name": "时光代理人 · 动态点赞＆加载动画＆进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（时光代理人收藏集、时光代理人收藏集、时光代理人收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8264b3d620f1f3d5bbe79e8fe226044045dd4402083ce8ad5b16dca54cd7f662",
+    "size": 643453,
+    "created": "2026-12-10T23:27:52Z",
+    "updated": "2026-12-10T23:27:52Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

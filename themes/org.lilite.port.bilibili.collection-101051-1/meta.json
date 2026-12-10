@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101051-1",
+    "name": "鹿野灸犬系少年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿野灸犬系少年、鹿野灸犬系少年、鹿野灸犬系少年、鹿野灸犬系少年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b643d2f1d642d58f648216f73892cfa766c642edf9bf8c3a1b5b150fcff31c36",
+    "size": 9278485,
+    "created": "2026-12-10T23:27:50Z",
+    "updated": "2026-12-10T23:27:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#666666",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}
