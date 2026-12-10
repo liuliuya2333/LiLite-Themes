@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-173-1",
+    "name": "我不是胖虎收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我不是胖虎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a4537ca7575f5bb0a04bfc31755cb9b4202810c7b1bc72dc1d13dadc8b49d277",
+    "size": 1840563,
+    "created": "2026-12-10T23:29:25Z",
+    "updated": "2026-12-10T23:29:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#212121",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

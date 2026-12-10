@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-168-1",
+    "name": "白以Emoji Girls收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白以收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8259e8a6bb597df308ee593cf3e9b2adf7dfe06093eafad4ca3dcb60b745750b",
+    "size": 6477759,
+    "created": "2026-12-10T23:29:25Z",
+    "updated": "2026-12-10T23:29:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A17300",
+        "dark": "#F6DA96"
+    },
+    "hasPreview": true
+}
