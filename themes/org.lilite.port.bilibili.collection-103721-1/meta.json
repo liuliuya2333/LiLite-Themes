@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103721-1",
+    "name": "烛宝天使恶魔双生子收藏集-镭射双生子烛宝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（烛宝镭射双生子个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0b0b7cc8152988846ee2cf97221a8765e801fbfe3eb02188848d81be7c3ef117",
+    "size": 3212417,
+    "created": "2026-12-10T19:32:36Z",
+    "updated": "2026-12-10T19:32:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

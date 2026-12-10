@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111882-1",
+    "name": "烛不遥",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（烛不遥主题、烛不遥动态点赞、烛不遥加载动画、烛不遥进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "700f8bd08d8386ae34134bb75a52ada2c8e3b99feb0df3814cf606f15df84b6e",
+    "size": 6635062,
+    "created": "2026-12-10T19:32:41Z",
+    "updated": "2026-12-10T19:32:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7A0B0B",
+        "dark": "#F48585"
+    },
+    "hasPreview": true
+}

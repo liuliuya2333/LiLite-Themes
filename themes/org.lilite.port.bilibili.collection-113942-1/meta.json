@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113942-1",
+    "name": "假面骑士55th 墨影骑志",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（假面骑士55th墨影骑志主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a70fa7e2f2669ec0590e284cd88435b3ed9017947d969b1dadd131c943ec5a99",
+    "size": 6218283,
+    "created": "2026-12-10T19:33:04Z",
+    "updated": "2026-12-10T19:33:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0004A5",
+        "dark": "#8487F5"
+    },
+    "hasPreview": true
+}

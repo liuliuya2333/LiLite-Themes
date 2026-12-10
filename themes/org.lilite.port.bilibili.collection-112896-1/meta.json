@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112896-1",
+    "name": "井伊木木",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小恐龙孵化指南、小恐龙孵化指南、小恐龙孵化指南、小恐龙孵化指南）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8d88bcf716e2133b0e4a7718c0a6ed0f359e6835d5061a98310a5c2cb496df0d",
+    "size": 5476862,
+    "created": "2026-12-10T19:32:42Z",
+    "updated": "2026-12-10T19:32:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BF3146",
+        "dark": "#E495A1"
+    },
+    "hasPreview": true
+}

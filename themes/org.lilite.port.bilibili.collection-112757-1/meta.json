@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112757-1",
+    "name": "我的爸爸是条龙童年时光机",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（童年时光机、童年时光机、我的爸爸是条龙童年时光机、童年时光机）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "467b9c827216d0722cb471f0e9d4ec42a44cde6216540463fd97aecec622a8b9",
+    "size": 2421134,
+    "created": "2026-12-10T19:32:41Z",
+    "updated": "2026-12-10T19:32:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C74B9C",
+        "dark": "#E09AC7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113821-1",
+    "name": "猎人×猎人",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猎人X猎人 个性主题、猎人X猎人 点赞、猎人X猎人 加载、猎人X猎人 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a72f45a3fca5ab16d2c56aef7e83de24641301a363c4a801e6cfdb6dff1fecc3",
+    "size": 4592864,
+    "created": "2026-12-10T19:33:02Z",
+    "updated": "2026-12-10T19:33:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AF1100",
+        "dark": "#F58F84"
+    },
+    "hasPreview": true
+}
