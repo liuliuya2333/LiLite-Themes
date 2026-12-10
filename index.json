@@ -1,8 +1,42 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T20:21:07Z",
-  "commit": "bef4d93e1e59a5787b5bec4db60d421bc35cf0b6",
+  "generated": "2026-12-10T01:02:49Z",
+  "commit": "c84409d2f330ca46541994bee0c9d20cdcd3a958",
   "themes": [
+    {
+      "id": "com.navy.googlepig",
+      "name": "猪猪降临 · Google Pig",
+      "author": "Navy",
+      "version": "1.0",
+      "description": "Google Noto Color Emoji U+1F416 原版全身猪；奶油蜜桃与蓝紫夜色。Google Noto Emoji artwork, Apache 2.0.",
+      "sha256": "ed2dda477b99d6ae4af9d87b0e00535bc2bd2f1f9a2977d4d32d973aee5fb51c",
+      "size": 871102,
+      "created": "2026-12-10T01:02:28Z",
+      "updated": "2026-12-10T01:02:28Z",
+      "uploader": {
+        "mid": 11623762,
+        "name": "許明樂",
+        "face": "https://i1.hdslb.com/bfs/face/bd931605dfbf71ab22caf6c2b3cf9d68cfea943a.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed",
+        "font": "rounded"
+      },
+      "accent": {
+        "light": "#C84C75",
+        "dark": "#FFA1BB"
+      },
+      "page": {
+        "light": "#FFF3F2",
+        "dark": "#221C35"
+      },
+      "hasPreview": true,
+      "pack": "themes/com.navy.googlepig/pack.lilitetheme",
+      "preview": "themes/com.navy.googlepig/preview.png",
+      "downloads": 0
+    },
     {
       "id": "lilite.theme.chiikawa.bleedtest",
       "name": "Chiikawa·通顶测试",
