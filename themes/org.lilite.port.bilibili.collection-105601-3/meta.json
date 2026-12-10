@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105601-3",
+    "name": "弈仙牌·收藏集 · 龙瑶点赞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（龙瑶点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "45b70be6dd4d83eccac69525518da88c01a6cf1328c8d8dfd7d92111b6c47a78",
+    "size": 349020,
+    "created": "2026-12-10T23:16:48Z",
+    "updated": "2026-12-10T23:16:48Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

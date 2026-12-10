@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105510-1",
+    "name": "玉京子Kyouko收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（玉京子Kyouko收藏集、玉京子Kyouko收藏集、玉京子Kyouko收藏集、玉京子Kyouko收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "db4a8106cc2fae55265add743453ff56e52cf72c7c50e078f7aa644b9cdda465",
+    "size": 6800472,
+    "created": "2026-12-10T23:16:46Z",
+    "updated": "2026-12-10T23:16:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C61CA",
+        "dark": "#AD9CDE"
+    },
+    "hasPreview": true
+}
