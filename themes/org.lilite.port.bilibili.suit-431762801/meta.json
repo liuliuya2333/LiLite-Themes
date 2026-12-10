@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-431762801",
+    "name": "是热狗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（是热狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9265ae1ae9eea2751f18812663e06c45b44921f41b613550e05b3207f0b55f93",
+    "size": 1337187,
+    "created": "2026-12-10T17:11:30Z",
+    "updated": "2026-12-10T17:11:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9A1515",
+        "dark": "#EF8A8A"
+    },
+    "hasPreview": true
+}

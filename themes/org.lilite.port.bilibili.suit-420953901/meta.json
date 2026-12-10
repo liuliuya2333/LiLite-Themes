@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-420953901",
+    "name": "953空白之物",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（953梦中镜像）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d11ddc890e9995ef530752c62e0316d1174c2663e7ba109b4d43fa1ab1a08bfa",
+    "size": 3240750,
+    "created": "2026-12-10T17:11:21Z",
+    "updated": "2026-12-10T17:11:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#949494",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

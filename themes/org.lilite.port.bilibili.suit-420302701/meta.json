@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-420302701",
+    "name": "顾俟不咕咕·因你而存在的明天",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（顾俟不咕咕因你而存在的明天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aa375e91e38a1912f5516b10bbee78b1141d42151bd9ee23baf757213913a004",
+    "size": 4276214,
+    "created": "2026-12-10T17:11:21Z",
+    "updated": "2026-12-10T17:11:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3F3F75",
+        "dark": "#A9A9D1"
+    },
+    "hasPreview": true
+}

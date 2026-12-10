@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-426200801",
+    "name": "咕咕鸽鸽",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咕咕鸽鸽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "765e65a704e24cc4a28bc94c3d36081459c398f1d4762ec972aa52ad81b5abc3",
+    "size": 5040350,
+    "created": "2026-12-10T17:11:24Z",
+    "updated": "2026-12-10T17:11:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7A7A7A",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

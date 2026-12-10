@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-124250201",
+    "name": "灼夏Kira",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（灼夏Kira、灼夏Kira、灼夏Kira、灼夏Kira）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7d4077dc8a806b218a175c02bec38fcb14e676d15b8e6f8dc679143a527ec3dd",
+    "size": 6126516,
+    "created": "2026-12-10T17:11:20Z",
+    "updated": "2026-12-10T17:11:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D73E1B",
+        "dark": "#F09D89"
+    },
+    "hasPreview": true
+}

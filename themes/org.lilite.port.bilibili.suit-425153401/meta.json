@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-425153401",
+    "name": "星梦萦蝶",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星梦萦蝶a）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6f30411d6bd242c8fc766ab82619786b0301a9e6dccf304bdf2692e6a57501a0",
+    "size": 5863056,
+    "created": "2026-12-10T17:11:23Z",
+    "updated": "2026-12-10T17:11:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#806DA8",
+        "dark": "#B7ACCD"
+    },
+    "hasPreview": true
+}

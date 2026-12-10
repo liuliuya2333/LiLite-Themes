@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-428501701",
+    "name": "潦草小猫.社畜篇",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（潦草小猫.社畜篇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e4707ee886f75fbe4dedcd5bd775660770685a120c75d4ece54d3c15d715f212",
+    "size": 1326367,
+    "created": "2026-12-10T17:11:25Z",
+    "updated": "2026-12-10T17:11:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#045096",
+        "dark": "#84BFF5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-431453201",
+    "name": "小青蛙.萌萌国度",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小青蛙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "840fb481f8f4e31c106172a35045541db1d44ff764b2354f13f5c7ead66a21b7",
+    "size": 4437414,
+    "created": "2026-12-10T17:11:29Z",
+    "updated": "2026-12-10T17:11:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#013718",
+        "dark": "#84F5B4"
+    },
+    "hasPreview": true
+}

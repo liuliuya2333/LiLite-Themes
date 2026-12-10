@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432006001",
+    "name": "V我50快餐店",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（V我50快餐店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e07441b3213769a431a120f911bb886aac295b8d777b50f82a9415d41619d9d",
+    "size": 1964782,
+    "created": "2026-12-10T17:11:30Z",
+    "updated": "2026-12-10T17:11:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BF3333",
+        "dark": "#E39696"
+    },
+    "hasPreview": true
+}

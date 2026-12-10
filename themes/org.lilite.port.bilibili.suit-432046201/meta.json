@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-432046201",
+    "name": "飞天小女警·泡泡",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（飞天小女警·泡泡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cfac24bd9accc94937002fc29d3048757373149e3dbd7ab5088084cf8a763d9c",
+    "size": 2842107,
+    "created": "2026-12-10T17:11:30Z",
+    "updated": "2026-12-10T17:11:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#117EAB",
+        "dark": "#86D3F3"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-424643501",
+    "name": "飞天小女警",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（飞天小女警主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1ad226cde4b408127bb597bd10f130a7128f966174a729ade51f6673920c153e",
+    "size": 2052530,
+    "created": "2026-12-10T17:11:23Z",
+    "updated": "2026-12-10T17:11:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E94D96",
+        "dark": "#F089B9"
+    },
+    "hasPreview": true
+}
