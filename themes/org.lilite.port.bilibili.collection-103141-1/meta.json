@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103141-1",
+    "name": "甜夕sweet·次元梦境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（sweet·次元梦境、sweet·次元梦境、sweet·次元梦境、sweet·次元梦境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a66d8196eba81c97cd8271d8fec969507579585c590aa1e8133ee02116d3907d",
+    "size": 5848295,
+    "created": "2026-12-10T23:20:35Z",
+    "updated": "2026-12-10T23:20:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

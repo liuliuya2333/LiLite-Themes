@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102598-1",
+    "name": "呆呆鲨夏日限定",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呆呆鲨夏日限定、呆呆鲨夏日限定、呆呆鲨夏日限定、呆呆鲨夏日限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "30ea15edb5b21c335adbc340a886db8c9c22999a9047d05789b9cc1e777f22d3",
+    "size": 2665413,
+    "created": "2026-12-10T23:20:30Z",
+    "updated": "2026-12-10T23:20:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF518A",
+        "dark": "#F584AA"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102764-1",
+    "name": "小金鱼kimyve个人收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（金鱼夏恋·个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4c04c72406b8ada892d3445c33725b02dd9a02a24bf67d55d6943424da470431",
+    "size": 6619334,
+    "created": "2026-12-10T23:20:31Z",
+    "updated": "2026-12-10T23:20:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C26F00",
+        "dark": "#F5C584"
+    },
+    "hasPreview": true
+}

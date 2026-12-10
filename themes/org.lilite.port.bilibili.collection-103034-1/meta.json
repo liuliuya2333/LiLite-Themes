@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103034-1",
+    "name": "雪域收藏集Ⅰ  第壹乐章",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪域 个性主题、雪域动态点赞、雪域加载动画、雪域进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "55c7287b9eac61208e8b583d0a5516398e2aa57fd56f90f673599e8215c53558",
+    "size": 7725651,
+    "created": "2026-12-10T23:20:34Z",
+    "updated": "2026-12-10T23:20:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BE7000",
+        "dark": "#F9DFBA"
+    },
+    "hasPreview": true
+}

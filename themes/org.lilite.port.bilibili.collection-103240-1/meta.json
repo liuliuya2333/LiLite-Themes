@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103240-1",
+    "name": "春桃奈奈原创_克拉拉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（电子幽灵克拉拉、电子幽灵克拉拉、电子幽灵克拉拉、电子幽灵克拉拉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5f3b12ffbe6eec1d22a855e8ad0732c6b959bbaa39ffef5e0b94ad12d58a7f50",
+    "size": 3492572,
+    "created": "2026-12-10T23:20:36Z",
+    "updated": "2026-12-10T23:20:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EF00B8",
+        "dark": "#FDE7F8"
+    },
+    "hasPreview": true
+}
