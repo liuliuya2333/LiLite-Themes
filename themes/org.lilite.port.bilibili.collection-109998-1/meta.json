@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109998-1",
+    "name": "魔女的夜宴收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔女的夜宴个性主题、魔女的夜宴点赞、魔女的夜宴加载、魔女的夜宴进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "de27aafada2424368080851768752fa2af868afa70784ead27d7e2b93eaf0b51",
+    "size": 5499406,
+    "created": "2026-12-10T19:52:18Z",
+    "updated": "2026-12-10T19:52:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E500DA",
+        "dark": "#F584F0"
+    },
+    "hasPreview": true
+}

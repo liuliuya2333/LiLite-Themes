@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111281-1",
+    "name": "永恒轮回",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（永恒轮回·学校、永恒轮回·夏洛特爱心、永恒轮回·旋转猫咪爱琳、永恒轮回·雷妮鬼脸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fb6e3e4b3b61f5f6ee4ecdf567a392920639303666418ea3b856fe2b3f88ffd5",
+    "size": 9462791,
+    "created": "2026-12-10T19:52:20Z",
+    "updated": "2026-12-10T19:52:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5E3019",
+        "dark": "#E3B096"
+    },
+    "hasPreview": true
+}

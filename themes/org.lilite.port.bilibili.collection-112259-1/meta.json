@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112259-1",
+    "name": "假面骑士令和骑士-假面骑士加布",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（假面骑士ZZZ）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e3f394015928bdd2c7cc3b056eade705971b28a6f1ac230273877810d09432d0",
+    "size": 5471767,
+    "created": "2026-12-10T19:52:24Z",
+    "updated": "2026-12-10T19:52:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

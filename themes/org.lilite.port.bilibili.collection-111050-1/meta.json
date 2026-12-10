@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111050-1",
+    "name": "安晴Ankii·鹅崽日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹅崽日记、鹅崽日记点赞、鹅崽日记加载动画、鹅崽日记进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "da30440c25affb1beaf3c884955be26c54cffd61db79bd52f6191d7b18039ee9",
+    "size": 4809573,
+    "created": "2026-12-10T19:52:19Z",
+    "updated": "2026-12-10T19:52:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#525252",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

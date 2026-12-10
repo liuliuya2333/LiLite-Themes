@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112356-1",
+    "name": "HooxiOfficial",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（乐府个性主题、乐府动态点赞、乐府加载动画、乐府进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d65f6719d82b5061f0b6ad3f1ebdb90ed5feb9160ab4cc766c1487d947ef5714",
+    "size": 5884974,
+    "created": "2026-12-10T19:52:26Z",
+    "updated": "2026-12-10T19:52:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#936E00",
+        "dark": "#F8E6AE"
+    },
+    "hasPreview": true
+}

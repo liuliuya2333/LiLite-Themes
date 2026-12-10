@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112280-1",
+    "name": "宴宁ccccc",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（宴宁个性主题、宴宁点赞、宴宁加载动画、宴宁进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c829a7e2982087952a1577a7b7555df085febaf936590b832761d191a69efced",
+    "size": 7971417,
+    "created": "2026-12-10T19:52:24Z",
+    "updated": "2026-12-10T19:52:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EF00BA",
+        "dark": "#F584DC"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112195-1",
+    "name": "鱿米milai-鱿惑倾心",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鱿惑倾心个性主题、鱿惑倾心点赞、鱿惑倾心加载动画、鱿惑倾心进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c086919b4f42cf23e0f42f00f161fd007781e8780c273f3c2843bfef2c027e5c",
+    "size": 11577444,
+    "created": "2026-12-10T19:52:23Z",
+    "updated": "2026-12-10T19:52:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

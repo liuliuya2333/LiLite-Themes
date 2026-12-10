@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112581-1",
+    "name": "一键撸猫小开关",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小开关个性装扮、一键撸猫点赞、一键撸猫加载动画、一键撸猫进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9a91392ae1f4a5436513fc72d92eaf78fba3e96cd1e02bb73594636acd5d4ee3",
+    "size": 5230089,
+    "created": "2026-12-10T19:52:32Z",
+    "updated": "2026-12-10T19:52:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9463A1",
+        "dark": "#C6ACCD"
+    },
+    "hasPreview": true
+}

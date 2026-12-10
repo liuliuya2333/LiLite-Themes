@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112776-1",
+    "name": "宫本绘の收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（宫本绘个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "14745d2cd898887a3854a8a6c9ddd21d417aadb84fbcc9a1b01f46d0681268d0",
+    "size": 2039933,
+    "created": "2026-12-10T19:52:37Z",
+    "updated": "2026-12-10T19:52:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D90945",
+        "dark": "#F586A6"
+    },
+    "hasPreview": true
+}

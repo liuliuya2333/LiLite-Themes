@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112955-1",
+    "name": "守望先锋十周年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（守望先锋十周年个性主题、守望先锋十周年动态点赞、守望先锋十周年加载动画、守望先锋十周年进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "707ea30ad5c19cf8b68f7e535666ecc9e4c3b1182925f7d5c4262bfa693a0348",
+    "size": 10218223,
+    "created": "2026-12-10T19:52:41Z",
+    "updated": "2026-12-10T19:52:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#615702",
+        "dark": "#F6EC95"
+    },
+    "hasPreview": true
+}

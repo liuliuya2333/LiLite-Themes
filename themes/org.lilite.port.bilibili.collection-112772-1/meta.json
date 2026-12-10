@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112772-1",
+    "name": "坂坂白·电玩高手",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（坂坂白电玩高手个性主题、坂坂白电玩高手动态点赞、坂坂白电玩高手加载动画、坂坂白电玩高手进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "abeef1f654c8488d89395f916b0d4dacf96ad962573b574e48afe3e50502c74b",
+    "size": 5182504,
+    "created": "2026-12-10T19:52:37Z",
+    "updated": "2026-12-10T19:52:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1E26BC",
+        "dark": "#8D92ED"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112803-1",
+    "name": "与猫相伴",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鲸落落raku国风版、国风鲸落落raku、国风鲸落落raku、国风鲸落落raku）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e97787860de53d712a7904bc5725b92974aa9fcb88374a14af98b7d0aad30223",
+    "size": 10101203,
+    "created": "2026-12-10T19:52:38Z",
+    "updated": "2026-12-10T19:52:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5249F9",
+        "dark": "#8A84F5"
+    },
+    "hasPreview": true
+}
