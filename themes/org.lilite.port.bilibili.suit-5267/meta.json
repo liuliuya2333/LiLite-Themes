@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-5267",
+    "name": "咩栗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咩栗、咩栗、咩栗、咩栗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d2a3428bcd5a0a7cbf84b0e3f5d630db02248eb5c86c80aa9182e6c26461cc61",
+    "size": 7303149,
+    "created": "2026-12-10T23:21:29Z",
+    "updated": "2026-12-10T23:21:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E03188",
+        "dark": "#EE8CBC"
+    },
+    "hasPreview": true
+}

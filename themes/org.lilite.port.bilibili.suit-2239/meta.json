@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-2239",
+    "name": "中国绊爱个性装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（中国绊爱、中国绊爱、中国绊爱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "554a113b84f8c3870dbbb5c0596ce9ad81e8995c17bb813d2980eab81d9b8093",
+    "size": 1608924,
+    "created": "2026-12-10T23:21:16Z",
+    "updated": "2026-12-10T23:21:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#515400",
+        "dark": "#F1F584"
+    },
+    "hasPreview": true
+}

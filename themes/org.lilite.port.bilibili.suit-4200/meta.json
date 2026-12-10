@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-4200",
+    "name": "小羊驼三三",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小羊驼三三、小羊驼三三）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4a5b30c4fe4e8749b746cb27c1bad308d19fd94dada6ab29a2601755f5d931c9",
+    "size": 1426381,
+    "created": "2026-12-10T23:21:25Z",
+    "updated": "2026-12-10T23:21:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00908B",
+        "dark": "#B5F9F6"
+    },
+    "hasPreview": true
+}

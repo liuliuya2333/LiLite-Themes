@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-1704",
+    "name": "我开动物园那些年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（我开动物园那些年、我开动物园那些年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fcbdb8ca3e548259f29d6afe20bfb8018ab0003203390f414cb0365df174f01d",
+    "size": 2681074,
+    "created": "2026-12-10T23:21:14Z",
+    "updated": "2026-12-10T23:21:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6E9500",
+        "dark": "#D7F584"
+    },
+    "hasPreview": true
+}

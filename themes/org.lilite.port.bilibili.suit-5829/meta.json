@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-5829",
+    "name": "呜米",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呜米、呜米、呜米、呜米）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "df853811e27bfa7dc215f6e96b0a768d70f75bff3b6be7db9c9a6241243386a8",
+    "size": 8580285,
+    "created": "2026-12-10T23:21:33Z",
+    "updated": "2026-12-10T23:21:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B33A05",
+        "dark": "#F5A784"
+    },
+    "hasPreview": true
+}

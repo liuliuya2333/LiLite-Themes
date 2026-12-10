@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-2156",
+    "name": "洛天依8th生日纪念",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（洛天依8th生日纪念、洛天依8th生日纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a58470630fdc3b3c06e656757923d78821c141debe2640aae6bc12977e6fd5b2",
+    "size": 2134005,
+    "created": "2026-12-10T23:21:16Z",
+    "updated": "2026-12-10T23:21:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#11397D",
+        "dark": "#8AB0EF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3433",
+    "name": "新月冰冰",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新月冰冰、新月冰冰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "00a71e83f81ea6aa5a4b332571c543fac75656d5cc6dbe6ea8eb934eba50b56d",
+    "size": 3436884,
+    "created": "2026-12-10T23:21:21Z",
+    "updated": "2026-12-10T23:21:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A24D00",
+        "dark": "#F5BA84"
+    },
+    "hasPreview": true
+}

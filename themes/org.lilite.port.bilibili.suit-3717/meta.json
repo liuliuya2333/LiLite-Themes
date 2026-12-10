@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3717",
+    "name": "2233幻星集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2233幻星集、2233幻星集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f5bf5cacf271ba6a95105af91b316a3b9b66e0e7467d4f356bd722ee6d093155",
+    "size": 3178463,
+    "created": "2026-12-10T23:21:23Z",
+    "updated": "2026-12-10T23:21:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A87700",
+        "dark": "#F5D484"
+    },
+    "hasPreview": true
+}

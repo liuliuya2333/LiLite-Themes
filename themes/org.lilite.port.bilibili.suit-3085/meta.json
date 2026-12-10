@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3085",
+    "name": "还有醒着的么",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（还有醒着的么、还有醒着的么）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "71b133e5d6794864546e75266ce178093f47496171c320293c4a477e75ce5686",
+    "size": 2429398,
+    "created": "2026-12-10T23:21:20Z",
+    "updated": "2026-12-10T23:21:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D81848",
+        "dark": "#F288A2"
+    },
+    "hasPreview": true
+}

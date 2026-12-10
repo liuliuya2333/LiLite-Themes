@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-4978",
+    "name": "泠鸢登门喜鹊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（泠鸢登门喜鹊、泠鸢登门喜鹊、泠鸢登门喜鹊、泠鸢yousa登门喜鹊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bdf9dea0ee9e072bcd92c0185a6137d047b7107d6f24fb8517118179c6b62a4f",
+    "size": 7118012,
+    "created": "2026-12-10T23:21:29Z",
+    "updated": "2026-12-10T23:21:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#988400",
+        "dark": "#F9EFB2"
+    },
+    "hasPreview": true
+}

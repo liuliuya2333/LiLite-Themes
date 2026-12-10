@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-5995",
+    "name": "PinoQ",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（PinoQ、PinoQ）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8add52bc83ee8adb5980dea3b6f802fe9480c516574bf4c3d17060a4d683eff0",
+    "size": 2092877,
+    "created": "2026-12-10T23:21:34Z",
+    "updated": "2026-12-10T23:21:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#988003",
+        "dark": "#F7E899"
+    },
+    "hasPreview": true
+}

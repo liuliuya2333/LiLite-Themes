@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3500",
+    "name": "炎炎消防队动画",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（炎炎消防队动画、炎炎消防队）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "47018030b81f4c17e76cb660ddcf585aadeeb5cec6e6f43d8a80c1a96c8f9904",
+    "size": 3119850,
+    "created": "2026-12-10T23:21:22Z",
+    "updated": "2026-12-10T23:21:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CF6500",
+        "dark": "#F5BB84"
+    },
+    "hasPreview": true
+}

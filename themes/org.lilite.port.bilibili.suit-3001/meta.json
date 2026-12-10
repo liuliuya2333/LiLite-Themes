@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3001",
+    "name": "阿萨Aza VR",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（阿萨Aza、阿萨Aza）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "844de1f34404577429b2a0690ca683f77cc4d024c1e59de53f6908f9e1132f38",
+    "size": 2513882,
+    "created": "2026-12-10T23:21:19Z",
+    "updated": "2026-12-10T23:21:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00905C",
+        "dark": "#84F5CC"
+    },
+    "hasPreview": true
+}

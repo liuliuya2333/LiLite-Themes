@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3796",
+    "name": "神乐七奈",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（神乐七奈、神乐七奈、神乐七奈、神乐七奈）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9d206eec7891f2cbf27ed81f4cb1bf1b31c22eabc3f840c449bd0af6ae90df04",
+    "size": 4490182,
+    "created": "2026-12-10T23:21:23Z",
+    "updated": "2026-12-10T23:21:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#666666",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

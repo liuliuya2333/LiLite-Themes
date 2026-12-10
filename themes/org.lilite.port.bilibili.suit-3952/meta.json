@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-3952",
+    "name": "多多poi",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（多多poi、多多poi、多多poi、多多poi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5843b9c92b3ffa6109a834e4f379926280223aff26b8e673d2626d7a480d42ca",
+    "size": 4034723,
+    "created": "2026-12-10T23:21:24Z",
+    "updated": "2026-12-10T23:21:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D30E3F",
+        "dark": "#F584A1"
+    },
+    "hasPreview": true
+}

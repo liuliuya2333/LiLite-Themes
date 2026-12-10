@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-1205",
+    "name": "少女前线：人形小剧场",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少前小剧场、少前小剧场）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2baa0afc0c2ac78c586f5806f32453d983e11dcfc4f8f3b1cd3f969b06746a7d",
+    "size": 2350294,
+    "created": "2026-12-10T23:21:13Z",
+    "updated": "2026-12-10T23:21:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#666666",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-5128",
+    "name": "罗小黑战记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（罗小黑战记、罗小黑战记、罗小黑战记、罗小黑战记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d994db4bd57d7ad6a51d8c68934ccc75d95976f4b49b705c08102dfde757660e",
+    "size": 1015977,
+    "created": "2026-12-10T23:21:29Z",
+    "updated": "2026-12-10T23:21:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2A6A93",
+        "dark": "#98C5E2"
+    },
+    "hasPreview": true
+}

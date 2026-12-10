@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-5927",
+    "name": "古守血遊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（古守血遊、古守血遊、古守血遊、古守血遊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f3379ea1823e4b8f131158dd770963b2d3440b298d86c9d22817688700fe55c9",
+    "size": 2942136,
+    "created": "2026-12-10T23:21:34Z",
+    "updated": "2026-12-10T23:21:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008AE6",
+        "dark": "#FAFDFF"
+    },
+    "hasPreview": true
+}

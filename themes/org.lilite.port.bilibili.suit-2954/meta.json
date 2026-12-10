@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-2954",
+    "name": "鹿乃",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿乃、鹿乃、鹿乃、鹿乃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d2e247acdd124c109dd3ec45c2c63852a171fd485cb31e306f58a7644db291e3",
+    "size": 2441630,
+    "created": "2026-12-10T23:21:19Z",
+    "updated": "2026-12-10T23:21:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#765B4A",
+        "dark": "#CCB9AE"
+    },
+    "hasPreview": true
+}
