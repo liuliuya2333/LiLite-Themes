@@ -1,0 +1,28 @@
+{
+    "id": "org.navy.monokai.pro",
+    "name": "Monokai Pro",
+    "author": "Navy",
+    "version": "1.3",
+    "description": "Monokai Pro 多彩版：深浅双色、单色无描边图标及双区域头图。非官方移植。",
+    "sha256": "00ba84fa6296e365d3048243ded10f95d10672e7b08c6ff48fa25aab19d38bd0",
+    "size": 2738920,
+    "created": "2026-12-10T11:04:02Z",
+    "updated": "2026-12-10T11:04:02Z",
+    "uploader": {
+        "mid": 11623762,
+        "name": "許明樂",
+        "face": "https://i1.hdslb.com/bfs/face/bd931605dfbf71ab22caf6c2b3cf9d68cfea943a.jpg",
+        "level": 6
+    },
+    "ownerKey": "0wkT27c7FYbVde7+JkpeYBUeIgDuObf2z/6lxpFLP4c=",
+    "hidden": false,
+    "accent": {
+        "light": "#E14775",
+        "dark": "#FF6188"
+    },
+    "page": {
+        "light": "#FAF4F2",
+        "dark": "#2D2A2E"
+    },
+    "hasPreview": true
+}
