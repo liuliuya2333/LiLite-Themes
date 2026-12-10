@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103524-1",
+    "name": "EITA-堕天审判",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（EITA 堕天审判）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "29003e02b87388fc0b3c20466d61f10354e5da95b9453c001ef50b81f6bbaae7",
+    "size": 5543787,
+    "created": "2026-12-10T18:50:44Z",
+    "updated": "2026-12-10T18:50:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F5008F",
+        "dark": "#F584C6"
+    },
+    "hasPreview": true
+}

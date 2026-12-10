@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114289-3",
+    "name": "久苍穹×东方红魔乡 · 动态主题套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新典红雾篇动态主题2、新典红雾篇动态点赞、新典红雾篇加载动画、新典红雾篇露米娅进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "73e8449b081c969bcc7683b431f3cef76aed5a0a0bf89c042eec520e00dd5bf1",
+    "size": 4614313,
+    "created": "2026-12-10T18:50:53Z",
+    "updated": "2026-12-10T18:50:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#847F00",
+        "dark": "#F9F6B3"
+    },
+    "hasPreview": true
+}

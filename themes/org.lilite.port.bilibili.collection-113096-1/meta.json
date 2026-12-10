@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113096-1",
+    "name": "名侦探光之美少女！收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（名侦探光之美少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1bb1446d01394706eaf33669848dcc2d7bf0417b4fe21ab9683d364acd35f91c",
+    "size": 3857139,
+    "created": "2026-12-10T18:50:48Z",
+    "updated": "2026-12-10T18:50:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8E7E56",
+        "dark": "#CDC4AC"
+    },
+    "hasPreview": true
+}

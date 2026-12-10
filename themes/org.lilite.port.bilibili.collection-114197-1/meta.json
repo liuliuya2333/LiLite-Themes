@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114197-1",
+    "name": "Afaer林亚Raenia2026",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（林亚三十八万光念主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f7aae1f054d86a972844c60993777ef8cf2367bee8d731bf6df4674f8f0ee1fa",
+    "size": 3888649,
+    "created": "2026-12-10T18:50:51Z",
+    "updated": "2026-12-10T18:50:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114408-1",
+    "name": "听见初恋，我的女友张安琪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（张安琪超甜个性装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a7e6f6a94d1b4bbcb216df7c596b2177afae54cf6b82fcd6da1da4e7bd621c18",
+    "size": 5212195,
+    "created": "2026-12-10T18:50:57Z",
+    "updated": "2026-12-10T18:50:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#191818",
+        "dark": "#BEBBBB"
+    },
+    "hasPreview": true
+}

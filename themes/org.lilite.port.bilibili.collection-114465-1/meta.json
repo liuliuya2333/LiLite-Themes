@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114465-1",
+    "name": "偶像大师765ALLSTARS",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（偶像大师765ALLSTARS个性主题、765PRO ALLSTARS动态点赞、765PRO ALLSTARS加载动画、765PRO ALLSTARS进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9ac1155bec777a8f2c0bdfa23ce7537e46663fda77c4b280923e486645792b6c",
+    "size": 4724665,
+    "created": "2026-12-10T18:50:59Z",
+    "updated": "2026-12-10T18:50:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#551C47",
+        "dark": "#DE9BCE"
+    },
+    "hasPreview": true
+}

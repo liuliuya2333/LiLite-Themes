@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114271-1",
+    "name": "月薪喵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（月薪喵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "648bcb0f280ae921c298c89547911127c5d99181f019d9c29d2a1946341bb283",
+    "size": 3145446,
+    "created": "2026-12-10T18:50:52Z",
+    "updated": "2026-12-10T18:50:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AA6629",
+        "dark": "#E5BA94"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114314-1",
+    "name": "ran9u艺术集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白兔少女幻想曲个性主题、白兔少女幻想曲动态点赞、白兔少女幻想曲加载动画、白兔少女幻想曲进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6f3d5c4e247fea7ac0e20b58cb9395d4f104dffe47811f27df0b9f45598f45fb",
+    "size": 6025015,
+    "created": "2026-12-10T18:50:54Z",
+    "updated": "2026-12-10T18:50:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#721140",
+        "dark": "#EE8CBB"
+    },
+    "hasPreview": true
+}
