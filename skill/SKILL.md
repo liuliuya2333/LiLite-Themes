@@ -264,6 +264,7 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 - `images` 的插图及播放器键包括：`home.header mine.header page.background tab.background state.empty state.empty.search state.empty.comments state.failure state.loading player.thumb state.loadingStrip state.refreshStrip player.loadingStrip player.thumbStrip`；下拉刷新还可以分阶段给 `state.refreshPullStrip state.refreshReadyStrip state.refreshFinishStrip`（见 docs/theme-pack.md「动画帧条」，需要 1.0.70），不做就不写。
 - 做单动画刷新头时，只给 `"state.refreshStrip": {"loop":"art/roll.png","fps":20}` 即可。原始 PNG 直接复制；也可用 SVG 帧模板。默认 60 pt 居中，阈值前静止、越过即循环、松手续播、结束停住收起。可在同一对象中设置 `height`、`size`、`pull`，范围见格式文档。
 - 所有定时帧条可写 `fps`（整数 1–60）或 `frameMs`（每帧 16–2000 ms，项数与各外观的帧数一致），省略均为 8 fps。普通帧条对象用 `light` / `dark` 指定路径；单动画头的路径或浅深色对象写在 `loop` 中。按距离选帧的 `state.refreshPullStrip` 不填节奏。新选项需要支持新版帧条的客户端。
+- 我的页头图可以加循环视频：`"videos": {"mine.header": "assets/mine.mp4"}`，同时必须有 `images.mine.header` 静态图（取视频的一帧，宽高比一致）。H.264/HEVC、无音轨、0.5–30 秒、每边 ≤2048、≤8 MiB；只给 light 时深色模式不播。需要轻哩 1.0.71 及以上，见 docs/theme-pack.md「视频背景」。
 - 点赞特效放在 `images`，按需给 `video.like.selectedStrip`、`player.doubleTapLikeStrip`、`video.triple.burstStrip`、`dynamic.like.selectedStrip`、`comment.like.selectedStrip`，建议分别画 6、10、8、6、4 帧。视频加赞条要画完整拇指，中心在 (50%, 66⅔%)；双击条画在手指上方，三连、动态和评论只画透明粒子。默认 8 fps，可用图片对象中的 `fps` 或 `frameMs` 调整，具体留白和锚点见 docs/theme-pack.md「动画帧条」。含这些帧条的包需要轻哩 1.0.70 及以上，旧版拒绝导入。
 - 已赞收尾可在 `icons` 中单独给 `video.like.selected`，建议 72 × 72 px。原色图设 `template: false`，单色图可继承按钮颜色。只给此图标的旧版兼容包可以导入，旧版忽略这个键。
 - 不写 `preview`（会自动用首页头图）。没有某个文件就删掉对应的键，不要留空字符串或 null。

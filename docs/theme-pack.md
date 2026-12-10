@@ -125,6 +125,7 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 | icons.*.file | 路径字符串 | 每个图标必填 | assets/home@3x.png |
 | icons.*.template | 布尔 | 默认 true。false 保留原色 | false |
 | images | 对象 | 默认空对象，以图片键索引路径，或配置浅深色路径及帧条选项 | {"home.header":"assets/header.png"} |
+| videos | 对象 | 可省略，循环播放的视频背景，见下文「视频背景」 | {"mine.header":"assets/mine.mp4"} |
 | layout | 对象 | 可省略，界面排布选项，见下文「排布选项」 | {"tabLabels":"hidden"} |
 
 只给一套配色时，浅色和深色都用这一套。同时给出两套时，每一套独立，缺键使用该模式下轻哩在该位置的默认值。空对象也算一套。图标两种模式共用；图片给路径字符串时也共用。模板图标从所在按钮或文字继承颜色。主题中的 accent 优先于「主题颜色」设置。手动选择的颜色会保留，切回默认主题或当前模式没有 accent 时生效。
@@ -162,9 +163,9 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 
 | 键 | 位置及省略时的表现 | 推荐 PNG 像素 |
 |---|---|---|
-| home.header | 首页顶区（连同状态栏、搜索行和频道栏）；省略时为原有顶区 | 1200 × 465 |
+| home.header | 首页顶区（连同状态栏、搜索行和频道栏）；省略时为原有顶区。只在 iPhone 上显示，iPad 和 iPhone Duo 不显示（1.0.70 之后的版本） | 1200 × 465 |
 | page.background | 列表页的壁纸（首页、动态、消息、我的、设置等），铺满整页、不随列表滚动，盖在 page 颜色下面：给 page 加透明度（例如 `#BAE5F4AA`）才看得见图。图要淡、要柔和，上面还有文字和卡片；配 `layout.cards: "glass"` 最好看。省略时没有壁纸 | 1290 × 2796 |
-| mine.header | 我的页账号头部：按卡片宽度缩放、底边对齐头部底边、顶部和左右两侧渐隐，比头部高时只裁掉顶部；`layout.mineHeader` 为 `fullBleed` 时改为从屏幕顶端铺满（见「排布选项」）。省略时为原有账号头部 | 1200 × 1000（fullBleed 1290 × 1200） |
+| mine.header | 我的页账号头部：按卡片宽度缩放、底边对齐头部底边、顶部和左右两侧渐隐，比头部高时只裁掉顶部；`layout.mineHeader` 为 `fullBleed` 时改为从屏幕顶端铺满（见「排布选项」）。省略时为原有账号头部。和 home.header 一样只在 iPhone 上显示 | 1200 × 1000（fullBleed 1290 × 1200） |
 | tab.background | 底栏背景，文字区域尽量留白；省略时为原有材质 | 1200 × 192 |
 | state.empty | 列表为空时的插图；省略时为原页图标 | 360 × 264 |
 | state.empty.search | 搜索无结果；省略时取 state.empty，再取页面图标 | 360 × 264 |
@@ -201,6 +202,20 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
   "mine.header": {"dark": "assets/night.png"}
 }
 ```
+
+### 视频背景
+
+`videos` 让一张图片动起来：视频叠在同一个键的图片上，按图片的框铺满（多出的部分裁掉），没有声音、循环播放。目前只有 `mine.header` 一个键（我的页账号头部，卡片式和 `fullBleed` 通顶式都可以）。需要**轻哩 1.0.71 及以上**，更早的版本会拒绝导入。
+
+```json
+"images": {"mine.header": {"light": "assets/mine.png", "dark": "assets/mine-night.png"}},
+"videos": {"mine.header": {"light": "assets/mine.mp4"}}
+```
+
+- 必须同时给 `images` 里同名的图片。视频第一帧出来之前、开了「减弱动态效果」或低电量模式、离开这一页或 App 退到后台时，都显示这张图，所以图应该就是视频的某一帧，宽高比和构图都要一致，否则切换时会跳。
+- 和图片一样，可以给路径字符串（两个模式共用），也可以给 `light` / `dark`。**只给一项时，另一个模式不播视频，只显示图片**：白天的视频到了深色模式通常太亮。
+- 文件：assets 下的 `.mp4`，H.264 或 HEVC，只能有一条画面轨，不能带音轨，0.5 至 30 秒，每边 16 至 2048 像素，单个文件不超过 8 MiB。首尾帧最好能接上，循环时才不会跳。
+- 和图片一样只在 iPhone 上显示，iPad 和 iPhone Duo 不显示。
 
 ### 动画帧条
 
@@ -374,10 +389,13 @@ magick frame-0*.png +append -depth 8 PNG32:assets/tab-home-strip.png
 | `mac.sidebar.person.crop.circle` | Mac 侧栏 | `person.crop.circle` |
 | `mac.sidebar.gearshape` | Mac 侧栏 | `gearshape` |
 | `mine.arrow.down.circle.fill` | 我的 · 离线缓存 | `arrow.down.circle.fill` |
+| `mine.arrow.triangle.2.circlepath` | 我的 · 大会员 · 自动续费管理 | `arrow.triangle.2.circlepath` |
 | `mine.bitcoinsign.circle.fill` | 我的页入口或菜单 | `bitcoinsign.circle.fill` |
 | `mine.bubble.left.and.bubble.right.fill` | 我的 · 消息中心 | `bubble.left.and.bubble.right.fill` |
 | `mine.chart.line.uptrend.xyaxis` | 我的页入口或菜单 | `chart.line.uptrend.xyaxis` |
 | `mine.clock.arrow.circlepath` | 我的 · 观看历史、观看历史设置 | `clock.arrow.circlepath` |
+| `mine.creditcard.fill` | 我的 · 大会员 · 我的钱包 | `creditcard.fill` |
+| `mine.crown.fill` | 我的 · 大会员、开通 / 续费大会员（GitHub 版） | `crown.fill` |
 | `mine.ellipsis` | 我的页入口或菜单 | `ellipsis` |
 | `mine.eye.slash` | 我的页入口或菜单 | `eye.slash` |
 | `mine.gearshape.fill` | 我的 · 设置 | `gearshape.fill` |
@@ -534,9 +552,9 @@ magick frame-0*.png +append -depth 8 PNG32:assets/tab-home-strip.png
 ### 校验规则
 
 - ZIP 不超过 30 MiB，解包后的文件合计也不超过 30 MiB。最多 256 项，目录项也计数。清单不超过 128 KiB，单份资源不超过 8 MiB。
-- 根目录只放 UTF-8 的 `theme.json` 与可选的 `assets/`。资源文件直接放在 assets 下，路径总长不超过 128 个 ASCII 字节。文件名以字母或数字开头，其余可用字母、数字、点、下划线、短横线和 @，扩展名为小写 png 或 pdf。引用需要匹配大小写。禁止符号链接、绝对路径、路径穿越、嵌套目录和大小写重名。所有资源都必须被引用，多处可共用一个文件。
+- 根目录只放 UTF-8 的 `theme.json` 与可选的 `assets/`。资源文件直接放在 assets 下，路径总长不超过 128 个 ASCII 字节。文件名以字母或数字开头，其余可用字母、数字、点、下划线、短横线和 @，扩展名为小写 png 或 pdf（`videos` 引用的文件为小写 mp4）。引用需要匹配大小写。禁止符号链接、绝对路径、路径穿越、嵌套目录和大小写重名。所有资源都必须被引用，多处可共用一个文件。
 - 清单键区分大小写。必填字段、对象、布尔、字符串和颜色按上表校验。`layout` 只接受上表的键和取值。反向域名每段以小写英文字母开头，后续允许数字和短横线。字段不接受 null。图标键由字母、数字和分隔符点、短横线、下划线组成，最长 100 字节。允许自定义键，客户端只展示接入过的键。
-- 只接受可解码的单帧 PNG 或未加密的单页 PDF。最长边 4096 像素，单图至多 4194304 像素。用作图标时最长边 512。按实际解码位图计，单张上限 16 MiB，合计 64 MiB，新版帧条另受上述 8 MiB 合计预算。整包图片总计最多 16777216 像素，共用资源只计一次。导入前校验文件 CRC、解压长度、引用关系和图片内容。
+- 只接受可解码的单帧 PNG 或未加密的单页 PDF。最长边 4096 像素，单图至多 4194304 像素。用作图标时最长边 512。按实际解码位图计，单张上限 16 MiB，合计 64 MiB，新版帧条另受上述 8 MiB 合计预算。整包图片总计最多 16777216 像素，共用资源只计一次。导入前校验文件 CRC、解压长度、引用关系和图片内容；视频按「视频背景」一节的要求逐项检查。
 - 空包、非主题 ZIP、缺图、未引用文件、`.DS_Store` 和 `__MACOSX` 都会被拒绝。请直接分享原包，或用上面的命令重新打包。
 
 ## 自己先校验一遍

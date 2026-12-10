@@ -247,6 +247,13 @@ def usages(manifest):
             for mode in ("light", "dark"):
                 if isinstance(value.get(mode), str):
                     found.append((path + (mode,), key, value[mode]))
+    for key, value in (manifest.get("videos") or {}).items():
+        if isinstance(value, str):
+            found.append((("videos", key), "video:" + key, value))
+        elif isinstance(value, dict):
+            for mode in ("light", "dark"):
+                if isinstance(value.get(mode), str):
+                    found.append((("videos", key, mode), "video:" + key, value[mode]))
     return found
 
 
@@ -328,7 +335,7 @@ def build(workdir, output, stage=None, quiet=False):
         src = workdir / ref
         if ".." in Path(ref).parts or Path(ref).is_absolute():
             raise BuildError("引用路径不能跳出工作目录：%s" % ref)
-        if ref.startswith("assets/") and V.valid_asset(ref):
+        if ref.startswith("assets/") and (V.valid_asset(ref) or V.valid_video(ref)):
             if not src.is_file():
                 raise BuildError("找不到 %s（%s 引用）" % (ref, key))
             assets[ref] = src.read_bytes()
@@ -336,6 +343,11 @@ def build(workdir, output, stage=None, quiet=False):
         if not src.is_file():
             raise BuildError("找不到 %s（%s 引用）。图片放在 art/ 下，例如 art/header.svg" % (ref, key.replace("icon:", "icons.")))
         suffix = src.suffix.lower()
+        if suffix == ".mp4":
+            name = "assets/%s.mp4" % stem_of(ref)
+            assets[name] = src.read_bytes()
+            set_path(manifest, json_path, name)
+            continue
         if suffix in (".png", ".pdf"):
             name = "assets/%s%s" % (stem_of(ref), suffix)
             if Path(ref).stem.endswith("@2x"):

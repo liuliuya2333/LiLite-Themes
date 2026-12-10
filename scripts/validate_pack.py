@@ -33,7 +33,8 @@ TOTAL_DECODED = 64 * MiB
 STRIP_BUDGET = 8 * MiB
 
 TOP_KEYS = ["formatVersion", "id", "name", "author", "version", "description", "preview",
-            "colors", "icons", "images", "layout"]
+            "colors", "icons", "images", "videos", "layout"]
+VIDEO_KEYS = ["mine.header"]
 COLOR_KEYS = ["accent", "page", "card", "separator", "text", "secondaryText",
               "tabBackground", "tabIcon", "tabSelectedIcon", "tabText", "tabSelectedText",
               "homeForeground", "homeSearchText", "homeSearchBackground", "homeChannelBackground",
@@ -65,6 +66,7 @@ VISIBLE_KEYS = ["state.empty", "state.empty.search", "state.empty.comments", "st
 PREVIEW = (900, 240)
 
 ASSET_RE = re.compile(r"assets/[a-zA-Z0-9][a-zA-Z0-9_@.-]*\.(png|pdf)")
+VIDEO_RE = re.compile(r"assets/[a-zA-Z0-9][a-zA-Z0-9_@.-]*\.mp4")
 DOMAIN_RE = re.compile(r"[a-z][a-z0-9-]*(\.[a-z][a-z0-9-]*)+")
 UUID_RE = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}")
 COLOR_RE = re.compile(r"#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?")
@@ -77,6 +79,10 @@ class Issue(Exception):
 
 def valid_asset(path):
     return len(path.encode("utf-8")) <= 128 and ASSET_RE.fullmatch(path) is not None
+
+
+def valid_video(path):
+    return len(path.encode("utf-8")) <= 128 and VIDEO_RE.fullmatch(path) is not None
 
 
 def valid_id(value):
@@ -346,6 +352,34 @@ def parse_manifest(raw, errors):
             single = file(v, path)
             if single:
                 out.images[k] = out.dark_images[k] = single
+
+    out.videos, out.dark_videos = {}, {}
+    videos = obj(m.get("videos", {}), "videos", VIDEO_KEYS) or {}
+
+    def clip(value, path):
+        s = string(value, path)
+        if s is not None and not valid_video(s):
+            fail("%s 需要 assets/ 下的 MP4 路径（扩展名小写 .mp4）：%s" % (path, s[:80]))
+            return None
+        return s
+    for k, v in videos.items():
+        if k not in VIDEO_KEYS:
+            continue
+        path = "videos.%s" % k
+        if isinstance(v, dict):
+            pair = obj(v, path, ["light", "dark"]) or {}
+            if not pair:
+                fail("%s 至少需要一个外观版本" % path)
+            if "light" in pair:
+                out.videos[k] = clip(pair["light"], path + ".light")
+            if "dark" in pair:
+                out.dark_videos[k] = clip(pair["dark"], path + ".dark")
+        else:
+            out.videos[k] = out.dark_videos[k] = clip(v, path)
+        if k not in out.images:
+            fail("%s 需要同时提供 images.%s 作为静态图（减弱动态效果和低电量模式时显示）" % (path, k))
+    out.videos = {k: v for k, v in out.videos.items() if v}
+    out.dark_videos = {k: v for k, v in out.dark_videos.items() if v}
 
     out.layout = {}
     arrangement = obj(m.get("layout", {}), "layout", list(LAYOUT_VALUES)) or {}
@@ -697,7 +731,7 @@ def read_archive(data, errors, warnings, stats):
         kind = entry_type(info)
         if kind == "directory" and path == "assets/" and info.file_size == 0:
             continue
-        if kind != "file" or not (path == "theme.json" or valid_asset(path)):
+        if kind != "file" or not (path == "theme.json" or valid_asset(path) or valid_video(path)):
             hint = ""
             if "__MACOSX" in path or path.rsplit("/", 1)[-1].startswith("."):
                 hint = "（macOS 隐藏文件，请用 COPYFILE_DISABLE=1 zip -X 或 build_pack.py 打包）"
@@ -743,6 +777,9 @@ def check_resources(manifest, files, errors, warnings, stats):
     referenced = set(small) | set(manifest.images.values()) | set(manifest.dark_images.values())
     if manifest.preview:
         referenced.add(manifest.preview)
+    clips = set(manifest.videos.values()) | set(manifest.dark_videos.values())
+    pictures = set(referenced)
+    referenced |= clips
     assets = set(files) - {"theme.json"}
     for path in sorted(referenced - assets):
         near = [a for a in assets if a.lower() == path.lower()]
@@ -762,7 +799,25 @@ def check_resources(manifest, files, errors, warnings, stats):
 
     pixels = decoded = strip_bytes = 0
     infos = {}
-    for path in sorted(referenced & assets):
+    for path in sorted(clips & assets):
+        try:
+            info = mp4_info(files[path], path)
+        except Issue as issue:
+            errors.append(str(issue))
+            continue
+        for k in set(manifest.videos) | set(manifest.dark_videos):
+            if path not in (manifest.videos.get(k), manifest.dark_videos.get(k)):
+                continue
+            for still in {manifest.images.get(k), manifest.dark_images.get(k)}:
+                if still in files and still.endswith(".png") and info["width"] and info["height"]:
+                    try:
+                        sw, sh = png_info(files[still], still).width, png_info(files[still], still).height
+                    except Issue:
+                        continue
+                    if abs(sw / sh - info["width"] / info["height"]) > 0.02:
+                        warnings.append("%s 的宽高比（%dx%d）和静态图 %s（%dx%d）不一致：视频按静态图的框铺满裁切，"
+                                        "两者切换时会错位" % (path, info["width"], info["height"], still, sw, sh))
+    for path in sorted(pictures & assets):
         data = files[path]
         max_side = 512 if path in small else 4096
         strip = path in strips
@@ -815,6 +870,46 @@ def check_resources(manifest, files, errors, warnings, stats):
     stats["pixels"] = pixels
     stats["decodedBytes"] = decoded
     image_warnings(manifest, files, infos, uses, warnings)
+
+
+def mp4_info(data, path):
+    """What ThemeVideo.check reads with AVFoundation, from the MP4 boxes: one video track
+    (H.264 or HEVC), no sound, 0.5–30 s, each side 16–2048. A rough reading: the app's check is
+    the final word."""
+    if len(data) < 12 or data[4:8] != b"ftyp":
+        raise Issue("视频需要 MP4 文件：%s" % path)
+    handlers = []
+    at = data.find(b"hdlr")
+    while at != -1:
+        handlers.append(data[at + 12:at + 16])
+        at = data.find(b"hdlr", at + 4)
+    if handlers.count(b"vide") != 1:
+        raise Issue("视频需要正好一条画面轨：%s" % path)
+    if any(h not in (b"vide", b"meta", b"mdir", b"mdta") for h in handlers):
+        raise Issue("视频背景不能带声音或其他轨道，请去掉音轨：%s" % path)
+    if not any(c in data for c in (b"avc1", b"avc3", b"hvc1", b"hev1")):
+        raise Issue("视频需要 H.264 或 HEVC 编码：%s" % path)
+    width = height = 0
+    at = data.find(b"tkhd")
+    while at != -1:
+        size = struct.unpack(">I", data[at - 4:at])[0]
+        end = at - 4 + size
+        if 84 <= size and end <= len(data):
+            w, h = struct.unpack(">II", data[end - 8:end])
+            if w and h:
+                width, height = w >> 16, h >> 16
+        at = data.find(b"tkhd", at + 4)
+    if not (16 <= width <= 2048 and 16 <= height <= 2048):
+        raise Issue("视频画面每边需要 16 至 2048 像素：%s（读到 %dx%d）" % (path, width, height))
+    at = data.find(b"mvhd")
+    if at != -1:
+        if data[at + 4] == 1:
+            scale, length = struct.unpack(">IQ", data[at + 24:at + 36])
+        else:
+            scale, length = struct.unpack(">II", data[at + 16:at + 24])
+        if scale and not 0.5 <= length / scale <= 30:
+            raise Issue("视频需要 0.5 至 30 秒：%s" % path)
+    return {"width": width, "height": height}
 
 
 def image_warnings(manifest, files, infos, uses, warnings):
@@ -901,7 +996,9 @@ def manifest_warnings(manifest, warnings):
         warnings.append("layout.tabLabels 为 hidden 但没有自绘底栏图标：只剩系统图标，不好认")
     if manifest.layout.get("mineHeader") == "fullBleed" and "mine.header" not in manifest.images:
         warnings.append("layout.mineHeader 为 fullBleed 但没有 mine.header 图片，这个选项不起作用")
-    if manifest.extended_strips:
+    if manifest.videos or manifest.dark_videos:
+        warnings.append("用到了 videos（视频背景）：需要轻哩 1.0.71 及以上，更早的版本会拒绝导入")
+    elif manifest.extended_strips:
         warnings.append("用到了帧条节奏、单动画刷新头或超出原规格的帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
     elif manifest.uses_new:
         warnings.append("用到了 layout、commentPage、page.background 或新版刷新、点赞帧条：需要轻哩 1.0.70 及以上，更早的版本会拒绝导入")
@@ -932,8 +1029,9 @@ def validate_bytes(data, name="theme"):
         raw = load_json(files["theme.json"], warnings)
         manifest = parse_manifest(raw, errors)
         if manifest is not None:
-            if bare and (manifest.preview or manifest.icons or manifest.images or
-                         (isinstance(raw, dict) and (raw.get("icons") or raw.get("images") or "preview" in raw))):
+            if bare and (manifest.preview or manifest.icons or manifest.images or manifest.videos or
+                         (isinstance(raw, dict) and (raw.get("icons") or raw.get("images") or raw.get("videos")
+                                                     or "preview" in raw))):
                 errors.append("单独导入的 theme.json 不能引用图片；带图片的主题请导入 .lilitetheme 主题包")
             elif not bare:
                 check_resources(manifest, files, errors, warnings, stats)
