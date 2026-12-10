@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113999-1",
+    "name": "福瑞朋友第一弹·Furry · 演武大虎·正义必胜·动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（演武大虎·正义必胜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "85a4b9000f919f1c1771fd2933a29e69cb97d9930383bd081b3ba2185eb34db2",
+    "size": 8301415,
+    "created": "2026-12-10T19:11:38Z",
+    "updated": "2026-12-10T19:11:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#393240",
+        "dark": "#BDB5C5"
+    },
+    "hasPreview": true
+}

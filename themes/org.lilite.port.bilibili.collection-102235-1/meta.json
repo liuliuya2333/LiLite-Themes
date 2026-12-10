@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102235-1",
+    "name": "有兽焉动画-可动塔罗系列",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（有兽焉动画收藏集-可动塔罗Q版、有兽焉动画收藏集-可动塔罗Q版、有兽焉动画收藏集-可动塔罗Q版、有兽焉动画收藏集-可动塔罗Q版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "53bd5ed15f92dc7d2433fbc99e6705035a1932f1b9fc0cda182a549850053111",
+    "size": 8788396,
+    "created": "2026-12-10T19:11:21Z",
+    "updated": "2026-12-10T19:11:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1A54FD",
+        "dark": "#84A1F5"
+    },
+    "hasPreview": true
+}

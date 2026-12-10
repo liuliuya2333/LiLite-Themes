@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113798-1",
+    "name": "微星命Listania",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（万象皆我、万象皆我、万象皆我、万象皆我）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1eb6cb23b6941dfc78c75ca6a9ddb6f93832f7a90ddf2acd5e0f81ab5ac1a68a",
+    "size": 10285641,
+    "created": "2026-12-10T19:11:36Z",
+    "updated": "2026-12-10T19:11:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0064D4",
+        "dark": "#84BAF5"
+    },
+    "hasPreview": true
+}

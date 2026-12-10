@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101545-2",
+    "name": "Sheya收藏集-月食梦-潮汐锁定 · 动态个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（潮汐锁定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f5c37f84e1d62845b331be43df655c0364aefb92b9aada20ecc248d3b6ce4820",
+    "size": 5183255,
+    "created": "2026-12-10T19:11:20Z",
+    "updated": "2026-12-10T19:11:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

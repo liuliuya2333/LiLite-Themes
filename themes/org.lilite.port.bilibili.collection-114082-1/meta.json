@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114082-1",
+    "name": "TEAM FALCONS CS2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（TEAM FALCONS）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "70a7bcd5af0554c011ea3fd6bfecbde026df5ed5259808eabfec76a28ffba5aa",
+    "size": 3445695,
+    "created": "2026-12-10T19:11:42Z",
+    "updated": "2026-12-10T19:11:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0B673A",
+        "dark": "#A5F5CE"
+    },
+    "hasPreview": true
+}

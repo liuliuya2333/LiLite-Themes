@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113145-1",
+    "name": "我被粉毛包围了",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（电子女友、电子女友点赞、电子女友加载、电子女友进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7774261fc04703e060ec31262b5502bfa5301cd9cc2428a1887947655db51b17",
+    "size": 6176870,
+    "created": "2026-12-10T19:11:32Z",
+    "updated": "2026-12-10T19:11:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E2063A",
+        "dark": "#F68BA4"
+    },
+    "hasPreview": true
+}

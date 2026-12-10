@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113999-2",
+    "name": "福瑞朋友第一弹·Furry · 音速狼·早安·动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（音速狼·早安）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "59e7cfb5e2bc59b4018fd870549bed35b0a8029eadd2ce78cea27dc0938dd099",
+    "size": 7744436,
+    "created": "2026-12-10T19:11:38Z",
+    "updated": "2026-12-10T19:11:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2A2A2A",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

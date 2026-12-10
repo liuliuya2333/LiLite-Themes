@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107722-1",
+    "name": "2233·元素协奏-岩颂",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2233岩颂个性主题、2233岩颂点赞、2233岩颂加载、2233岩颂进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "26f2c7d3a640b118aebf12dff8c11548d77cf40994f82fd341bae82754518788",
+    "size": 11430125,
+    "created": "2026-12-10T19:11:25Z",
+    "updated": "2026-12-10T19:11:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#35027E",
+        "dark": "#B384F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114220-1",
+    "name": "符瑶-触梦百形",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（触梦百形、棒棒、加载傲、进度）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fe4f4b177ff88d81848f5b0f13d77d1a4cc754d37ee7ce90cfa90da38dd71cb5",
+    "size": 5533348,
+    "created": "2026-12-10T19:11:44Z",
+    "updated": "2026-12-10T19:11:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6E6EFF",
+        "dark": "#FDFDFF"
+    },
+    "hasPreview": true
+}
