@@ -1,0 +1,28 @@
+{
+    "id": "org.navy.cinnabar-paper",
+    "name": "丹砂素笺",
+    "author": "Navy",
+    "version": "1.0",
+    "description": "朱砂、素宣与松烟墨。纯色古风，浅深双色，无图片资源。",
+    "sha256": "e8e265e6261806931c6442ae9b11bb2ffde481aad0722e3452b81a2baec28fc5",
+    "size": 726,
+    "created": "2026-12-10T01:43:40Z",
+    "updated": "2026-12-10T01:43:40Z",
+    "uploader": {
+        "mid": 11623762,
+        "name": "許明樂",
+        "face": "https://i1.hdslb.com/bfs/face/bd931605dfbf71ab22caf6c2b3cf9d68cfea943a.jpg",
+        "level": 6
+    },
+    "ownerKey": "0wkT27c7FYbVde7+JkpeYBUeIgDuObf2z/6lxpFLP4c=",
+    "hidden": false,
+    "accent": {
+        "light": "#A33F36",
+        "dark": "#E19A86"
+    },
+    "page": {
+        "light": "#F1E8DA",
+        "dark": "#211B19"
+    },
+    "hasPreview": false
+}
