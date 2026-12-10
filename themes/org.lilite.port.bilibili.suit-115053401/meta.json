@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115053401",
+    "name": "青春序曲毕业新装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（青春序曲毕业新装）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2c6b7d1b94a06c5d2272d7d340c44756bfeccb1889a5d89c9a4996058762d3a1",
+    "size": 2786546,
+    "created": "2026-12-10T22:05:45Z",
+    "updated": "2026-12-10T22:05:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#040404",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

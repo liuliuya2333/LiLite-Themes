@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113528501",
+    "name": "十二生肖·快乐小马",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（十二生肖·快乐小马）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e3cc2f201ea3c541244113ee93e8530ee73a7b1998d0fd7280cbfccf7a4173e8",
+    "size": 2386338,
+    "created": "2026-12-10T22:05:28Z",
+    "updated": "2026-12-10T22:05:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#276E4C",
+        "dark": "#9DDCBE"
+    },
+    "hasPreview": true
+}

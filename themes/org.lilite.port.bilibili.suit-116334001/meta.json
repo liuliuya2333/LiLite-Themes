@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-116334001",
+    "name": "菜菜和菜鸟",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菜鸟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7e0909bfe1d8a5e06ec325adb86528a24bf7325cfc8b03c085525a73b07921c7",
+    "size": 2174664,
+    "created": "2026-12-10T22:05:51Z",
+    "updated": "2026-12-10T22:05:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#52744E",
+        "dark": "#B2CAB0"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115801801",
+    "name": "芒崎小吉兽耳装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小吉导航栏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e31a7f1862729e2d6b1989c783dfc7e0e9ceb5e8bbddccf0eac35f3786caa769",
+    "size": 3904271,
+    "created": "2026-12-10T22:05:50Z",
+    "updated": "2026-12-10T22:05:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#434D7F",
+        "dark": "#A8AFD1"
+    },
+    "hasPreview": true
+}

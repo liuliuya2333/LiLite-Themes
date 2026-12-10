@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-114665701",
+    "name": "什么谐音梗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（什么谐音梗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "24d43a4e082e3f4e5c1d107afae09bc277600e5f71497427988bb7e7244afcd4",
+    "size": 1400484,
+    "created": "2026-12-10T22:05:44Z",
+    "updated": "2026-12-10T22:05:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5C5C5C",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

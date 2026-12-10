@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-114363401",
+    "name": "神秘星曲 巨蟹座",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（神秘星曲 巨蟹座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1e931e0cff3e42c19c236a748914399bbd167a8f207fffd63d6503be8c09f2e9",
+    "size": 3688735,
+    "created": "2026-12-10T22:05:38Z",
+    "updated": "2026-12-10T22:05:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EE4B11",
+        "dark": "#F5A284"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-114246002",
+    "name": "魔法狐娘·茶茶狐",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔法狐娘·茶茶狐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "738720b13581fa4cdf7e271c4f238b96b70a40eddb4f0f08b03b54ff686a6d86",
+    "size": 3338487,
+    "created": "2026-12-10T22:05:37Z",
+    "updated": "2026-12-10T22:05:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#646300",
+        "dark": "#F5F484"
+    },
+    "hasPreview": true
+}

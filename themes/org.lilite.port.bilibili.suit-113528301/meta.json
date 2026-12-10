@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113528301",
+    "name": "Animal萌萌第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（animal萌萌的梦境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "96d42316b244fb631ac13ab07bbf31f74817d5cf8b23d769b1ddf322fdba9fb0",
+    "size": 1594812,
+    "created": "2026-12-10T22:05:28Z",
+    "updated": "2026-12-10T22:05:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F1195D",
+        "dark": "#F584A8"
+    },
+    "hasPreview": true
+}

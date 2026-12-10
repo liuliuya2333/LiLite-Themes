@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113362601",
+    "name": "本喵叫狮子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（本喵叫狮子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "596fb920768c6ff829829dbc248b8417f5c97559fc4047f58c87e35ab34f0a06",
+    "size": 1899523,
+    "created": "2026-12-10T22:05:28Z",
+    "updated": "2026-12-10T22:05:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5E7647",
+        "dark": "#BCCDAC"
+    },
+    "hasPreview": true
+}

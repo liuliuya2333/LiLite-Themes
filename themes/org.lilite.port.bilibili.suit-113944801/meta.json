@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113944801",
+    "name": "鲸鱼娘梦游仙境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鲸鱼娘梦游仙境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "024045409143dc7a7d9b0d3c96e0eda87ec1fc2b9eeb625181ac45eae0f6d584",
+    "size": 3380367,
+    "created": "2026-12-10T22:05:34Z",
+    "updated": "2026-12-10T22:05:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8D7F07",
+        "dark": "#F5E984"
+    },
+    "hasPreview": true
+}

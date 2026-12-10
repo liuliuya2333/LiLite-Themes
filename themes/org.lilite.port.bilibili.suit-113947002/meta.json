@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113947002",
+    "name": "阳气·阳阳不想熬夜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（阳阳不想熬夜、阳阳不想熬夜、阳阳不想熬夜、阳阳不想熬夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "03b209162a86dba7b2155baa53cf4bac94209dd404560a931b6322add1741f04",
+    "size": 3872899,
+    "created": "2026-12-10T22:05:34Z",
+    "updated": "2026-12-10T22:05:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#868585",
+        "dark": "#BDBCBC"
+    },
+    "hasPreview": true
+}

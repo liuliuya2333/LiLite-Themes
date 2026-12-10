@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-52788",
+    "name": "久保同学不放过我",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（久保同学不放过我）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cae32db7e6ef438cbe99bfee255c44de8ea447361ba44e322579576bde51cdf4",
+    "size": 4610444,
+    "created": "2026-12-10T22:05:52Z",
+    "updated": "2026-12-10T22:05:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CF3353",
+        "dark": "#E694A4"
+    },
+    "hasPreview": true
+}

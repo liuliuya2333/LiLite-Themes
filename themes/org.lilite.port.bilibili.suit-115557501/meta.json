@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115557501",
+    "name": "克苏鲁调查员",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（克苏鲁调查员）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "10cb8328d4b354a822f20bd0d71a26a6cffb2b373e9e776bf5d84fc163f2f90d",
+    "size": 2626599,
+    "created": "2026-12-10T22:05:48Z",
+    "updated": "2026-12-10T22:05:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3021",
+        "dark": "#F8B2AD"
+    },
+    "hasPreview": true
+}

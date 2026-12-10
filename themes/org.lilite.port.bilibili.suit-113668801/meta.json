@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113668801",
+    "name": "惊奇动物园大家都很放松",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（惊奇动物园一起来躺平）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ecfbf236fef8eff358cd0cc240cad6f03834c62c2cc19a5bc13b71afd2dfe9c5",
+    "size": 2199399,
+    "created": "2026-12-10T22:05:31Z",
+    "updated": "2026-12-10T22:05:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F54100",
+        "dark": "#F5A284"
+    },
+    "hasPreview": true
+}

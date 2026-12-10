@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113548001",
+    "name": "彩虹酱哇·童话奇遇记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（彩虹酱·童话奇遇记、彩虹酱·童话奇遇记、彩虹酱·童话奇遇记、彩虹酱·童话奇遇记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d6cac7722ccfd15a84943ef55ced517b20141a3380ea92da1c9151c4e78a18a6",
+    "size": 10695557,
+    "created": "2026-12-10T22:05:30Z",
+    "updated": "2026-12-10T22:05:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3D3232",
+        "dark": "#C3B6B6"
+    },
+    "hasPreview": true
+}

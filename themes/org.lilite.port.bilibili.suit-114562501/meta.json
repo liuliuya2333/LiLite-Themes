@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-114562501",
+    "name": "颜文大赛·小鲨鱼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（颜文大赛·小鲨鱼、颜文大赛·小鲨鱼、颜文大赛·小鲨鱼、颜文大赛·小鲨鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0ea149c12408652ba0f74637d2d788f0e9e3bb6b59374ed39d76ab52e256550f",
+    "size": 1819459,
+    "created": "2026-12-10T22:05:42Z",
+    "updated": "2026-12-10T22:05:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF286F",
+        "dark": "#F584AA"
+    },
+    "hasPreview": true
+}

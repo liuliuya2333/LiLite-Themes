@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115245701",
+    "name": "红伞伞白杆杆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（红伞伞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9691725ba660f794455e85c3b0e256e88107fae47a53066067781ced51fb0beb",
+    "size": 5678916,
+    "created": "2026-12-10T22:05:47Z",
+    "updated": "2026-12-10T22:05:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D85F5F",
+        "dark": "#F8E2E2"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113948601",
+    "name": "刨冰甜品屋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（刨冰甜品屋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d214874dd48264978e88d4467c9d496f5b811eb2baaf2bda6292c84f83ef0c47",
+    "size": 4842493,
+    "created": "2026-12-10T22:05:34Z",
+    "updated": "2026-12-10T22:05:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1B6785",
+        "dark": "#91D0E9"
+    },
+    "hasPreview": true
+}

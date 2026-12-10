@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113152801",
+    "name": "心情记录簿",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（心情记录簿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6cb1a97b0e95e444a8d12b25c62f51b72658701acfdd3737d7696f8d5dd1a036",
+    "size": 3462352,
+    "created": "2026-12-10T22:05:25Z",
+    "updated": "2026-12-10T22:05:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CE4256",
+        "dark": "#E496A1"
+    },
+    "hasPreview": true
+}

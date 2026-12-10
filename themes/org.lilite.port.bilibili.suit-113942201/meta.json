@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-113942201",
+    "name": "花见汐梨Yuuri",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花见汐梨Yuuri·童话奇遇记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "23128543ae9df7b51f9dfaa5c1743f14f528049d4d643893dad7b596012f39f7",
+    "size": 3474567,
+    "created": "2026-12-10T22:05:33Z",
+    "updated": "2026-12-10T22:05:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1F6347",
+        "dark": "#9ADFC3"
+    },
+    "hasPreview": true
+}

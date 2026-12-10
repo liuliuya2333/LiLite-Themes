@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-112653501",
+    "name": "七濑Unia",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（七濑Unia、七濑Unia、七濑Unia·童话、七濑Unia）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8ef4019de3958aad0d9a80ab9d0292770c4af21a1d5b5efea2cea78fda460bbd",
+    "size": 10577972,
+    "created": "2026-12-10T22:05:23Z",
+    "updated": "2026-12-10T22:05:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D01650",
+        "dark": "#F387A9"
+    },
+    "hasPreview": true
+}

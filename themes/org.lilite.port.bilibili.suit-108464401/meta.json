@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108464401",
+    "name": "萤喵w_小小萤",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萤喵w_小小萤、萤喵w_小小萤、萤喵w·小小萤、萤喵w_小小萤）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ecfcc9af0386e743bd62e4f64768a43f18d56ebf507eecafa66773816cb6e5a1",
+    "size": 8861991,
+    "created": "2026-12-10T22:05:22Z",
+    "updated": "2026-12-10T22:05:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#591A1A",
+        "dark": "#E19898"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115936201",
+    "name": "九三的耳朵不是特别好",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（九三的耳朵不是特别好）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "53e310ed041378c72de93b03f6df0eb9d31f0124af4eb7f21920f0b2df995a29",
+    "size": 2207756,
+    "created": "2026-12-10T22:05:50Z",
+    "updated": "2026-12-10T22:05:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DF5601",
+        "dark": "#F5AF84"
+    },
+    "hasPreview": true
+}

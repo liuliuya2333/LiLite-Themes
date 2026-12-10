@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-52730",
+    "name": "不止考古·我与三星堆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（不止考古·我与三星堆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ae473b17e4119c9856afd98b6a4c030b964279fc61df0932905cc5a34ae74877",
+    "size": 6880615,
+    "created": "2026-12-10T22:05:51Z",
+    "updated": "2026-12-10T22:05:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#756300",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}
