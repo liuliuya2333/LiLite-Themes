@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-110505501",
+    "name": "OK绷亚妹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（OK绷亚妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bad898b4ccd6a52e16264c5ffc43c1a0b96036b0ffb97d7b293814ae34b4474d",
+    "size": 2922811,
+    "created": "2026-12-10T22:36:38Z",
+    "updated": "2026-12-10T22:36:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5B6389",
+        "dark": "#AFB4CA"
+    },
+    "hasPreview": true
+}

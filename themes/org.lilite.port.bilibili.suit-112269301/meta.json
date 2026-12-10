@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-112269301",
+    "name": "章章梦工厂",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（章章梦工厂）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "113d2a60272011bbff66f860db0e6fe65079eccd8b405b614542a550d1080328",
+    "size": 3134427,
+    "created": "2026-12-10T22:36:50Z",
+    "updated": "2026-12-10T22:36:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#782E41",
+        "dark": "#DA9FAE"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111747801",
+    "name": "光之少年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（光之少年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b05fd7f8e3db10fb12a839ff110b3f8c2c0e111e121bdd9c6aff749a5d31460",
+    "size": 1956733,
+    "created": "2026-12-10T22:36:49Z",
+    "updated": "2026-12-10T22:36:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C27300",
+        "dark": "#F9DDB4"
+    },
+    "hasPreview": true
+}

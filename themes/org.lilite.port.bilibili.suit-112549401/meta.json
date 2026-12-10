@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-112549401",
+    "name": "三团幼稚园第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（三团幼稚园第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1c249d2b7580cd646ad81dcb935cf4c68a0503ea2b5411c5f8f50ed9e1e226e5",
+    "size": 1898447,
+    "created": "2026-12-10T22:36:51Z",
+    "updated": "2026-12-10T22:36:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DF4161",
+        "dark": "#EC8EA1"
+    },
+    "hasPreview": true
+}

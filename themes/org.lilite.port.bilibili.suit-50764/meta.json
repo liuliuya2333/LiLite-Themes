@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-50764",
+    "name": "有兽焉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（有兽焉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d736c6d466d8eadf4b975d9f32710ed8df1c47d44baa613e5daf292b908af5a7",
+    "size": 3720478,
+    "created": "2026-12-10T22:36:55Z",
+    "updated": "2026-12-10T22:36:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#005A70",
+        "dark": "#84DFF5"
+    },
+    "hasPreview": true
+}

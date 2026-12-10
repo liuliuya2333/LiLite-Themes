@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111652101",
+    "name": "猫猫工作日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫猫工作日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b561e7ae9c602e4afd54198d92f2354eeedf5eb3b55cd9c07bc90d50edd0db34",
+    "size": 2062340,
+    "created": "2026-12-10T22:36:47Z",
+    "updated": "2026-12-10T22:36:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C3002A",
+        "dark": "#F5849D"
+    },
+    "hasPreview": true
+}

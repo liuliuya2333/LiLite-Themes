@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111154101",
+    "name": "干饭小黑猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（干饭小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "530f9713842965fdc2dd8f095b956c0bce2175381052051cb9ba31a00e216984",
+    "size": 720907,
+    "created": "2026-12-10T22:36:44Z",
+    "updated": "2026-12-10T22:36:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1297DF",
+        "dark": "#84CEF5"
+    },
+    "hasPreview": true
+}

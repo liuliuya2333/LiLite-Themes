@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107345401",
+    "name": "穆小泠·春日音乐会",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（穆小泠·春日音乐会、穆小泠·春日音乐会、穆小泠·春日音乐会、穆小泠·春日音乐会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0f9446e41bbe19b7a5fb0fa964c7b936a271f02da55762876e8cb32bb0927a7b",
+    "size": 7851531,
+    "created": "2026-12-10T22:36:23Z",
+    "updated": "2026-12-10T22:36:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB0044",
+        "dark": "#F584AA"
+    },
+    "hasPreview": true
+}

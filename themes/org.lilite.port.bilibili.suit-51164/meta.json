@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-51164",
+    "name": "倒数说爱你之拜吉兔兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（倒数说爱你之拜吉兔兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "699bb978cceee1d92cd7fd5244c5a3815b8cfcf2b8dcd9ab88fff96c706e8f48",
+    "size": 3706341,
+    "created": "2026-12-10T22:36:56Z",
+    "updated": "2026-12-10T22:36:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3738",
+        "dark": "#F58485"
+    },
+    "hasPreview": true
+}

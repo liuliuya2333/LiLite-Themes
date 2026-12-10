@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108844901",
+    "name": "薇拉Vera 糖果ver",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（薇拉Vera 糖果ver）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "15992ea2d02219717370883e1844a735d5042e0ef97b2968c36c6be5faca91cf",
+    "size": 4975918,
+    "created": "2026-12-10T22:36:26Z",
+    "updated": "2026-12-10T22:36:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E25978",
+        "dark": "#EB8EA3"
+    },
+    "hasPreview": true
+}

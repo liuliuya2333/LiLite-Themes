@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-109346101",
+    "name": "Afaer-林亚Raenia",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（林亚Raenia个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "921303b3a4b9681282491432df26f0024069fb0e1a5a931f5aa64f8203ee5e36",
+    "size": 3972518,
+    "created": "2026-12-10T22:36:30Z",
+    "updated": "2026-12-10T22:36:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#329317",
+        "dark": "#A1ED8C"
+    },
+    "hasPreview": true
+}

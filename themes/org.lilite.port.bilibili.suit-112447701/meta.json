@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-112447701",
+    "name": "爱意随风起",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱意随风起）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "821eacffb9a0614e6ff0960291a3d7c053cbaaa62433dbe7d6a4968f084e6c03",
+    "size": 2713256,
+    "created": "2026-12-10T22:36:51Z",
+    "updated": "2026-12-10T22:36:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#008ABD",
+        "dark": "#84D7F5"
+    },
+    "hasPreview": true
+}

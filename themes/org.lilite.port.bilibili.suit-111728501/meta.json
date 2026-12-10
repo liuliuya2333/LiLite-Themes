@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111728501",
+    "name": "假日宅家阿鲨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（假日宅家游戏鲨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a38a8144058dcdb9145c120b02526aa7b9769d10d134f2ae9535ffd6b530bf30",
+    "size": 1280139,
+    "created": "2026-12-10T22:36:49Z",
+    "updated": "2026-12-10T22:36:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E54133",
+        "dark": "#F09189"
+    },
+    "hasPreview": true
+}

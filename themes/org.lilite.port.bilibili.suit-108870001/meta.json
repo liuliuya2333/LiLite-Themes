@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-108870001",
+    "name": "白桃味kola",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白桃味kola）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c89534f459ff3f4640c7e724f2ab16adcdc55392d3f21e221149a3e492831934",
+    "size": 2876088,
+    "created": "2026-12-10T22:36:26Z",
+    "updated": "2026-12-10T22:36:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DC617E",
+        "dark": "#E792A6"
+    },
+    "hasPreview": true
+}

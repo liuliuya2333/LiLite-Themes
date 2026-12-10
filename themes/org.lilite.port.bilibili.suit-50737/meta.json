@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-50737",
+    "name": "摇曳露营2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（摇曳露营2、摇曳露营、摇曳露营2、摇曳露营2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f44a5a4b2fe04ca62ccbea9d1748da069ca53d85e41dbd8febc67d75c12f7cc2",
+    "size": 4262275,
+    "created": "2026-12-10T22:36:55Z",
+    "updated": "2026-12-10T22:36:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#005E7D",
+        "dark": "#84D9F5"
+    },
+    "hasPreview": true
+}

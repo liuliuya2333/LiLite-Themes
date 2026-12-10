@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111869001",
+    "name": "G2·2023 Major限定套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（G2·2023 Major限定加载动画、G2·2023 Major限定进度条、G2·2023 Major限定个性主题、G2·2023 Major限定动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c608cf1c61759b26c77bb99edc01e6ad8ff67674ddeee21be9a8f9018bc73b6a",
+    "size": 2283423,
+    "created": "2026-12-10T22:36:50Z",
+    "updated": "2026-12-10T22:36:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C8102E",
+        "dark": "#F58497"
+    },
+    "hasPreview": true
+}

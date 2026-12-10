@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-110728901",
+    "name": "打工阿鲨鲨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（可可爱爱打工阿鲨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7bd44ef4f47c65dbf8c80e815f2a9196990e3ed11c168cde2efb884f830102d4",
+    "size": 1174086,
+    "created": "2026-12-10T22:36:38Z",
+    "updated": "2026-12-10T22:36:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A05403",
+        "dark": "#F5BF84"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-52527",
+    "name": "JDG坚定信仰",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（JDG坚定信仰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bea08d757b8fc1f2b05e4502e28006f616130c733557bcb4f2d50c29d675eb9c",
+    "size": 2536483,
+    "created": "2026-12-10T22:36:56Z",
+    "updated": "2026-12-10T22:36:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C8102E",
+        "dark": "#F58497"
+    },
+    "hasPreview": true
+}

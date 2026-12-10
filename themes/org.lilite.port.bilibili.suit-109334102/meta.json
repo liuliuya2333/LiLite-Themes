@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-109334102",
+    "name": "星之传说",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星之传说、星之传说、星之传说、星之传说）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1d337f8e9f2bb09f4070f5570deac605df4dc9ea5667e3b7e18959514d3d931c",
+    "size": 6789821,
+    "created": "2026-12-10T22:36:29Z",
+    "updated": "2026-12-10T22:36:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8F8F8F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

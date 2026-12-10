@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111851101",
+    "name": "漫游HAMI蜂",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（漫游HAMI蜂）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b12199b1aef0bf0443f9578375c82d65dc03275fb5eea47d6ff1b653381fe393",
+    "size": 2930988,
+    "created": "2026-12-10T22:36:50Z",
+    "updated": "2026-12-10T22:36:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#978100",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

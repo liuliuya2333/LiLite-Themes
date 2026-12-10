@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111169201",
+    "name": "毕业季·乘风飞来",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（毕业季·乘风飞来）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "79945d795d668dae19776c26d4bda5813abfba156e8f37d66add81f72ee6d06e",
+    "size": 3545580,
+    "created": "2026-12-10T22:36:44Z",
+    "updated": "2026-12-10T22:36:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#39615D",
+        "dark": "#ACCECA"
+    },
+    "hasPreview": true
+}

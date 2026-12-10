@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-107329901",
+    "name": "热烈玫瑰漫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星月玫瑰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "460003fed32b3bd3343481b84f6561df12a46297016b1c9e590ad305c74f5e5d",
+    "size": 3381321,
+    "created": "2026-12-10T22:36:23Z",
+    "updated": "2026-12-10T22:36:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A8A8A",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

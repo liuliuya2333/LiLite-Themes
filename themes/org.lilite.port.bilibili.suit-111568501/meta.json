@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-111568501",
+    "name": "仓鼠松鼠",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（仓鼠松鼠、仓鼠松鼠、仓鼠松鼠、仓鼠松鼠点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4d9288f4bc3aca1036f630956c193a657fddf8e38c7edaa0fe7b115a531fa23f",
+    "size": 5630506,
+    "created": "2026-12-10T22:36:47Z",
+    "updated": "2026-12-10T22:36:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#707070",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}
