@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-413440401",
+    "name": "瀞夜思观察日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（瀞夜思的绚烂四季）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eb86a2692900ac5dc613671b246788d80c506406f0ace0a7cba24f916842eeb1",
+    "size": 2041989,
+    "created": "2026-12-10T17:43:04Z",
+    "updated": "2026-12-10T17:43:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#617E51",
+        "dark": "#B9CBAE"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-406550801",
+    "name": "摸摸凹凸猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（摸摸凹凸猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1d9e30d22dd7ef21e57147167b1e20e8a1429239cf9618306fe3a743da03dc31",
+    "size": 1720648,
+    "created": "2026-12-10T17:42:51Z",
+    "updated": "2026-12-10T17:42:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B27B38",
+        "dark": "#FAF5EF"
+    },
+    "hasPreview": true
+}

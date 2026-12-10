@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-416047501",
+    "name": "酸柚粥sayo个性装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（酸柚粥sayo个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e9c47ebd9bad2445073064bb4f3b5dbd63d4a13afc65214d32ec5a66419f777a",
+    "size": 3129114,
+    "created": "2026-12-10T17:43:15Z",
+    "updated": "2026-12-10T17:43:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EA5292",
+        "dark": "#F292BA"
+    },
+    "hasPreview": true
+}

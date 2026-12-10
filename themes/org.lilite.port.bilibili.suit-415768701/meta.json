@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-415768701",
+    "name": "浪猫呀·漫游少年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（浪猫呀·漫游少年、浪猫呀·漫游少年、浪猫呀·漫游少年、浪猫呀·漫游少年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "028b19f85888ebce25878ea15f0384f3a666806bd57a0c74eb4edb71e328ab3a",
+    "size": 9353479,
+    "created": "2026-12-10T17:43:14Z",
+    "updated": "2026-12-10T17:43:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0084E1",
+        "dark": "#A2D4F7"
+    },
+    "hasPreview": true
+}

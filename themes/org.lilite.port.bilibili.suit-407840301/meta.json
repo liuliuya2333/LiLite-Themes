@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-407840301",
+    "name": "莓可Miki",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（莓可Miki、莓可Miki、莓可Miki、·莓可Miki·）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "825a8929ebc07cfb03ed555d6dde92d80ed0589cfab2ec73497d7034803bdbea",
+    "size": 5470337,
+    "created": "2026-12-10T17:42:53Z",
+    "updated": "2026-12-10T17:42:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C3A75",
+        "dark": "#D5A5CF"
+    },
+    "hasPreview": true
+}

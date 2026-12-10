@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-406452501",
+    "name": "百变洗袜袜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（百变洗袜袜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9d877f3c8f0beb738674a856659b84f3c0b38343067c86149b31b60e20dece73",
+    "size": 1477176,
+    "created": "2026-12-10T17:42:50Z",
+    "updated": "2026-12-10T17:42:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BC6B13",
+        "dark": "#F3BF87"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-414239401",
+    "name": "烛龙衔光·希尔薇万粉纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（希尔薇Sylvie）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "58c5e021e1b7ffbe9bb344d8b5c4244d5d390df6ae25e982a7b2cb6b3ef3d5ec",
+    "size": 5537416,
+    "created": "2026-12-10T17:43:07Z",
+    "updated": "2026-12-10T17:43:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#009549",
+        "dark": "#AFF9D3"
+    },
+    "hasPreview": true
+}

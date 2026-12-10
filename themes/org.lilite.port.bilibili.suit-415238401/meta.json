@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-415238401",
+    "name": "请支持小高和刚",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（请支持小高和刚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b9bf032d4d22135aa891408e00a82affd8503d01f1fb5689c02cfc235974dd1e",
+    "size": 4825169,
+    "created": "2026-12-10T17:43:11Z",
+    "updated": "2026-12-10T17:43:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B06721",
+        "dark": "#EABC8F"
+    },
+    "hasPreview": true
+}

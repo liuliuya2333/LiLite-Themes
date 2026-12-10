@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-414230201",
+    "name": "屿风晚烬",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Megami）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "32500c384e13e69439c87ad82c170949589de80d9e593663ebabe4a45810ff5f",
+    "size": 4701955,
+    "created": "2026-12-10T17:43:07Z",
+    "updated": "2026-12-10T17:43:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#004382",
+        "dark": "#84BEF5"
+    },
+    "hasPreview": true
+}

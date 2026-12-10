@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-416359301",
+    "name": "小猫乐队",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小猫乐队）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e0f3bd0e9e7348b63c800b3f0ad40c728033485233505d1b3a55d5c483a9d86",
+    "size": 4971570,
+    "created": "2026-12-10T17:43:16Z",
+    "updated": "2026-12-10T17:43:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1F59A3",
+        "dark": "#90B7EA"
+    },
+    "hasPreview": true
+}

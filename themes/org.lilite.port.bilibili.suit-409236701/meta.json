@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-409236701",
+    "name": "暮月Medus·伴月长行",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暮月Medus、暮月Medus、暮月Medus、暮月Medus）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4e4b45c276ae75d65449745c15c3bd5f576c53c6d3eb04721da34a4223fe0444",
+    "size": 9883562,
+    "created": "2026-12-10T17:42:56Z",
+    "updated": "2026-12-10T17:42:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#005DB9",
+        "dark": "#84BDF5"
+    },
+    "hasPreview": true
+}

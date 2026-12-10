@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-413236901",
+    "name": "眠羊憩月",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白月眠official、白月眠official、白月眠official、白月眠official）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7d03c14a74b4913817056b411790c50c8211b6589cd63c72c987c9ec4676e7b5",
+    "size": 4545728,
+    "created": "2026-12-10T17:43:02Z",
+    "updated": "2026-12-10T17:43:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

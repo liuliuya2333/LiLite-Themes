@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-408435801",
+    "name": "踏春小黄豆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（踏春小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "95532403b9e76c1148468d91e5aede9fc895eca29e1a192f3bf8a99625d93bbe",
+    "size": 1922794,
+    "created": "2026-12-10T17:42:54Z",
+    "updated": "2026-12-10T17:42:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF4083",
+        "dark": "#F690B4"
+    },
+    "hasPreview": true
+}

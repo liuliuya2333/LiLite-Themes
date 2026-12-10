@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-406933101",
+    "name": "星河花海",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（银河花海）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9ff1276e3215175ea02fb820727020178f6863c447ebc63d3b39c55e47062483",
+    "size": 4781373,
+    "created": "2026-12-10T17:42:51Z",
+    "updated": "2026-12-10T17:42:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#160C8C",
+        "dark": "#8E85F5"
+    },
+    "hasPreview": true
+}

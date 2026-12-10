@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-413443901",
+    "name": "米雪儿·绮星梦使 应援装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米雪儿·绮星梦使 应援装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fbe41420181d2047e3d946af5e5860d1cfb9d9c7f536fcfd9dfb41d8de0ff61e",
+    "size": 5721218,
+    "created": "2026-12-10T17:43:04Z",
+    "updated": "2026-12-10T17:43:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B747FF",
+        "dark": "#EAD0FB"
+    },
+    "hasPreview": true
+}

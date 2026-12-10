@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-413557901",
+    "name": "桃井月月nya·少女与梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（桃井月月加载、桃井月月进度条、桃井月月主题、桃井月月多动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22cdcb3965ee119bd451e7648d7250f4a0138a40859160636f46ac0629364dc7",
+    "size": 5737971,
+    "created": "2026-12-10T17:43:05Z",
+    "updated": "2026-12-10T17:43:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#724D4D",
+        "dark": "#CAB0B0"
+    },
+    "hasPreview": true
+}

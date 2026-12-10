@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134451501",
+    "name": "暨言千百回纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暨言千百回加载动画、暨言千百回进度条、暨言千百回个性主题2、暨言千百回动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bf48bb36176006f6429f2462cbc3701620f4e78536e1f56d6d1b213dd3fe0c11",
+    "size": 8559223,
+    "created": "2026-12-10T17:42:46Z",
+    "updated": "2026-12-10T17:42:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00A04D",
+        "dark": "#84F5BB"
+    },
+    "hasPreview": true
+}

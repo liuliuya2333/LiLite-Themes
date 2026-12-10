@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-413341201",
+    "name": "十年之约",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（悄悄Qoo、悄悄Qoo、悄悄Qoo、悄悄Qoo）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22f0d357eaead34d0a22b986d1fe1faefb320399b519f0c5e9f74be0eee6f7f4",
+    "size": 5991695,
+    "created": "2026-12-10T17:43:03Z",
+    "updated": "2026-12-10T17:43:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-414747601",
+    "name": "绒绒打工日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（绒绒叉烧包）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b784bd90d5e93526539b8cc7b4b3f6b2d947ca4dfb3cfe6e1a51a39f4cd66256",
+    "size": 3091328,
+    "created": "2026-12-10T17:43:09Z",
+    "updated": "2026-12-10T17:43:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#868886",
+        "dark": "#C9CAC9"
+    },
+    "hasPreview": true
+}

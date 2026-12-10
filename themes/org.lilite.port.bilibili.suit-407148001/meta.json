@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-407148001",
+    "name": "喵桑 阿米嘎蒂朵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵桑 阿米嘎蒂朵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ea381ae203b4a3efcbd7cd6542bbf1887c35cb0a695e518a70b2d7c2a5c3b9f7",
+    "size": 1384455,
+    "created": "2026-12-10T17:42:52Z",
+    "updated": "2026-12-10T17:42:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B8009D",
+        "dark": "#F584E5"
+    },
+    "hasPreview": true
+}

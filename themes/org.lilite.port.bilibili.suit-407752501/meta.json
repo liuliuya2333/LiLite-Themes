@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-407752501",
+    "name": "苍羽生花",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（苍羽生花、苍羽生花、苍羽生花、苍羽生花）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ded7fe0cd68532f8d0c913a71c16c5b49b1ecaefc6ace45caab1dc6346a7939b",
+    "size": 5899054,
+    "created": "2026-12-10T17:42:53Z",
+    "updated": "2026-12-10T17:42:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3638B6",
+        "dark": "#999AE1"
+    },
+    "hasPreview": true
+}
