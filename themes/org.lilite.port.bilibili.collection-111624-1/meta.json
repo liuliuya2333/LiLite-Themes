@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111624-1",
+    "name": "佐仓织子收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（佐仓织子动态主题、佐仓织子动态点赞、佐仓织子加载动画、佐仓织子进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a9f3caf1eb8949cabc8ff7754b053bf53741e632204bf9fd26c65d70b1cb5dbe",
+    "size": 9432818,
+    "created": "2026-12-10T20:33:17Z",
+    "updated": "2026-12-10T20:33:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D35754",
+        "dark": "#E49796"
+    },
+    "hasPreview": true
+}

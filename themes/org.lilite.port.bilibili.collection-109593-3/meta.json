@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109593-3",
+    "name": "久苍穹东方Project收藏集 · 动态主题套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幻想的苍穹、幻想的苍穹、幻想的苍穹加载动画、幻想的苍穹大小姐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aa8b7a9dd4e60f165e9093178c18a88f4868e065540a55ca4f65051d6e686f6e",
+    "size": 10338053,
+    "created": "2026-12-10T20:32:58Z",
+    "updated": "2026-12-10T20:32:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#937D00",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

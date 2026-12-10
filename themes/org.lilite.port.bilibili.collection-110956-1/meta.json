@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110956-1",
+    "name": "塞拉菲娜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（塞拉菲娜个性主题、塞拉菲娜点赞、塞拉菲娜加载动画、塞拉菲娜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1388c3c631a435f8a319d4cac9254feab91cfae7711930e67503d14a6b45c167",
+    "size": 5307242,
+    "created": "2026-12-10T20:33:03Z",
+    "updated": "2026-12-10T20:33:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C23000",
+        "dark": "#F5A084"
+    },
+    "hasPreview": true
+}

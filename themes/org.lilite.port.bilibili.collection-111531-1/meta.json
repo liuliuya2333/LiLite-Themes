@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111531-1",
+    "name": "胜利女神冬日宴会",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（胜利女神冬日宴会个性主题、胜利女神冬日宴会动态点赞、胜利女神冬日宴会加载动画、胜利女神冬日宴会进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9e544f1441b15ae4d3daf9b51d642356002d36eafccb6999847c1cca2489e0e6",
+    "size": 3838885,
+    "created": "2026-12-10T20:33:15Z",
+    "updated": "2026-12-10T20:33:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9369E9",
+        "dark": "#C0A7F2"
+    },
+    "hasPreview": true
+}

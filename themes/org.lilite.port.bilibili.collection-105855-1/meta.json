@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105855-1",
+    "name": "海月之纱·纱奈Sana收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（纱奈_Sana个性主题、纱奈_Sana点赞、纱奈_Sana加载动画、纱奈_Sana进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a419b92b00ccb8ce7ee4c9d630eaed0bec7b3ae0cfbbf68e1edc6a02ffec0dbc",
+    "size": 13967852,
+    "created": "2026-12-10T20:32:53Z",
+    "updated": "2026-12-10T20:32:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#84820C",
+        "dark": "#F5F390"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110616-1",
+    "name": "彼岸之诗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（彼岸之诗、彼岸、彼岸加载、彼岸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ec09bcb5e4c3a72d3933791d4fc1fea233bbe3268f354178adfa2a3c4cd8dc0a",
+    "size": 8581110,
+    "created": "2026-12-10T20:33:00Z",
+    "updated": "2026-12-10T20:33:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0087E1",
+        "dark": "#DAEEFC"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111286-1",
+    "name": "-情绾-收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（绾安好梦个性主题、绾安好梦点赞、绾安好梦加载、绾安好梦进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7779862900012290855c3d4b6d594b2cca342d18ed29e7a915df208e0789c516",
+    "size": 4823514,
+    "created": "2026-12-10T20:33:10Z",
+    "updated": "2026-12-10T20:33:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CC7383",
+        "dark": "#DC9EA9"
+    },
+    "hasPreview": true
+}

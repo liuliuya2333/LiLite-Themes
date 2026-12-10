@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111324-1",
+    "name": "五等分的新娘∬",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（五等分的新娘、五等分的新娘动态点赞、五等分的新娘加载动画、五等分的新娘进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ea4984a04d814c77edefe26ac3f977be8271a1d5d6c0e328da9495282e594d7f",
+    "size": 5348897,
+    "created": "2026-12-10T20:33:11Z",
+    "updated": "2026-12-10T20:33:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E82E6D",
+        "dark": "#F288AC"
+    },
+    "hasPreview": true
+}
