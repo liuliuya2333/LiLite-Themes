@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-418047901",
+    "name": "巳栖影",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Yvaine可可、Yvaine可可、Yvaine可可、Yvaine可可）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "878a2895ff5249f968af5b7ac057c7d723a5eeff9ed5bc8690e82b2b5795e585",
+    "size": 6945984,
+    "created": "2026-12-10T17:26:19Z",
+    "updated": "2026-12-10T17:26:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4C918B",
+        "dark": "#B3D7D4"
+    },
+    "hasPreview": true
+}

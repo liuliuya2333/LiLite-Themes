@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-422345401",
+    "name": "星辰Yawn·少年的奇幻之旅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星辰Yawn个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b06f7b99e0baf778bc8b587791e17807751c1aa60a34fab5190216818119657",
+    "size": 4400533,
+    "created": "2026-12-10T17:26:22Z",
+    "updated": "2026-12-10T17:26:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

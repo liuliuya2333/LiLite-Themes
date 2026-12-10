@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417353001",
+    "name": "希罗·星辉长明",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（希罗和早鳰的魔法阁楼、希罗和早鳰的魔法阁楼、希罗和早鳰的魔法阁楼、希罗和早鳰的魔法阁楼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2ede141a67cc14bf1a48fd36ff6cd71b9b7675f42575883efa92b5737b4bd274",
+    "size": 7246825,
+    "created": "2026-12-10T17:26:17Z",
+    "updated": "2026-12-10T17:26:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#36393E",
+        "dark": "#B8BCC1"
+    },
+    "hasPreview": true
+}

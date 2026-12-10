@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-419549201",
+    "name": "妙脆角小猫甜品店",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（妙脆角小猫甜品店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4552f8d75edb51455c6e93cd2365f4e818939fc8235a0d2d15e6b7f9ffd756bf",
+    "size": 2262899,
+    "created": "2026-12-10T17:26:19Z",
+    "updated": "2026-12-10T17:26:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4F3B35",
+        "dark": "#CAB6B0"
+    },
+    "hasPreview": true
+}

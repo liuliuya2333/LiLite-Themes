@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417349701",
+    "name": "YM_057·实验与梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（YM_057、YM_057、YM_057、YM_057）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d77f81b579a4a7a331b9e17f4cb8a6afbd374e9fcfb17939249404e79e8457b5",
+    "size": 4805491,
+    "created": "2026-12-10T17:26:16Z",
+    "updated": "2026-12-10T17:26:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2D4238",
+        "dark": "#B0C9BD"
+    },
+    "hasPreview": true
+}

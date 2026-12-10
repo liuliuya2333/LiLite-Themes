@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-417358301",
+    "name": "云鳞栖梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（滇中小青龙、滇中小青龙、滇中小青龙、滇中小青龙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8477c46cfde49afbda9fd012eeea29667f17547b241ab7d5f6e81e782edfcc0d",
+    "size": 12273474,
+    "created": "2026-12-10T17:26:17Z",
+    "updated": "2026-12-10T17:26:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#16083C",
+        "dark": "#A58AEF"
+    },
+    "hasPreview": true
+}

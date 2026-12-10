@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-421155001",
+    "name": "池奈伶rei·莓梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（池奈伶rei装扮个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "49c8a147835f2c88069342e31d0afc4e80c5954a754910e39a529b7916bb051d",
+    "size": 6028840,
+    "created": "2026-12-10T17:26:21Z",
+    "updated": "2026-12-10T17:26:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5669C6",
+        "dark": "#9CA7DE"
+    },
+    "hasPreview": true
+}

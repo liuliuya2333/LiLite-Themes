@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-421054301",
+    "name": "日向葵 永恒告白",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（永恒告白、永恒告白、永恒告白、永恒告白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22ea1b9f2a1050ee370bda9ebc3e439fbd00e27042e4320f5625130b7068b9c0",
+    "size": 12809768,
+    "created": "2026-12-10T17:26:21Z",
+    "updated": "2026-12-10T17:26:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0D63A3",
+        "dark": "#84C5F5"
+    },
+    "hasPreview": true
+}
