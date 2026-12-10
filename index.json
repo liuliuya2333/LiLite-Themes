@@ -1,8 +1,44 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T13:07:37Z",
-  "commit": "5512f9af474359677834cf3d6c00d748a992d877",
+  "generated": "2026-12-10T15:05:51Z",
+  "commit": "050d954133d40b5b8e41c3e838e146dea88f5de9",
   "themes": [
+    {
+      "id": "studio.hongxi.the-editorial",
+      "name": "THE EDITORIAL",
+      "author": "泓西 × OpenAI",
+      "version": "1.0.0",
+      "description": "独立文化杂志式的轻哩：象牙纸、炭黑与牛血红。原创几何字形、天体观测图版与排印动效。含日间 / 夜间完整方案。需要 LiLite 1.0.70+。",
+      "sha256": "8e0c8062fc298865c692ef31fb748ceba80fbe52050f95e92f7dc2eaded3c7f3",
+      "size": 663575,
+      "created": "2026-12-10T15:05:25Z",
+      "updated": "2026-12-10T15:05:25Z",
+      "uploader": {
+        "mid": 1770916806,
+        "name": "Stillward",
+        "face": "https://i0.hdslb.com/bfs/face/aa3d83552d942fe22033d8029751900a029fd7e6.jpg",
+        "level": 5
+      },
+      "hidden": false,
+      "layout": {
+        "tabLabels": "shown",
+        "mineHeader": "fullBleed",
+        "cards": "glass",
+        "font": "serif"
+      },
+      "accent": {
+        "light": "#782F35",
+        "dark": "#DA9C9F"
+      },
+      "page": {
+        "light": "#F2EFE7E8",
+        "dark": "#161817E8"
+      },
+      "hasPreview": true,
+      "pack": "themes/studio.hongxi.the-editorial/pack.lilitetheme",
+      "preview": "themes/studio.hongxi.the-editorial/preview.png",
+      "downloads": 0
+    },
     {
       "id": "com.pythonide.seaside-local",
       "name": "暹罗厘普·云边列车",
