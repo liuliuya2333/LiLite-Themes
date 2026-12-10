@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-135106001",
+    "name": "洛九三",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（精灵洛九三、精灵洛九三、精灵洛九三、精灵洛九三）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8095f9ec065fb23f5ff4eb0cc82948a4f71624076860913277bfe1d232bcd3e2",
+    "size": 8238830,
+    "created": "2026-12-10T20:39:52Z",
+    "updated": "2026-12-10T20:39:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#998700",
+        "dark": "#F5E884"
+    },
+    "hasPreview": true
+}

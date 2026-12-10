@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200631101",
+    "name": "布偶的报恩",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（布偶的报恩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2177760d6709b2cc10d62f8f5e643f17bc826bd7e65a91fdd47883363456e288",
+    "size": 2567115,
+    "created": "2026-12-10T20:40:01Z",
+    "updated": "2026-12-10T20:40:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AB7F12",
+        "dark": "#F2D487"
+    },
+    "hasPreview": true
+}

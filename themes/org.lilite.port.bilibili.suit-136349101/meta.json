@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-136349101",
+    "name": "向日葵与猫猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（向日葵与猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "19cbd28d8ffcd9d9916bfb153413a35f77e7373d2830e1018b0788f40e40bf8e",
+    "size": 2855411,
+    "created": "2026-12-10T20:39:59Z",
+    "updated": "2026-12-10T20:39:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D43929",
+        "dark": "#E99890"
+    },
+    "hasPreview": true
+}

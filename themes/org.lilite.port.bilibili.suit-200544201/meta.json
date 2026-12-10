@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200544201",
+    "name": "一堆鲨鲨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一堆鲨鲨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8f5e9c15a2beb7a2b337db4a8127b330b05f5c560c0881704edb8a71245d5e0c",
+    "size": 2118054,
+    "created": "2026-12-10T20:40:01Z",
+    "updated": "2026-12-10T20:40:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0D7EA4",
+        "dark": "#84D9F5"
+    },
+    "hasPreview": true
+}

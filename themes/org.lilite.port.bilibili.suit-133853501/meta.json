@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-133853501",
+    "name": "集合啦STN",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（屎蛋loading、集合啦stn、集合啦stn2、屎蛋点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3cfebf9b02c43e0fa5d5db7cc9aaf3a73965db1a1579dc203f14512b513f922a",
+    "size": 6148189,
+    "created": "2026-12-10T20:39:44Z",
+    "updated": "2026-12-10T20:39:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AB7500",
+        "dark": "#F5D184"
+    },
+    "hasPreview": true
+}

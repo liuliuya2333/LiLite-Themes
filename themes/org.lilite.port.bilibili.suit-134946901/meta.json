@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134946901",
+    "name": "恩骨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恩骨加载动画、恩骨进度条、恩骨主题、恩骨点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9925df04cf04409de4c8922432f1248a40b2fbe3fb6b62b93f37260993c0b1e4",
+    "size": 8859985,
+    "created": "2026-12-10T20:39:52Z",
+    "updated": "2026-12-10T20:39:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

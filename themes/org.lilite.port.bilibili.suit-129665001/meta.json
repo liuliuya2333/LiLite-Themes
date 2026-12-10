@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129665001",
+    "name": "温之九爱的圣诞邀约",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（温之九爱的圣诞邀约、温之九爱的圣诞邀约、温之九爱的圣诞邀约2、温之九爱的圣诞邀约）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "66d20a67c4b0279428cb5408c4fae0d35e52aba7f542a8f66d88615d5e42ad80",
+    "size": 9930626,
+    "created": "2026-12-10T20:39:34Z",
+    "updated": "2026-12-10T20:39:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AC7662",
+        "dark": "#D1B3A8"
+    },
+    "hasPreview": true
+}

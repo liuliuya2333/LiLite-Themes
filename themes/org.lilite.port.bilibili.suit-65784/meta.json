@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-65784",
+    "name": "新网球王子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新网球王子、新网球王子、新网球王子、新网球王子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c0d75b646dcd4a425d754ee702f22a61727563bb67c6d1ff79086b85b93f9bf8",
+    "size": 3036641,
+    "created": "2026-12-10T20:40:04Z",
+    "updated": "2026-12-10T20:40:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#31789F",
+        "dark": "#9AC7E0"
+    },
+    "hasPreview": true
+}

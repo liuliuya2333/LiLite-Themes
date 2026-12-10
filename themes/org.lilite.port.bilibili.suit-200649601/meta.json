@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200649601",
+    "name": "一加一等于哈基米",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一加一等于哈基米）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fa6f19db76b849d5875163fc464fafcfe856e1c94f44d84eaff46d9172321a86",
+    "size": 1464799,
+    "created": "2026-12-10T20:40:01Z",
+    "updated": "2026-12-10T20:40:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#471B3A",
+        "dark": "#DA9FC9"
+    },
+    "hasPreview": true
+}

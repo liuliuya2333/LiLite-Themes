@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134455701",
+    "name": "犬川面面Miami",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（犬川面面Miami）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fb7dafec4ec3f47b3a8792300525a409a15dfde29012824a8085d37a0cbcdf97",
+    "size": 3361274,
+    "created": "2026-12-10T20:39:47Z",
+    "updated": "2026-12-10T20:39:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CF588F",
+        "dark": "#E298BA"
+    },
+    "hasPreview": true
+}

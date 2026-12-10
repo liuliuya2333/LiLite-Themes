@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134960601",
+    "name": "诺子喵呜·心灵的窗户",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（诺子喵呜加载、诺子喵呜进度条、诺子喵呜、诺子喵呜点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "63a3a1e1db54bddee1c74fd2c725ddba9091ea5c459a26e9071a865c92ecf4d0",
+    "size": 4973220,
+    "created": "2026-12-10T20:39:52Z",
+    "updated": "2026-12-10T20:39:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#25639E",
+        "dark": "#94BEE6"
+    },
+    "hasPreview": true
+}

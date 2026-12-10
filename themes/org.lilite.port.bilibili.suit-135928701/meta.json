@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-135928701",
+    "name": "国风·柿柿如意熊猫娘",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（中华熊猫娘改）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "814c5a6e5602dd05eabe3110bffc398025c3eef76ecee649f154944e526cfe44",
+    "size": 3999877,
+    "created": "2026-12-10T20:39:56Z",
+    "updated": "2026-12-10T20:39:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CE6005",
+        "dark": "#F5B884"
+    },
+    "hasPreview": true
+}

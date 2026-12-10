@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-130568501",
+    "name": "猫屋敷梨梨",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫屋敷梨梨、猫屋敷梨梨、猫屋敷梨梨、猫屋敷梨梨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d28d089a9707bbc64b0ae844b9fbdbb8f6b0c758a53a2cc0ad26d67deac727ed",
+    "size": 8757914,
+    "created": "2026-12-10T20:39:35Z",
+    "updated": "2026-12-10T20:39:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9278C5",
+        "dark": "#EEEAF6"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-133829201",
+    "name": "甜萌兔团子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奶兔团子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a9f181b4d26ec91e508128297215c2625f21c90e5e042fdb756983b13bd4eca5",
+    "size": 2988637,
+    "created": "2026-12-10T20:39:43Z",
+    "updated": "2026-12-10T20:39:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FB38C4",
+        "dark": "#F584D5"
+    },
+    "hasPreview": true
+}

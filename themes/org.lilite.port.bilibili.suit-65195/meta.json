@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-65195",
+    "name": "尤文图斯 尤点意思",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（尤文图斯 尤点意思）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eafb17e9fa0b2e2ed0e10b9bbfaeb996d2587b8c82e6f02219538ad9219926ed",
+    "size": 3948658,
+    "created": "2026-12-10T20:40:03Z",
+    "updated": "2026-12-10T20:40:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A37F08",
+        "dark": "#F5DA84"
+    },
+    "hasPreview": true
+}

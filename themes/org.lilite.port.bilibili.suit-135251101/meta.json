@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-135251101",
+    "name": "重生之吗喽上班",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（重生之吗喽上班）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "163c3108894f89e40c6828afb58a861b86d2f545929caf26456024d5edac291b",
+    "size": 1534396,
+    "created": "2026-12-10T20:39:53Z",
+    "updated": "2026-12-10T20:39:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#433E3E",
+        "dark": "#BFBABA"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-128446801",
+    "name": "Cher雪小小·偶像的魔法奇遇",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（cher雪小小）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5af58a9f64d2b4836e41898b7345ddd8699b428f84292a436e23485267bbbfe0",
+    "size": 2828051,
+    "created": "2026-12-10T20:39:34Z",
+    "updated": "2026-12-10T20:39:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#330C0C",
+        "dark": "#E69494"
+    },
+    "hasPreview": true
+}

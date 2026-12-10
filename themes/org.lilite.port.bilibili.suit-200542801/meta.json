@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200542801",
+    "name": "Biubiu小队弹弹兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Biubiu小队弹弹兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "76959b903b43a6397e1d6627c576e520a6fea8cd77b576b440657f9e515ff3ff",
+    "size": 1421274,
+    "created": "2026-12-10T20:40:00Z",
+    "updated": "2026-12-10T20:40:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D55B28",
+        "dark": "#EAAA8F"
+    },
+    "hasPreview": true
+}

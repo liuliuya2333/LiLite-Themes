@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134546401",
+    "name": "龙龙敖呜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（龙龙敖呜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "870c374fa0030daaca7313b9d9a34f8086d9616e195023b564d33e0f17e2e88f",
+    "size": 2495642,
+    "created": "2026-12-10T20:39:48Z",
+    "updated": "2026-12-10T20:39:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A47401",
+        "dark": "#F5D484"
+    },
+    "hasPreview": true
+}

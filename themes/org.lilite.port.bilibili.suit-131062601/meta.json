@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-131062601",
+    "name": "随一Suiii",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（随一Suiii、随一Suiii、随一Suiii·闪闪偶像、随一Suiii）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6c8e19a1ae71667ae5e4a78f18c2bbfd2f60725df43b6ce6ec09a3bd21dde31c",
+    "size": 8090907,
+    "created": "2026-12-10T20:39:36Z",
+    "updated": "2026-12-10T20:39:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B8124A",
+        "dark": "#F48DB0"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-129830601",
+    "name": "小鸟游杏子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小鸟游杏子加载动画、小鸟游杏子进度条、小鸟游杏子个性主题、小鸟游杏子动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8e1c5e6e1ccf8c74089abf9cf130f8891068b65b0c17a5a9946bdf5d3f9f02b8",
+    "size": 7817357,
+    "created": "2026-12-10T20:39:35Z",
+    "updated": "2026-12-10T20:39:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#835C65",
+        "dark": "#C8B1B6"
+    },
+    "hasPreview": true
+}

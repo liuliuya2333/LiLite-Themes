@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-134229801",
+    "name": "甜亚绵绵羊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜亚绵绵羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a3ceed2bdd9be2298935021c5eb11cceaba496634882fdf20a95aae6d723e674",
+    "size": 2694229,
+    "created": "2026-12-10T20:39:45Z",
+    "updated": "2026-12-10T20:39:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6B6A6A",
+        "dark": "#BDBCBC"
+    },
+    "hasPreview": true
+}

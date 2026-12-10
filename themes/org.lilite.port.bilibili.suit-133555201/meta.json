@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-133555201",
+    "name": "叶河黎·冬日精灵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（叶子加载、小叶子进度条、小叶子、叶子点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9c796218c34cbc6c5a94c4edc50494aa38a0b56f61e1fd06fcefbc5ffa615423",
+    "size": 5422892,
+    "created": "2026-12-10T20:39:43Z",
+    "updated": "2026-12-10T20:39:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#787F36",
+        "dark": "#D2D7A2"
+    },
+    "hasPreview": true
+}

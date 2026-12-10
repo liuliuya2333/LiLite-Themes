@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-133352201",
+    "name": "熬夜冠军",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（熬夜冠军）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "be4205bf02cb628a53269471e6a7808f3e2f99a02c277adbb48346193dc6c278",
+    "size": 2190015,
+    "created": "2026-12-10T20:39:40Z",
+    "updated": "2026-12-10T20:39:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A27801",
+        "dark": "#F7DE97"
+    },
+    "hasPreview": true
+}
