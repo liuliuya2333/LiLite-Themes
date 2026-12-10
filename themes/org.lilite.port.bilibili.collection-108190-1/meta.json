@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108190-1",
+    "name": "魔女秘境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔女秘境、魔女秘境、魔女秘境、魔女秘境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6634b2b263812dd09dc31e53844a4c3da0491d25b1aafa6a23a660158201703c",
+    "size": 7135297,
+    "created": "2026-12-10T22:54:35Z",
+    "updated": "2026-12-10T22:54:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A77800",
+        "dark": "#F6DA91"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106579-1",
+    "name": "白诗南_ivy·飨欲盛宴",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白诗南飨欲盛宴、白诗南飨欲盛宴、白诗南飨欲盛宴、白诗南飨欲盛宴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "78feee35c72289a759de6fc9955bebae56d539a7a8391a9461c8d023a707c980",
+    "size": 6432974,
+    "created": "2026-12-10T22:54:29Z",
+    "updated": "2026-12-10T22:54:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4F4A67",
+        "dark": "#B6B2C8"
+    },
+    "hasPreview": true
+}

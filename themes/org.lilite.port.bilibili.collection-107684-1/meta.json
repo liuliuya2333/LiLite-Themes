@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107684-1",
+    "name": "丝塔莉·繁星缀梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（丝塔莉个性主题、丝塔莉动态点赞、丝塔莉加载动画、丝塔莉进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "76dde88229c86d47332c6780e51e369a9b915881e3ff045828df497c623f9ade",
+    "size": 9709997,
+    "created": "2026-12-10T22:54:31Z",
+    "updated": "2026-12-10T22:54:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C37700",
+        "dark": "#F5C984"
+    },
+    "hasPreview": true
+}

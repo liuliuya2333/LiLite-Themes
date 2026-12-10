@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108261-1",
+    "name": "幻笺集 一颗小兔娘",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幻笺集 一颗小兔娘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a646ebb7b6cbd3b231d246bdc3834fa3420928480548635a33abb3560052c574",
+    "size": 4775955,
+    "created": "2026-12-10T22:54:36Z",
+    "updated": "2026-12-10T22:54:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B80000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

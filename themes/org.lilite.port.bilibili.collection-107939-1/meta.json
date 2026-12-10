@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107939-1",
+    "name": "鲲吞天下之掌门归来",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鲲吞天下之掌门归来、鲲吞天下之掌门归来、鲲吞天下之掌门归来、鲲吞天下之掌门归来）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3d137f7ea096321a8621eff90930736219d62bc6488986b024085ae3180483fa",
+    "size": 3669374,
+    "created": "2026-12-10T22:54:31Z",
+    "updated": "2026-12-10T22:54:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#072555",
+        "dark": "#84B0F5"
+    },
+    "hasPreview": true
+}

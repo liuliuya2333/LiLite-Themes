@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103508-1",
+    "name": "蜡笔小新-悠闲假期-小新的玩具世界",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蜡笔小新dlc2主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ea880ceb02de5c1f42f0efce1db499010bd9444aeecc4bf13ae4cf8fcbe627e7",
+    "size": 2193664,
+    "created": "2026-12-10T22:54:27Z",
+    "updated": "2026-12-10T22:54:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E4701A",
+        "dark": "#F1B588"
+    },
+    "hasPreview": true
+}

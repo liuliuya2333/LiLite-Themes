@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108547-1",
+    "name": "ReNus",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（ReNus）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bd33bae2de6135f0f025b52384d43cc4bb6af6fa18ea27c263129b9cb57ef008",
+    "size": 6041412,
+    "created": "2026-12-10T22:54:40Z",
+    "updated": "2026-12-10T22:54:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#997B00",
+        "dark": "#F7E497"
+    },
+    "hasPreview": true
+}
