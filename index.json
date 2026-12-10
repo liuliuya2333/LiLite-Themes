@@ -1,8 +1,37 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T01:44:05Z",
-  "commit": "bfb5b5548939e9e4b58020c451f707c88373c66d",
+  "generated": "2026-12-10T03:28:47Z",
+  "commit": "6d5f8c18c621cb53d4622d08a59be92225f994c1",
   "themes": [
+    {
+      "id": "org.lilite.port.bilibili.luoxiaohei-5127",
+      "name": "罗小黑战记（官方装扮移植）",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.3",
+      "description": "移植自哔哩哔哩官方「罗小黑战记」个性装扮（装扮 5127，套装 5128）：首页头图、底栏背景与五个底栏图标、我的页头图（从屏幕顶端铺满）、小黑加载动画和下拉刷新（照官方原样：官方 20 帧打滚动画按原速每秒 20 帧播放，下拉时露出小黑，拉过阈值后一直打滚）和进度条小黑头（拖动时眨眼的动画也转成了帧条）。官方装扮只有浅色，深色模式下的图片由原图压暗得到。素材版权归哔哩哔哩及版权方，仅供个人使用，请勿传播。",
+      "sha256": "80fd34efd446fb89bb4b51b884179ceedca1297f166bca0bcbb59da31d71f870",
+      "size": 1281615,
+      "created": "2026-12-10T03:28:25Z",
+      "updated": "2026-12-10T03:28:25Z",
+      "uploader": {
+        "mid": 504776181,
+        "name": "柳柳lalue",
+        "face": "https://i0.hdslb.com/bfs/face/074f95be086b1d6b7abe1ce74ecdcdc3ba1f82f1.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#3980AE",
+        "dark": "#6FBCE2"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.luoxiaohei-5127/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.luoxiaohei-5127/preview.png",
+      "downloads": 0
+    },
     {
       "id": "org.navy.cinnabar-paper",
       "name": "丹砂素笺",
