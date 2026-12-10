@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-300761101",
+    "name": "2025会超棒的",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2025会超棒的）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d143443f1ed03048eb7ea3a84101a0246810b6bb6954e2782d5747e476a0dc26",
+    "size": 3360804,
+    "created": "2026-12-10T18:49:19Z",
+    "updated": "2026-12-10T18:49:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#918400",
+        "dark": "#F5EB84"
+    },
+    "hasPreview": true
+}

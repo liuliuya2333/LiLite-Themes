@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-122751401",
+    "name": "HANGFOOK涂鸦小动物",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（HANGFOOK涂鸦小动物）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "001860079ff96581b54ce48d3e14fca8269d3323378385ce18b5435d645e79dc",
+    "size": 1483878,
+    "created": "2026-12-10T18:48:49Z",
+    "updated": "2026-12-10T18:48:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#358E60",
+        "dark": "#9FDBBC"
+    },
+    "hasPreview": true
+}

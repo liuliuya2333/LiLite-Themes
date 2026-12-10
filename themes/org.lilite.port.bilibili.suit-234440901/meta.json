@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-234440901",
+    "name": "微醺百分之40",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（微醺百分之40）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3b888c9550f4d9c1e1f94722ad760cfbce6f4aa82d00198c15e179b8a1ff7daa",
+    "size": 2952230,
+    "created": "2026-12-10T18:49:07Z",
+    "updated": "2026-12-10T18:49:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A47E04",
+        "dark": "#F8E7AF"
+    },
+    "hasPreview": true
+}

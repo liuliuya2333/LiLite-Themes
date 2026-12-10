@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-302030001",
+    "name": "卡皮巴拉·踏雪寻梅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡皮巴拉·踏雪寻梅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3e3cefdfdbd115ff094d4b5c195a6c949db037033810028e0a8bf1f80256b8b6",
+    "size": 4080628,
+    "created": "2026-12-10T18:49:24Z",
+    "updated": "2026-12-10T18:49:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A5620A",
+        "dark": "#F5C484"
+    },
+    "hasPreview": true
+}

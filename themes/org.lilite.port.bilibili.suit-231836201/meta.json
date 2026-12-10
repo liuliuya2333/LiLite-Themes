@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-231836201",
+    "name": "红梅映雪·小黑猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（红墙映雪·小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d266330734c253576e668afc04b0f82bd65f77b0030597e1ad88697bc80043d2",
+    "size": 3564948,
+    "created": "2026-12-10T18:48:53Z",
+    "updated": "2026-12-10T18:48:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B96E59",
+        "dark": "#D8AEA2"
+    },
+    "hasPreview": true
+}

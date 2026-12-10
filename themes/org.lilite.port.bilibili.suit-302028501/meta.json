@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-302028501",
+    "name": "nono狗·藕粉甜心",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（nono狗·藕粉甜心）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "058e81d68ecf09d937c080bdd2ec0178b94bf7ee7e9455a4e494d695a6206957",
+    "size": 1890551,
+    "created": "2026-12-10T18:49:24Z",
+    "updated": "2026-12-10T18:49:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BC6981",
+        "dark": "#D6A3B2"
+    },
+    "hasPreview": true
+}

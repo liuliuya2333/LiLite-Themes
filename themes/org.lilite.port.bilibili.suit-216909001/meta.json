@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-216909001",
+    "name": "春日限",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（day、春日限2、春日限、春日限）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2eb44e4fb8503f5a497a539a8a95966ced8caf13484b3120ac9c67015e2c2636",
+    "size": 8397963,
+    "created": "2026-12-10T18:48:51Z",
+    "updated": "2026-12-10T18:48:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AD7A00",
+        "dark": "#F5D384"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-71697",
+    "name": "炽焰天穹半周年纪念个性装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（炽焰天穹半周年、炽焰天穹半周年进度条、炽焰天穹半周年主题、炽焰天穹半周年动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2cf29b6586d6a58604c46adecadbb92400485b61e50f2a6c0e971bae36234036",
+    "size": 8348693,
+    "created": "2026-12-10T18:49:26Z",
+    "updated": "2026-12-10T18:49:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6D5A4C",
+        "dark": "#C9BBB1"
+    },
+    "hasPreview": true
+}

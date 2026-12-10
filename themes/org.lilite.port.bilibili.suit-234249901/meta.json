@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-234249901",
+    "name": "咩咩收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咩咩收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7da34177c0ef234e1b16105ff321be38ab8be88ea46ebd81d6cdf993bc4afac0",
+    "size": 1209113,
+    "created": "2026-12-10T18:49:06Z",
+    "updated": "2026-12-10T18:49:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#395AA3",
+        "dark": "#A1B4DE"
+    },
+    "hasPreview": true
+}

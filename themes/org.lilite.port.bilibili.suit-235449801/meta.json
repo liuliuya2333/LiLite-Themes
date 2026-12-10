@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-235449801",
+    "name": "兔记蛋糕铺",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔记蛋糕铺）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e09b881f582dc2aebc1c434bb54e0ac56fc2a11fc077206687a136309bce3b47",
+    "size": 770593,
+    "created": "2026-12-10T18:49:11Z",
+    "updated": "2026-12-10T18:49:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#317C9A",
+        "dark": "#9ACBDF"
+    },
+    "hasPreview": true
+}

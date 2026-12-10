@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-235922301",
+    "name": "花禧Rosa",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花禧Rosa、花禧Rosa、花禧Rosa、花禧Rosa）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bb047ff0a6519f1704f2b3ff2d6e9e941329acf916dad23c3b03d9151c7617c1",
+    "size": 8625213,
+    "created": "2026-12-10T18:49:13Z",
+    "updated": "2026-12-10T18:49:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A52B55",
+        "dark": "#E496B1"
+    },
+    "hasPreview": true
+}

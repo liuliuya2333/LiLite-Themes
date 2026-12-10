@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-232329001",
+    "name": "星语星愿2.0",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星语星愿2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "92db2a8df5fc5d3468227280c511ad59ae9a7c118141d58ab644a680c5259440",
+    "size": 3226278,
+    "created": "2026-12-10T18:48:55Z",
+    "updated": "2026-12-10T18:48:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B6740E",
+        "dark": "#F7D299"
+    },
+    "hasPreview": true
+}

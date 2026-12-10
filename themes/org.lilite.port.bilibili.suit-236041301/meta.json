@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-236041301",
+    "name": "nono狗·烘焙面包坊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（nono狗烘焙面包坊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bcd85cac40f32a929e859d78190b12f49e22a18fcdd9a260f770f60a1b470ec2",
+    "size": 2622829,
+    "created": "2026-12-10T18:49:15Z",
+    "updated": "2026-12-10T18:49:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#161616",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

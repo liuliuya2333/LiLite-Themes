@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-233729701",
+    "name": "萌趣卡皮巴拉",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌趣卡皮巴拉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0ed47c5e87f3ba446c9348f0c5a1655a8aae275c5bcbb3b683d7ab37819d5248",
+    "size": 1026629,
+    "created": "2026-12-10T18:49:02Z",
+    "updated": "2026-12-10T18:49:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B77900",
+        "dark": "#F7D696"
+    },
+    "hasPreview": true
+}

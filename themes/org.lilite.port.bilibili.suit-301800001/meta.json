@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-301800001",
+    "name": "兔兔春日盛典",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔兔春日盛典）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "adc948d8268886c062dd339d8cc11e21c8d2f7c0b13ccc4c1349dc11990f3b55",
+    "size": 7475868,
+    "created": "2026-12-10T18:49:23Z",
+    "updated": "2026-12-10T18:49:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#898608",
+        "dark": "#F5F386"
+    },
+    "hasPreview": true
+}

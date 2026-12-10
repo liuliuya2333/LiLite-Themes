@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-233246501",
+    "name": "欢乐创业人",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（欢乐创业人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "02c4e93006783784d2a666749a89082fa81f0bb7e7a78f2f086e046d9fe2108f",
+    "size": 1279718,
+    "created": "2026-12-10T18:49:00Z",
+    "updated": "2026-12-10T18:49:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#997500",
+        "dark": "#F5DB84"
+    },
+    "hasPreview": true
+}

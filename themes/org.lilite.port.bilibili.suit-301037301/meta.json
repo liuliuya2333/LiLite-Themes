@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-301037301",
+    "name": "菲宝的小丑日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菲宝的小丑日记、菲宝的小丑日记、菲宝的小丑日记、菲宝的小丑日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a6842aee7f150208fb9f47005292856d9b6bdbc6f78f64040ceae877d7ab384e",
+    "size": 4781658,
+    "created": "2026-12-10T18:49:21Z",
+    "updated": "2026-12-10T18:49:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E25B00",
+        "dark": "#F5B284"
+    },
+    "hasPreview": true
+}

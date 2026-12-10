@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-300251901",
+    "name": "艾露可个性装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（艾露可第一弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "68621bde17292ff1d9a900f4e7a779478bd307ac68cdaf8f6ebb29a038ec3ae5",
+    "size": 3067488,
+    "created": "2026-12-10T18:49:18Z",
+    "updated": "2026-12-10T18:49:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#180202",
+        "dark": "#F58585"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-232755201",
+    "name": "萌宠在成博-宠游成都",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌宠在成博-宠游成都）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b35c1f7de499c10ef8540109cf59d02b6d036c2eb826d652436feb01ef65ae78",
+    "size": 2203909,
+    "created": "2026-12-10T18:48:57Z",
+    "updated": "2026-12-10T18:48:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#32807D",
+        "dark": "#A0DAD8"
+    },
+    "hasPreview": true
+}

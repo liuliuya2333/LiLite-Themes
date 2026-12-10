@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-232048701",
+    "name": "鸣潮群星交错集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鸣潮群星交错集、鸣潮群星交错集、鸣潮群星交错集、鸣潮群星交错集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "44351f73e029ad864b3a3a9cfa1224b48af5289cba1bfb39c9c0530e485a438e",
+    "size": 8847174,
+    "created": "2026-12-10T18:48:55Z",
+    "updated": "2026-12-10T18:48:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C57009",
+        "dark": "#FADFBE"
+    },
+    "hasPreview": true
+}

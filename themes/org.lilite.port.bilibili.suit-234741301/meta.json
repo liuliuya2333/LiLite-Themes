@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-234741301",
+    "name": "兔子病院",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔子病院）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b6103e430f6699278be4e4d3bcb9571e3d26c59a9b6c5a3ecd5504462182ce53",
+    "size": 355952,
+    "created": "2026-12-10T18:49:09Z",
+    "updated": "2026-12-10T18:49:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B81F72",
+        "dark": "#EC8EC0"
+    },
+    "hasPreview": true
+}

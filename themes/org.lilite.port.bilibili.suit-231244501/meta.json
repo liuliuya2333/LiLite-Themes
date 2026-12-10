@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-231244501",
+    "name": "花花·小熊星",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花花·小熊星、花花·小熊星、花花·小熊星、花花·小熊星）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3be279a680697dfd77c9f6d03f82f8948ad811740284173c4ec504ac16a121c9",
+    "size": 4057023,
+    "created": "2026-12-10T18:48:52Z",
+    "updated": "2026-12-10T18:48:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E95262",
+        "dark": "#F08994"
+    },
+    "hasPreview": true
+}

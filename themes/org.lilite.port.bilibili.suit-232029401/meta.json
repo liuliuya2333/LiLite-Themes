@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-232029401",
+    "name": "汤圆兔子色的梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（汤圆兔子色的梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ee236bc36fb83ee408fea6d76cbd2d7ee187509e684b09a83674e7955ab08a3a",
+    "size": 2533764,
+    "created": "2026-12-10T18:48:54Z",
+    "updated": "2026-12-10T18:48:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#440000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

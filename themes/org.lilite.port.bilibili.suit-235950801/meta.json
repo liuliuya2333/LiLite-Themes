@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-235950801",
+    "name": "恋音长离",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恋音长离、恋音长离、恋音长离、恋音长离）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0556e876bdbe2d0eef98447d346ba607d0265e79cd837577ab9c4a4882ae3780",
+    "size": 4349474,
+    "created": "2026-12-10T18:49:14Z",
+    "updated": "2026-12-10T18:49:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#01055F",
+        "dark": "#8489F5"
+    },
+    "hasPreview": true
+}

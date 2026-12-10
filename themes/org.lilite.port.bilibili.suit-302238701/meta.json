@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-302238701",
+    "name": "卷卷猫蛇年顺遂",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卷卷猫蛇年顺遂）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4bed710b39e02da3379025f005eb0720b56245835a39fcd6b1bb5b7419d8d46f",
+    "size": 4905368,
+    "created": "2026-12-10T18:49:25Z",
+    "updated": "2026-12-10T18:49:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2A56A6",
+        "dark": "#95B1E4"
+    },
+    "hasPreview": true
+}

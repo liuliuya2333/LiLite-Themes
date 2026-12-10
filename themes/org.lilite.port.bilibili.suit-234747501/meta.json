@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-234747501",
+    "name": "萌萌企鹅酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌萌企鹅酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "79c9d38cbb83d7598bd150b997d44480080e891084392532c515da4d93ceeda5",
+    "size": 1652018,
+    "created": "2026-12-10T18:49:09Z",
+    "updated": "2026-12-10T18:49:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4F98B6",
+        "dark": "#A1C8D8"
+    },
+    "hasPreview": true
+}

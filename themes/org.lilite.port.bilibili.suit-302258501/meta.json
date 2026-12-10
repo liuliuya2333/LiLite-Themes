@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-302258501",
+    "name": "天鹅湖",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（天鹅湖）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "81bec686ce9379d1fcc31e5727f0e01b33bae56c67c8c8adb275f8e19dd61cfb",
+    "size": 1783247,
+    "created": "2026-12-10T18:49:26Z",
+    "updated": "2026-12-10T18:49:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-233148601",
+    "name": "小笨猪-猪泥幸福",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小笨猪-猪泥幸福）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8543a7f8acbdffca3c7434a69abdfccec9ec5b02f5b82338da3ede656aaf125e",
+    "size": 1184085,
+    "created": "2026-12-10T18:48:59Z",
+    "updated": "2026-12-10T18:48:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF4E4E",
+        "dark": "#F69494"
+    },
+    "hasPreview": true
+}
