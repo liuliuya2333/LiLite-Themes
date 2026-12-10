@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-37670",
+    "name": "灵魂潮汐周年庆典",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（灵魂潮汐周年庆典、灵魂潮汐周年庆典、灵魂潮汐周年庆典、灵魂潮汐周年庆典）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "33ab3d4024abebbbbd719ab9a1d6d7384cba566d686d322f88479992db17f9a6",
+    "size": 4717808,
+    "created": "2026-12-10T23:14:59Z",
+    "updated": "2026-12-10T23:14:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BA3499",
+        "dark": "#E297D0"
+    },
+    "hasPreview": true
+}

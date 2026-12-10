@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38841",
+    "name": "RNG·2022LPL出征",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（RNG·2022、RNG·2022LPL出征）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e39b7b055094a4b5ad2600726c64e5c83cb313d1ecefdc6d4e4ced36c4f8b316",
+    "size": 4206617,
+    "created": "2026-12-10T23:15:06Z",
+    "updated": "2026-12-10T23:15:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B97308",
+        "dark": "#F6CC8D"
+    },
+    "hasPreview": true
+}

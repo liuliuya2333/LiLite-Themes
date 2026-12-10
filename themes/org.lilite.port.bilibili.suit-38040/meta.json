@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38040",
+    "name": "魔兽世界 巫妖王之怒",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔兽世界 巫妖王之怒、魔兽世界 巫妖王之怒、魔兽世界 巫妖王之怒、魔兽世界 巫妖王之怒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8f1b585a7b7f91886c063fb28686dfdc8fab0022b65f02572dae842b72e2030e",
+    "size": 3616733,
+    "created": "2026-12-10T23:15:01Z",
+    "updated": "2026-12-10T23:15:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#009092",
+        "dark": "#84F4F5"
+    },
+    "hasPreview": true
+}

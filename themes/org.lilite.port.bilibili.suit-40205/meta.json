@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-40205",
+    "name": "蜜桃猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蜜桃猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "87910381c883b1d2f607628c774dcfbb6ca44770760cff4a91d60cd4b1d801e0",
+    "size": 1336450,
+    "created": "2026-12-10T23:15:14Z",
+    "updated": "2026-12-10T23:15:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F431A",
+        "dark": "#E8B491"
+    },
+    "hasPreview": true
+}

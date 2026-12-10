@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39037",
+    "name": "点满农民相关技能",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（点满农民相关技能、点满农民相关技能、点满农民相关技能、点满农民相关技能）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eacf204f16c727947bad6a4caab1d29ea0d01c1c0a9af92af2b4577d4996ceb1",
+    "size": 5933030,
+    "created": "2026-12-10T23:15:08Z",
+    "updated": "2026-12-10T23:15:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858100",
+        "dark": "#F5F284"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39170",
+    "name": "一二和布布",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一二和布布、一二和布布）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "900bd751948fb176a66d7836f1b04f0732fdf69567253a875cee707126f74562",
+    "size": 1311285,
+    "created": "2026-12-10T23:15:08Z",
+    "updated": "2026-12-10T23:15:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1F573A",
+        "dark": "#9DDCBC"
+    },
+    "hasPreview": true
+}

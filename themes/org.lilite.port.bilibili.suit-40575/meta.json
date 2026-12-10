@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-40575",
+    "name": "小柔Channel",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小柔Channel、小柔Channel、小柔Channel、小柔Channel）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1726c3f31e28fa31638016cc5089b7f95a1e1e35920fbb104fe97fd89f12c46b",
+    "size": 13073419,
+    "created": "2026-12-10T23:15:16Z",
+    "updated": "2026-12-10T23:15:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#009099",
+        "dark": "#84EEF5"
+    },
+    "hasPreview": true
+}

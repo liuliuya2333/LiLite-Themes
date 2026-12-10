@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38606",
+    "name": "纳豆 nado",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（纳豆 nado、纳豆 nado、纳豆 nado、纳豆 nado）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "19d9682117187fad830acf2274184ace1140e9111d5a5d8703b803f997ecda13",
+    "size": 6313761,
+    "created": "2026-12-10T23:15:05Z",
+    "updated": "2026-12-10T23:15:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0A2091",
+        "dark": "#8497F5"
+    },
+    "hasPreview": true
+}

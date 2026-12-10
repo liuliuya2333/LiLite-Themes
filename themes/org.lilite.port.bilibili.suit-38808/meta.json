@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38808",
+    "name": "EDG·2022LPL出征",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（EDG·2022、EDG·2022LPL出征）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a2120b5386ac5c6de6c1e203d9f5e4ddac07b25e7a081eeb85638ca8f19580fa",
+    "size": 3441639,
+    "created": "2026-12-10T23:15:06Z",
+    "updated": "2026-12-10T23:15:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9E100F",
+        "dark": "#F48786"
+    },
+    "hasPreview": true
+}

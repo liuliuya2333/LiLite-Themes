@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-40744",
+    "name": "2233人生百戏·梁祝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（人生百戏-梁祝、2233人生百戏·梁祝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0c8199458d2b97b99cdde58d896cb5b55ad9e5597bcb075f6b9b4b810100e1d7",
+    "size": 3294890,
+    "created": "2026-12-10T23:15:17Z",
+    "updated": "2026-12-10T23:15:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C8140D",
+        "dark": "#F58884"
+    },
+    "hasPreview": true
+}

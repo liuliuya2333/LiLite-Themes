@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38668",
+    "name": "2233人生百戏·牡丹亭",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（人生百戏·牡丹亭、2233人生百戏·牡丹亭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "72d76fcc5a6f2ecd1c257b9e9080cad6db1e7df937f7d3a150a2ea93abe11f05",
+    "size": 4899260,
+    "created": "2026-12-10T23:15:05Z",
+    "updated": "2026-12-10T23:15:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E90B07",
+        "dark": "#F79E9C"
+    },
+    "hasPreview": true
+}

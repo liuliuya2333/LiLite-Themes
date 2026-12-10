@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39967",
+    "name": "星汐seki",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星汐seki、星汐seki、星汐seki、星汐seki）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "80cb3d11612cd55c70f07ef5c74e0f0ad3892b66abd1d88521888762778663b7",
+    "size": 7335105,
+    "created": "2026-12-10T23:15:13Z",
+    "updated": "2026-12-10T23:15:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00655F",
+        "dark": "#96F7F1"
+    },
+    "hasPreview": true
+}

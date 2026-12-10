@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-38252",
+    "name": "Muse Dash",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Muse Dash、Muse Dash、Muse Dash、Muse Dash）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e83a3b7e9b82faad126a2ab2407dde749ffc1de5c82545bfe1a744117fbd3ed",
+    "size": 4578493,
+    "created": "2026-12-10T23:15:03Z",
+    "updated": "2026-12-10T23:15:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#997A00",
+        "dark": "#F5DE84"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39392",
+    "name": "兰音Reine",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兰音Reine、兰音Reine、兰音Reine、兰音Reine）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "93f436f6164fa717f48a3f89345e6b7a0dfd72adfed58af52e17c831ffe138b8",
+    "size": 8000879,
+    "created": "2026-12-10T23:15:10Z",
+    "updated": "2026-12-10T23:15:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6B6B6B",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

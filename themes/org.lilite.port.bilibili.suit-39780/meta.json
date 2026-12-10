@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39780",
+    "name": "足球啦啦队",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（足球啦啦队、足球啦啦队）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4c12de1ab2f9711b3f5b10d55c0d3bd8b05baed7a568950804367b3254d46b56",
+    "size": 5031104,
+    "created": "2026-12-10T23:15:13Z",
+    "updated": "2026-12-10T23:15:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B51946",
+        "dark": "#EF8AA7"
+    },
+    "hasPreview": true
+}

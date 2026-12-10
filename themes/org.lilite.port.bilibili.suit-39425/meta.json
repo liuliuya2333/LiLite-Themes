@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-39425",
+    "name": "守望先锋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（守望先锋、守望先锋、守望先锋、守望先锋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "79ac000cf7326d09f6601f228f97b550c1cb0fd6c8c33f8bb49a2a6f7c870c77",
+    "size": 4337481,
+    "created": "2026-12-10T23:15:10Z",
+    "updated": "2026-12-10T23:15:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#895205",
+        "dark": "#F5C684"
+    },
+    "hasPreview": true
+}

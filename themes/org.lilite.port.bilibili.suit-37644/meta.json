@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-37644",
+    "name": "贝拉个性装扮2.0",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（贝拉个性装扮2.0、贝拉个性装扮2.0、贝拉个性装扮 2.0、贝拉个性装扮2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "39ddac15d5116852c7a3d3fc759675bf59946ff4f31f5e3073b4e94ae6e37ee1",
+    "size": 7867569,
+    "created": "2026-12-10T23:14:59Z",
+    "updated": "2026-12-10T23:14:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#90121D",
+        "dark": "#F08992"
+    },
+    "hasPreview": true
+}

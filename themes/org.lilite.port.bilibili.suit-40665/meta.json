@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-40665",
+    "name": "蛋酒一家",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蛋酒一家）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8eace0e7ede7c2f755ca91d81d3e1b2117f4ef0a923109c9bae7f3ed9c96fb26",
+    "size": 2436645,
+    "created": "2026-12-10T23:15:17Z",
+    "updated": "2026-12-10T23:15:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A37700",
+        "dark": "#F6DA8D"
+    },
+    "hasPreview": true
+}
