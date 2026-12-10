@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-329629901",
+    "name": "人 祝你逢考必过",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（人 祝你逢考必过）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0791143f9a18db61fef3c63c9f798b35573adbed0ca75883f0402b33a8e72481",
+    "size": 2464869,
+    "created": "2026-12-10T18:18:21Z",
+    "updated": "2026-12-10T18:18:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E8220E",
+        "dark": "#F58F84"
+    },
+    "hasPreview": true
+}

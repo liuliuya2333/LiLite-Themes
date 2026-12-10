@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-319154401",
+    "name": "神秘鸭嘴兽",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（神秘鸭嘴兽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "10a4f9b0889ba0627d16cdab815d0431b5e9d548fc547d2862a45d35d3d43b49",
+    "size": 1086687,
+    "created": "2026-12-10T18:17:55Z",
+    "updated": "2026-12-10T18:17:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B64C00",
+        "dark": "#F5B384"
+    },
+    "hasPreview": true
+}

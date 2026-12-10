@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-317852601",
+    "name": "爱天使",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱天使）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c3dd6cbfbe191179483365ee269e1b065ccbc99c2e958ea925d7316456483ce5",
+    "size": 857725,
+    "created": "2026-12-10T18:17:52Z",
+    "updated": "2026-12-10T18:17:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1982B3",
+        "dark": "#8BCFEF"
+    },
+    "hasPreview": true
+}

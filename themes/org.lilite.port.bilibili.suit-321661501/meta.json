@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-321661501",
+    "name": "白鸟Asuta·自由鸥歌",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白鸟Asuta）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "131a55ec41f8b957ce0ae18a378de5e1cc19f4f5c002efaf8f18ff3b72720439",
+    "size": 3339558,
+    "created": "2026-12-10T18:18:02Z",
+    "updated": "2026-12-10T18:18:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0051AD",
+        "dark": "#84B9F5"
+    },
+    "hasPreview": true
+}

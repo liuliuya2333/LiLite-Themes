@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-318549501",
+    "name": "苹果小狐狸",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（苹果小狐狸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5d6b3b2afc8ba8b044420eea694211d9450b2f2f49510d52b51a9a44efe8c59f",
+    "size": 4501206,
+    "created": "2026-12-10T18:17:54Z",
+    "updated": "2026-12-10T18:17:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F04300",
+        "dark": "#FDEEE8"
+    },
+    "hasPreview": true
+}

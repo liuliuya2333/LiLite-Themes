@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-326729301",
+    "name": "甜宝小猪月亮甜梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜宝小猪月亮甜梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7f1254b5cd90959ef1255ca4194117cf984877c65fecae0da70be3f69e698b47",
+    "size": 2405670,
+    "created": "2026-12-10T18:18:17Z",
+    "updated": "2026-12-10T18:18:17Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2D2D",
+        "dark": "#FBD4D4"
+    },
+    "hasPreview": true
+}

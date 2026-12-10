@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-319041701",
+    "name": "卡皮巴拉夏日派对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡皮巴拉夏日派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c13138949ee067a919ca88b8c03ce36d4321251db0135c332d9e5b00aec88765",
+    "size": 1480488,
+    "created": "2026-12-10T18:17:55Z",
+    "updated": "2026-12-10T18:17:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#307864",
+        "dark": "#A0D9C9"
+    },
+    "hasPreview": true
+}

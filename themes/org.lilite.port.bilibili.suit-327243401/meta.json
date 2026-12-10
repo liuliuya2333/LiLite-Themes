@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-327243401",
+    "name": "第二支羽毛",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（第二支羽毛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "76a9513e455da2f24377c615a4b4f42196c87609abb597ccf3bca505cb396dcc",
+    "size": 3347075,
+    "created": "2026-12-10T18:18:18Z",
+    "updated": "2026-12-10T18:18:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#894701",
+        "dark": "#F5BE84"
+    },
+    "hasPreview": true
+}

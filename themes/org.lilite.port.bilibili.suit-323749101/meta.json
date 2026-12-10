@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-323749101",
+    "name": "幽幽家族云间安眠",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幽幽家族主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2487439d0d6c83c5594f16daeebcc48860a17ddb017424feb46820f796fc5f0f",
+    "size": 2290216,
+    "created": "2026-12-10T18:18:08Z",
+    "updated": "2026-12-10T18:18:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0070B3",
+        "dark": "#CBE9FB"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-318541901",
+    "name": "甜可可洛丽塔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜可可洛丽塔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01fae9859053b1d11ae55e3970fe3c74f65f674b9c818aca4981446084574d8d",
+    "size": 1378346,
+    "created": "2026-12-10T18:17:53Z",
+    "updated": "2026-12-10T18:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C02748",
+        "dark": "#E991A4"
+    },
+    "hasPreview": true
+}

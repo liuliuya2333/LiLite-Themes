@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-319448001",
+    "name": "折原露露 海风 心跳 无人岛求生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（无人岛主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "575726177805b0f9acd6c1ef9ba1c9d7d2e2c18c79bed5d54ee9deb2eb74b986",
+    "size": 4326600,
+    "created": "2026-12-10T18:17:56Z",
+    "updated": "2026-12-10T18:17:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#462611",
+        "dark": "#E5B494"
+    },
+    "hasPreview": true
+}

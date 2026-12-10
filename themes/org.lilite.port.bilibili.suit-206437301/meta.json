@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-206437301",
+    "name": "盐月与白梨-婚纱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（盐月与白梨-婚纱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "81ccc93eb72dea8efca10e2925a18ab6bc480b2acd719d7a0f878a31b6fd7533",
+    "size": 3048030,
+    "created": "2026-12-10T18:17:46Z",
+    "updated": "2026-12-10T18:17:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

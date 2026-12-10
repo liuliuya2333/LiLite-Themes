@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-329533501",
+    "name": "万圣小黄豆2.0",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（万圣小黄豆2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "101b66de95ca539d7a6414e80f91ef0f3d9cbff3952d17aeceda105b56482376",
+    "size": 1836113,
+    "created": "2026-12-10T18:18:21Z",
+    "updated": "2026-12-10T18:18:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A95703",
+        "dark": "#F5BD84"
+    },
+    "hasPreview": true
+}

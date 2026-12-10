@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-324937301",
+    "name": "夜永awa·那镜中的一侧",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（awa·棱镜、夜永awa·镜中的一侧、awa·镜中的一侧、awa·棱镜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ad577cb80d5e8272428529fa8c3897987a1c498a6399cd6bb0c7784b4c5934c3",
+    "size": 5837543,
+    "created": "2026-12-10T18:18:13Z",
+    "updated": "2026-12-10T18:18:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0E8C",
+        "dark": "#F8AED5"
+    },
+    "hasPreview": true
+}

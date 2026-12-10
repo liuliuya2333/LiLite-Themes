@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-318241901",
+    "name": "新皇救赎",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新皇救赎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4dca000f6bbe42e053db03f419f3bfd3ae640b54e1b19a68a4a2859348ba7949",
+    "size": 3008594,
+    "created": "2026-12-10T18:17:53Z",
+    "updated": "2026-12-10T18:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0084",
+        "dark": "#F584BF"
+    },
+    "hasPreview": true
+}

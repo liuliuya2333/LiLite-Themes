@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-326032101",
+    "name": "千禧少女",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（千禧少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7b4b7769288e50b9163306bbeb121f852a187657f174fef9f2622d5b49e71156",
+    "size": 837138,
+    "created": "2026-12-10T18:18:14Z",
+    "updated": "2026-12-10T18:18:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0498FF",
+        "dark": "#88C8F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-322641901",
+    "name": "你是来观鸟的吧",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（你是来观鸟的吧）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "71c4fdc7d3bf15880fea748acf3075c21971363e2445cc0516136ac5e2e4fe75",
+    "size": 3446682,
+    "created": "2026-12-10T18:18:05Z",
+    "updated": "2026-12-10T18:18:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E65B7C",
+        "dark": "#EE8CA3"
+    },
+    "hasPreview": true
+}

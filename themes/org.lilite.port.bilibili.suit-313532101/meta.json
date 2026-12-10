@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-313532101",
+    "name": "吗喽来喽",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（吗喽来喽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4b7b3c17c51a037ec060eadb1e8ac16f0cf59d5695669654f296cb8db6d8436e",
+    "size": 1533019,
+    "created": "2026-12-10T18:17:47Z",
+    "updated": "2026-12-10T18:17:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#165BA7",
+        "dark": "#8ABBF0"
+    },
+    "hasPreview": true
+}

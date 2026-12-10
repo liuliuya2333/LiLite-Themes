@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-318848301",
+    "name": "沐恩帷光·牧池生日纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（牧池生日纪念装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4dcf386d06d843a20424c7505852e3c1cafaeeaa362451cd15d3adb00abb46c4",
+    "size": 3336608,
+    "created": "2026-12-10T18:17:54Z",
+    "updated": "2026-12-10T18:17:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#684900",
+        "dark": "#F9E5B5"
+    },
+    "hasPreview": true
+}

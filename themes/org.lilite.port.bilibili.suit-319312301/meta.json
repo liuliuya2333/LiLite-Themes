@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-319312301",
+    "name": "尤旎蒂·翎引旖渊纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（尤旎蒂小鸟的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e884dbe3dcfcd7388c0e6917587d54fd38ba37f76d0a51e5d1d1d1ab5fdd28f2",
+    "size": 4233014,
+    "created": "2026-12-10T18:17:55Z",
+    "updated": "2026-12-10T18:17:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A07903",
+        "dark": "#F5D984"
+    },
+    "hasPreview": true
+}

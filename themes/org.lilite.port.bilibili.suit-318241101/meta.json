@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-318241101",
+    "name": "云云日常",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（云云日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c9f4ffaefbec8b8f19f033f538129144605280d0d28db86a03aa5487c604014c",
+    "size": 1828807,
+    "created": "2026-12-10T18:17:53Z",
+    "updated": "2026-12-10T18:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BF8B1A",
+        "dark": "#EFCF8A"
+    },
+    "hasPreview": true
+}

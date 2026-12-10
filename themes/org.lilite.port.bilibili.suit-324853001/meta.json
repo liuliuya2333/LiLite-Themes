@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-324853001",
+    "name": "碧波幻想曲永远酱夏卜卜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（碧波幻想曲永远酱夏卜卜、碧波幻想曲永远酱夏卜卜、碧波幻想曲永远酱夏卜卜、碧波幻想曲永远酱夏卜卜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4a743bcc6d08578593acefb62fee7a792c3faccefa786ea1bdfc6aaf9c233f7c",
+    "size": 4254371,
+    "created": "2026-12-10T18:18:12Z",
+    "updated": "2026-12-10T18:18:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F50000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

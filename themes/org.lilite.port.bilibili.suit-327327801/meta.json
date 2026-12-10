@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-327327801",
+    "name": "外星绿猫攻占地球",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（外星绿猫攻占地球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d9bb83d5b528585e7e12f8b78b638f1f0b4fdf318834b3e614be2cba34bbaec0",
+    "size": 2319065,
+    "created": "2026-12-10T18:18:19Z",
+    "updated": "2026-12-10T18:18:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6D8F1C",
+        "dark": "#CFE990"
+    },
+    "hasPreview": true
+}
