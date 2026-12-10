@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109486-1",
+    "name": "泡芙nekoha",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（泡芙nekoha、泡芙nekoha、泡芙nekoha、泡芙nekoha）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fda2423d2b1d7c80cc9fc5136d24005b6b05f83bc087f855238ec26d74afd469",
+    "size": 5155524,
+    "created": "2026-12-10T21:35:58Z",
+    "updated": "2026-12-10T21:35:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F73C6F",
+        "dark": "#F586A4"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109537-1",
+    "name": "遇见你的猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（遇见你的猫1、遇见你的猫、遇见你的猫、遇见你的猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "310db879c093803e19bea9ffcd087f6804a9e5e4c0f4a15a781467cb73ed79f9",
+    "size": 4208589,
+    "created": "2026-12-10T21:36:00Z",
+    "updated": "2026-12-10T21:36:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD593C",
+        "dark": "#DFAA9A"
+    },
+    "hasPreview": true
+}

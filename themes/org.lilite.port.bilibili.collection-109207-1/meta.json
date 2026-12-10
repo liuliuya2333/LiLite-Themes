@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109207-1",
+    "name": "炽焰天穹一周年纪念收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（炽焰天穹一周年、炽焰天穹一周年、炽焰天穹一周年、炽焰天穹一周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "146ee496e7767e51d4331e66edbf786430d5570d9d9d3a1562701ddd39cb0069",
+    "size": 10403128,
+    "created": "2026-12-10T21:35:53Z",
+    "updated": "2026-12-10T21:35:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F31C2F",
+        "dark": "#F5848E"
+    },
+    "hasPreview": true
+}

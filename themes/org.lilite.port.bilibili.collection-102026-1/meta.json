@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102026-1",
+    "name": "余多多Dudu",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（多多收藏集个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e6b41741d450c8257d5235f4e172de878e4d86d68f060aa09ce96be5a52f3e7a",
+    "size": 3191250,
+    "created": "2026-12-10T21:35:42Z",
+    "updated": "2026-12-10T21:35:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#135F5F",
+        "dark": "#91E8E8"
+    },
+    "hasPreview": true
+}

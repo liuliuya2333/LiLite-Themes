@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103539-1",
+    "name": "艾尔莎-楚楚可艾-海风假日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（艾尔莎·海风假日、艾尔莎·海风假日、艾尔莎·海风假日、艾尔莎·海风假日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2ee891e1acdb7cbe0e5582133d536f83005221aa54e83cc9de1f7b9132ceb923",
+    "size": 4733174,
+    "created": "2026-12-10T21:35:44Z",
+    "updated": "2026-12-10T21:35:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#917AC7",
+        "dark": "#B2A2D8"
+    },
+    "hasPreview": true
+}

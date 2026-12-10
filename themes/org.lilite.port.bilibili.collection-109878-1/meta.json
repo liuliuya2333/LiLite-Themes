@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109878-1",
+    "name": "MuseDash喵斯快跑收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（MuseDash喵斯快跑个性主题、MuseDash喵斯快跑动态点赞、MuseDash喵斯快跑加载动画、MuseDash喵斯快跑进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "25a5729645e3e0c2f655fa2cdbc0b0b80f663571dc4fa338d6e8b938c9d771b0",
+    "size": 8637647,
+    "created": "2026-12-10T21:36:04Z",
+    "updated": "2026-12-10T21:36:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A38D00",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

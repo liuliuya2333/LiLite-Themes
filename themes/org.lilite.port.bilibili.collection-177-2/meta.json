@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-177-2",
+    "name": "卡拉彼丘收藏集-嘉年华 · 点赞&加载&进度条&主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卡拉彼丘收藏集、卡拉彼丘收藏集、卡拉彼丘收藏集、卡拉彼丘收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f3eddc0f46d7e77096d8bbb713d95aeee6e41c6f9a89e45521083b91aacf82cd",
+    "size": 5549195,
+    "created": "2026-12-10T21:36:04Z",
+    "updated": "2026-12-10T21:36:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A77E00",
+        "dark": "#F5D984"
+    },
+    "hasPreview": true
+}
