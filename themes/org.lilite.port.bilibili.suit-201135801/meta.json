@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201135801",
+    "name": "尊嘟猴猴看",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（尊嘟猴猴看）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "115c74e523bdc7f0e687cc2e05834cc680619bb096a7abd0390bf53d512063d1",
+    "size": 2926118,
+    "created": "2026-12-10T20:17:40Z",
+    "updated": "2026-12-10T20:17:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#22290A",
+        "dark": "#D3E594"
+    },
+    "hasPreview": true
+}

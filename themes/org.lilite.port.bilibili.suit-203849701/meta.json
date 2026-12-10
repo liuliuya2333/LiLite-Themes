@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203849701",
+    "name": "黏糊小猫过大年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黏糊小猫过大年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2233940732268540551fc413189d40ba1eae9e8eebbec58344c5567722852c53",
+    "size": 2661693,
+    "created": "2026-12-10T20:17:59Z",
+    "updated": "2026-12-10T20:17:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A37C00",
+        "dark": "#F5DA84"
+    },
+    "hasPreview": true
+}

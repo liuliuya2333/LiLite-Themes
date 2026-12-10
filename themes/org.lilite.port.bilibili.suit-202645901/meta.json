@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202645901",
+    "name": "一点荧惑·泳装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（一点荧惑泳装）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8be22dd4c58191c04fc27c652fd0fc3a0becf70115daa54930d3fd126ee92332",
+    "size": 2979083,
+    "created": "2026-12-10T20:17:49Z",
+    "updated": "2026-12-10T20:17:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3188BD",
+        "dark": "#96C6E4"
+    },
+    "hasPreview": true
+}

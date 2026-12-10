@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202643101",
+    "name": "米茜2周年·甜蜜告白",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米茜2周年·甜蜜告白、米茜2周年·甜蜜告白、米茜2周年·甜蜜告白、米茜2周年·甜蜜告白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6c45655af5e7b8140d8583b8b126cb63148237ac97f7d96ea9ec1e58ce3b3bc2",
+    "size": 8996613,
+    "created": "2026-12-10T20:17:49Z",
+    "updated": "2026-12-10T20:17:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#631409",
+        "dark": "#F49385"
+    },
+    "hasPreview": true
+}

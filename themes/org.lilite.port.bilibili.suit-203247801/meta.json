@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203247801",
+    "name": "正经狼咖-新年特辑",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（正经狼咖-新年特辑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "62fd158bd868325f916143b47e41a802647a95a4eeadd55a61b89d9160073c54",
+    "size": 3596552,
+    "created": "2026-12-10T20:17:53Z",
+    "updated": "2026-12-10T20:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#684E00",
+        "dark": "#F7E2A3"
+    },
+    "hasPreview": true
+}

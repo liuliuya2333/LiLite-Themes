@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202652601",
+    "name": "昨日青子·新春特典",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（昨日青子-新春、昨日青子-新春、昨日青子新春主题、昨日青子-新春）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9051d3976ad90218dd1267f8128a8555b37a088a2aa98917e95b9839930f7c09",
+    "size": 12174351,
+    "created": "2026-12-10T20:17:50Z",
+    "updated": "2026-12-10T20:17:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#964C4A",
+        "dark": "#D3A7A6"
+    },
+    "hasPreview": true
+}

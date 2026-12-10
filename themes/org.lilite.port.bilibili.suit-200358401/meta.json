@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-200358401",
+    "name": "特色水产",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（特色水产加载动画、特色水产进度条、特色水产---个性主题、特色水产动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5d97de7d01aab9085b24f1a53b5ddccb28b06cad86c5288e4a740718707d4bb7",
+    "size": 5334119,
+    "created": "2026-12-10T20:17:38Z",
+    "updated": "2026-12-10T20:17:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A47669",
+        "dark": "#F1EAE8"
+    },
+    "hasPreview": true
+}

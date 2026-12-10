@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-204370401",
+    "name": "東雪蓮·烟火星辰",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（冬雪莲装扮、冬雪莲装扮、東雪蓮·烟火星辰、冬雪莲装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b696e2fd7c77ee160faecbf01ddc63db3d54726e4f7b5e848a84f95397af051d",
+    "size": 8649473,
+    "created": "2026-12-10T20:18:00Z",
+    "updated": "2026-12-10T20:18:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#613CFF",
+        "dark": "#9A84F5"
+    },
+    "hasPreview": true
+}

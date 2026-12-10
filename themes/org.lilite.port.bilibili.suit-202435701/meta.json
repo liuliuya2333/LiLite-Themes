@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202435701",
+    "name": "星座恋曲·水瓶瓶",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星座恋曲·水瓶瓶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "55c7a823d3c6c174a185e8c77e1b7e5341f794f38833b820c14fed365d5441e3",
+    "size": 5434292,
+    "created": "2026-12-10T20:17:47Z",
+    "updated": "2026-12-10T20:17:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1D897E",
+        "dark": "#92E8DF"
+    },
+    "hasPreview": true
+}

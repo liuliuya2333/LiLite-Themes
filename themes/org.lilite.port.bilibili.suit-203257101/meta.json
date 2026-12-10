@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203257101",
+    "name": "UOVA宇宙-LONG重登场",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（UOVA宇宙-LONG重登场）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "610af42d01392ebdc58a545e7abedf3bd30de20a8ad46fff6c3624c79d3123e7",
+    "size": 1576809,
+    "created": "2026-12-10T20:17:54Z",
+    "updated": "2026-12-10T20:17:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF252F",
+        "dark": "#F58489"
+    },
+    "hasPreview": true
+}

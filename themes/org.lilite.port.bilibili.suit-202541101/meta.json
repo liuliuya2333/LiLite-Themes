@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202541101",
+    "name": "雪糕芝士·纯白爱恋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪糕芝士·纯白爱恋、雪糕芝士·纯白爱恋、雪糕芝士·纯白爱恋、雪糕芝士·纯白爱恋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "652b1fe993d0d581bb8b2301579b2aeeb799e4e075b8030ca34ca09a794bf243",
+    "size": 8383559,
+    "created": "2026-12-10T20:17:48Z",
+    "updated": "2026-12-10T20:17:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0051E5",
+        "dark": "#84ACF5"
+    },
+    "hasPreview": true
+}

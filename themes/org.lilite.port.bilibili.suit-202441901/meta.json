@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202441901",
+    "name": "秋日猫猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（秋日猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bda0653cac8619b7945529e8c6a2095527b1f7055cc98b12a9353c3709720795",
+    "size": 2687441,
+    "created": "2026-12-10T20:17:47Z",
+    "updated": "2026-12-10T20:17:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#422106",
+        "dark": "#F4B785"
+    },
+    "hasPreview": true
+}

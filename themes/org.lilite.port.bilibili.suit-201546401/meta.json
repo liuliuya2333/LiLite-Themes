@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201546401",
+    "name": "幸运塔罗星 双子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幸运塔罗星 双子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5121245f6855a78068b3e706df5122d32e8f9451770fe43524e3fd0c7303db9d",
+    "size": 3932181,
+    "created": "2026-12-10T20:17:42Z",
+    "updated": "2026-12-10T20:17:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E15651",
+        "dark": "#ED9A97"
+    },
+    "hasPreview": true
+}

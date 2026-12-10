@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205944501",
+    "name": "春日小黄豆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（春日小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "211563ffb0a73fd78fa851c84cceaeeb8d19db404045d3f7d8554b5c22e7817c",
+    "size": 2845494,
+    "created": "2026-12-10T20:18:05Z",
+    "updated": "2026-12-10T20:18:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7A7A7A",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

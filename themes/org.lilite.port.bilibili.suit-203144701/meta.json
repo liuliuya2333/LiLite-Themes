@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203144701",
+    "name": "普通小狗 福启新岁",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（普通小狗 福启新岁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f4c22774e8729d3c3e401697bac004fc177f6b6b77acba727b09f207e086c91d",
+    "size": 4925738,
+    "created": "2026-12-10T20:17:53Z",
+    "updated": "2026-12-10T20:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

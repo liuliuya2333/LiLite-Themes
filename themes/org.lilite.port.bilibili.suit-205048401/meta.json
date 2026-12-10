@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205048401",
+    "name": "病娇犬酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（病娇犬酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "088e35e5fbf845e9fc64a64762f4a92ace66471b5547ccd405376c15553e5e97",
+    "size": 4067127,
+    "created": "2026-12-10T20:18:01Z",
+    "updated": "2026-12-10T20:18:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7A2828",
+        "dark": "#DE9B9B"
+    },
+    "hasPreview": true
+}

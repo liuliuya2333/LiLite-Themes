@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-135253801",
+    "name": "大耳SOSO",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（大耳SOSO）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ac30bfef85c58167b741a8f4287f4bdaffe1aa5d293003da2dff9310e83fe19c",
+    "size": 1402176,
+    "created": "2026-12-10T20:17:37Z",
+    "updated": "2026-12-10T20:17:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CA2300",
+        "dark": "#F59884"
+    },
+    "hasPreview": true
+}

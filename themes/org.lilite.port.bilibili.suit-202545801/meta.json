@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202545801",
+    "name": "猫好人坏",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫好人坏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f39518199e7f8439fae908b5ae70094ed4bbbfdc5a66e4c63c462f24c1dd97ba",
+    "size": 1947466,
+    "created": "2026-12-10T20:17:48Z",
+    "updated": "2026-12-10T20:17:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B85429",
+        "dark": "#E7AC93"
+    },
+    "hasPreview": true
+}

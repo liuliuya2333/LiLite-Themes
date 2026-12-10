@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203252901",
+    "name": "在下小狐兔·好运龙龙",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（在下小狐兔·好运龙龙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "585623ed6727587dde38d7cdb4632da9d49a2dcfd0cfbf00555454463f05d84f",
+    "size": 2488989,
+    "created": "2026-12-10T20:17:53Z",
+    "updated": "2026-12-10T20:17:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0F9779",
+        "dark": "#86F3DB"
+    },
+    "hasPreview": true
+}

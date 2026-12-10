@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203652501",
+    "name": "新年小可爱 财源滚滚",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新年小可爱 财源滚滚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "313355be6a7afa23befbe91de1585bed2f48eec97d94ea6608208a214bf0ace2",
+    "size": 3069496,
+    "created": "2026-12-10T20:17:56Z",
+    "updated": "2026-12-10T20:17:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#666666",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201532201",
+    "name": "南方土豆子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（南方土豆子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c3a780c1679142db542a581f5b15f03a4765aac6dac67d9ae033de8b6e6bbb54",
+    "size": 1806086,
+    "created": "2026-12-10T20:17:41Z",
+    "updated": "2026-12-10T20:17:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#38383A",
+        "dark": "#BCBCBE"
+    },
+    "hasPreview": true
+}

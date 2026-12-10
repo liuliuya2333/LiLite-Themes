@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205045401",
+    "name": "蟑小螂3",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蟑小螂3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "27963039535bf135dc5f8ebc602c38511e93f2244e0028c68dbe4748f636e4c4",
+    "size": 2064074,
+    "created": "2026-12-10T20:18:01Z",
+    "updated": "2026-12-10T20:18:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF3434",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203646901",
+    "name": "真相大面包",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（真相大面包的个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "27f3476c680605e59b8dbfad0f3edc5d6fe856202b845cddfb59f2dacce33dba",
+    "size": 3490562,
+    "created": "2026-12-10T20:17:56Z",
+    "updated": "2026-12-10T20:17:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D53636",
+        "dark": "#E89191"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-205456301",
+    "name": "小小娲·科学养娲",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小小娲·科学养娲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "26a715b08b1412a10c2a2e098d110a997649eca9f0d313db6afaef462d53afa8",
+    "size": 2940057,
+    "created": "2026-12-10T20:18:04Z",
+    "updated": "2026-12-10T20:18:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E75481",
+        "dark": "#EF8BA9"
+    },
+    "hasPreview": true
+}

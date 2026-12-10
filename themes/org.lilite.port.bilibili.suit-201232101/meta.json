@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201232101",
+    "name": "悍猛格挡",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猫猫男仆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cc12946825ac7a41dd396548e06b6b310b8d0938fb4fc7d49b5bab8e5bab85b5",
+    "size": 4510556,
+    "created": "2026-12-10T20:17:40Z",
+    "updated": "2026-12-10T20:17:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#396ACA",
+        "dark": "#A2B9E6"
+    },
+    "hasPreview": true
+}

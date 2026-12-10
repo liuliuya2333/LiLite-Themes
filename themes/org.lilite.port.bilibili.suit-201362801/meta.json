@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201362801",
+    "name": "能美枫铃",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（能美枫铃、能美枫铃、能美枫铃、能美枫铃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b395055d711a2e62fbbfdc4cfcac771edcaa278ebe324fde6a9eb2c8731b5ea3",
+    "size": 7491127,
+    "created": "2026-12-10T20:17:41Z",
+    "updated": "2026-12-10T20:17:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6A5201",
+        "dark": "#F5DB84"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202549401",
+    "name": "小土豆旅行",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪地小豆子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "69a44bab9aff58e224a8ed8d90374781ef9c61887e66c8478303228fbc1dc3ca",
+    "size": 2661263,
+    "created": "2026-12-10T20:17:49Z",
+    "updated": "2026-12-10T20:17:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9F4A0F",
+        "dark": "#F4B386"
+    },
+    "hasPreview": true
+}

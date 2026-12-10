@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-201539801",
+    "name": "少女破次元奇幻游",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少女破次元奇幻游）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "239f1f974df1deadd813c21533d9001b4cc40856b3c044efd9ba5cfa38893189",
+    "size": 3392442,
+    "created": "2026-12-10T20:17:41Z",
+    "updated": "2026-12-10T20:17:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3260C1",
+        "dark": "#96AFE4"
+    },
+    "hasPreview": true
+}

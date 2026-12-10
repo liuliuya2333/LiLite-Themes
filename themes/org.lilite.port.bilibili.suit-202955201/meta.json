@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-202955201",
+    "name": "岐原念念·新禧心念",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（念念新年装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bb24291b5c94483aa32c6fab6350987f011ed4eb978d95a8ae284e1c25c99f41",
+    "size": 6194607,
+    "created": "2026-12-10T20:17:52Z",
+    "updated": "2026-12-10T20:17:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

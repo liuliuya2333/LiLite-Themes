@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-136134201",
+    "name": "MBTI小黄豆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（MBTI小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c16872b8eba3b7b39e30048fe5a2c044e7b317b1d3997c3b3b658140e863ab72",
+    "size": 424392,
+    "created": "2026-12-10T20:17:38Z",
+    "updated": "2026-12-10T20:17:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BF490C",
+        "dark": "#F5AA84"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-203332301",
+    "name": "新年元气团子酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（新年元气团子酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cef483c803302828f162c85bbc924e555b82dd3f639b1d63569f411aa872dba8",
+    "size": 2134676,
+    "created": "2026-12-10T20:17:54Z",
+    "updated": "2026-12-10T20:17:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}
