@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100400-1",
+    "name": "Kieed收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Kieed动态个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bab70ff4fc907325fc02908c4eca516e6bea4f57cb01c2ee789f014c6a2d8f64",
+    "size": 6897090,
+    "created": "2026-12-10T23:21:18Z",
+    "updated": "2026-12-10T23:21:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6C49A7",
+        "dark": "#B6A3D7"
+    },
+    "hasPreview": true
+}

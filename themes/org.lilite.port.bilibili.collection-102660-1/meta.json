@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102660-1",
+    "name": "晴海猫步·不知原深收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（晴海猫步）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e5ccb82218f6d8c901b91adc728e4b4a67b273e3fa0dadba3db088f6b468d07e",
+    "size": 4206600,
+    "created": "2026-12-10T23:21:32Z",
+    "updated": "2026-12-10T23:21:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#908207",
+        "dark": "#F9F1B2"
+    },
+    "hasPreview": true
+}

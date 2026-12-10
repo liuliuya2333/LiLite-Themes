@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102208-1",
+    "name": "禾兮子收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（禾兮子收藏集 动态主题、禾兮子收藏集 动态点赞、禾兮子收藏集 加载动画、禾兮子收藏集 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4497e6b9365f2538bc8d7f9bc0a684a220f98a2152cb93e364f22bcc5c733813",
+    "size": 7742557,
+    "created": "2026-12-10T23:21:26Z",
+    "updated": "2026-12-10T23:21:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B12734",
+        "dark": "#E7929A"
+    },
+    "hasPreview": true
+}

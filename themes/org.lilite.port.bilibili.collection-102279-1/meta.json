@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102279-1",
+    "name": "清醒梦境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（哟蔻桃桃收藏集主题、哟蔻桃桃点赞、桃桃加载、哟蔻桃桃进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dbc7a6da4b9d14623541c88f7f6d234275fc1396af7587dfcab2e6b58ecfe8cd",
+    "size": 5183037,
+    "created": "2026-12-10T23:21:28Z",
+    "updated": "2026-12-10T23:21:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A8A8A",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

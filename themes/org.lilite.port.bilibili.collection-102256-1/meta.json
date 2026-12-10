@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102256-1",
+    "name": "美味中华 · 美味中华进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（美味中华）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3a8ac8f1c3289f89188f1d5bfb8d30078937f76ca12f15219dbf5c85a8ada626",
+    "size": 50621,
+    "created": "2026-12-10T23:21:26Z",
+    "updated": "2026-12-10T23:21:26Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

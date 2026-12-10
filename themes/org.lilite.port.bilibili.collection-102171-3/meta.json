@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102171-3",
+    "name": "《烟火》收藏集 · 《林理洵》动态点赞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（烟火动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2e2bfcff3d2324f4e01f92cc129bda7b6e669d42cafe98c4bbb8995aab3fb4b4",
+    "size": 51419,
+    "created": "2026-12-10T23:21:25Z",
+    "updated": "2026-12-10T23:21:25Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

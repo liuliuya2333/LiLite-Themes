@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102693-1",
+    "name": "鬼针草雪糕魔法收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪糕魔法1、雪糕魔法、雪糕魔法、雪糕魔法）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8779b176f683353ee894436e7ebac48f85aba7ae40e1d689962d07a5e5bf3183",
+    "size": 7225063,
+    "created": "2026-12-10T23:21:32Z",
+    "updated": "2026-12-10T23:21:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C96014",
+        "dark": "#F3B486"
+    },
+    "hasPreview": true
+}

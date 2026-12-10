@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102373-1",
+    "name": "夏日拾光",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（夏日拾光个性主题、夏日拾光、夏日拾光、夏日拾光进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9a99970108361dc677c78a409dbe43e4e61a445f29dbb75b6839890c47b02075",
+    "size": 5868819,
+    "created": "2026-12-10T23:21:29Z",
+    "updated": "2026-12-10T23:21:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1C3C5F",
+        "dark": "#99BBE1"
+    },
+    "hasPreview": true
+}
