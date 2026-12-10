@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112685-1",
+    "name": "学园偶像大师",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（学园偶像大师甜蜜时光、学园偶像大师甜蜜时光、学园偶像大师甜蜜时光、学园偶像大师甜蜜时光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "39b82451c0869cb8224ca9919f90c89f164c3443f559eba565728b07c1071c1b",
+    "size": 5346839,
+    "created": "2026-12-10T18:29:37Z",
+    "updated": "2026-12-10T18:29:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

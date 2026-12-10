@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115054-1",
+    "name": "2026 T1 WIN收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2026 T1 WIN、2026 T1 WIN 点赞动画、2026 T1 WIN 加载动画、2026 T1 WIN进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aaa06b59d639c72d18b44b89ecdc711cade68b94156f578b6a720b02b859f025",
+    "size": 6275791,
+    "created": "2026-12-10T18:29:50Z",
+    "updated": "2026-12-10T18:29:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A07B39",
+        "dark": "#DDC79F"
+    },
+    "hasPreview": true
+}

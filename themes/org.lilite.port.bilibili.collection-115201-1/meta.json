@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115201-1",
+    "name": "少女☆歌剧 Revue Starlight",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少女歌剧·幕间奇盗、少女歌剧点赞、少女歌剧加载、少女歌剧进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bc8d80aa4ed9f856ca5f0ecbd4a9ed66bafba4ea7da7e840203bd05f2cb2af60",
+    "size": 10782739,
+    "created": "2026-12-10T18:29:53Z",
+    "updated": "2026-12-10T18:29:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115245-1",
+    "name": "剑网3",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（剑网3、剑网3、剑网3、剑网3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "92fc8e4218ed28d6fc8117893e86f0c3cb758333261d9f59ee945d6d4cd40185",
+    "size": 7605658,
+    "created": "2026-12-10T18:29:55Z",
+    "updated": "2026-12-10T18:29:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B37614",
+        "dark": "#F2C988"
+    },
+    "hasPreview": true
+}

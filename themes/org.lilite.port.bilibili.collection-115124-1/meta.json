@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115124-1",
+    "name": "The Trouble Trials",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（The Trouble Trials、艾米莉亚、TTT加载条、中间态）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6a8c7ae91b2f4a4c457d5ea62aad04fb132645b906353c55a3e5d9bc48094e47",
+    "size": 5549380,
+    "created": "2026-12-10T18:29:51Z",
+    "updated": "2026-12-10T18:29:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A87A00",
+        "dark": "#F5D684"
+    },
+    "hasPreview": true
+}

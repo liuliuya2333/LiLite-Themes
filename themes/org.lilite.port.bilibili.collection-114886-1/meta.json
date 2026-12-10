@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114886-1",
+    "name": "局长的教育手册第三弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（教育手册个性主题、教育手册第三弹动态点赞、教育手册加载动画、教育手册进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "99e3865c649989c99b90e7aa57a80c8533c1a6de0617b7c9def4dd45ca4a2217",
+    "size": 2479578,
+    "created": "2026-12-10T18:29:43Z",
+    "updated": "2026-12-10T18:29:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

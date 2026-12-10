@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114972-1",
+    "name": "此局归于她手·折原露露",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（此局归于她手 个性主题、此局归于她手 点赞、此局归于她手 加载动画、此局归于她手进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fa518999563cf1731461924213a60260258d3046da4479edbe30bdbe037b4ce5",
+    "size": 6185371,
+    "created": "2026-12-10T18:29:46Z",
+    "updated": "2026-12-10T18:29:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}
