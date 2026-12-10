@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106462-1",
+    "name": "同级生的OO年后",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（球体X个性主题、球体X点赞、球体X加载动画、球体X进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6739cdd937c0a1e462ec0797307afe024b453f0c1466009ebb06f605be1e1ea5",
+    "size": 3930706,
+    "created": "2026-12-10T23:14:25Z",
+    "updated": "2026-12-10T23:14:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EF0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}
