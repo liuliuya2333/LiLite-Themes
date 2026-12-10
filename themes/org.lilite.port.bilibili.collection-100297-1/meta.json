@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100297-1",
+    "name": "露早GOGO收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（露早GOGO收藏集、露早GOGO收藏集、露早GOGO收藏集、露早GOGO收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "08d14d218c233e4ab4f9d51207343b508d31d2032ef5b2a93516df9cbe68500e",
+    "size": 4889598,
+    "created": "2026-12-10T21:14:54Z",
+    "updated": "2026-12-10T21:14:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A87092",
+        "dark": "#CDADC0"
+    },
+    "hasPreview": true
+}

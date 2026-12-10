@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110816-1",
+    "name": "笼外之风",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（末日重彩集、白月魁一键三连、白月魁·画个圈圈、雨燕号）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0701ad3242dbf597056889acc0994a153f639f4d571b69292f8f767c424f6818",
+    "size": 6231176,
+    "created": "2026-12-10T21:15:22Z",
+    "updated": "2026-12-10T21:15:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

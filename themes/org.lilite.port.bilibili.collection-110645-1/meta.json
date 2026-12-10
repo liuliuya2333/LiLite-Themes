@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110645-1",
+    "name": "小岛假日",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小岛假日 个性主题、小岛假日 动态点赞、小岛假日 加载动画、小岛假日·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2f991a06d10a9359fdf3d03c5b2036a07c31f747783450c771da60c0692946d9",
+    "size": 3421592,
+    "created": "2026-12-10T21:15:19Z",
+    "updated": "2026-12-10T21:15:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

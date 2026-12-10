@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110792-1",
+    "name": "财缘天定X尸菌菌收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（财从天降、财从天降、财从天降、财从天降）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3f29d0ec392a0269642ee49530c8af773de42039ab8541e29f78c85edbe12b6c",
+    "size": 5995894,
+    "created": "2026-12-10T21:15:21Z",
+    "updated": "2026-12-10T21:15:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C8B00",
+        "dark": "#EAF584"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106246-1",
+    "name": "烛灵儿Hikari收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（烛灵儿个性主题、烛灵儿动态点赞、烛灵儿加载动画、烛灵儿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1296e22216efedfb2543adc722b613a9fa7dcc36ed69650b2c95ac2f18e13d3d",
+    "size": 7339439,
+    "created": "2026-12-10T21:14:58Z",
+    "updated": "2026-12-10T21:14:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

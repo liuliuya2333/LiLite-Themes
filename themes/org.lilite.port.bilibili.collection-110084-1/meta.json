@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110084-1",
+    "name": "黄星星闪闪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黄星星闪闪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a7f95146ed069c90f402fde17b6951b74cd45a8a77068de9e450da40ae0629fd",
+    "size": 5788109,
+    "created": "2026-12-10T21:15:09Z",
+    "updated": "2026-12-10T21:15:09Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B5005",
+        "dark": "#EEF584"
+    },
+    "hasPreview": true
+}

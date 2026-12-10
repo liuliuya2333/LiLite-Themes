@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110164-1",
+    "name": "小满的流浪日记 · 加载动画",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小满的流浪日记·改）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4a7ca8dc03e472fe57b628704ffb6bec2e8066893f50044c2da3876a856e1266",
+    "size": 71856,
+    "created": "2026-12-10T21:15:10Z",
+    "updated": "2026-12-10T21:15:10Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109666-1",
+    "name": "苏丹的游戏",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（苏丹的游戏、阿尔图点赞、苏丹的游戏、苏丹的游戏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0dff451385c658ff6394aab1bef73ba1e53576cd92184de30740f195cfbabdf9",
+    "size": 13049899,
+    "created": "2026-12-10T21:15:04Z",
+    "updated": "2026-12-10T21:15:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#998200",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

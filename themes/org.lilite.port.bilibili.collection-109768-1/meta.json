@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109768-1",
+    "name": "尤旎蒂_Yunity·旖旎寐梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（尤旎蒂·动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3f365b84dd5ebeecbe1c248a34a97ea64bbe6b21c5cfce29c63c406b87926c51",
+    "size": 4763666,
+    "created": "2026-12-10T21:15:04Z",
+    "updated": "2026-12-10T21:15:04Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C600E0",
+        "dark": "#E884F5"
+    },
+    "hasPreview": true
+}

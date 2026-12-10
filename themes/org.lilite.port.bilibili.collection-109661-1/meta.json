@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109661-1",
+    "name": "爱恋偏张",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱恋偏张、爱恋偏张动态点赞、爱恋偏张加载动画、爱恋偏张进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "24537cb7f4f5dd9521ff585f889f62834c9c8a499ad71a0a9043b9ad0d7b1e45",
+    "size": 7317030,
+    "created": "2026-12-10T21:15:03Z",
+    "updated": "2026-12-10T21:15:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#007CF1",
+        "dark": "#8AC2F6"
+    },
+    "hasPreview": true
+}

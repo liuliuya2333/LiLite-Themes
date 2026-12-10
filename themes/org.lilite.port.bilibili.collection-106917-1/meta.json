@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106917-1",
+    "name": "rurudo箱庭少女之梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（箱庭少女之梦个性主题、箱庭少女之梦动态点赞、箱庭少女之梦加载动画、箱庭少女之梦进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c98eeeb166cdf81da0533f3b45d27d8482be7ab03c79af21f27fbc24f9a29263",
+    "size": 12695148,
+    "created": "2026-12-10T21:14:58Z",
+    "updated": "2026-12-10T21:14:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#525E94",
+        "dark": "#AAB1D0"
+    },
+    "hasPreview": true
+}

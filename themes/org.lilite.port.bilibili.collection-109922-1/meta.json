@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109922-1",
+    "name": "猪斯拉的西游日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（猪斯拉的西游日记、猪斯拉的西游日记、猪斯拉的西游日记、猪斯拉的西游日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f09175a93cb67964d3d49def2e5d51ac97fa94c8bbff797666c75a81f91497ce",
+    "size": 2640753,
+    "created": "2026-12-10T21:15:06Z",
+    "updated": "2026-12-10T21:15:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#525252",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}
