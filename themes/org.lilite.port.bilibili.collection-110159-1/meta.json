@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110159-1",
+    "name": "蝶太团小哈·少年梦境巡游",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蝶太团小哈、蝶太团小哈、蝶太团小哈、蝶太团小哈）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "632b309fcf5e80498ad2a3f107271eef567c43ca91f2390376bcd6bb3b9b2785",
+    "size": 5363053,
+    "created": "2026-12-10T20:32:59Z",
+    "updated": "2026-12-10T20:32:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AD7520",
+        "dark": "#ECCB99"
+    },
+    "hasPreview": true
+}

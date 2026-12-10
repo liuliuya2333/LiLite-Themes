@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110524-1",
+    "name": "梨安不迷路·梨频失控",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（梨安收藏集个性主题、梨安收藏集动态点赞、梨安收藏集加载动画、梨安收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2ba588113459ac01945d2b00ebc6f35fce080329fa088c1a19b507c921c185d2",
+    "size": 6532442,
+    "created": "2026-12-10T18:29:35Z",
+    "updated": "2026-12-10T18:29:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#575102",
+        "dark": "#F5EE84"
+    },
+    "hasPreview": true
+}

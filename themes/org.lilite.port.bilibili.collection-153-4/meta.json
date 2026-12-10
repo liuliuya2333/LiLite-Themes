@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-153-4",
+    "name": "L.dart收藏集-幻夜浮屠 · L.dart 神契幻奇谭主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（神契幻奇谭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c69a3624b018207a3ab2b681abe272b31b586a65a7a53fb1c3d485e5ecce0122",
+    "size": 2453990,
+    "created": "2026-12-10T23:27:53Z",
+    "updated": "2026-12-10T23:27:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A17A06",
+        "dark": "#F5D984"
+    },
+    "hasPreview": true
+}

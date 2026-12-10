@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101733-1",
+    "name": "浅川玉乃收藏集 · 情迷意向-动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（浅川玉乃个性主题情迷意向）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bfc239e07d07999555538b87809bf51939928f0da19d290027b153a1b4955e3c",
+    "size": 3572221,
+    "created": "2026-12-10T23:20:27Z",
+    "updated": "2026-12-10T23:20:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8C1CAD",
+        "dark": "#D78DED"
+    },
+    "hasPreview": true
+}

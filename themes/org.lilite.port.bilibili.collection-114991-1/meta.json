@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114991-1",
+    "name": "小天才陌比",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（陌比初生主题、初生点赞、初生加载、初生进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b1575c61038b3f7df8e451dc308fd9ff5a723ebc8b82852a69cb8ed48303ba2",
+    "size": 11304598,
+    "created": "2026-12-10T18:29:47Z",
+    "updated": "2026-12-10T18:29:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0E87E7",
+        "dark": "#84C3F5"
+    },
+    "hasPreview": true
+}

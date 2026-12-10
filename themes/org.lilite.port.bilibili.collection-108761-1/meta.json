@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108761-1",
+    "name": "四茶·异世界冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（四茶睡大觉、四茶睡大觉、四茶睡大觉、四茶睡大觉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3f830f0a82684189c4f35727a0559ad91e1b19209474022fddc362b3a80eb02c",
+    "size": 5121270,
+    "created": "2026-12-10T22:34:58Z",
+    "updated": "2026-12-10T22:34:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#213B90",
+        "dark": "#93A7E6"
+    },
+    "hasPreview": true
+}

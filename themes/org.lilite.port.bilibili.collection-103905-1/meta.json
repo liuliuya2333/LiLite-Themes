@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103905-1",
+    "name": "温斓Vanna收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（温澜收藏集装扮、温澜点赞、温澜加载动画、温澜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ffa57b3d670bbfc6f4a49826bb4d6f1d714560fe4e5ef95c6eb8037b2dd146e8",
+    "size": 12730318,
+    "created": "2026-12-10T23:18:32Z",
+    "updated": "2026-12-10T23:18:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

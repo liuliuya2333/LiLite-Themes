@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107540-1",
+    "name": "传奇仙女龙dd",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（有龙则灵、有龙则灵、有龙则灵、有龙则灵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "06f9c7991c8f426c5cc6aac938b04a2c20c9bbd14dbb5897f0644c37b8f1ff68",
+    "size": 8421678,
+    "created": "2026-12-10T23:11:37Z",
+    "updated": "2026-12-10T23:11:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0077A3",
+        "dark": "#84D7F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109632-1",
+    "name": "聊斋·兰若寺",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（聊斋·兰若寺个性主题、聊斋·兰若寺动态点赞、聊斋·兰若寺加载动画、聊斋·兰若寺进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "68b8e3d53ed19c479b4e143fb33c8cacb42d9e493f06f867579c560430fe9aee",
+    "size": 7664443,
+    "created": "2026-12-10T21:36:01Z",
+    "updated": "2026-12-10T21:36:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A70000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109076-1",
+    "name": "深水怠·藏书室的冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（深水怠个性主题、深水怠点赞、深水怠加载、深水怠进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6a8de85579c87fcde247a19d6a1dd59904dc148c63cd963bdbc0ed9dd39a1c9e",
+    "size": 11280590,
+    "created": "2026-12-10T22:35:02Z",
+    "updated": "2026-12-10T22:35:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#860D0D",
+        "dark": "#F38686"
+    },
+    "hasPreview": true
+}

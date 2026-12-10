@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114187-1",
+    "name": "新世纪福音战士·绝对序列",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（EVA绝对序列、EVA绝对序列点赞、EVA绝对序列加载、EVA绝对序列进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "61e40bc70b3371b3a33c552ba99299bc746d23c8a29436c59a4aa3e6c78e5a16",
+    "size": 4668003,
+    "created": "2026-12-10T19:11:43Z",
+    "updated": "2026-12-10T19:11:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2222",
+        "dark": "#F58888"
+    },
+    "hasPreview": true
+}

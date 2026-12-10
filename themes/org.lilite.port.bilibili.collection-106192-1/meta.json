@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106192-1",
+    "name": "黑丝合缝收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（黑丝合缝主题、黑丝合缝动态点赞、黑丝合缝加载、黑丝合缝进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3384e969764c49f2080a712be9bed28403fceafbf04222e91f87264d3e11a8b4",
+    "size": 5741896,
+    "created": "2026-12-10T23:14:20Z",
+    "updated": "2026-12-10T23:14:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#926A44",
+        "dark": "#D5BCA5"
+    },
+    "hasPreview": true
+}

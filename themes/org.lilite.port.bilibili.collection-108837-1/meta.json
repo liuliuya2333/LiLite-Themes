@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108837-1",
+    "name": "渡恩·浮光暗渡",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（渡恩·浮光暗渡、渡恩·浮光暗渡、渡恩·浮光暗渡_改、渡恩·浮光暗渡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "786abc7f97e03775658e82732784f4498f654138755a62e20bcd8ef9bd44057a",
+    "size": 4209951,
+    "created": "2026-12-10T21:35:51Z",
+    "updated": "2026-12-10T21:35:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#155F84",
+        "dark": "#8DCDED"
+    },
+    "hasPreview": true
+}

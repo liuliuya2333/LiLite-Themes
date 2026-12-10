@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-244-1",
+    "name": "Uki Violeta收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Uki个性主题、Uki点赞、Uki加载、Uki进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "00eb32b7560fe106df2ac3ff08165e63047f4c4c614e688f2b3c2b54e74e9db7",
+    "size": 11207423,
+    "created": "2026-12-10T23:28:48Z",
+    "updated": "2026-12-10T23:28:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#937D00",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

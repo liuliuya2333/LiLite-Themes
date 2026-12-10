@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104960-1",
+    "name": "萌力星球收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌力星球收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f2727da65cc2d5ba0384dd05c3aa4e16d3918918d017ca00e2318ac0d4800e5d",
+    "size": 3155301,
+    "created": "2026-12-10T23:17:46Z",
+    "updated": "2026-12-10T23:17:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AA6B0D",
+        "dark": "#F5C884"
+    },
+    "hasPreview": true
+}

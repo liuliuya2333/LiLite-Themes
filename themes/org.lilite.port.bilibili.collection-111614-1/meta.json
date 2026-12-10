@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111614-1",
+    "name": "一人之下之顶天立地",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（顶天立地个性主题、一人之下点赞动态、一人之下加载、一人之下的进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a765e3ddef8bc28d501b045291168bef23dc177806746d253cf461827318e2b0",
+    "size": 6032210,
+    "created": "2026-12-10T20:12:47Z",
+    "updated": "2026-12-10T20:12:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858500",
+        "dark": "#F9F9B4"
+    },
+    "hasPreview": true
+}

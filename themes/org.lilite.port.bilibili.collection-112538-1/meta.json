@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112538-1",
+    "name": "超辉夜姬！",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（超辉夜姬!、超辉夜姬点赞、超辉夜姬加载、超辉夜姬进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b8962710a6be13e53c7dc7ac2d994a35d7bfa42ac6114e2c344d12e807043aa8",
+    "size": 7170417,
+    "created": "2026-12-10T19:11:31Z",
+    "updated": "2026-12-10T19:11:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858300",
+        "dark": "#F5F484"
+    },
+    "hasPreview": true
+}

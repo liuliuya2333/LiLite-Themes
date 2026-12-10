@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100814-1",
+    "name": "凤小七·山海凤吟-凤羽轻衫·凤小七",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（凤小七·凤羽轻衫、凤小七·凤羽轻衫、凤小七·凤羽轻衫、凤小七·凤羽轻衫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f6bd1ac5e5c222e6e853db51525628dee9e0b0f2f8331eff88e470e6c8b6d721",
+    "size": 5334645,
+    "created": "2026-12-10T23:14:12Z",
+    "updated": "2026-12-10T23:14:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5A4011",
+        "dark": "#EACA8F"
+    },
+    "hasPreview": true
+}

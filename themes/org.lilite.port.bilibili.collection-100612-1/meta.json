@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100612-1",
+    "name": "抖个姬灵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（抖个姬灵-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b86ccb6b2a3e4025dde9d9eeaf780bab82f382c8a0fc874a81e2eb13fe2da9c3",
+    "size": 8922974,
+    "created": "2026-12-10T21:14:54Z",
+    "updated": "2026-12-10T21:14:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B17300",
+        "dark": "#F5CE84"
+    },
+    "hasPreview": true
+}

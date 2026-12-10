@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101309-1",
+    "name": "星间泉·水色鎏金",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星间泉·水色鎏金、星间泉·水色鎏金、星间泉·水色鎏金、星间泉·水色鎏金）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1053f1e135f885a6a4582c0ac97038e0d8c3095d867129c34ccbaab955cc7d9e",
+    "size": 5173197,
+    "created": "2026-12-10T23:14:13Z",
+    "updated": "2026-12-10T23:14:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A40068",
+        "dark": "#F584CC"
+    },
+    "hasPreview": true
+}

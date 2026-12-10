@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104588-1",
+    "name": "星霜荏苒",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星霜荏苒、星霜荏苒、星霜荏苒、星霜荏苒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "890369ae54c24ddea56e10c35aba20574e05d6452c10b88dbe3d3de7f929eb13",
+    "size": 11517028,
+    "created": "2026-12-10T23:17:43Z",
+    "updated": "2026-12-10T23:17:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0083BB",
+        "dark": "#84D3F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109317-1",
+    "name": "夏日重现",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（夏日重现、夏日重现、夏日重现、夏日重现）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cd4e1aae0fbc2510f5d15dc5ae238886ce690ecfd67a3f64848cbfd88709dbe8",
+    "size": 4484600,
+    "created": "2026-12-10T21:35:54Z",
+    "updated": "2026-12-10T21:35:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5F5200",
+        "dark": "#F8EEAD"
+    },
+    "hasPreview": true
+}

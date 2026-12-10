@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111236-1",
+    "name": "和妹妹一起的时光",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（妹妹的一天主题、妹妹的一天点赞、妹妹的加载、妹妹的一天进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f5ece56426f00fe6df7f12c209ace267ce410091e36132e6d0c7cd6234333a14",
+    "size": 4800811,
+    "created": "2026-12-10T20:33:10Z",
+    "updated": "2026-12-10T20:33:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B48100",
+        "dark": "#F5D584"
+    },
+    "hasPreview": true
+}

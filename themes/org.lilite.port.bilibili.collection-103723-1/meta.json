@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103723-1",
+    "name": "团小哈收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（团小哈收藏集、团小哈收藏集、团小哈收藏集、团小哈收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2105f4fe90dc343d0ecde9ed3ddb21075e701e8f3f56e28dbc32c17bedff06a3",
+    "size": 4903789,
+    "created": "2026-12-10T23:19:35Z",
+    "updated": "2026-12-10T23:19:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#715912",
+        "dark": "#FCF8EC"
+    },
+    "hasPreview": true
+}

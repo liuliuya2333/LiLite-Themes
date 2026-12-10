@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105063-1",
+    "name": "让好事发生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（让好事发生、让好事发生、让好事发生、让好事发生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b44a4f45fd3a64eecb801b8bd4802ec02fc22622c18427b9edff05bf2586acb4",
+    "size": 4618431,
+    "created": "2026-12-10T23:16:41Z",
+    "updated": "2026-12-10T23:16:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BC6D00",
+        "dark": "#F8D5A4"
+    },
+    "hasPreview": true
+}

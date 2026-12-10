@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113125-1",
+    "name": "狐玖玖的收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（狐玖玖百变时刻个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b78fd56b3d792a6367f82907b4f38286f8632c04926292f67fca4bb888e0eb8b",
+    "size": 3732907,
+    "created": "2026-12-10T19:32:46Z",
+    "updated": "2026-12-10T19:32:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F7024F",
+        "dark": "#F584A8"
+    },
+    "hasPreview": true
+}

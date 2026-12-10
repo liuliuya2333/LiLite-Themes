@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107258-1",
+    "name": "Pastel Box",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Pastel Box个性主题、Pastel Box点赞、Pastel Box加载、Pastel Box进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2d864f9937cfd68da03f0d37b0cafd26429c2e55b5b6d853caee3a3868d9ff4e",
+    "size": 4469544,
+    "created": "2026-12-10T20:32:54Z",
+    "updated": "2026-12-10T20:32:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BD6F01",
+        "dark": "#F5C784"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100693-1",
+    "name": "嗨嗨多吃点收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（嗨嗨多吃点、嗨嗨多吃点点赞、嗨嗨多吃点加载动画、嗨嗨进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "36ab87722608bb1652e23720ce9c0937022be5f4f6603ed0a37d3d11d7ae5205",
+    "size": 5555515,
+    "created": "2026-12-10T23:27:44Z",
+    "updated": "2026-12-10T23:27:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2E2A54",
+        "dark": "#ABA7D3"
+    },
+    "hasPreview": true
+}

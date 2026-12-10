@@ -1,0 +1,18 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113562-1",
+    "name": "言和·珍藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（言和回声主题、言和回声动态点赞、言和回声加载动画、言和回声进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0afd98e23b05b739a47fb193c090d5b026f16aa6bc9b113a00c6f8afa79f99d7",
+    "size": 2489177,
+    "created": "2026-12-10T19:32:57Z",
+    "updated": "2026-12-10T19:32:57Z",
+    "uploader": null,
+    "hidden": false,
+    "accent": {
+        "light": "#005F4C",
+        "dark": "#84F5DF"
+    },
+    "hasPreview": true
+}

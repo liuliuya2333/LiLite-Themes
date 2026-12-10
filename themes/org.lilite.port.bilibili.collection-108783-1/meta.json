@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108783-1",
+    "name": "爱若刹时",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（爱若刹时）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "62f904a5e3c0f3a7e87c660feb0d08c7c8e31e2bd3ab0e8f8cb88eee8d084254",
+    "size": 7515343,
+    "created": "2026-12-10T22:34:58Z",
+    "updated": "2026-12-10T22:34:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#333635",
+        "dark": "#BBBFBD"
+    },
+    "hasPreview": true
+}

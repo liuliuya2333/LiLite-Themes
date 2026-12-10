@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108790-1",
+    "name": "40岁以前想达成的10件事",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（40岁以前想达成的10件事）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "139358f77559a181a11ad67c70aa6b170532cd0e188abbad0827c334024e98aa",
+    "size": 4590863,
+    "created": "2026-12-10T21:35:50Z",
+    "updated": "2026-12-10T21:35:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B07406",
+        "dark": "#F6D08C"
+    },
+    "hasPreview": true
+}

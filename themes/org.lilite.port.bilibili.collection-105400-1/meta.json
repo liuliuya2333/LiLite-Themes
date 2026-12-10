@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105400-1",
+    "name": "妹妹一天只和我对上一次眼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（妹妹一天只和我对上一次眼主题、妹妹一天只和我对上一次眼动态点赞、妹妹一日只和我对上一次眼点赞、妹妹一天只和我对上一次眼进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "61930f8884f8968574773536af580dac6482976725241fee06a5b83c827c56d8",
+    "size": 5230230,
+    "created": "2026-12-10T20:32:52Z",
+    "updated": "2026-12-10T20:32:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C50000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

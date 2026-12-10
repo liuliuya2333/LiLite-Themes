@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113004-1",
+    "name": "弥雾meow·萦香入梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（弥雾收藏集、弥雾meow、弥雾meow、弥雾meow）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ad1b88dd28e2a259bcffb75be9ca8a0b2eca6ab0933da94089bba4f0d2a02558",
+    "size": 11794133,
+    "created": "2026-12-10T19:52:42Z",
+    "updated": "2026-12-10T19:52:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#484848",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

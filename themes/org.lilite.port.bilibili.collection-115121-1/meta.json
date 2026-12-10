@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115121-1",
+    "name": "魔法研究所",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔法研究所、魔法研究所收藏集、魔法研究所收藏集、魔法研究所收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "13e9789e3ad9169bf3d90315b5ff136c22dc1351931ec133c34f47bedb3804c9",
+    "size": 5877723,
+    "created": "2026-12-10T18:29:51Z",
+    "updated": "2026-12-10T18:29:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A77A00",
+        "dark": "#FAEBC0"
+    },
+    "hasPreview": true
+}

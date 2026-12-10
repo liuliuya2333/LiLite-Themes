@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105068-1",
+    "name": "hololive ID收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（hololive ID收藏集、hololive ID收藏集、hololive ID收藏集、hololive ID收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "15a1372c3541a053c52b1771a926bb56da29ad12a5a4e9f951fbaeff15c9c327",
+    "size": 6237147,
+    "created": "2026-12-10T23:17:47Z",
+    "updated": "2026-12-10T23:17:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#006CAA",
+        "dark": "#84CCF5"
+    },
+    "hasPreview": true
+}

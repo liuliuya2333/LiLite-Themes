@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108143-1",
+    "name": "五更妖音",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（五更妖音）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "93b311498d5f11e8a1f06771383713277f795063e0c1253f8c7bb77e1130e804",
+    "size": 8429375,
+    "created": "2026-12-10T22:54:34Z",
+    "updated": "2026-12-10T22:54:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5C2219",
+        "dark": "#E3A197"
+    },
+    "hasPreview": true
+}

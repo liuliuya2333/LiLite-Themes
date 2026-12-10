@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112695-1",
+    "name": "雪_芙·好芙气",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪_芙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f0716152d897370c167fdf885086e2b17122d8837406e2c04a9e1a7b347496d8",
+    "size": 3983464,
+    "created": "2026-12-10T19:52:35Z",
+    "updated": "2026-12-10T19:52:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D72A2A",
+        "dark": "#EA8F8F"
+    },
+    "hasPreview": true
+}

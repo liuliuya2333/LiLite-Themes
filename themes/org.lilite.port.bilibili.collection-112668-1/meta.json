@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112668-1",
+    "name": "禾野纯情便利店收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（禾野纯情便利店主题1、禾野纯情便利店点赞1、禾野纯情便利店1、禾野纯情便利店进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "81795f82ac59cb1adb3f383a4d12252530905af787e6f7d3ebda487cdd7b6ebb",
+    "size": 7266947,
+    "created": "2026-12-10T19:52:34Z",
+    "updated": "2026-12-10T19:52:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#144799",
+        "dark": "#8AB1F0"
+    },
+    "hasPreview": true
+}

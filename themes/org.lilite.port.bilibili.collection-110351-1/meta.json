@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110351-1",
+    "name": "浮鸾Flora·凤枕鸾帷",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（浮鸾Flora·个性主题、浮鸾Flora·动态点赞、浮鸾Flora·加载动画、浮鸾Flora·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "352eb851e4d9cf2c77de4717513ae0229c0554d9931535e786b4c864799727da",
+    "size": 10529467,
+    "created": "2026-12-10T21:15:14Z",
+    "updated": "2026-12-10T21:15:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A8500",
+        "dark": "#F5F184"
+    },
+    "hasPreview": true
+}

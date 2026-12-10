@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110238-1",
+    "name": "璃舞Rimai",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（璃舞Rimai、璃舞Rimai、璃舞Rimai、璃舞Rimai）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5d2747ccb8b9e8fa8de3363012143d2731679dbad2f357e609321f92b87969f6",
+    "size": 9829741,
+    "created": "2026-12-10T21:15:12Z",
+    "updated": "2026-12-10T21:15:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2E1A36",
+        "dark": "#C7A5D4"
+    },
+    "hasPreview": true
+}

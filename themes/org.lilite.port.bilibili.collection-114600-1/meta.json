@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114600-1",
+    "name": "慕儿Ya收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（慕儿Ya慕丝蛋糕收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bbaa04fc63d96b3c9a2782910fdfb75e69c08d7026343d56c4d8076d6d94d0f4",
+    "size": 7390494,
+    "created": "2026-12-10T18:51:03Z",
+    "updated": "2026-12-10T18:51:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E06412",
+        "dark": "#F5B184"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100696-8",
+    "name": "奇点时代收藏集-恋爱周年 · 主题&点赞&加载&进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奇点时代、奇点时代、奇点时代、奇点时代）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ff323143acdd40fd2d27d5e58be02e077c9e84d9b8c9bcabdd27e82c7e36d557",
+    "size": 5220457,
+    "created": "2026-12-10T23:21:20Z",
+    "updated": "2026-12-10T23:21:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9B8400",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

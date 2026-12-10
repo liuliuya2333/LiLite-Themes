@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110719-2",
+    "name": "圣职者与鸡尾酒 · 个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（圣职者与鸡尾酒主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "220ae53206da35034c4cbb55fd88023c124811e68386a869a4004f175372f3fe",
+    "size": 2953373,
+    "created": "2026-12-10T20:33:00Z",
+    "updated": "2026-12-10T20:33:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E00000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

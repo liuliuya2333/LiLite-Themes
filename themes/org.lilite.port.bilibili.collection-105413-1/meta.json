@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105413-1",
+    "name": "范式起源",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（范式起源、范式起源、范式起源、范式起源）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "98cf1eea7842044ddd4b156cdce8e49b917abef937e7f7f44363802fec91a27e",
+    "size": 5439385,
+    "created": "2026-12-10T23:16:45Z",
+    "updated": "2026-12-10T23:16:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CA6400",
+        "dark": "#F5BC84"
+    },
+    "hasPreview": true
+}

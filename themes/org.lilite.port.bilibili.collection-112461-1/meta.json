@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112461-1",
+    "name": "犬夜叉30周年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（犬夜叉30周年、犬夜叉30周年点赞、犬夜叉30周年加载、犬夜叉30周年进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4bca9cc80479bcdf3cc9f0ee21f80472f141d285cc48b393d2fbf6158681b481",
+    "size": 8873001,
+    "created": "2026-12-10T19:52:28Z",
+    "updated": "2026-12-10T19:52:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5021FF",
+        "dark": "#9C84F5"
+    },
+    "hasPreview": true
+}

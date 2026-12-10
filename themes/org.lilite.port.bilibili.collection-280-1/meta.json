@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-280-1",
+    "name": "MTG收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（MTG收藏集、MTG收藏集个性主题、MTG收藏集、MTG收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "14ef9d81bc011695b4d863b2594b101c4d7e39ac4a4ded1545e9e837920c4253",
+    "size": 4266603,
+    "created": "2026-12-10T23:27:56Z",
+    "updated": "2026-12-10T23:27:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A58010",
+        "dark": "#F3D886"
+    },
+    "hasPreview": true
+}

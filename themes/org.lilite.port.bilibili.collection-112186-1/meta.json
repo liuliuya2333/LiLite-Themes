@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112186-1",
+    "name": "miriちゃん·粒梦祈年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（miri·粒梦祈年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1fd231034db88a04fdca95f4ea93a2a8b8a08bc89a559d5f39deb2333b6e7b3b",
+    "size": 3840441,
+    "created": "2026-12-10T20:12:57Z",
+    "updated": "2026-12-10T20:12:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#645178",
+        "dark": "#BCB0CA"
+    },
+    "hasPreview": true
+}

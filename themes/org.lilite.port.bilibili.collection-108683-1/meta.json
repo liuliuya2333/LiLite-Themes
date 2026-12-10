@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108683-1",
+    "name": "果宝Official-夏日缤果",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（夏日缤果·改、夏日缤果、夏日缤果、夏日缤果）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d8e27481d65f83c0d97223f7e36a7be9443c1cab18128f44b695a35967deb429",
+    "size": 6444425,
+    "created": "2026-12-10T22:34:56Z",
+    "updated": "2026-12-10T22:34:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3E7CAD",
+        "dark": "#BCD4E7"
+    },
+    "hasPreview": true
+}

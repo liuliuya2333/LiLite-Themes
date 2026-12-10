@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109348-1",
+    "name": "Mia米娅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米娅个性主题、米娅动态点赞、米娅加载动画、米娅进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b9d9854f245a9f2cb57f687e079f2c72d918909bfff481c13a2cb08c853f3435",
+    "size": 7164926,
+    "created": "2026-12-10T21:35:56Z",
+    "updated": "2026-12-10T21:35:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107590-1",
+    "name": "红小豆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（红小豆动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b83f04425cc349a7cc6a8301fa8191befc58a877fd44db47fe787db7b97ac1db",
+    "size": 7765811,
+    "created": "2026-12-10T23:11:38Z",
+    "updated": "2026-12-10T23:11:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D8593F",
+        "dark": "#E9A091"
+    },
+    "hasPreview": true
+}

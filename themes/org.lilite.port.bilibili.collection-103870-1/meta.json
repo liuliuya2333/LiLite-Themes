@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103870-1",
+    "name": "鲸鱼娘收藏集·水嬉之旅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鲸鱼娘西丝特·水嬉之旅、鲸鱼娘西丝特·水嬉之旅、鲸鱼娘西丝特·水嬉之旅、鲸鱼娘西丝特·水嬉之旅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b8b7a0a5fbcfbddd43acf76bb27240e7790538140f42d256c9b73dec7d65b8c",
+    "size": 7159897,
+    "created": "2026-12-10T23:18:32Z",
+    "updated": "2026-12-10T23:18:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0550BF",
+        "dark": "#84B2F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107550-1",
+    "name": "早椰恋恋",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（早椰恋恋、早椰恋恋·动态点赞、早椰恋恋·加载动画、早椰恋恋·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "65033d6eb577fe615d933bcce9a979f10b5cf47658342f67fdd32ae5e82a7918",
+    "size": 6259077,
+    "created": "2026-12-10T23:11:37Z",
+    "updated": "2026-12-10T23:11:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#357B80",
+        "dark": "#A1D5D8"
+    },
+    "hasPreview": true
+}

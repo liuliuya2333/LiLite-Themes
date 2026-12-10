@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103706-1",
+    "name": "卜卜猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（卜卜猫、卜卜猫、卜卜猫、卜卜猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "50544ff1df4cf8c535b1a4d089a0adbef485abb48f638a89de31a46a6eb0b243",
+    "size": 2528573,
+    "created": "2026-12-10T23:19:34Z",
+    "updated": "2026-12-10T23:19:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#636433",
+        "dark": "#D1D2A7"
+    },
+    "hasPreview": true
+}

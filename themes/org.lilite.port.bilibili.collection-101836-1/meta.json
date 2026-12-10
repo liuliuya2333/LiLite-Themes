@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101836-1",
+    "name": "i御十二收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（i御十二浪漫之约个性主题、i御十二收藏集_点赞、i御十二收藏集_加载、i御十二浪漫之约进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "14bf2d823551efd0bdabe9061deb1f1b03ada42c3ff7074f330eda57a1fb06b0",
+    "size": 6439225,
+    "created": "2026-12-10T23:24:28Z",
+    "updated": "2026-12-10T23:24:28Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#948300",
+        "dark": "#F5E884"
+    },
+    "hasPreview": true
+}

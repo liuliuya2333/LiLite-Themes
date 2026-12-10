@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101694-1",
+    "name": "千璃Chili收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（千璃Chili收藏集、千璃Chili动态点赞、千璃Chili、旋转菜璃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "42ff1d1387a9ca230c9691787f8852fd96317a33d1a4cdf1214f132ca779422b",
+    "size": 4582357,
+    "created": "2026-12-10T23:18:29Z",
+    "updated": "2026-12-10T23:18:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

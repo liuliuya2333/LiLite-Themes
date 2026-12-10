@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101049-1",
+    "name": "宵鱼鱼收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（宵鱼鱼偶像特典个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "02083b548a4ad4e7ae43c79e2f1722b11296300537963b3671e29163863696d1",
+    "size": 4270629,
+    "created": "2026-12-10T23:24:19Z",
+    "updated": "2026-12-10T23:24:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C8266F",
+        "dark": "#EA90B8"
+    },
+    "hasPreview": true
+}

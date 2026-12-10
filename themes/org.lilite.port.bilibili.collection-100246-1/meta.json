@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100246-1",
+    "name": "KIKI輝気收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（少女的乐章个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a84148e0f9e52490bac627a8ab8fc2b2fd92316a5633bbcb065bbd3d28977ea7",
+    "size": 3594367,
+    "created": "2026-12-10T23:27:41Z",
+    "updated": "2026-12-10T23:27:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#739500",
+        "dark": "#DBF584"
+    },
+    "hasPreview": true
+}

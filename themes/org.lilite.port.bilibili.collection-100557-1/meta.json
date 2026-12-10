@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100557-1",
+    "name": "鸢尾牙牙收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鸢尾牙牙·时光纷呈、鸢尾牙牙收藏集、鸢尾牙牙收藏集、鸢尾牙牙收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e343b4f00fc1903aa3c3cc40c6545e15be377e0717e7dc601a0aa4f1c6960deb",
+    "size": 5057285,
+    "created": "2026-12-10T19:32:36Z",
+    "updated": "2026-12-10T19:32:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4E4077",
+        "dark": "#B3A9D1"
+    },
+    "hasPreview": true
+}

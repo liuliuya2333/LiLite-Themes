@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105052-1",
+    "name": "米虫尼奈nine收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米虫尼奈nine收藏集、米虫尼奈收藏集2.0、米虫尼奈收藏集2.0、米虫尼奈收藏集2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c0a22c9abe1363cf54abd9e33aec9b41d5cb73457e72991ad0e2208695466a8b",
+    "size": 5713570,
+    "created": "2026-12-10T23:17:47Z",
+    "updated": "2026-12-10T23:17:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0090AE",
+        "dark": "#84E1F5"
+    },
+    "hasPreview": true
+}

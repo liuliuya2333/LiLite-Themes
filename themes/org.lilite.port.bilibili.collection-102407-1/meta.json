@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102407-1",
+    "name": "逻辑小猫收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（逻辑猫收藏集、逻辑小猫收藏集、逻辑小猫收藏集、逻辑小猫收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "308bbd2c8100e43041e3b4cdfb175c38967f8f2100c2d8b192677c9634c32b3b",
+    "size": 6285670,
+    "created": "2026-12-10T23:19:25Z",
+    "updated": "2026-12-10T23:19:25Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DB4300",
+        "dark": "#F5A784"
+    },
+    "hasPreview": true
+}

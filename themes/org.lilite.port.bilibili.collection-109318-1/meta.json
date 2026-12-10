@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109318-1",
+    "name": "贝拉的冒险-匣中惊鸿",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2026贝拉的冒险、2026贝拉的冒险、2026贝拉的冒险、2026贝拉的冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "53385c6326e001799c455b1d83225f6516bebc221c9649f2a99cf25d67c896a2",
+    "size": 6201401,
+    "created": "2026-12-10T19:11:27Z",
+    "updated": "2026-12-10T19:11:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#616161",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

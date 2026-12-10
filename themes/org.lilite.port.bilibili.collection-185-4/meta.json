@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-185-4",
+    "name": "《画猫》系列收藏集 ·  画猫·历史宝藏收藏集主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（画猫·历史宝藏收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01a15999da9dedd2bbeaa2c8e556650271ba688d20fbfed47f153106f368a93d",
+    "size": 6497760,
+    "created": "2026-12-10T23:28:42Z",
+    "updated": "2026-12-10T23:28:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D8100",
+        "dark": "#F5E184"
+    },
+    "hasPreview": true
+}

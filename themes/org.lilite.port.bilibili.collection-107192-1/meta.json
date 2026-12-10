@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107192-1",
+    "name": "鹿弈-少年饲养指南",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿弈少年饲养指南、鹿弈Nui动态点赞、鹿弈Nui加载动画、鹿弈少年饲养指南）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f953a7721079df6938ee49932d36ad0c70f29b6c957303ac72f42019ccfa4593",
+    "size": 5296417,
+    "created": "2026-12-10T23:12:37Z",
+    "updated": "2026-12-10T23:12:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1D1D1F",
+        "dark": "#BABABF"
+    },
+    "hasPreview": true
+}

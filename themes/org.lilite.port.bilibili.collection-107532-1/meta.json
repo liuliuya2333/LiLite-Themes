@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107532-1",
+    "name": "甜宝小猪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜宝小猪个性主题、甜宝小猪点赞、甜宝小猪加载动画、甜宝小猪进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0f682fc6a790a1c655214be55e7241b7e5626784f6ab6cccbf4f7f15dc27afb3",
+    "size": 5242819,
+    "created": "2026-12-10T23:11:37Z",
+    "updated": "2026-12-10T23:11:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6AA350",
+        "dark": "#B4D3A6"
+    },
+    "hasPreview": true
+}

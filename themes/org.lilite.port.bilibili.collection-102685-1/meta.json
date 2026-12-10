@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102685-1",
+    "name": "老骚豆腐收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（老骚豆腐·智斗迷局、老骚豆腐·智斗迷局、老骚豆腐·智斗迷局、老骚豆腐·智斗迷局）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3def4968f8ee25207b41d31a6f4c35f5f74a7632cc4a8f94bba3aa31a4b58b38",
+    "size": 9272095,
+    "created": "2026-12-10T23:19:26Z",
+    "updated": "2026-12-10T23:19:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8C543C",
+        "dark": "#D7B2A2"
+    },
+    "hasPreview": true
+}

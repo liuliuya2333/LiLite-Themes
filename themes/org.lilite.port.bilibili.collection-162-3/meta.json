@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-162-3",
+    "name": "白夜极光收藏集-反叛灼燃之日 · 龙洲庆会主题皮肤&点赞动画&进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白夜极光·龙洲庆会、白夜极光·龙洲庆会、白夜极光-龙洲庆会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dd6ae08b18f9073f714b0f45f603660babfb431ef93dc35a40b8753d82058a3b",
+    "size": 7235453,
+    "created": "2026-12-10T23:21:33Z",
+    "updated": "2026-12-10T23:21:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9D8500",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

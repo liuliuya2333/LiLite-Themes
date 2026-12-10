@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110790-1",
+    "name": "银河特急收藏集-银河特急第二弹 · 银河特急主题套装&进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（银河特急个性主题第二弹、银河特急动态点赞、银河特急加载动画、银河特急进度条第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a50d9d2bb47bc84a54dda0988c23979199ef498f1829aeace6209bf35d3346ab",
+    "size": 3622094,
+    "created": "2026-12-10T20:12:42Z",
+    "updated": "2026-12-10T20:12:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DD00EF",
+        "dark": "#F4B8F9"
+    },
+    "hasPreview": true
+}

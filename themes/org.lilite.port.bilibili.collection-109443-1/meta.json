@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109443-1",
+    "name": "长生",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（长生、长生、长生、长生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "61cf42a93cb6d73d3db50f65177f2ad80b33ba83a21fcf4d4b6653ffccd432e3",
+    "size": 7322465,
+    "created": "2026-12-10T21:35:58Z",
+    "updated": "2026-12-10T21:35:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0E8B96",
+        "dark": "#86EBF4"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113466-1",
+    "name": "花礼Harei·除灵十日谈",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花礼收藏集个性主题、花礼收藏集动态点赞、花礼收藏集加载动画、花礼收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b153f5b8b8de7d10d01654baccca60a3ad07e7b54559378224dbced8d5c41f7f",
+    "size": 9473915,
+    "created": "2026-12-10T19:32:55Z",
+    "updated": "2026-12-10T19:32:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#091D64",
+        "dark": "#859EF4"
+    },
+    "hasPreview": true
+}

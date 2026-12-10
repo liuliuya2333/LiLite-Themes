@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104262-1",
+    "name": "悠亚Yua收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（悠亚收藏集个性主题、悠亚收藏集动态点赞、悠亚收藏集加载动画、悠亚收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "077dc2d89e30cc8c8bb42fee3c30c1f2fd1556b21da5c8e384cc3a81308dee9b",
+    "size": 10397025,
+    "created": "2026-12-10T23:18:40Z",
+    "updated": "2026-12-10T23:18:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#192A57",
+        "dark": "#98ACE1"
+    },
+    "hasPreview": true
+}

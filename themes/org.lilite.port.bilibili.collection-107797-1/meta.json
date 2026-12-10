@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107797-1",
+    "name": "桃几OvO·家有萌猫",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（桃几主题、桃几点赞、桃几加载、桃几进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d4d6e88650b904262b2dd42a88f10e90c0c60c99ebe8b2662434b228a0a95f11",
+    "size": 4607408,
+    "created": "2026-12-10T23:11:41Z",
+    "updated": "2026-12-10T23:11:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AB4591",
+        "dark": "#D9A1CB"
+    },
+    "hasPreview": true
+}

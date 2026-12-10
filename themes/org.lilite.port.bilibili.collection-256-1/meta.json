@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-256-1",
+    "name": "无限实验室收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（无限实验室、无限实验室、无限实验室、无限实验室）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b838ee21ce3ef86ebe7131a1f757f30974022f65bf0b756118feec5c2a805f1a",
+    "size": 4759389,
+    "created": "2026-12-10T23:28:49Z",
+    "updated": "2026-12-10T23:28:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A77C00",
+        "dark": "#F9E8B7"
+    },
+    "hasPreview": true
+}

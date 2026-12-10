@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102450-1",
+    "name": "卡萝尔Akuma收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（海边卡萝尔、卡萝尔点赞、卡萝尔加载动画、卡萝尔进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9be3b780333660aed6aa89e268df8f1eade912255e95279ddc7b4da7f56c2715",
+    "size": 5128526,
+    "created": "2026-12-10T23:19:26Z",
+    "updated": "2026-12-10T23:19:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7C7305",
+        "dark": "#F5EC84"
+    },
+    "hasPreview": true
+}

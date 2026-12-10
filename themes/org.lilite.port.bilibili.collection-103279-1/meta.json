@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103279-1",
+    "name": "《白蛇：浮生》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白蛇浮生、白蛇浮生、白蛇浮生、白蛇浮生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2baaf59bdb12791bf67f74707109c4e28b3cc5861ff93d192d464f5786b024ef",
+    "size": 5180931,
+    "created": "2026-12-10T23:20:37Z",
+    "updated": "2026-12-10T23:20:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A5F0D",
+        "dark": "#F4CE86"
+    },
+    "hasPreview": true
+}

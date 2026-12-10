@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109340-1",
+    "name": "星间泉·金砂圣域",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星间泉_金砂圣域、星间泉金砂圣域、星间泉金砂圣域、星间泉金砂圣域）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4debd9e2640856aed54b0387cf689496f09f31d77c9ed3d268a9ea391a775ceb",
+    "size": 6213613,
+    "created": "2026-12-10T20:12:40Z",
+    "updated": "2026-12-10T20:12:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B77000",
+        "dark": "#FAE6C6"
+    },
+    "hasPreview": true
+}

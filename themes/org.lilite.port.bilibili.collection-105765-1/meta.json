@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105765-1",
+    "name": "纵享丝滑大嘘官方收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（纵享丝滑个性主题、纵享丝滑点赞、纵享丝滑加载、纵享丝滑进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "21836591914411afda7e54d34ac08340b98dc7eea11849e2b53963a039d75b05",
+    "size": 3764211,
+    "created": "2026-12-10T23:16:51Z",
+    "updated": "2026-12-10T23:16:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#621ACF",
+        "dark": "#B289F0"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113319-1",
+    "name": "轻音少女！",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（轻音少女S1、轻音少女第一季点赞、轻音少女第一季加载、轻音少女第一季进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6954a7895b75e13ec0adecd9863c8a49e6b3788046ede40037c9d640e8704b30",
+    "size": 5251346,
+    "created": "2026-12-10T19:11:33Z",
+    "updated": "2026-12-10T19:11:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E000D8",
+        "dark": "#F584F1"
+    },
+    "hasPreview": true
+}

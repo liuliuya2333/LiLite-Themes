@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107294-1",
+    "name": "Riko呆呆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呆呆Riko个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4510c4e3eb6a2adba19e86c93b13913db9e2863e58185823b6c137d136ae649a",
+    "size": 3775558,
+    "created": "2026-12-10T21:14:59Z",
+    "updated": "2026-12-10T21:14:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AF00EA",
+        "dark": "#F0CFFB"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101349-1",
+    "name": "陈玺颜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（陈玺颜、陈玺颜、陈玺颜、陈玺颜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4800f35ddb66778e86055f0cbf6fb3fd7e69ededd35aa40f0899a386ec6b680a",
+    "size": 2676760,
+    "created": "2026-12-10T23:24:22Z",
+    "updated": "2026-12-10T23:24:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6912FF",
+        "dark": "#AE84F5"
+    },
+    "hasPreview": true
+}

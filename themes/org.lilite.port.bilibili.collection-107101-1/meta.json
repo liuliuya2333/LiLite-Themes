@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107101-1",
+    "name": "華Doll*",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（華Doll）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7316dfb39f278205d566306c85378fde6fa2676582bf9b1ded82e3fd5a08a1cc",
+    "size": 3119334,
+    "created": "2026-12-10T23:11:33Z",
+    "updated": "2026-12-10T23:11:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A27D0F",
+        "dark": "#F4D985"
+    },
+    "hasPreview": true
+}

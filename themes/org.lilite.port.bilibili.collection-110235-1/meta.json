@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110235-1",
+    "name": "叶与祈收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（叶与祈个性主题、叶与祈点赞、叶与祈加载、叶与祈进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3f06f63d12128a02acbc066791d8392b44576766b425d5baa18d127564c1c11a",
+    "size": 5625429,
+    "created": "2026-12-10T21:15:12Z",
+    "updated": "2026-12-10T21:15:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E400AB",
+        "dark": "#F584D9"
+    },
+    "hasPreview": true
+}

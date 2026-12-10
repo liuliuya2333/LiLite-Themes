@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114664-1",
+    "name": "元气少女缘结神",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（元气少女缘结神个性主题、元气少女缘结神动态点赞、元气少女缘结神加载动画、元气少女缘结神进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5e9f4e06479d2a0ef701f4f4c774447331587d0d780a8c3ad6722d4a4b8f9143",
+    "size": 6978687,
+    "created": "2026-12-10T18:51:05Z",
+    "updated": "2026-12-10T18:51:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C62C3F",
+        "dark": "#E7939D"
+    },
+    "hasPreview": true
+}

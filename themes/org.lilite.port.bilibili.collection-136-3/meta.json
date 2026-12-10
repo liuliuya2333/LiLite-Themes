@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-136-3",
+    "name": "普通小狗-千禧回忆 · 普通小狗·小狗图鉴动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（普通小狗·小狗图鉴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8c8d795c420d9b059c8485f81f82556987278376bb32ca181f7b4907fcb25b32",
+    "size": 4589599,
+    "created": "2026-12-10T20:12:58Z",
+    "updated": "2026-12-10T20:12:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9C434A",
+        "dark": "#D7A2A6"
+    },
+    "hasPreview": true
+}

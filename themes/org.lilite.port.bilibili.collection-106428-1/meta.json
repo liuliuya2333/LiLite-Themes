@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106428-1",
+    "name": "依枕云屏·菜鼠绘梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菜鼠绘梦、菜鼠绘梦、菜鼠绘梦、菜鼠绘梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d070f675203c62d76cfb05664e12fc2cea82a6b450fd602ab7762bb99d3f5e9c",
+    "size": 10072440,
+    "created": "2026-12-10T23:14:24Z",
+    "updated": "2026-12-10T23:14:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#596100",
+        "dark": "#F3F8AF"
+    },
+    "hasPreview": true
+}

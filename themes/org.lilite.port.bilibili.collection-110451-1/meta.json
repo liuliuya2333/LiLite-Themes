@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110451-1",
+    "name": "小以南超超超Q",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（梦境以南个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0fb9b8bbf568411423beaf082c5620c64bfbed2c82e50b83e03e07851e06dd24",
+    "size": 3152109,
+    "created": "2026-12-10T21:15:15Z",
+    "updated": "2026-12-10T21:15:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BE6497",
+        "dark": "#D8A2C0"
+    },
+    "hasPreview": true
+}

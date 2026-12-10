@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107099-1",
+    "name": "幻塔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幻塔 启罗时空、幻塔 启罗时空、幻塔 启罗时空、幻塔 启罗时空）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ef818201dd3caa6b55c30080474d2b495283d99e6362d1ebd5eb51ba91653313",
+    "size": 9463931,
+    "created": "2026-12-10T23:12:36Z",
+    "updated": "2026-12-10T23:12:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E16603",
+        "dark": "#F5B784"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108544-1",
+    "name": "SHUGO CHARA! 守护甜心",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜心经典系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9134f895d10e5374a8a51691d6716920cb33b9a0d04f04c78f959de52f8b7659",
+    "size": 4437172,
+    "created": "2026-12-10T22:34:54Z",
+    "updated": "2026-12-10T22:34:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E600D4",
+        "dark": "#FDE8FB"
+    },
+    "hasPreview": true
+}

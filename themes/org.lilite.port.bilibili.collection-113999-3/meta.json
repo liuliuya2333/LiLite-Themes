@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113999-3",
+    "name": "福瑞朋友第一弹·Furry · L_Q·雪境·动态主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（L_Q·雪境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f623be59b330776316f2c79cbc7299b9a0f1221198a2930df996f516de6a8a58",
+    "size": 3680205,
+    "created": "2026-12-10T19:11:38Z",
+    "updated": "2026-12-10T19:11:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#174B7B",
+        "dark": "#8FBFEA"
+    },
+    "hasPreview": true
+}

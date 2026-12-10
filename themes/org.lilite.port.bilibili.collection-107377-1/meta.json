@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107377-1",
+    "name": "心理鸭",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（心理鸭·遗城漫游、心理鸭、心理鸭、心理鸭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d491dadd36dd938fae2e0d5e7ab9b02ddc8711e6094fce0cd6199a0a67bc6a0a",
+    "size": 3698408,
+    "created": "2026-12-10T22:54:30Z",
+    "updated": "2026-12-10T22:54:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#01202D",
+        "dark": "#84D4F5"
+    },
+    "hasPreview": true
+}

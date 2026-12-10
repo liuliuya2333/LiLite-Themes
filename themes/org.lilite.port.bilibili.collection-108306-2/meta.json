@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108306-2",
+    "name": "角落小伙伴 · 角落小伙伴-主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（角落小伙伴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5d4144d8a657400f154b5525ac97560fc951fbb37a4bc7f8b41a4c781d8bc859",
+    "size": 1231345,
+    "created": "2026-12-10T20:12:39Z",
+    "updated": "2026-12-10T20:12:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AE5ACC",
+        "dark": "#CD9AE0"
+    },
+    "hasPreview": true
+}

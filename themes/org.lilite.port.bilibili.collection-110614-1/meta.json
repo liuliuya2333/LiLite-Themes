@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110614-1",
+    "name": "抹恰qiia·恰米集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（抹恰·第五个季节动态主题、抹恰·第五个季节动态点赞、抹恰·第五个季节加载动画、抹恰·第五个季节进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5f803dabe0ca9ed0379ec5e482ad12c46e6639c19486507222ad593926dec46b",
+    "size": 13107834,
+    "created": "2026-12-10T21:15:19Z",
+    "updated": "2026-12-10T21:15:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DB2C68",
+        "dark": "#EC8EAE"
+    },
+    "hasPreview": true
+}

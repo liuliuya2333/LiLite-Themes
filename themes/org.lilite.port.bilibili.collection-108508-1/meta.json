@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108508-1",
+    "name": "2233·宅舞嘉年华2025",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2233宅舞嘉年华、2233宅舞嘉年华、2233宅舞嘉年华、2233宅舞嘉年华）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "75f42947b7616f1a32df49922578dd2b7e0499acfb8c0ccc4a244fabf1def8f3",
+    "size": 4887199,
+    "created": "2026-12-10T22:54:39Z",
+    "updated": "2026-12-10T22:54:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#828400",
+        "dark": "#F6F7A0"
+    },
+    "hasPreview": true
+}

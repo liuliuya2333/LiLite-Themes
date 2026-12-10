@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104459-1",
+    "name": "玉之けだま_毛玉收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（毛玉牛乳个性主题、毛玉牛乳点赞、毛玉牛乳加载、毛玉牛乳进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1ef9983ae2ff283090f28db5398e50f9f78719357bae85c1c9a0a87250ab3ad7",
+    "size": 4377543,
+    "created": "2026-12-10T23:17:40Z",
+    "updated": "2026-12-10T23:17:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FA0862",
+        "dark": "#F79ABD"
+    },
+    "hasPreview": true
+}

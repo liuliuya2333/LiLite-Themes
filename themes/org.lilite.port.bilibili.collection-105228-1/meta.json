@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105228-1",
+    "name": "Neuro_sama收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Neuro sama收藏集、Neuro sama收藏集、Neuro sama收藏集、Neuro sama收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9ab5b26f52bb32243408ccba8db6b3bd232567eeef00c1dcb33e2ed076207664",
+    "size": 9518008,
+    "created": "2026-12-10T20:12:37Z",
+    "updated": "2026-12-10T20:12:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CC6100",
+        "dark": "#F5BA84"
+    },
+    "hasPreview": true
+}

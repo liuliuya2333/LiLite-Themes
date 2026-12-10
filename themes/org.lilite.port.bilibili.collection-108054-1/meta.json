@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108054-1",
+    "name": "萤喵w_奇喵冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萤喵w_奇喵冒险、萤喵w、萤喵w、萤喵w）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b099c2ca49c0d555e70889f8bd9b58d74852e88d684f718ec03a75f9f0bf7777",
+    "size": 11543034,
+    "created": "2026-12-10T22:34:52Z",
+    "updated": "2026-12-10T22:34:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4B0C0C",
+        "dark": "#ED8D8D"
+    },
+    "hasPreview": true
+}

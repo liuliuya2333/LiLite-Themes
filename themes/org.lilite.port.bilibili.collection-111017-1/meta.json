@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111017-1",
+    "name": "鹿乃子乃子乃子虎视眈眈",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿乃子乃子乃子虎视眈眈、鹿乃子点赞、鹿乃子加载、鹿乃子进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f9e731f3bbad5d208a6ec1bf1ab8ecf65c272d9d4b218cea5ec5059243d7d8e0",
+    "size": 5035775,
+    "created": "2026-12-10T20:33:05Z",
+    "updated": "2026-12-10T20:33:05Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#894810",
+        "dark": "#F1B988"
+    },
+    "hasPreview": true
+}

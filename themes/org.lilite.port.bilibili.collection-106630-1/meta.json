@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106630-1",
+    "name": "五更百鬼",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（五更百鬼个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "30ee35af10779cbc00a8ead8ad1303f9146cdab4190e44cb89161ab3683727e2",
+    "size": 3920900,
+    "created": "2026-12-10T23:13:29Z",
+    "updated": "2026-12-10T23:13:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3E347D",
+        "dark": "#A9A1D8"
+    },
+    "hasPreview": true
+}

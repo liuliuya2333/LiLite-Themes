@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-106040-1",
+    "name": "Midoriko绿子收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（绿子个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "99c81fbcdd9bf54fbb9bd002514a5ccc61756b95cb95b16e4f47c727e4361bcf",
+    "size": 3706662,
+    "created": "2026-12-10T23:14:18Z",
+    "updated": "2026-12-10T23:14:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F73183",
+        "dark": "#F584B3"
+    },
+    "hasPreview": true
+}

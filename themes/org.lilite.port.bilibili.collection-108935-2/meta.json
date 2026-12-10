@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108935-2",
+    "name": "排球少年!! · 个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（排球少年!!个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "02fbbcac6e971fa38d98041375b05868cf3cb1e39af3edfa071cd88757494e68",
+    "size": 3550695,
+    "created": "2026-12-10T22:35:00Z",
+    "updated": "2026-12-10T22:35:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A890B",
+        "dark": "#F5F484"
+    },
+    "hasPreview": true
+}

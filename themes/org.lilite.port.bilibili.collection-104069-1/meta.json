@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104069-1",
+    "name": "荒野机器人收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（荒野机器人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ca723807b9a9e56e5a85db5e9ae9b62c8fd955ce675dbf58d8948faae4956fae",
+    "size": 4872145,
+    "created": "2026-12-10T23:18:35Z",
+    "updated": "2026-12-10T23:18:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

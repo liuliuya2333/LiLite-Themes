@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111160-1",
+    "name": "鸣潮·共鸣与群星",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鸣潮·共鸣与群星、鸣潮·共鸣与群星、鸣潮·共鸣与群星、鸣潮·共鸣与群星）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c1187473efb1cf68bb7ecbd994f3769dee7d7d566e3669d9ed06db6164e2c92c",
+    "size": 3952506,
+    "created": "2026-12-10T20:12:43Z",
+    "updated": "2026-12-10T20:12:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#101F4C",
+        "dark": "#91A7E8"
+    },
+    "hasPreview": true
+}

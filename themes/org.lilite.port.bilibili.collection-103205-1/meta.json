@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103205-1",
+    "name": "薇桃杠蔻伟情缘集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（缱绻心事、缱绻心事、缱绻心事、薇桃杠蔻伟情缘集-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a0bff6a4b141c81738e18b76db61165363e3ab8552398fec52d109e3dd1685f7",
+    "size": 7251893,
+    "created": "2026-12-10T23:19:30Z",
+    "updated": "2026-12-10T23:19:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#2D3400",
+        "dark": "#E6F584"
+    },
+    "hasPreview": true
+}

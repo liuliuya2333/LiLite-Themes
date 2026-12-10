@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113032-1",
+    "name": "光死去的夏天",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（光死去的夏天、光死夏点赞、光死夏加载、光死夏进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9b4423dad95021a03f6290556a3b8ede303600335f1f1c4f29fa1688543ba9d5",
+    "size": 5851826,
+    "created": "2026-12-10T19:32:42Z",
+    "updated": "2026-12-10T19:32:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#006660",
+        "dark": "#84F5EE"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100171-2",
+    "name": "知薇入梦-绮丽幻梦 · 动态主题套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（色彩魔法、小天鹅出击、小天鹅祈祷、奶油小蛋糕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c718232c5be51f42236d304d9a2d78628a7c89c06c11edb8714ed54e1a0a6a77",
+    "size": 6559106,
+    "created": "2026-12-10T18:50:43Z",
+    "updated": "2026-12-10T18:50:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C62FB4",
+        "dark": "#E694DC"
+    },
+    "hasPreview": true
+}

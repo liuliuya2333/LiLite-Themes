@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113493-1",
+    "name": "不同的玲子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（坏猫主题、坏猫点赞、坏猫加载、坏猫进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8f0bea02aecfd825ddbac0f4d3bbc08dedcedcdd7aa73a83b5a3666b949dabb5",
+    "size": 5959011,
+    "created": "2026-12-10T19:32:55Z",
+    "updated": "2026-12-10T19:32:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9428FF",
+        "dark": "#D6B3F9"
+    },
+    "hasPreview": true
+}

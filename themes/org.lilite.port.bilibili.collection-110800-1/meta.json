@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110800-1",
+    "name": "礼拜六Liu·甜心幽影",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（甜心幽影、甜心幽影、甜心幽影、甜心幽影）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "bf2cfcbc13c10368aa657d65c645db97fde56e6fde80c982466d972ed6c72e5b",
+    "size": 6692308,
+    "created": "2026-12-10T18:50:47Z",
+    "updated": "2026-12-10T18:50:47Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B47001",
+        "dark": "#F5CA84"
+    },
+    "hasPreview": true
+}

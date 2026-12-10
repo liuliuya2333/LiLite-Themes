@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111437-1",
+    "name": "宝钟玛琳和可波·卡娜埃露",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（玛琳可波个性主题、玛琳可波动态点赞、玛琳可波加载动画、玛琳可波进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "84caaa78074c84718e7df687e10edfbfcc7a4131f8a258458393562bdc201c09",
+    "size": 6702678,
+    "created": "2026-12-10T20:33:14Z",
+    "updated": "2026-12-10T20:33:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3E7BBF",
+        "dark": "#9BBBDF"
+    },
+    "hasPreview": true
+}

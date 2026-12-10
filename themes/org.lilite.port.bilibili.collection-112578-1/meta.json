@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112578-1",
+    "name": "明末·渊虚之羽",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（明末·渊虚之羽个性主题、明末·渊虚之羽动态点赞、明末·渊虚之羽加载动画、明末·渊虚之羽进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c49dbec745cc81c6c3edf18cc4a321511f13b6a0ce3453dd5c3c8a1b3fa6747d",
+    "size": 6259792,
+    "created": "2026-12-10T19:52:31Z",
+    "updated": "2026-12-10T19:52:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B26D6D",
+        "dark": "#DCBDBD"
+    },
+    "hasPreview": true
+}

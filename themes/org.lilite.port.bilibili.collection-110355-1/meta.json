@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110355-1",
+    "name": "毛球小兜收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（毛球小兜动态主题、毛球小兜点赞动画、毛球小兜加载动画、毛球小兜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4c97e26a86f4f6a6afb73a591f4b1c2565fcef604f4b99c065879ccb750deee4",
+    "size": 6113678,
+    "created": "2026-12-10T21:15:14Z",
+    "updated": "2026-12-10T21:15:14Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E15500",
+        "dark": "#FAD4BD"
+    },
+    "hasPreview": true
+}

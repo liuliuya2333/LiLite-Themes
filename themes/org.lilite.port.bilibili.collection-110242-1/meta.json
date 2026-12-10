@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110242-1",
+    "name": "幼蓝蓝",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幼蓝蓝主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b63e681183e07ed8b5b673642250f36f85b4b0c9f5dc0a6bc2b3e3e78f20b889",
+    "size": 3332836,
+    "created": "2026-12-10T21:15:12Z",
+    "updated": "2026-12-10T21:15:12Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C9004C",
+        "dark": "#F584AF"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103948-1",
+    "name": "物华弥新收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（物华弥新-千载器蕴、物华弥新-千载器蕴、物华弥新-千载器蕴、物华弥新-千载器蕴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6dd1487952ea625160b4d93201a03186b31ca6a8f7efc648470669283ecf592a",
+    "size": 5179503,
+    "created": "2026-12-10T23:18:33Z",
+    "updated": "2026-12-10T23:18:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

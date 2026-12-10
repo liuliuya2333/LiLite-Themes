@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111546-1",
+    "name": "魔法少女的魔女审判",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔法少女的魔女审判个性主题、魔法少女的魔女审判动态点赞、魔法少女的魔女审判加载动画、魔法少女的魔女审判进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "da7db3506abea5e8e82b1df1387f02453d4db87c9c7a41f432a35d7c7b1f90f1",
+    "size": 11119237,
+    "created": "2026-12-10T19:11:29Z",
+    "updated": "2026-12-10T19:11:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#998320",
+        "dark": "#E8D891"
+    },
+    "hasPreview": true
+}

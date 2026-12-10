@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-162-5",
+    "name": "白夜极光收藏集-反叛灼燃之日 · 白夜极光个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（白夜极光收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fecb0e261f1285a9c25fce03ac6759fdd536b0f633fc08e407974509152609b2",
+    "size": 6420580,
+    "created": "2026-12-10T23:21:33Z",
+    "updated": "2026-12-10T23:21:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0092AC",
+        "dark": "#84E4F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101653-1",
+    "name": "鹰之魅影",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（战鹰收藏集、战鹰收藏集、战鹰收藏集、战鹰收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8950433082503cfd532e2824ebf0b1dde76ad8e6d69b1c0f9f1aaf2cc9f00b61",
+    "size": 11381968,
+    "created": "2026-12-10T23:24:27Z",
+    "updated": "2026-12-10T23:24:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#838383",
+        "dark": "#E9E9E9"
+    },
+    "hasPreview": true
+}

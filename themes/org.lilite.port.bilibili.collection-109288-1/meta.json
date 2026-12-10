@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109288-1",
+    "name": "夏米范-独家饭拍",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（独家饭拍·改、独家饭拍、独家饭拍、独家饭拍）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2c5c97eae77fc770143d0359e7009f36387720d09165c7d260f6608009638d17",
+    "size": 6653991,
+    "created": "2026-12-10T21:35:54Z",
+    "updated": "2026-12-10T21:35:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D24686",
+        "dark": "#E594B9"
+    },
+    "hasPreview": true
+}

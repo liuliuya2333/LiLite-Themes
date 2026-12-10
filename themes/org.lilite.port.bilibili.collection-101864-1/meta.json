@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101864-1",
+    "name": "有希小酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（有希小酱个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "08f4d60c4c040636ab804d827e2e10b1cfd6a24d9f4688df9d690f7b9b5409b3",
+    "size": 4527930,
+    "created": "2026-12-10T21:35:41Z",
+    "updated": "2026-12-10T21:35:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#220570",
+        "dark": "#A384F5"
+    },
+    "hasPreview": true
+}

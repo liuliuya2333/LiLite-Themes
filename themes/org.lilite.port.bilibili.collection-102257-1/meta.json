@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102257-1",
+    "name": "洛德薇安收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（洛德薇安Ludivine个性主题、洛德薇安Ludivine、洛德薇安Ludivine、洛德薇安Ludivine）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "db570ad91f5f6deafc16d4533ced3849e93cbfb2848a08a87c3826979f7b43a6",
+    "size": 5259378,
+    "created": "2026-12-10T23:21:27Z",
+    "updated": "2026-12-10T23:21:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D83198",
+        "dark": "#EA8FC7"
+    },
+    "hasPreview": true
+}

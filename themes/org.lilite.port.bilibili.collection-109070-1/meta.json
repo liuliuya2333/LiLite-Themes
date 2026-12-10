@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109070-1",
+    "name": "罐中雪绘~生态观察记录~",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪绘收藏集新个性主题、雪绘收藏集点赞、雪绘收藏集加载、雪绘新收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b9b8aff409ad3f0430847836970b25b29b1a9dcf41309a9f6a6dc822ee6c4d65",
+    "size": 11599904,
+    "created": "2026-12-10T20:32:57Z",
+    "updated": "2026-12-10T20:32:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1C5BE3",
+        "dark": "#89AAF0"
+    },
+    "hasPreview": true
+}

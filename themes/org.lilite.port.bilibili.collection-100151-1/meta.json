@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100151-1",
+    "name": "星月夜Asteria收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星月夜Asteria 收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a57bf198897e02661c2dc0521502d46dd7a66ab50a42c6651563ed8ccbb4123d",
+    "size": 7513804,
+    "created": "2026-12-10T23:28:33Z",
+    "updated": "2026-12-10T23:28:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A28419",
+        "dark": "#F2E2A9"
+    },
+    "hasPreview": true
+}

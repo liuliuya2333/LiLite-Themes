@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111377-2",
+    "name": "麻雀一番街收藏集 · 个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（麻雀一番街收藏集_个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d205e86f32d9e82e9d2b91b924aec0b5ecfd16bf5b5f8b1b67db1d7008c450f1",
+    "size": 2743322,
+    "created": "2026-12-10T19:32:39Z",
+    "updated": "2026-12-10T19:32:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6B3981",
+        "dark": "#C7A3D6"
+    },
+    "hasPreview": true
+}

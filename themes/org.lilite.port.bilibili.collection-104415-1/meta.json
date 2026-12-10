@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104415-1",
+    "name": "Sheya收藏集-月夜梦行症",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（月夜梦行症 - 动态主题、月夜梦行症 - 动态点赞、月夜梦行症 - 加载动画、月夜梦行症 - 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1ae5a2336cfabcfcf130db5ae23c8e80830f5ec1c5e4a6ccd94f77a7a77f9577",
+    "size": 5689035,
+    "created": "2026-12-10T20:32:51Z",
+    "updated": "2026-12-10T20:32:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

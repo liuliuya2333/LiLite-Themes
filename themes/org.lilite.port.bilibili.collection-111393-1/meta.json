@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111393-1",
+    "name": "BanG Dream!Hello,Happy World!",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（HHW、HHW点赞、HHW加载动画、HHW进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9207092c2eb3419ad07bceb465c3f8fa511f46cfac813e9e273bf387e025ffd6",
+    "size": 11244925,
+    "created": "2026-12-10T20:33:13Z",
+    "updated": "2026-12-10T20:33:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#521D0A",
+        "dark": "#F1A489"
+    },
+    "hasPreview": true
+}

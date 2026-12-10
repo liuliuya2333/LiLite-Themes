@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103456-1",
+    "name": "朗萌绮盟-大威慑",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（朗萌绮盟 大威慑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "82c4ad8786ac8acb1800bbbc1592b9ec3e8ba154e7ab96deee7f53a89d3d1583",
+    "size": 11128460,
+    "created": "2026-12-10T19:52:16Z",
+    "updated": "2026-12-10T19:52:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#007A0E",
+        "dark": "#84F591"
+    },
+    "hasPreview": true
+}

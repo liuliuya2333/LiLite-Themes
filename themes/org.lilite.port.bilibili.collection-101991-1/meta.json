@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101991-1",
+    "name": "连翘同学收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（连翘同学收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eedf6282729bb07d86192914eef19bee16522ca656ffe6da2282d0188e7e1dbf",
+    "size": 3245715,
+    "created": "2026-12-10T23:24:30Z",
+    "updated": "2026-12-10T23:24:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D8387C",
+        "dark": "#E990B6"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109496-1",
+    "name": "音炽-Lynx",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（音炽Lynx、音炽Lynx、音炽Lynx、音炽Lynx）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8daf38a8f69a9d33369f4a6fe1dbcd32771267dcea9b2d1f764135358581bc96",
+    "size": 6116780,
+    "created": "2026-12-10T21:35:59Z",
+    "updated": "2026-12-10T21:35:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B85B0E",
+        "dark": "#F5B784"
+    },
+    "hasPreview": true
+}

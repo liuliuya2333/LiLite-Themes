@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-113464-1",
+    "name": "HIMEHINA",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（田中姬铃木雏个性主题、田中姬铃木雏动态点赞、田中姬铃木雏加载动画、田中姬铃木雏进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d8a8dff9f4b4aadb8aa8d5964c31891174631a6cefe590762e7fad91482523db",
+    "size": 8805267,
+    "created": "2026-12-10T19:32:54Z",
+    "updated": "2026-12-10T19:32:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#447DFF",
+        "dark": "#84A7F5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108395-1",
+    "name": "Yuimisu・地雷系女子收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（地雷系女子动态主题、地雷系女子、地雷系女子、地雷系女子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0e1945f25a52617da0c040b71bebca49f757cdd0f81bdc356c0841f7724e62fd",
+    "size": 10112077,
+    "created": "2026-12-10T22:34:53Z",
+    "updated": "2026-12-10T22:34:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#871987",
+        "dark": "#F5C9F5"
+    },
+    "hasPreview": true
+}

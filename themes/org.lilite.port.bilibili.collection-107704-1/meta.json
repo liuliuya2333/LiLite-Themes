@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107704-1",
+    "name": "青青福利集-青青青涩",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（青青青涩、何意味点赞、青青扭蛋、天使猫猫进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "748164c9ed0e47ab06de648c709a38b8425e168ccdb5179bc5d4dcd30b6f0c96",
+    "size": 6323188,
+    "created": "2026-12-10T18:29:34Z",
+    "updated": "2026-12-10T18:29:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E000F5",
+        "dark": "#F5BDFA"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-202-1",
+    "name": "泠鸢yousa收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（时空穿越进度条、时空穿越加载、时空穿越点赞、亚特兰蒂斯个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cc513d29fd7b4c60f0b0869ed062e78c89ab2ddb4d7a7782d69ada33a74b2170",
+    "size": 11794748,
+    "created": "2026-12-10T22:54:40Z",
+    "updated": "2026-12-10T22:54:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#182E6F",
+        "dark": "#92A8E7"
+    },
+    "hasPreview": true
+}

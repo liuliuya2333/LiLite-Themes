@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104795-1",
+    "name": "MaggieYoo收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（MaggieYoo个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c6152320b85ceed51d918b5bed6b5dba7d2bd6b95292e8b05e334d1d34aeeb68",
+    "size": 4002433,
+    "created": "2026-12-10T21:14:57Z",
+    "updated": "2026-12-10T21:14:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A77406",
+        "dark": "#F5D184"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102815-1",
+    "name": "Minicatty收藏集·迷梦幻境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（迷梦幻境动态主题、迷梦幻境动态点赞、迷梦幻境加载动画、迷梦幻境进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c65d2a14751dd8145392800180b197ae639a9ed86f8fc5b879358f31371e92f6",
+    "size": 5488066,
+    "created": "2026-12-10T23:20:32Z",
+    "updated": "2026-12-10T23:20:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#27678E",
+        "dark": "#97C6E2"
+    },
+    "hasPreview": true
+}

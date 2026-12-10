@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108830-1",
+    "name": "ya酱夏日集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（ya酱个性主题、ya酱动态点赞、ya酱加载动画、ya酱进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7966ce18e22281db09fc77681fe4d6e44e3fdef07ddb825e786e412f19473d20",
+    "size": 5290396,
+    "created": "2026-12-10T22:35:00Z",
+    "updated": "2026-12-10T22:35:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9F1919",
+        "dark": "#ED8C8C"
+    },
+    "hasPreview": true
+}

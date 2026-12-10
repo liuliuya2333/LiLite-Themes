@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102825-1",
+    "name": "《神渴望着游戏。》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（神渴望着游戏、神渴望着游戏、神渴望着游戏、神渴望着游戏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01b690ed042e4db71b2ed01a901f6688c6349ebb76d52d81cad004207daf3b7c",
+    "size": 6408689,
+    "created": "2026-12-10T23:20:32Z",
+    "updated": "2026-12-10T23:20:32Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#86831F",
+        "dark": "#E6E493"
+    },
+    "hasPreview": true
+}

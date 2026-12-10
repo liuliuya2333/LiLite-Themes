@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115235-1",
+    "name": "月光童话物语",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（月光童话物语、迷蝶幻月、回响、幻蝶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b334514c9f300f50ff4e48a1625dde4a784181ca299c2e2c141fb8c976e9a700",
+    "size": 6658289,
+    "created": "2026-12-10T18:29:54Z",
+    "updated": "2026-12-10T18:29:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#950000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

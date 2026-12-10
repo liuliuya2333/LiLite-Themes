@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114208-1",
+    "name": "優奈Darlene・精灵眠梦",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（優奈精灵眠梦·个性主题、優奈精灵眠梦·动态点赞、優奈精灵眠梦·加载动画、優奈精灵眠梦·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b4ab8ac8a4071c730676a46a68a4d566894b708cf2254d5e33fafcdf8f65fb0b",
+    "size": 6474718,
+    "created": "2026-12-10T18:50:51Z",
+    "updated": "2026-12-10T18:50:51Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF506A",
+        "dark": "#FABBC5"
+    },
+    "hasPreview": true
+}

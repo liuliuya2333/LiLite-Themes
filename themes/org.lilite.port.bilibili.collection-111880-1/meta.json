@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111880-1",
+    "name": "泡芙nekoha·雪糕泡芙",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪糕泡芙个性主题、雪糕泡芙动态点赞、雪糕泡芙加载动画、雪糕泡芙进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7411c26026eba6f44c70f986ed9de8981c0939d5a23940354ac9275ade71fbb9",
+    "size": 8950131,
+    "created": "2026-12-10T20:12:53Z",
+    "updated": "2026-12-10T20:12:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4F4343",
+        "dark": "#C2B7B7"
+    },
+    "hasPreview": true
+}

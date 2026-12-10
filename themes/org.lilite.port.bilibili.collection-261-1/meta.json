@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-261-1",
+    "name": "《地下城堡3：魂之诗》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（地下城堡3收藏集、地下城堡3收藏集、地下城堡3收藏集、地下城堡3收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9c51fe67426a8fdb3ae15f4106b81c96feaa869102e103fad77bd8689344820a",
+    "size": 6827789,
+    "created": "2026-12-10T23:28:49Z",
+    "updated": "2026-12-10T23:28:49Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#94821C",
+        "dark": "#EADD90"
+    },
+    "hasPreview": true
+}

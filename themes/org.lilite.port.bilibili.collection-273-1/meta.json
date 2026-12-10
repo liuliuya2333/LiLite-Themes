@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-273-1",
+    "name": "暹罗猫小豆泥收藏集-神奇花花世界 · 神奇花花世界主题套装",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小豆泥·花花世界进度、小豆泥·花花世界加载、小豆泥·花花世界主题、小豆泥·花花世界点赞动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "87f71ffdb0580efb4785b76679af0ea91071bdff4aea5b532878f9f61c1184a4",
+    "size": 3556449,
+    "created": "2026-12-10T20:12:59Z",
+    "updated": "2026-12-10T20:12:59Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#278400",
+        "dark": "#E3FCD9"
+    },
+    "hasPreview": true
+}

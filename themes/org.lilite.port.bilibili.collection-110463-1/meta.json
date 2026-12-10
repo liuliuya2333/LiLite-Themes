@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110463-1",
+    "name": "塔克Tako·生之喜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（塔克生之喜·个性主题、塔克生之喜点赞、塔克生之喜加载动画、塔克生之喜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "13cbdcc07b0b68339185152ab2e6978ed55d8229ec6e15182f4554fe794b7130",
+    "size": 13095972,
+    "created": "2026-12-10T18:50:46Z",
+    "updated": "2026-12-10T18:50:46Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4C8F6D",
+        "dark": "#A8D1BC"
+    },
+    "hasPreview": true
+}

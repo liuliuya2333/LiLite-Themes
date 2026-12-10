@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105154-1",
+    "name": "低空梦游·眠特Mint收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（眠特Mint个性主题、眠特Mint点赞、眠特Mint加载动画、眠特Mint进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "539392d10f24f8e029c330e84865c8e93dacfd1d13942a88fa99c759042157f8",
+    "size": 8608868,
+    "created": "2026-12-10T23:16:42Z",
+    "updated": "2026-12-10T23:16:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1F8138",
+        "dark": "#94E5A9"
+    },
+    "hasPreview": true
+}

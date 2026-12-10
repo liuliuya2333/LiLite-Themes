@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101898-1",
+    "name": "兔牙の收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（兔牙Sinar酱个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "14857347b66d2b6fa72b4737227185f9b63003bde53a085dab4d3e47200af45b",
+    "size": 3386191,
+    "created": "2026-12-10T21:35:41Z",
+    "updated": "2026-12-10T21:35:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B76F03",
+        "dark": "#F5C884"
+    },
+    "hasPreview": true
+}

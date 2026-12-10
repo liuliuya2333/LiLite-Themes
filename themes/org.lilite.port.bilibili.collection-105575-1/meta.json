@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105575-1",
+    "name": "局长的教育手册",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（局长的教育手册动态主题、局长的教育手册点赞、局长的教育手册加载、局长的教育手册进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "01077b315f8e7e8b4f2a68ebfabcdcf14a08987c652c15b00d7f7e7ab9b2097b",
+    "size": 5129685,
+    "created": "2026-12-10T23:12:29Z",
+    "updated": "2026-12-10T23:12:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B53900",
+        "dark": "#F5A884"
+    },
+    "hasPreview": true
+}

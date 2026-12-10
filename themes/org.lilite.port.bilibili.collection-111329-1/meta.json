@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111329-1",
+    "name": "美男恶徒官方收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（美男恶徒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5749e7c4500940cf373a2013015efd369625a27a2bb7be457d5cd4446310816d",
+    "size": 5008163,
+    "created": "2026-12-10T20:33:11Z",
+    "updated": "2026-12-10T20:33:11Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#98822F",
+        "dark": "#E0D199"
+    },
+    "hasPreview": true
+}

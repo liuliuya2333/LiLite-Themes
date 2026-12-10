@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-223-1",
+    "name": "P+收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（P+魔法少女点赞、P+魔法少女加载、P+魔法少女进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9bf8a4e7ce9da2f39926684fc43de2901aeb69c7a2994486c6c7daf20465bd88",
+    "size": 620160,
+    "created": "2026-12-10T23:28:45Z",
+    "updated": "2026-12-10T23:28:45Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

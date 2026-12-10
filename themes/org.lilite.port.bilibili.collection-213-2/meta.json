@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-213-2",
+    "name": "鎏金之夜收藏集 · 牧牧白点赞&加载&进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鎏金之夜收藏集-牧牧白、鎏金之夜牧牧白、鎏金之夜牧牧白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "48d9837d6c963e25423ee001c942995e8d309918e19d91d265e8ed46429a4a0f",
+    "size": 524565,
+    "created": "2026-12-10T23:28:44Z",
+    "updated": "2026-12-10T23:28:44Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

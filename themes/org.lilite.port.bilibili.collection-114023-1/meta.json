@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114023-1",
+    "name": "九鸟Juno收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暗噬）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7ecb978ec871931b1b2519d7b9dec2f7f76a8f398b1b9e2f204bd87ab6a736b3",
+    "size": 2051040,
+    "created": "2026-12-10T19:11:40Z",
+    "updated": "2026-12-10T19:11:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

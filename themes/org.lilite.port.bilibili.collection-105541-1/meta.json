@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105541-1",
+    "name": "折原露露·蔷薇之花于黑夜绽放  ",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蔷薇花主题、蔷薇花动态点赞、蔷薇花加载、蔷薇花进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a40fb02b06b4ce0a3e2554a6adee581ed9d549d3acfc03247f21e34a6cf5b3b0",
+    "size": 5322832,
+    "created": "2026-12-10T21:35:45Z",
+    "updated": "2026-12-10T21:35:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DD7900",
+        "dark": "#FCEBD6"
+    },
+    "hasPreview": true
+}

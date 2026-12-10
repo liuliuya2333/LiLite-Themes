@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-114445-1",
+    "name": "第二颗纽扣给樱酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（拾年之约、拾年之约、拾年之约、拾年之约）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "05b88f0df4c494de569c8f2abc0b310920a1907fd277bd3edacd628d6c567bf3",
+    "size": 10831120,
+    "created": "2026-12-10T18:50:58Z",
+    "updated": "2026-12-10T18:50:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#85267E",
+        "dark": "#E298DC"
+    },
+    "hasPreview": true
+}

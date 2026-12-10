@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-109711-1",
+    "name": "咖纳o",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咖纳个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d48659592d8cc14d2d27456e0740ca3c983fb9d7d6f8dd6e4f501b38a83db0e4",
+    "size": 4384675,
+    "created": "2026-12-10T21:36:02Z",
+    "updated": "2026-12-10T21:36:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#777906",
+        "dark": "#F3F584"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112273-1",
+    "name": "铃芽不俐齿·芽影录",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（铃芽不俐齿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4e89f812b242f08a6702248e2012cd720ebc12cc5fdaa230b6cad7a71073c89a",
+    "size": 3552015,
+    "created": "2026-12-10T19:52:24Z",
+    "updated": "2026-12-10T19:52:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9867D2",
+        "dark": "#E8DDF5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-100736-1",
+    "name": "米诺高分少女收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米诺高分少女-封面图、米诺高分少女-动态点赞、米诺高分少女-加载动画、米诺高分少女-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a1527f2ef3359f54f6aac2b52d0db5dd5dc544124408dfbfa920f53b1b6a4f7c",
+    "size": 6430194,
+    "created": "2026-12-10T23:27:45Z",
+    "updated": "2026-12-10T23:27:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D93DDF",
+        "dark": "#E98DEC"
+    },
+    "hasPreview": true
+}

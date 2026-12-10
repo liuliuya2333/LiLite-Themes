@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107401-1",
+    "name": "Solamente",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Solamente）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e346493987aef561343a5b55e8f218871e3115e4adbbde7ec75b16f1a32eda78",
+    "size": 5923916,
+    "created": "2026-12-10T23:12:39Z",
+    "updated": "2026-12-10T23:12:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2828",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

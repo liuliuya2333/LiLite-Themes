@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104391-1",
+    "name": "恋语怪兽KOIMON收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恋语怪兽·个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "692a3b5f56aafe490ffca2f4ba6938ef2daff36326dcb4865545c33d0f06e95d",
+    "size": 5512331,
+    "created": "2026-12-10T23:18:42Z",
+    "updated": "2026-12-10T23:18:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-115390-1",
+    "name": "小只芋集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（芋你同行主题、芋你同行点赞、芋你同行加载、芋你同行进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fb26f85f4cdd48091e01a91788bd3ece001ad6c14b56c43bda262ba11996aa55",
+    "size": 11349025,
+    "created": "2026-12-10T18:29:58Z",
+    "updated": "2026-12-10T18:29:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D91232",
+        "dark": "#F58597"
+    },
+    "hasPreview": true
+}

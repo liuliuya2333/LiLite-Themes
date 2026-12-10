@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103552-1",
+    "name": "又一充电中收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（又一个性主题、又一点赞、又一加载动画、又一收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "efbf2c1a88a37e34f372087aabc310ed0230eff14e2f9f10d130c5738bb9db9b",
+    "size": 5668209,
+    "created": "2026-12-10T23:19:31Z",
+    "updated": "2026-12-10T23:19:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#675F03",
+        "dark": "#F5EC84"
+    },
+    "hasPreview": true
+}

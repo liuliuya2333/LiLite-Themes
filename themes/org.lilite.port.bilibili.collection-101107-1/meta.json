@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101107-1",
+    "name": "阿以莎Aishah收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（恶魔日记、甩狗、莎莎跑、小狗茶包）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2eda7225deac403814cb62749eb5cf6edadf489cf3f9923322881efe761995ad",
+    "size": 10215405,
+    "created": "2026-12-10T23:24:20Z",
+    "updated": "2026-12-10T23:24:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EE0900",
+        "dark": "#F58884"
+    },
+    "hasPreview": true
+}

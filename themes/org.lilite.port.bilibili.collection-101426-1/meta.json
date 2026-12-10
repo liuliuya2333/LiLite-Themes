@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101426-1",
+    "name": "樱酱梦境少女收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（梦境少女·主题、樱酱点赞动态、樱酱加载动画、樱酱进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2536d46324da4c9cfd043a6c3e7c38e5bc30edbc56d813d01b6e45d4dea4fed5",
+    "size": 6418151,
+    "created": "2026-12-10T23:24:22Z",
+    "updated": "2026-12-10T23:24:22Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#5E00E8",
+        "dark": "#B284F5"
+    },
+    "hasPreview": true
+}

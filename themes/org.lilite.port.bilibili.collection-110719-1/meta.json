@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110719-1",
+    "name": "圣职者与鸡尾酒 · 圣职者与鸡尾酒进度条",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（圣职者与鸡尾酒进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e77cc3f894d76d0a7fcc327ace5e04fb6c991e74fa01da91d4f80f69732f88ab",
+    "size": 28755,
+    "created": "2026-12-10T20:33:00Z",
+    "updated": "2026-12-10T20:33:00Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

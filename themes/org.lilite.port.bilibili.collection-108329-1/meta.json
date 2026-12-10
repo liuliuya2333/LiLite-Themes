@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108329-1",
+    "name": "水豚噜噜-水豚噜噜生活日常 · 水豚噜噜-动态点赞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（水豚噜噜生活日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "90aaaf9c8bcbda1151506a133bbdd5f9da757b972c339225816017dfd93e348d",
+    "size": 159549,
+    "created": "2026-12-10T21:15:01Z",
+    "updated": "2026-12-10T21:15:01Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}
