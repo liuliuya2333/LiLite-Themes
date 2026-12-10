@@ -1,8 +1,41 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T11:04:28Z",
-  "commit": "e5c4776b812397cedea9e23199c81bbe855ac3cb",
+  "generated": "2026-12-10T13:07:37Z",
+  "commit": "5512f9af474359677834cf3d6c00d748a992d877",
   "themes": [
+    {
+      "id": "com.pythonide.seaside-local",
+      "name": "暹罗厘普·云边列车",
+      "author": "波泡果奶",
+      "version": "1.4",
+      "description": "暹罗厘普五小只们乘坐海边慢车出游。奶油黄、薄荷绿，乘一班慢车去看海。",
+      "sha256": "a88378e472ca2cf891cf8e23de684076584ecf0e2385353b2253c8b10a1fa422",
+      "size": 2170800,
+      "created": "2026-12-10T08:24:17Z",
+      "updated": "2026-12-10T13:07:06Z",
+      "uploader": {
+        "mid": 305647333,
+        "name": "波泡果奶",
+        "face": "https://i1.hdslb.com/bfs/face/eaf89d9b363ccf3d702cd155f1587abc0f9d7d6b.jpg",
+        "level": 5
+      },
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#237466",
+        "dark": "#F0C77E"
+      },
+      "page": {
+        "light": "#F8F3DF",
+        "dark": "#2A2417"
+      },
+      "hasPreview": true,
+      "pack": "themes/com.pythonide.seaside-local/pack.lilitetheme",
+      "preview": "themes/com.pythonide.seaside-local/preview.png",
+      "downloads": 0
+    },
     {
       "id": "org.navy.monokai.pro",
       "name": "Monokai Pro",
@@ -31,39 +64,6 @@
       "hasPreview": true,
       "pack": "themes/org.navy.monokai.pro/pack.lilitetheme",
       "preview": "themes/org.navy.monokai.pro/preview.png",
-      "downloads": 0
-    },
-    {
-      "id": "com.pythonide.seaside-local",
-      "name": "海边慢车",
-      "author": "波泡果奶",
-      "version": "1.2",
-      "description": "暹罗厘普五小只们乘坐海边慢车出游。奶油黄、薄荷绿，乘一班慢车去看海。",
-      "sha256": "44268d2fae4d0930ab7dc2cdb693ecfdd76e1f7ecc83d321e08a64007883e5eb",
-      "size": 1855622,
-      "created": "2026-12-10T08:24:17Z",
-      "updated": "2026-12-10T08:42:06Z",
-      "uploader": {
-        "mid": 305647333,
-        "name": "波泡果奶",
-        "face": "https://i1.hdslb.com/bfs/face/eaf89d9b363ccf3d702cd155f1587abc0f9d7d6b.jpg",
-        "level": 5
-      },
-      "hidden": false,
-      "layout": {
-        "mineHeader": "fullBleed"
-      },
-      "accent": {
-        "light": "#237466",
-        "dark": "#83D7C1"
-      },
-      "page": {
-        "light": "#F8F3DF",
-        "dark": "#101E20"
-      },
-      "hasPreview": true,
-      "pack": "themes/com.pythonide.seaside-local/pack.lilitetheme",
-      "preview": "themes/com.pythonide.seaside-local/preview.png",
       "downloads": 0
     },
     {
