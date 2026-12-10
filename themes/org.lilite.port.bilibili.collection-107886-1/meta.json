@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107886-1",
+    "name": "星乃小狐",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星乃小狐个性主题、星乃小狐点赞、星乃小狐加载、星乃小狐进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3fa8909fae8019d0b306a80044e7fbceeb1bcaca73da73a24cf3abcfb78e7f79",
+    "size": 5273167,
+    "created": "2026-12-10T22:34:52Z",
+    "updated": "2026-12-10T22:34:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D05D5D",
+        "dark": "#E19898"
+    },
+    "hasPreview": true
+}

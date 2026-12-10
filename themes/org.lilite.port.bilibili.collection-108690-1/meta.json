@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108690-1",
+    "name": "茅原实里-BML2025",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（茅原实里个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cb890789ddd5a803a0a26f82a42530a83115cba2408208a2309c653b2aef4c2e",
+    "size": 6058043,
+    "created": "2026-12-10T22:34:57Z",
+    "updated": "2026-12-10T22:34:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8A54CD",
+        "dark": "#B998E1"
+    },
+    "hasPreview": true
+}

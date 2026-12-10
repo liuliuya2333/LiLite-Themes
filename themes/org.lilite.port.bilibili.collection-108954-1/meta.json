@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108954-1",
+    "name": "笠子喵owo",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（笠子喵owo、笠子喵owo、笠子喵owo、笠子喵owo）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "451ffd049f7d556d267a3744fb6622a4ca44103d715a3637df2d07453c5d815b",
+    "size": 6072270,
+    "created": "2026-12-10T22:35:01Z",
+    "updated": "2026-12-10T22:35:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A01417",
+        "dark": "#F0898B"
+    },
+    "hasPreview": true
+}

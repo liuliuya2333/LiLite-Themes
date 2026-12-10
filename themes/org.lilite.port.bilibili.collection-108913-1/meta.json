@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-108913-1",
+    "name": "完蛋！我被美女包围了！2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（完蛋 我被美女包围了2、完蛋 我被美女包围了2、完蛋 我被美女包围了2、完蛋 我被美女包围了2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c021e03c9a20104e977e8d905553994d637737dd5e2bf578c82088e6dcb8bcd8",
+    "size": 5459356,
+    "created": "2026-12-10T22:35:00Z",
+    "updated": "2026-12-10T22:35:00Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A68033",
+        "dark": "#FBF8F2"
+    },
+    "hasPreview": true
+}
