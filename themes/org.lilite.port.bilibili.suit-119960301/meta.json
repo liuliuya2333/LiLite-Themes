@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-119960301",
+    "name": "幸运塔罗星 射手座",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（幸运塔罗星 射手座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "078cdafcda227b3f21b5fbb1ea13252bad5ea169cbcdb2e44ece044979e35889",
+    "size": 2794599,
+    "created": "2026-12-10T21:44:33Z",
+    "updated": "2026-12-10T21:44:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CA6720",
+        "dark": "#EDB48D"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-117854101",
+    "name": "搞怪黄脸脸",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（搞怪黄脸脸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d65fbfcd39cf48f644d0ff6fc8f819ef99953e9f0df6f494838af12d5787edd5",
+    "size": 1611624,
+    "created": "2026-12-10T21:44:18Z",
+    "updated": "2026-12-10T21:44:18Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#732300",
+        "dark": "#F5A784"
+    },
+    "hasPreview": true
+}

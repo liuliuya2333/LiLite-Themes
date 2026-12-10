@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-116552901",
+    "name": "古镜记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（古镜记主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "824ae85ab29ad103850f3800c8bd21e308c0c0a971d101657c6b73c8924d0220",
+    "size": 4496130,
+    "created": "2026-12-10T21:44:13Z",
+    "updated": "2026-12-10T21:44:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#467A6F",
+        "dark": "#ABCFC7"
+    },
+    "hasPreview": true
+}

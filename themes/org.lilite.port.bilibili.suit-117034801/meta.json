@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-117034801",
+    "name": "扑克王国物语·梅花",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（扑克王国物语·梅花）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "551381696d3faeda49e5775c4fcfdb17434b2b60702f06c3b21017c2d4a76226",
+    "size": 2077927,
+    "created": "2026-12-10T21:44:16Z",
+    "updated": "2026-12-10T21:44:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B76B00",
+        "dark": "#F5C684"
+    },
+    "hasPreview": true
+}

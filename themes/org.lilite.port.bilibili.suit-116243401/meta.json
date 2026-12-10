@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-116243401",
+    "name": "鹦鹉豆丁",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹦鹉豆丁加载动画、鹦鹉豆丁进度条、鹦鹉豆丁、鹦鹉豆丁动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "eee736e9d5cbb7fa0835d2032d8834b9de05ab55b74253f616ef37cc6cf97348",
+    "size": 3034059,
+    "created": "2026-12-10T21:44:10Z",
+    "updated": "2026-12-10T21:44:10Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#757575",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

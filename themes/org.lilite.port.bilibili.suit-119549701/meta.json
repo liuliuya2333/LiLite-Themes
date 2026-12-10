@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-119549701",
+    "name": "领结猫2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（领结猫2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f6a71d5ff2815d1e669dcf3485a40e7f3bad8b868a610ec1490d4e12bb74aa82",
+    "size": 887763,
+    "created": "2026-12-10T21:44:31Z",
+    "updated": "2026-12-10T21:44:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2121",
+        "dark": "#FABFBF"
+    },
+    "hasPreview": true
+}

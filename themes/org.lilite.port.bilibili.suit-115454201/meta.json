@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115454201",
+    "name": "砂纸大魔王",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（砂纸大魔王、砂纸大魔王、砂纸大魔王、砂纸大魔王）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8f3fedc71ce07571fae96fbcc1266e4431a30c5ad27f879dd51b277bfc619800",
+    "size": 6554901,
+    "created": "2026-12-10T21:44:07Z",
+    "updated": "2026-12-10T21:44:07Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#838383",
+        "dark": "#E9E9E9"
+    },
+    "hasPreview": true
+}

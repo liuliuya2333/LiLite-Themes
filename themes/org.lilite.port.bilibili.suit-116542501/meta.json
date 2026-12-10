@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-116542501",
+    "name": "Sheya雨境",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Sheya、Sheya、Sheya、Sheya）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22d3662d9b89c3b34b7ba7d0e365b0537c44d3b98e6109dd54bcfcb8d6e339f1",
+    "size": 8624090,
+    "created": "2026-12-10T21:44:13Z",
+    "updated": "2026-12-10T21:44:13Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

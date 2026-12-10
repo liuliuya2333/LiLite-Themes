@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115255701",
+    "name": "弹幕护体",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（弹幕护体）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "cb60a75ce4e6c2145661747e87b8b9dd62a84df18486ec13e3e0c7f83270b13e",
+    "size": 3112847,
+    "created": "2026-12-10T21:44:06Z",
+    "updated": "2026-12-10T21:44:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#978400",
+        "dark": "#F5E684"
+    },
+    "hasPreview": true
+}

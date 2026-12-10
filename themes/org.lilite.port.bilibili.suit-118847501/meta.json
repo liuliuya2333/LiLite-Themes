@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118847501",
+    "name": "莎布Shub",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（莎布Shub）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f0f142351f8d8d67bac78572299c4b12da9497fe5a07b7d06006964716b181cd",
+    "size": 4578970,
+    "created": "2026-12-10T21:44:26Z",
+    "updated": "2026-12-10T21:44:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

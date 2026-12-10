@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115234901",
+    "name": "喵田弥夜Miya",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵田弥夜Miya）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e33ac2931b9763ec07fe341d08ef3c8a5f969d59b7c204ee2f1380eaa7322e6a",
+    "size": 3136266,
+    "created": "2026-12-10T21:44:06Z",
+    "updated": "2026-12-10T21:44:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D45A5C",
+        "dark": "#E49697"
+    },
+    "hasPreview": true
+}

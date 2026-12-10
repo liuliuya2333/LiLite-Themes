@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-117150601",
+    "name": "艺术馆-色彩蒙德里安",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（艺术馆-色彩蒙德里安、艺术馆-色彩蒙德里安、艺术馆-色彩蒙德里安、艺术馆-色彩蒙德里安）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1328bb77b81589a23b2cf11bdc8d221d06c40eb10500b65f20cc69297228bdc2",
+    "size": 833720,
+    "created": "2026-12-10T21:44:16Z",
+    "updated": "2026-12-10T21:44:16Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#AD8B00",
+        "dark": "#F5DF84"
+    },
+    "hasPreview": true
+}

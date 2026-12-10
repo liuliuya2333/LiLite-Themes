@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118846301",
+    "name": "小火柴",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小火柴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f2f1a28b8c41f278169e63d6c969ec4aa0b5b4b9a409300fbe89fc64d307c445",
+    "size": 1949383,
+    "created": "2026-12-10T21:44:26Z",
+    "updated": "2026-12-10T21:44:26Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#868686",
+        "dark": "#D8D8D8"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-54977",
+    "name": "山海际会",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（山海际会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ab8818855d31b2aac83392461b440a50b6a95088a012e485d50dad32a454b236",
+    "size": 6268429,
+    "created": "2026-12-10T21:44:35Z",
+    "updated": "2026-12-10T21:44:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D37900",
+        "dark": "#F6CD95"
+    },
+    "hasPreview": true
+}

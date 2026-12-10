@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118429401",
+    "name": "魔性鹅鹅",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（魔性鹅鹅鹅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8e43edcadc58722de8a873c470a5c11af57e1be4da74797a55003e2a07ffece3",
+    "size": 1687682,
+    "created": "2026-12-10T21:44:20Z",
+    "updated": "2026-12-10T21:44:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF237C",
+        "dark": "#F589B5"
+    },
+    "hasPreview": true
+}

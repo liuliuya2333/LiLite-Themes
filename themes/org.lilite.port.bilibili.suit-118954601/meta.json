@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118954601",
+    "name": "支离破碎TN酱",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（支离破碎TN酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f1f7df3e95e5211deeba1164a190e991227266f11811929e030b912408530357",
+    "size": 2162627,
+    "created": "2026-12-10T21:44:27Z",
+    "updated": "2026-12-10T21:44:27Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CE0030",
+        "dark": "#F690A8"
+    },
+    "hasPreview": true
+}

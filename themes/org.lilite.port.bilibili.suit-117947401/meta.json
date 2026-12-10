@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-117947401",
+    "name": "多巴胺团子",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（多巴胺团子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "13a71cfe7fd2c25d28a76f0dfa4e76e3fd0825d0211c699dc7dccdd19c84939f",
+    "size": 2642712,
+    "created": "2026-12-10T21:44:19Z",
+    "updated": "2026-12-10T21:44:19Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#910303",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-118448001",
+    "name": "可妮Koni·夏日派对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（可妮夏日泳装派对、可妮夏日泳装派对、可妮夏日派对、可妮夏日派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "61d30bd6ae4ce5e26754000c584bff215bdaaaaf2fdb1b3defe93699e801d82c",
+    "size": 12146418,
+    "created": "2026-12-10T21:44:21Z",
+    "updated": "2026-12-10T21:44:21Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#DA4D00",
+        "dark": "#F5AC84"
+    },
+    "hasPreview": true
+}

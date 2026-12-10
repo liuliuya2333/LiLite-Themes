@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-117033001",
+    "name": "星座恋曲·白羊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（星座恋曲·白羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8b8af18f8394cf7ab3c6f806415d3fc6216e2e8c4ed84ed6ceb841b73d162dc0",
+    "size": 3895109,
+    "created": "2026-12-10T21:44:15Z",
+    "updated": "2026-12-10T21:44:15Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1C5DFF",
+        "dark": "#84A4F5"
+    },
+    "hasPreview": true
+}

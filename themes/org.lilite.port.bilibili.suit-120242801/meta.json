@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-120242801",
+    "name": "贪睡懒羊羊",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（贪睡懒羊羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "363900c74df49eb3f94427c247a9e7ab6ae2532321bf73becf485b46d3f2b096",
+    "size": 1101564,
+    "created": "2026-12-10T21:44:34Z",
+    "updated": "2026-12-10T21:44:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#951212",
+        "dark": "#F18989"
+    },
+    "hasPreview": true
+}

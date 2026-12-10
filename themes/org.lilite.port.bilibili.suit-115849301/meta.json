@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115849301",
+    "name": "2233夏日摇滚派对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（2233夏日摇滚派对、2233夏日摇滚、2233夏日摇滚派对、2233夏日摇滚派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5814b9818a0581ca505c4474eec98a065ddf0d4063d023a1b24dc2d0afccd0d5",
+    "size": 7663022,
+    "created": "2026-12-10T21:44:08Z",
+    "updated": "2026-12-10T21:44:08Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#616161",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

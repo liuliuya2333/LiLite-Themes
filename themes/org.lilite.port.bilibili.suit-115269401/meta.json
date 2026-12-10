@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-115269401",
+    "name": "池年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（池年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "56f785f059300cd2e072ec4878139bf82f5ddbc0b3dcec29ecf75912e0973e7d",
+    "size": 3167101,
+    "created": "2026-12-10T21:44:06Z",
+    "updated": "2026-12-10T21:44:06Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D75B02",
+        "dark": "#F5B484"
+    },
+    "hasPreview": true
+}
