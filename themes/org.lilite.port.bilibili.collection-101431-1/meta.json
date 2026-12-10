@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101431-1",
+    "name": "《机动战士高达》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（机动战士高达、机动战士高达、机动战士高达、机动战士高达）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b64ef9965be4beb9c0dafce402bed050aecb1927538fb99c9d87450aab4ce4d9",
+    "size": 4273042,
+    "created": "2026-12-10T23:24:23Z",
+    "updated": "2026-12-10T23:24:23Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#009188",
+        "dark": "#84F5EE"
+    },
+    "hasPreview": true
+}

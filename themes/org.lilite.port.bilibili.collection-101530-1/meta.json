@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101530-1",
+    "name": "武林外传纪念画系列",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（武林外传纪念画系列、武林外传纪念画系列、武林外传纪念画系列、武林外传纪念画系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fd05e63064bbb094c72858dd7953e871adb49c062afefb73ef20cd3574f32e7b",
+    "size": 4130359,
+    "created": "2026-12-10T23:24:24Z",
+    "updated": "2026-12-10T23:24:24Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2A64",
+        "dark": "#F798B2"
+    },
+    "hasPreview": true
+}

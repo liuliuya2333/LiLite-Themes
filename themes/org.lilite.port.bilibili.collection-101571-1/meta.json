@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101571-1",
+    "name": "《三伏》收藏集 · 三眼神兔加载",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（三伏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "606e4eebaf6c97c57e3f185fe7e64405ee58444c6b63581e64b3a9219139bea0",
+    "size": 139889,
+    "created": "2026-12-10T23:24:25Z",
+    "updated": "2026-12-10T23:24:25Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

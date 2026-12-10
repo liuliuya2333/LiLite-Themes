@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101070-1",
+    "name": "小小的小兔团儿收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小小的小兔团儿龙年大吉个性主题、小小的小兔团儿龙年大吉动态点赞、小小的小兔团儿龙年大吉加载动画、小小的小兔团儿进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "64cb8a214c257ac6df9606107c7c62a395c24cce42ef1027a41ef07b2f35c253",
+    "size": 5124292,
+    "created": "2026-12-10T23:24:20Z",
+    "updated": "2026-12-10T23:24:20Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D06300",
+        "dark": "#F8D1AE"
+    },
+    "hasPreview": true
+}

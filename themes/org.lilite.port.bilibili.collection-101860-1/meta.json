@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101860-1",
+    "name": "茶茶太困了Q收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（茶茶太困了Q收藏集、茶茶太困了Q收藏集、茶茶太困了Q收藏集、茶茶太困了Q收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "51effbcda324c019f78e672324ff2517ba92a9ecd79c8108b72427a49ef77340",
+    "size": 9043969,
+    "created": "2026-12-10T23:24:29Z",
+    "updated": "2026-12-10T23:24:29Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2735",
+        "dark": "#F79FA5"
+    },
+    "hasPreview": true
+}

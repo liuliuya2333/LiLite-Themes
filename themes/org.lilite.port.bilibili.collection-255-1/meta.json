@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-255-1",
+    "name": "凡人修仙传动画收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（凡人修仙传收藏集、凡人修仙传收藏集、凡人修仙传收藏集、凡人修仙传收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "6eef3a59c6477f3de79e1f04599fc0741f3b57077bde7b1a80a0bd5956a0471b",
+    "size": 11915540,
+    "created": "2026-12-10T23:24:30Z",
+    "updated": "2026-12-10T23:24:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#039656",
+        "dark": "#ABF8D6"
+    },
+    "hasPreview": true
+}
