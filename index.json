@@ -1,8 +1,41 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T15:05:51Z",
-  "commit": "050d954133d40b5b8e41c3e838e146dea88f5de9",
+  "generated": "2026-12-10T16:09:25Z",
+  "commit": "0a2ccfb33949a804d9f59b0191fc02bdcc99ede2",
   "themes": [
+    {
+      "id": "org.lilite.port.bilibili.daimao-113037",
+      "name": "呆猫八条（官方装扮移植）",
+      "author": "哔哩哔哩装扮 · 轻哩移植",
+      "version": "1.0",
+      "description": "移植自哔哩哔哩官方装扮（呆猫八条动态主题、呆猫八条动态点赞、呆猫八条加载动画、呆猫八条进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方，仅供个人使用，请勿传播或上传主题商店。",
+      "sha256": "b5da59b359dd6e0e68add8cafab77e9d9da07d95eb03a8e66817b085803c4ffb",
+      "size": 2417686,
+      "created": "2026-12-10T16:08:54Z",
+      "updated": "2026-12-10T16:08:54Z",
+      "uploader": {
+        "mid": 504776181,
+        "name": "柳柳lalue",
+        "face": "https://i0.hdslb.com/bfs/face/074f95be086b1d6b7abe1ce74ecdcdc3ba1f82f1.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "layout": {
+        "mineHeader": "fullBleed"
+      },
+      "accent": {
+        "light": "#DC5889",
+        "dark": "#E891B2"
+      },
+      "page": {
+        "light": "#FDEBF2",
+        "dark": "#170C10"
+      },
+      "hasPreview": true,
+      "pack": "themes/org.lilite.port.bilibili.daimao-113037/pack.lilitetheme",
+      "preview": "themes/org.lilite.port.bilibili.daimao-113037/preview.png",
+      "downloads": 0
+    },
     {
       "id": "studio.hongxi.the-editorial",
       "name": "THE EDITORIAL",
