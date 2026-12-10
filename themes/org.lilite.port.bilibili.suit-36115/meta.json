@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-36115",
+    "name": "伍六七",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（伍六七、伍六七、伍六七、伍六七）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "7a0433bec9ce7b2ca959bd471fa028861729f7e54eab62a2ae66675e94bc227d",
+    "size": 2332759,
+    "created": "2026-12-10T23:16:54Z",
+    "updated": "2026-12-10T23:16:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#828200",
+        "dark": "#F5F584"
+    },
+    "hasPreview": true
+}

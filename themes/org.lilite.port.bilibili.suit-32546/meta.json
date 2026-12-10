@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-32546",
+    "name": "萌宠小兔",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌宠小兔、萌宠小兔、萌宠小兔、萌宠小兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a5b45a886dc3d309aaafcd95132dc3c66c47bd1b14d559862cb978e55c645c14",
+    "size": 2954553,
+    "created": "2026-12-10T23:16:34Z",
+    "updated": "2026-12-10T23:16:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#B2576D",
+        "dark": "#D5A4B0"
+    },
+    "hasPreview": true
+}

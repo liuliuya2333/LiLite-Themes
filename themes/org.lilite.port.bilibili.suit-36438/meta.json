@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-36438",
+    "name": "鹿乃桜帆",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿乃桜帆、鹿乃桜帆、鹿乃桜帆、鹿乃桜帆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "fe6f6761e6099ea74d080ecae2d77e5165dd237e26baf250991563d1ad874c95",
+    "size": 9819429,
+    "created": "2026-12-10T23:16:56Z",
+    "updated": "2026-12-10T23:16:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#937D00",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

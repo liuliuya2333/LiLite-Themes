@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-34878",
+    "name": "时光代理人周年纪念",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（时光代理人周年纪念、时光代理人周年纪念、时光代理人周年纪念、时光代理人周年纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ca1cca33d52b9546be143e54de7fc6997ecb0f128fe8ae99db145a6860beb62e",
+    "size": 4224229,
+    "created": "2026-12-10T23:16:48Z",
+    "updated": "2026-12-10T23:16:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#129287",
+        "dark": "#AEF5EF"
+    },
+    "hasPreview": true
+}

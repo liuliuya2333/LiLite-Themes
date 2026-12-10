@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-6572",
+    "name": "花园Serena第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花园Serena2、花园Serena2、花园Serena二弹、花园Serena2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5553e55be6948d58f0fc017b9eaf01d24a1def625d83f2c1ba1ea48d83fbd663",
+    "size": 3089364,
+    "created": "2026-12-10T23:17:03Z",
+    "updated": "2026-12-10T23:17:03Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#3576DF",
+        "dark": "#8DB2ED"
+    },
+    "hasPreview": true
+}

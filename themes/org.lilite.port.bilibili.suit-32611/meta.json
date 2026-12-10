@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-32611",
+    "name": "雪绘Yukie",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪绘、雪绘、雪绘、雪绘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "4360938593d48cdc70cef6eca6ea95526f476f0b81a8cea9dfa0e2b98007bb5e",
+    "size": 4591478,
+    "created": "2026-12-10T23:16:35Z",
+    "updated": "2026-12-10T23:16:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0B1A8E",
+        "dark": "#8491F5"
+    },
+    "hasPreview": true
+}

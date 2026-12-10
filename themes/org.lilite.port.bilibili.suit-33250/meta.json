@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-33250",
+    "name": "萌妻食神2",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（萌妻食神2、萌妻食神2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "216877d21ecec229157bdbf311fcfc4a98c208747d9eaaf37fca6ad435106b46",
+    "size": 4599536,
+    "created": "2026-12-10T23:16:38Z",
+    "updated": "2026-12-10T23:16:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#838100",
+        "dark": "#F7F69F"
+    },
+    "hasPreview": true
+}

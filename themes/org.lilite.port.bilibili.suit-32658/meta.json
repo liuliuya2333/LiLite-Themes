@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-32658",
+    "name": "坎公骑冠剑",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（坎公骑冠剑、坎公骑冠剑、坎公骑冠剑、坎公骑冠剑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8af2ce4ec335404ce37189c6ecf2b3d0419d46dcd522179f71f41565f6a69bab",
+    "size": 3951515,
+    "created": "2026-12-10T23:16:35Z",
+    "updated": "2026-12-10T23:16:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E04500",
+        "dark": "#F5A784"
+    },
+    "hasPreview": true
+}

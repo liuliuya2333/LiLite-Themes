@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-6145",
+    "name": "CHE手办学院",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（CHE手办学院、CHE）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "202a99219d9b243c72d5949389da1cfb7231f735eae201de461937278fbab601",
+    "size": 2733550,
+    "created": "2026-12-10T23:17:01Z",
+    "updated": "2026-12-10T23:17:01Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

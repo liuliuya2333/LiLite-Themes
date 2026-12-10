@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-35971",
+    "name": "沉默寡言白河愁",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（沉默寡言白河愁、沉默寡言白河愁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "22d125114357ba112f40c4478f1195ecb9654d792523b2a3c62db1f465fc74b3",
+    "size": 4034687,
+    "created": "2026-12-10T23:16:53Z",
+    "updated": "2026-12-10T23:16:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FB2E69",
+        "dark": "#F584A5"
+    },
+    "hasPreview": true
+}

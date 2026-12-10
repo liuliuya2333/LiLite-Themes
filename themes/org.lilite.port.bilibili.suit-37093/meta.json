@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-37093",
+    "name": "汉化日记3 开播纪念装扮",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（汉化日记3、汉化日记3、汉化日记3、汉化日记3）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "03046886755d2737348d60547d1ed0439f07a4850a063c779a5dbbc142d6946c",
+    "size": 4070972,
+    "created": "2026-12-10T23:16:58Z",
+    "updated": "2026-12-10T23:16:58Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CD251D",
+        "dark": "#EE908B"
+    },
+    "hasPreview": true
+}

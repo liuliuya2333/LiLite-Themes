@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-33432",
+    "name": "花花雪精灵",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（花花雪精灵、花花雪精灵、花花雪精灵、花花雪精灵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "449ce9916212a1a635dfc28988f2f10952bc35217ac4846d9efa5a630e23c167",
+    "size": 3086162,
+    "created": "2026-12-10T23:16:39Z",
+    "updated": "2026-12-10T23:16:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0D0D85",
+        "dark": "#8686F3"
+    },
+    "hasPreview": true
+}

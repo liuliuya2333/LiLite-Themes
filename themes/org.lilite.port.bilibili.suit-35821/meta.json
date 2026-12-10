@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-35821",
+    "name": "蕾尔娜Leona",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（蕾尔娜Leona、蕾尔娜Leona、蕾尔娜Leona、蕾尔娜Leona）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8489f901d60b189d61356ddb5433433aed1d4b9959619561b12881062a2bc8f9",
+    "size": 8185427,
+    "created": "2026-12-10T23:16:52Z",
+    "updated": "2026-12-10T23:16:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C12D12",
+        "dark": "#F49786"
+    },
+    "hasPreview": true
+}

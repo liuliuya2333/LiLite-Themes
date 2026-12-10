@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-35868",
+    "name": "奶龙",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（奶龙、奶龙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "aea72f34edc56282d18dc17fcd6f1e3597dc440c4a081bfa96e608353c61c05d",
+    "size": 2529201,
+    "created": "2026-12-10T23:16:53Z",
+    "updated": "2026-12-10T23:16:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BB6900",
+        "dark": "#F5C484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-34077",
+    "name": "崩坏3·雷鸣彻空",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（崩坏3·雷鸣彻空、崩坏3·雷鸣彻空、崩坏3·雷鸣彻空、崩坏3·雷鸣彻空）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c521e6b30d4bd70de5adc250e409ef0af06b2be2e99fa29720d5e89105a78238",
+    "size": 5967109,
+    "created": "2026-12-10T23:16:42Z",
+    "updated": "2026-12-10T23:16:42Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#907B01",
+        "dark": "#F5E484"
+    },
+    "hasPreview": true
+}

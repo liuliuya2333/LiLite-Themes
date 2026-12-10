@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-35789",
+    "name": "洛天依十周年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（洛天依十周年、洛天依十周年、洛天依十周年、洛天依十周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c0832f52fbe1f443ef126e820b8176e1ae5428fbd04986c5c16a2f478531fcd5",
+    "size": 8994809,
+    "created": "2026-12-10T23:16:52Z",
+    "updated": "2026-12-10T23:16:52Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E25600",
+        "dark": "#F6B68F"
+    },
+    "hasPreview": true
+}

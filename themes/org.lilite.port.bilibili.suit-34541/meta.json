@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-34541",
+    "name": "国王排名",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（国王排名、国王排名、国王排名、国王排名）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "14ba0967937bd1a5b308fef0ce9f201c79389184b9f2548a742093b77426f81d",
+    "size": 3874599,
+    "created": "2026-12-10T23:16:45Z",
+    "updated": "2026-12-10T23:16:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#868100",
+        "dark": "#F7F398"
+    },
+    "hasPreview": true
+}

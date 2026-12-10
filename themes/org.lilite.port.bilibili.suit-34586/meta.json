@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-34586",
+    "name": "小可学妹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小可学妹、小可学妹、小可学妹、小可学妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3b1c2f852de91eb0c8345eb1840751b7959aacd622dc120a3cf6da44fe5b8560",
+    "size": 6741136,
+    "created": "2026-12-10T23:16:45Z",
+    "updated": "2026-12-10T23:16:45Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#878900",
+        "dark": "#F4F584"
+    },
+    "hasPreview": true
+}

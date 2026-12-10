@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-33960",
+    "name": "喵铃铛",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（喵铃铛、喵铃铛、喵铃铛、喵铃铛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "76af542d4b46a559710f2839b6aeeeabbe1d455169f1e2abe2c61d66c750f307",
+    "size": 3378014,
+    "created": "2026-12-10T23:16:41Z",
+    "updated": "2026-12-10T23:16:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8F3F3F",
+        "dark": "#D6A3A3"
+    },
+    "hasPreview": true
+}

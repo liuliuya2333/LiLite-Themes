@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-34474",
+    "name": "小魔头暴露啦！",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（小魔头暴露啦！、小魔头暴露啦！）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "3e7ea39c39600b71acee7ff7eda1f202f71c9c77176afd944458a7530f4c0131",
+    "size": 3747805,
+    "created": "2026-12-10T23:16:44Z",
+    "updated": "2026-12-10T23:16:44Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#EC00D9",
+        "dark": "#FBD1F8"
+    },
+    "hasPreview": true
+}

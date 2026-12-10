@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-35574",
+    "name": "暂停！让我查攻略",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（暂停！让我查攻略、暂停！让我查攻略、暂停！让我查攻略、暂停！让我查攻略）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a804970c57c9e3b9a45544f0f073916e93276398ff21eed3fd0d666d3c0b510d",
+    "size": 4977565,
+    "created": "2026-12-10T23:16:50Z",
+    "updated": "2026-12-10T23:16:50Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#BC0D0D",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-6475",
+    "name": "大会员5周年",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（大会员5周年、大会员5周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "1ec671112b5faf93fa7b8811a962ab7e03e4ce85560a0ebba60c64fdea0dd5b6",
+    "size": 3505107,
+    "created": "2026-12-10T23:17:02Z",
+    "updated": "2026-12-10T23:17:02Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#E500EE",
+        "dark": "#F7B7F9"
+    },
+    "hasPreview": true
+}

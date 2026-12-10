@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.suit-32891",
+    "name": "雪狐桑",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（雪狐桑、雪狐桑、雪狐桑、雪狐桑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5b564999571f1e31b38c2186ffad81fe877760b41fcf1d00e7b7d887df88ddbb",
+    "size": 3548499,
+    "created": "2026-12-10T23:16:36Z",
+    "updated": "2026-12-10T23:16:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#0078F3",
+        "dark": "#84BCF5"
+    },
+    "hasPreview": true
+}
