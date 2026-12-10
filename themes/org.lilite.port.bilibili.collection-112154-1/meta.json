@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112154-1",
+    "name": "梦的第七章收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（梦的第七章收藏集、梦的第七章收藏集、梦的第七章收藏集、梦的第七章收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "2b9a9d41f2439bde45e7bfb85ece3cddf4d727bd26d43fcb31f4529a2d53536c",
+    "size": 8795782,
+    "created": "2026-12-10T20:12:56Z",
+    "updated": "2026-12-10T20:12:56Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#00274F",
+        "dark": "#84BCF5"
+    },
+    "hasPreview": true
+}

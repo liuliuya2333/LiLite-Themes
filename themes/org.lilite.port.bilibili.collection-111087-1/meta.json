@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111087-1",
+    "name": "星午・四时星季",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（四时星季、四时星季、四时星季、四时星季）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b17a90db2cb96bc0591a998b7adb48b588a7700055f1d4b452426da61da7db87",
+    "size": 5497006,
+    "created": "2026-12-10T20:12:43Z",
+    "updated": "2026-12-10T20:12:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#D41333",
+        "dark": "#F7A8B5"
+    },
+    "hasPreview": true
+}

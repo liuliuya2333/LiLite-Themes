@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-110542-1",
+    "name": "BanG Dream!Roselia",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Roselia个性主题、Roselia动态点赞、Roselia加载动画、Roselia进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0a615af5307425b08a62e4cdc2806e060e8d16b73e3c3837a0903354727b5564",
+    "size": 12147236,
+    "created": "2026-12-10T20:12:41Z",
+    "updated": "2026-12-10T20:12:41Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4C58F0",
+        "dark": "#858DF5"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-105938-1",
+    "name": "猛男寨之异世界大冒险",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（QUIN第三弹、爽哥点餐、嘲讽舞、机皇走路）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "033f43d0360e6246065a4282c17139f5b78694f9e6445ca4fc73aae8019d7aed",
+    "size": 10621784,
+    "created": "2026-12-10T20:12:38Z",
+    "updated": "2026-12-10T20:12:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#848D0E",
+        "dark": "#F2F7AD"
+    },
+    "hasPreview": true
+}

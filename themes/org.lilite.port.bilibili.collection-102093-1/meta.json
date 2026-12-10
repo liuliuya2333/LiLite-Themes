@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-102093-1",
+    "name": "Electronic Girl-电子少女DLC",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（电子少女DLC、电子少女DLC、电子少女DLC、电子少女DLC）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "82be29b524117ea6885e2789276c4c10b3fef63b4502ac0f9dc6f220ed0d2c2e",
+    "size": 6407937,
+    "created": "2026-12-10T20:12:36Z",
+    "updated": "2026-12-10T20:12:36Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9824B6",
+        "dark": "#D790E9"
+    },
+    "hasPreview": true
+}

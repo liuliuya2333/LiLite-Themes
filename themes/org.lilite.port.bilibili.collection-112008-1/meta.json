@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112008-1",
+    "name": "爱美收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（寺川爱美个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "34325da2779f1e4ad9445a7c7fc50b5f74392f50667cc9885de44b9a032c833a",
+    "size": 4989546,
+    "created": "2026-12-10T20:12:54Z",
+    "updated": "2026-12-10T20:12:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1E0000",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

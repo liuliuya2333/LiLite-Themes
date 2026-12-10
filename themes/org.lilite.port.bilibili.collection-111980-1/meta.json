@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111980-1",
+    "name": "《空之轨迹 the 1st》收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（空之轨迹1st主题、空之轨迹1st点赞、空之轨迹1st加载、空之轨迹1st进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c8971bfae82e4c8e9747db898f859a1551960a6fddc56833a9622991f3b258b8",
+    "size": 7636798,
+    "created": "2026-12-10T20:12:54Z",
+    "updated": "2026-12-10T20:12:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#81001A",
+        "dark": "#F5849B"
+    },
+    "hasPreview": true
+}

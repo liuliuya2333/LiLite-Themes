@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103074-1",
+    "name": "希丝奈cisne收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（希丝奈cisne-动态主题、希丝奈cisne-动态点赞、希丝奈cisne-加载动画、希丝奈cisne-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "96d3b2ffe3bedc127863be4e81b5e888b09d3971807b395125ac648a9727ec87",
+    "size": 5904250,
+    "created": "2026-12-10T20:12:37Z",
+    "updated": "2026-12-10T20:12:37Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#1F3FC4",
+        "dark": "#8D9FED"
+    },
+    "hasPreview": true
+}

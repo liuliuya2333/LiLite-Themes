@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111999-1",
+    "name": "近月少女的礼仪",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（近月少女的礼仪、近月少女的礼仪动态点赞、近月少女的礼仪加载动画、近月少女的礼仪进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "dd43146378e1cf066758ca9796644149c023a8d663456820ad46c79d59735542",
+    "size": 9120295,
+    "created": "2026-12-10T20:12:54Z",
+    "updated": "2026-12-10T20:12:54Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#A85754",
+        "dark": "#D3A8A7"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112141-1",
+    "name": "みきとp-mikito p",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（MikitoP个性主题、MikitoP动态点赞、MikitoP加载动画、MikitoP进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "9d171779390b13734ee6bfe9f0d2d60a3670a9dd16d200a620cce17db7ff1769",
+    "size": 5798001,
+    "created": "2026-12-10T20:12:55Z",
+    "updated": "2026-12-10T20:12:55Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#700404",
+        "dark": "#F58484"
+    },
+    "hasPreview": true
+}

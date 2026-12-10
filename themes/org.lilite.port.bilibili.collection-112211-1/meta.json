@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-112211-1",
+    "name": "米塔 第二弹",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（米塔 第二弹、米塔 第二弹、米塔 第二弹、米塔 第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "f19572bc757115a4029d5d278e7adf9b0cc858e34e78b1e7f6e8e5912fd73326",
+    "size": 4974811,
+    "created": "2026-12-10T20:12:57Z",
+    "updated": "2026-12-10T20:12:57Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

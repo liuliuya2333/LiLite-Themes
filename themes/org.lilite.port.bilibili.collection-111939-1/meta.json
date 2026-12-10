@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111939-1",
+    "name": "菜菜子Nanako·八方来菜",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（菜菜子收藏集个性主题、菜菜子收藏集动态点赞、菜菜子收藏集加载动画、菜菜子收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "0af4de9ab484231e5eff379b039313f1a3808876c969f2f87de0fa2406515f95",
+    "size": 9012489,
+    "created": "2026-12-10T20:12:53Z",
+    "updated": "2026-12-10T20:12:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#935D1E",
+        "dark": "#E9C091"
+    },
+    "hasPreview": true
+}

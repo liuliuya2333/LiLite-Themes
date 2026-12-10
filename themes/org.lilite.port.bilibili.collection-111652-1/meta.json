@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111652-1",
+    "name": "2026拜年纪-年年对对",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（年年对对个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5bf4ac884a57c24429494861eacf7e1ae5be9d0aa4e927c8584c42e9822960c5",
+    "size": 9838938,
+    "created": "2026-12-10T20:12:48Z",
+    "updated": "2026-12-10T20:12:48Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#8F8700",
+        "dark": "#F8F4AA"
+    },
+    "hasPreview": true
+}

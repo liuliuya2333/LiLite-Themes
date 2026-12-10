@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101399-1",
+    "name": "咩栗呜米收藏集-羊与香辛料",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（咩栗2025、咩栗2025、咩栗2025、咩栗2025）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "5ee1503fee3cbf27a7118efda12c9a5702b481339238e905eb8ee8a198e19288",
+    "size": 7386099,
+    "created": "2026-12-10T20:12:35Z",
+    "updated": "2026-12-10T20:12:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C00083",
+        "dark": "#F584D1"
+    },
+    "hasPreview": true
+}

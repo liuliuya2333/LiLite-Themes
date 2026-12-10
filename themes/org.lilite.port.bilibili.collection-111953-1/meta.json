@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-111953-1",
+    "name": "呼唤少女首映纪念集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（呼唤少女个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "44a192edd8fdeb3147da599a25caacb708576734f19c2c33d116bab18e1bc840",
+    "size": 3934397,
+    "created": "2026-12-10T20:12:53Z",
+    "updated": "2026-12-10T20:12:53Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#06A51C",
+        "dark": "#84F594"
+    },
+    "hasPreview": true
+}
