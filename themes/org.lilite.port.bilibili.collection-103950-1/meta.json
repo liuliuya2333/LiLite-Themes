@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103950-1",
+    "name": "菲莉丝Phyllis收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Phyllis、Phyllis、Phyllis加载动画、Phyllis进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b44e4fccc01bee975aca06f39b2d6fbdc714a7868e8506f4c31b2dadb36fcfd5",
+    "size": 8108367,
+    "created": "2026-12-10T23:18:33Z",
+    "updated": "2026-12-10T23:18:33Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#C70A7A",
+        "dark": "#F584C7"
+    },
+    "hasPreview": true
+}

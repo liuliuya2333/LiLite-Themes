@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104409-1",
+    "name": "果宝official收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（果宝收藏集-个性主题、果宝收藏集-动态点赞、果宝收藏集-加载动画、果宝收藏集-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d42a7bd0a55e1f938f2dd5029d6ce54a7331166f0aa9a3f5969489365cda74e1",
+    "size": 9190416,
+    "created": "2026-12-10T23:18:43Z",
+    "updated": "2026-12-10T23:18:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#000000",
+        "dark": "#BDBDBD"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104194-1",
+    "name": "EB女团收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（EB女团个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "35155e82d407a0f1f3500f3a321381c9207b1cd6dcb6450a67f05653973ed81c",
+    "size": 4397311,
+    "created": "2026-12-10T23:18:38Z",
+    "updated": "2026-12-10T23:18:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#068D89",
+        "dark": "#84F5F1"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104214-4",
+    "name": "人格解体 · 动态个性主题",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（人格解体个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "8c20fd7c12e65355b0565c0299629638bbf6b9fe1f02df5004afae663ebe3e08",
+    "size": 10680212,
+    "created": "2026-12-10T23:18:39Z",
+    "updated": "2026-12-10T23:18:39Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#4585D1",
+        "dark": "#9FC0E7"
+    },
+    "hasPreview": true
+}

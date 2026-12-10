@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104269-1",
+    "name": "金明洙2024中国限定收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（金明洙个性主题封面、金明洙动态点赞、金明洙加载动画、金明洙进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "b884fc49e55fc537866da367850b95fb607d768b980c231d92723890147ca24f",
+    "size": 4874732,
+    "created": "2026-12-10T23:18:40Z",
+    "updated": "2026-12-10T23:18:40Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#007193",
+        "dark": "#84DBF5"
+    },
+    "hasPreview": true
+}

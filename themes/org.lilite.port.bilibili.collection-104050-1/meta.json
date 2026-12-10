@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104050-1",
+    "name": "POP女孩mog",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（POP女孩mog-静态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d8ab330f3bf803de64d7079021654ab70d95069f9b0ff86f9fb2982c81599175",
+    "size": 2696629,
+    "created": "2026-12-10T23:18:34Z",
+    "updated": "2026-12-10T23:18:34Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#F03DCF",
+        "dark": "#F584E0"
+    },
+    "hasPreview": true
+}

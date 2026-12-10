@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-101926-1",
+    "name": "折原露露收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（春色撩人动态主题、春色撩人动态点赞、春色撩人加载动画、春色撩人进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "e1d2b30407e16d9b427d952071d922eb1b5d22f3fe81765aee410a80255d3e36",
+    "size": 11576989,
+    "created": "2026-12-10T23:18:30Z",
+    "updated": "2026-12-10T23:18:30Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#6A3816",
+        "dark": "#E8B491"
+    },
+    "hasPreview": true
+}

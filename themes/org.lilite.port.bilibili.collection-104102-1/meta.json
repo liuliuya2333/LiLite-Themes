@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104102-1",
+    "name": "BLG·2024LPL出征收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（BLG2024出征个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "ac53de3e3a7a4d0ed0dd28792fc70f0fcf7998da2b8c18f871751637e3ab2ce1",
+    "size": 3738208,
+    "created": "2026-12-10T23:18:35Z",
+    "updated": "2026-12-10T23:18:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#7F7F7F",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

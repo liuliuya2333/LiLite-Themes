@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-103866-1",
+    "name": "鹿野灸少年异闻录",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（鹿野灸少年异闻录、鹿野灸少年异闻录、鹿野灸少年异闻录、鹿野灸少年异闻录）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "a8779f8888133fabb1f2200d9edf4671e00c13834d4a4a8154eb120cb4369894",
+    "size": 10678077,
+    "created": "2026-12-10T23:18:31Z",
+    "updated": "2026-12-10T23:18:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#858585",
+        "dark": "#FFFFFF"
+    },
+    "hasPreview": true
+}

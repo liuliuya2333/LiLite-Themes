@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104492-1",
+    "name": "天官赐福动画·四周年纪念",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（天官赐福动画四周年、天官赐福动画四周年、天官赐福动画四周年、天官赐福动画四周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d56332ccba80ce9d71fc1a192891320f9720b9d5180fa45a2479e08d47a2521e",
+    "size": 6254680,
+    "created": "2026-12-10T23:18:43Z",
+    "updated": "2026-12-10T23:18:43Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#CB1D00",
+        "dark": "#F59484"
+    },
+    "hasPreview": true
+}
