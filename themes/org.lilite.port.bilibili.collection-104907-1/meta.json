@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104907-1",
+    "name": "柚柚吃泡泡吗",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（柚柚吃泡泡吗主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "321c85b38af6b460cfb77073cb1c53571156fdbbb9f9a28389b5b73fe4d772e9",
+    "size": 2359682,
+    "created": "2026-12-10T23:11:31Z",
+    "updated": "2026-12-10T23:11:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#996717",
+        "dark": "#EEC88C"
+    },
+    "hasPreview": true
+}

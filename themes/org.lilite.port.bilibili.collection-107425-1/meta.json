@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107425-1",
+    "name": "北田龙马·病娇同居日记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（北田龙马个性主题、北田点赞、北田加载、北田进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "513021d484d2ac8c70f2e1f1ffa460785cdb66acc8b565c054f922b7df10283c",
+    "size": 10347168,
+    "created": "2026-12-10T23:11:35Z",
+    "updated": "2026-12-10T23:11:35Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF2A2A",
+        "dark": "#F7A2A2"
+    },
+    "hasPreview": true
+}

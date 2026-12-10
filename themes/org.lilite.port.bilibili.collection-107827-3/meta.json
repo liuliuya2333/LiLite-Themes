@@ -1,0 +1,14 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107827-3",
+    "name": "明前奶绿·童话梦境 · 童话梦境·动态点赞",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（明前奶绿收藏集加载点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "c38260e679a35dc16b4cf47c5d1bed9edeaf143d5cd300c45b41ab6ff59946a9",
+    "size": 76677,
+    "created": "2026-12-10T23:11:41Z",
+    "updated": "2026-12-10T23:11:41Z",
+    "uploader": null,
+    "hidden": false,
+    "hasPreview": false
+}

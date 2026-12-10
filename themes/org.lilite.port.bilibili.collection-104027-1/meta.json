@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-104027-1",
+    "name": "mikko收藏集",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（mikko收藏集主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "d743756d8883a6085acf755a885c0b7ea80c7246dc5e11386533583199e851b0",
+    "size": 2259428,
+    "created": "2026-12-10T23:11:31Z",
+    "updated": "2026-12-10T23:11:31Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#9E4B03",
+        "dark": "#F5B984"
+    },
+    "hasPreview": true
+}

@@ -1,0 +1,21 @@
+{
+    "id": "org.lilite.port.bilibili.collection-107600-1",
+    "name": "Liyuu·追光Li遇记",
+    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "version": "1.0",
+    "description": "移植自哔哩哔哩官方装扮（Liyuu 个性主题、liyuu动态点赞、liyuu加载动画、liyuu进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
+    "sha256": "02d7c9ddc0091d51efd54eda4687a51948fd41fc25ca32d1ca2eac16d283f726",
+    "size": 4770627,
+    "created": "2026-12-10T23:11:38Z",
+    "updated": "2026-12-10T23:11:38Z",
+    "uploader": null,
+    "hidden": false,
+    "layout": {
+        "mineHeader": "fullBleed"
+    },
+    "accent": {
+        "light": "#FF1731",
+        "dark": "#F8ADB5"
+    },
+    "hasPreview": true
+}
