@@ -34,7 +34,7 @@ STRIP_BUDGET = 8 * MiB
 
 TOP_KEYS = ["formatVersion", "id", "name", "author", "version", "description", "preview",
             "colors", "icons", "images", "videos", "layout"]
-VIDEO_KEYS = ["mine.header"]
+VIDEO_KEYS = ["mine.header", "mine.header.large"]
 COLOR_KEYS = ["accent", "page", "card", "separator", "text", "secondaryText",
               "tabBackground", "tabIcon", "tabSelectedIcon", "tabText", "tabSelectedText",
               "homeForeground", "homeSearchText", "homeSearchBackground", "homeChannelBackground",
@@ -49,17 +49,20 @@ STRIP_KEYS = ["state.loadingStrip", "state.refreshPullStrip", "state.refreshRead
               "state.refreshFinishStrip", "player.thumbStrip", "player.loadingStrip",
               "tab.home.selectedStrip", "tab.search.selectedStrip", "tab.dynamics.selectedStrip",
               "tab.mine.selectedStrip", "tab.messages.selectedStrip"] + list(LIKE_STRIPS)
-IMAGE_KEYS = ["home.header", "mine.header", "tab.background", "page.background", "state.empty", "state.loading",
+IMAGE_KEYS = ["home.header", "mine.header", "home.header.large", "mine.header.large", "tab.background", "page.background", "state.empty", "state.loading",
               "player.thumb", "state.empty.search", "state.empty.comments", "state.failure"] + STRIP_KEYS
 LAYOUT_VALUES = {"tabLabels": ["shown", "hidden"], "mineHeader": ["card", "fullBleed"],
-                 "cards": ["solid", "glass"], "font": ["default", "rounded", "serif"]}
+                 "cards": ["solid", "glass"], "font": ["default", "rounded", "serif"],
+                 "largeScreens": ["phoneOnly", "adapted"]}
 TABS = ["home", "search", "dynamics", "mine", "messages"]
 # Recommended pixel sizes from the guide (width, height); strips are (frame side, frames).
-RECOMMENDED = {"home.header": (1200, 465), "mine.header": (1200, 1000), "tab.background": (1200, 192),
+RECOMMENDED = {"home.header": (1200, 465), "mine.header": (1200, 1000), "home.header.large": (2752, 400),
+               "mine.header.large": (1200, 1000), "tab.background": (1200, 192),
                "page.background": (1290, 2796),
                "state.empty": (360, 264), "state.empty.search": (360, 264), "state.empty.comments": (360, 264),
                "state.failure": (360, 264), "state.loading": (288, 216), "player.thumb": (60, 60)}
 MINE_BLEED = (1290, 1200)
+MINE_BLEED_LARGE = (2460, 1200)
 VISIBLE_KEYS = ["state.empty", "state.empty.search", "state.empty.comments", "state.failure", "state.loading",
                 "state.loadingStrip", "state.refreshPullStrip", "state.refreshReadyStrip", "state.refreshStrip",
                 "state.refreshFinishStrip", "player.loadingStrip"]
@@ -944,6 +947,8 @@ def image_warnings(manifest, files, infos, uses, warnings):
                 want = RECOMMENDED[key]
                 if key == "mine.header" and manifest.layout.get("mineHeader") == "fullBleed":
                     want = MINE_BLEED
+                if key == "mine.header.large" and manifest.layout.get("mineHeader") == "fullBleed":
+                    want = MINE_BLEED_LARGE
                 target = want[0] / float(want[1])
                 if abs(ratio - target) / target > 0.25:
                     warnings.append("%s 的比例 %s 和推荐的 %d × %d 差得多，会被裁切或留空"
@@ -994,8 +999,13 @@ def manifest_warnings(manifest, warnings):
         warnings.append("没给 tab.search 图标：底栏的搜索栏目仍是系统放大镜")
     if manifest.layout.get("tabLabels") == "hidden" and not tabs_given:
         warnings.append("layout.tabLabels 为 hidden 但没有自绘底栏图标：只剩系统图标，不好认")
+    if manifest.layout.get("largeScreens") == "adapted" and not any(
+            k in manifest.images for k in ("home.header", "mine.header", "home.header.large", "mine.header.large")):
+        warnings.append("layout.largeScreens 为 adapted 但没有首页顶区图或我的页头图，这个选项不起作用")
     if manifest.layout.get("mineHeader") == "fullBleed" and "mine.header" not in manifest.images:
         warnings.append("layout.mineHeader 为 fullBleed 但没有 mine.header 图片，这个选项不起作用")
+    if manifest.layout.get("largeScreens") or any(k.endswith(".large") for k in manifest.images):
+        warnings.append("用到了 largeScreens 或 .large 宽屏图：需要轻哩 1.0.72 及以上，更早的版本会拒绝导入")
     if manifest.videos or manifest.dark_videos:
         warnings.append("用到了 videos（视频背景）：需要轻哩 1.0.71 及以上，更早的版本会拒绝导入")
     elif manifest.extended_strips:

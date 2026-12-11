@@ -163,9 +163,11 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 
 | 键 | 位置及省略时的表现 | 推荐 PNG 像素 |
 |---|---|---|
-| home.header | 首页顶区（连同状态栏、搜索行和频道栏）；省略时为原有顶区。只在 iPhone 上显示，iPad 和 iPhone Duo 不显示（1.0.70 之后的版本） | 1200 × 465 |
+| home.header | 首页顶区（连同状态栏、搜索行和频道栏）；省略时为原有顶区。默认只在 iPhone 上显示；iPad 和 iPhone Duo 上要显示，见下文「适配 iPad 和 iPhone Duo」 | 1200 × 465 |
+| home.header.large | iPad 和 iPhone Duo 上的首页顶区，给了就在这两种屏幕上代替 home.header，iPhone 上不用。见「适配 iPad 和 iPhone Duo」（1.0.72 及以上） | 2752 × 400 |
 | page.background | 列表页的壁纸（首页、动态、消息、我的、设置等），铺满整页、不随列表滚动，盖在 page 颜色下面：给 page 加透明度（例如 `#BAE5F4AA`）才看得见图。图要淡、要柔和，上面还有文字和卡片；配 `layout.cards: "glass"` 最好看。省略时没有壁纸 | 1290 × 2796 |
-| mine.header | 我的页账号头部：按卡片宽度缩放、底边对齐头部底边、顶部和左右两侧渐隐，比头部高时只裁掉顶部；`layout.mineHeader` 为 `fullBleed` 时改为从屏幕顶端铺满（见「排布选项」）。省略时为原有账号头部。和 home.header 一样只在 iPhone 上显示 | 1200 × 1000（fullBleed 1290 × 1200） |
+| mine.header | 我的页账号头部：按卡片宽度缩放、底边对齐头部底边、顶部和左右两侧渐隐，比头部高时只裁掉顶部；`layout.mineHeader` 为 `fullBleed` 时改为从屏幕顶端铺满（见「排布选项」）。省略时为原有账号头部。和 home.header 一样默认只在 iPhone 上显示 | 1200 × 1000（fullBleed 1290 × 1200） |
+| mine.header.large | iPad 和 iPhone Duo 上的我的页账号头部，给了就在这两种屏幕上代替 mine.header，排法同 mine.header（卡片式或 fullBleed）。见「适配 iPad 和 iPhone Duo」（1.0.72 及以上） | 1200 × 1000（fullBleed 2460 × 1200） |
 | tab.background | 底栏背景，文字区域尽量留白；省略时为原有材质 | 1200 × 192 |
 | state.empty | 列表为空时的插图；省略时为原页图标 | 360 × 264 |
 | state.empty.search | 搜索无结果；省略时取 state.empty，再取页面图标 | 360 × 264 |
@@ -187,6 +189,7 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 
 | cards | `"solid"`（默认）或 `"glass"` | `glass`：分组列表（我的、设置等）的卡片换成磨砂材质，再叠一层 card 颜色作色调；card 要带透明度，例如 `#FFFFFF88`。配 page.background 或通顶头图时卡片能透出底下的颜色，自带边缘，不会和页面融在一起 |
 | font | `"default"`（默认）、`"rounded"` 或 `"serif"` | 整个 App 的字形：`rounded` 圆体，适合可爱、软萌的主题；`serif` 衬线，适合书卷、水墨、复古的主题。中文字形由系统决定，变化主要在数字和字母上 |
+| largeScreens | `"phoneOnly"`（默认）或 `"adapted"` | 声明首页顶区图和我的页头图也为 iPad、iPhone Duo 画好了。`phoneOnly`：这两张图只在 iPhone 上显示。`adapted`：iPad 和 Duo 上也显示，有 `.large` 图时用 `.large`，没有时用手机那张。需要 1.0.72 及以上，见「适配 iPad 和 iPhone Duo」 |
 
 ```json
 "layout": {"tabLabels": "hidden", "mineHeader": "fullBleed", "cards": "glass", "font": "rounded"}
@@ -215,7 +218,44 @@ COPYFILE_DISABLE=1 zip -X -r ../sea.lilitetheme theme.json assets -x '*/.*'
 - 必须同时给 `images` 里同名的图片。视频第一帧出来之前、开了「减弱动态效果」或低电量模式、离开这一页或 App 退到后台时，都显示这张图，所以图应该就是视频的某一帧，宽高比和构图都要一致，否则切换时会跳。
 - 和图片一样，可以给路径字符串（两个模式共用），也可以给 `light` / `dark`。**只给一项时，另一个模式不播视频，只显示图片**：白天的视频到了深色模式通常太亮。
 - 文件：assets 下的 `.mp4`，H.264 或 HEVC，只能有一条画面轨，不能带音轨，0.5 至 30 秒，每边 16 至 2048 像素，单个文件不超过 8 MiB。首尾帧最好能接上，循环时才不会跳。
-- 和图片一样只在 iPhone 上显示，iPad 和 iPhone Duo 不显示。
+- 和图片一样默认只在 iPhone 上显示。`mine.header.large` 也可以配视频（键名相同），在 iPad 和 Duo 上播放，见下节。
+
+### 适配 iPad 和 iPhone Duo
+
+iPad 和 iPhone Duo 的页面比手机宽得多，首页顶栏和我的页头部是浮在页面上的玻璃块。照手机画的 home.header、mine.header 拉到这么宽会糊、会被裁，所以默认**只在 iPhone 上显示**，iPad 和 Duo 用轻哩原来的顶栏和头部；主题的颜色、图标、底栏、壁纸、插图在所有设备上照常生效。想在这两种屏幕上也显示头图，二选一（需要**轻哩 1.0.72 及以上**，更早的版本会拒绝导入带这些键的包）：
+
+1. **另画一套宽屏图（推荐）**：在 `images` 里加 `home.header.large`、`mine.header.large`（可以只给其中一张，也可以分浅色和深色）。iPad 和 Duo 上用 `.large`，iPhone 上仍用原来那张。给了 `.large` 就等于声明这张图适配了，不用再写 `largeScreens`。
+2. **手机图本来就够用**：图的主体在正中、四周是能随便裁的纯色或纹理时，在 `layout` 里写 `"largeScreens": "adapted"`，iPad 和 Duo 直接用手机那张。
+
+```json
+"images": {
+  "home.header": "assets/home.png",
+  "home.header.large": {"light": "assets/home-wide.png", "dark": "assets/home-wide-night.png"},
+  "mine.header": "assets/mine.png",
+  "mine.header.large": "assets/mine-wide.png"
+},
+"layout": {"mineHeader": "fullBleed"}
+```
+
+各屏幕的页面宽度（单位 pt，竖着拿 / 横着拿）：
+
+| 屏幕 | 页面宽度 | 说明 |
+|---|---|---|
+| iPhone | 375–440 | 用 home.header、mine.header |
+| iPad mini | 744 / 1133 | 横着拿时左侧多一条侧栏 |
+| iPad Air、iPad Pro 11 | 820–834 / 1180–1210 | 同上 |
+| iPad Pro 13 | 1032 / 1376 | 同上 |
+| iPhone Duo 内屏 | 669 / 951 | 竖着拿时右上角是状态栏，顶栏一行会伸到它左边；屏幕四角圆角约 55 pt，靠边角的地方别放重点 |
+| iPhone Duo 外屏 | 窄屏 | 状态栏、按钮和底栏在侧面一列，图只铺在那一列旁边 |
+
+宽屏上首页顶区通常只有一行（搜索和频道并排），连状态栏高约 90–130 pt，比手机矮得多。
+
+画图要点：
+
+- **home.header.large** 推荐 2752 × 400 px（1376 × 200 pt 的二倍图）。按顶区等比放大铺满、居中裁切：宽屏裁上下，窄一点的屏幕（Duo 竖屏 669 pt）裁左右，左右各可能裁掉约 20%。主体放在**中间 60% 宽、垂直居中**的位置；左侧 10% 是头像和搜索框，下方三分之一是频道胶囊，这些地方只放平滑底色。
+- **mine.header.large**：页面宽度 820 pt 及以上时（大多数 iPad、横着的 Duo），我的页分成左右两栏，头部在左栏的卡片里，宽度约 320–420 pt，按卡片式的规则画，1200 × 1000 px 即可。更窄时（iPad mini 竖屏、Duo 竖屏、分屏小窗）是单栏，`fullBleed` 时图从顶端铺满 669–819 pt 宽：手机那张 1290 × 1200 会被放大到 700 pt 高，所以宽屏版推荐 **2460 × 1200 px**（约 2:1）。头像在正中，距顶约 75–170 pt；两侧放装饰；下面 40% 自动渐隐进 page 色。
+- 浅色、深色、视频的规则和手机那张一样。`videos` 里也可以给 `mine.header.large`，必须同时有同名图片。
+- 做完在 iPad 模拟器（竖、横）和 iPhone Duo 模拟器（内屏竖、横，外屏）里各看一遍，没有条件时请有设备的人帮忙看。
 
 ### 动画帧条
 
@@ -553,7 +593,7 @@ magick frame-0*.png +append -depth 8 PNG32:assets/tab-home-strip.png
 
 - ZIP 不超过 30 MiB，解包后的文件合计也不超过 30 MiB。最多 256 项，目录项也计数。清单不超过 128 KiB，单份资源不超过 8 MiB。
 - 根目录只放 UTF-8 的 `theme.json` 与可选的 `assets/`。资源文件直接放在 assets 下，路径总长不超过 128 个 ASCII 字节。文件名以字母或数字开头，其余可用字母、数字、点、下划线、短横线和 @，扩展名为小写 png 或 pdf（`videos` 引用的文件为小写 mp4）。引用需要匹配大小写。禁止符号链接、绝对路径、路径穿越、嵌套目录和大小写重名。所有资源都必须被引用，多处可共用一个文件。
-- 清单键区分大小写。必填字段、对象、布尔、字符串和颜色按上表校验。`layout` 只接受上表的键和取值。反向域名每段以小写英文字母开头，后续允许数字和短横线。字段不接受 null。图标键由字母、数字和分隔符点、短横线、下划线组成，最长 100 字节。允许自定义键，客户端只展示接入过的键。
+- 清单键区分大小写。必填字段、对象、布尔、字符串和颜色按上表校验。`layout` 只接受上表的键和取值（`largeScreens` 需要 1.0.72 及以上）。反向域名每段以小写英文字母开头，后续允许数字和短横线。字段不接受 null。图标键由字母、数字和分隔符点、短横线、下划线组成，最长 100 字节。允许自定义键，客户端只展示接入过的键。
 - 只接受可解码的单帧 PNG 或未加密的单页 PDF。最长边 4096 像素，单图至多 4194304 像素。用作图标时最长边 512。按实际解码位图计，单张上限 16 MiB，合计 64 MiB，新版帧条另受上述 8 MiB 合计预算。整包图片总计最多 16777216 像素，共用资源只计一次。导入前校验文件 CRC、解压长度、引用关系和图片内容；视频按「视频背景」一节的要求逐项检查。
 - 空包、非主题 ZIP、缺图、未引用文件、`.DS_Store` 和 `__MACOSX` 都会被拒绝。请直接分享原包，或用上面的命令重新打包。
 

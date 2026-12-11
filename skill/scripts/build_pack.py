@@ -40,10 +40,12 @@ V = load_validator()
 
 ICON = (90, 90)
 SIZES = {"home.header": (1200, 465), "mine.header": (1200, 1000), "tab.background": (1200, 192),
+         "home.header.large": (2752, 400), "mine.header.large": (1200, 1000),
          "state.empty": (360, 264), "state.empty.search": (360, 264), "state.empty.comments": (360, 264),
          "state.failure": (360, 264), "state.loading": (288, 216), "player.thumb": (60, 60),
          "preview": (900, 240), "page.background": (1290, 2796)}
 MINE_BLEED = (1290, 1200)
+MINE_BLEED_LARGE = (2460, 1200)
 # Strip keys: (frame side in px, default frame count).
 STRIPS = {"state.loadingStrip": (96, 8), "state.refreshStrip": (72, 6), "player.loadingStrip": (72, 8),
           "state.refreshPullStrip": (120, 8), "state.refreshReadyStrip": (120, 4), "state.refreshFinishStrip": (120, 4),
@@ -266,6 +268,8 @@ def target_for(key, manifest):
         return ("strip",) + STRIPS[key]
     if key == "mine.header" and (manifest.get("layout") or {}).get("mineHeader") == "fullBleed":
         return ("image",) + MINE_BLEED
+    if key == "mine.header.large" and (manifest.get("layout") or {}).get("mineHeader") == "fullBleed":
+        return ("image",) + MINE_BLEED_LARGE
     if key in SIZES:
         return ("image",) + SIZES[key]
     return ("image", 1200, 1200)

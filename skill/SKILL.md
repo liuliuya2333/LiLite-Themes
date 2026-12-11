@@ -205,6 +205,16 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 "layout": { "cards": "glass", "font": "serif" }
 ```
 
+### 3.7 适配 iPad 和 iPhone Duo（用户提到 iPad、Duo、平板、折叠屏时才做）
+
+首页头图和我的页头图默认**只在 iPhone 上显示**，iPad 和 iPhone Duo 用轻哩原来的顶栏（颜色、图标、底栏、壁纸照常生效）。用户要求适配大屏时，另画宽屏版：
+
+- `art/header-large.svg`（深色 `art/header-large-dark.svg`），viewBox `0 0 2752 400`，键 `home.header.large`。iPad 和 Duo 上首页顶区只有一行、很扁，按高度铺满后左右可能各裁掉约 20%：主体放在中间 60% 宽、垂直居中；最左 10%（头像、搜索框）和下方三分之一（频道胶囊）只放平滑底色。
+- 我的页：用卡片式（不写 mineHeader）时宽屏版和手机一样画 `0 0 1200 1000`，键 `mine.header.large`；用 `fullBleed` 时宽屏版 viewBox `0 0 2460 1200`，头像在正中（x 1230、y 225–510），两侧放装饰，下面 40% 会渐隐进 page 色。
+- 写法：`"images": { "home.header.large": { "light": "art/header-large.svg", "dark": "art/header-large-dark.svg" }, "mine.header.large": ... }`。给了 `.large` 就等于声明适配，不用写别的。
+- 手机图主体在正中、四周是能随便裁的纯色或纹理时，也可以不画宽屏版，只写 `"layout": { "largeScreens": "adapted" }`，大屏直接用手机那张。拿不准就画宽屏版。
+- 这些键需要轻哩 1.0.72 及以上，旧版会拒绝导入。用户没提大屏时不要加。
+
 ## 4. theme.json（完整示例，颜色要按你的概念重新取，不要照抄）
 
 ```json
@@ -268,7 +278,7 @@ y 330–465  频道文字“推荐 热门 番剧…”从 x 90 往右排。
 - 点赞特效放在 `images`，按需给 `video.like.selectedStrip`、`player.doubleTapLikeStrip`、`video.triple.burstStrip`、`dynamic.like.selectedStrip`、`comment.like.selectedStrip`，建议分别画 6、10、8、6、4 帧。视频加赞条要画完整拇指，中心在 (50%, 66⅔%)；双击条画在手指上方，三连、动态和评论只画透明粒子。默认 8 fps，可用图片对象中的 `fps` 或 `frameMs` 调整，具体留白和锚点见 docs/theme-pack.md「动画帧条」。含这些帧条的包需要轻哩 1.0.70 及以上，旧版拒绝导入。
 - 已赞收尾可在 `icons` 中单独给 `video.like.selected`，建议 72 × 72 px。原色图设 `template: false`，单色图可继承按钮颜色。只给此图标的旧版兼容包可以导入，旧版忽略这个键。
 - 不写 `preview`（会自动用首页头图）。没有某个文件就删掉对应的键，不要留空字符串或 null。
-- `layout` 可选，只能有这四个键：`"tabLabels": "hidden"` 只显示图标不显示文字（图标必须非常好认）；`"mineHeader": "fullBleed"` 见 3.3；`"cards": "glass"` 和 `"font": "rounded"`/`"serif"` 见 3.6。值只能取文中列出的字符串，用不到就整个不写。
+- `layout` 可选，只能有这五个键：`"tabLabels": "hidden"` 只显示图标不显示文字（图标必须非常好认）；`"mineHeader": "fullBleed"` 见 3.3；`"cards": "glass"` 和 `"font": "rounded"`/`"serif"` 见 3.6；`"largeScreens": "adapted"` 见 3.7。值只能取文中列出的字符串，用不到就整个不写。
 
 ## 5. 构建和校验（有终端时执行；只在对话里回答时跳过，交给用户）
 
