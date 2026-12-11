@@ -18,7 +18,7 @@ concurrency:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -52,7 +52,9 @@ jobs:
             git reset --quiet --hard origin/main
 
             # 1. 逐个校验主题包；不合格的写入 hidden / hiddenReason / hiddenBy: "ci"，合格的按主题包补全 meta.json 和 preview.png。
-            python3 -I scripts/check_packs.py --root . --write
+            # 只校验 index.json 描述的提交之后主题包有增改的主题（几千个包全量校验要大半小时）。
+            since=$(python3 -I -c 'import json; print(json.load(open("index.json")).get("commit") or "")' 2>/dev/null || true)
+            python3 -I scripts/check_packs.py --root . --write ${since:+--since "$since"}
             check_status=$?
             if [ "$check_status" -ge 2 ]; then
               echo "::error::check_packs.py 无法运行（退出码 $check_status）"

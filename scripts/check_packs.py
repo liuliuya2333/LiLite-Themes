@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Validate theme folders and keep each meta.json consistent with its pack (standard library only).
 
-On main, after a push (CI commits whatever --write changed):
-    python3 -I scripts/check_packs.py --root . --write
+On main, after a push (CI commits whatever --write changed; --since: only themes whose pack changed
+after the commit index.json describes, as checking all of several thousand packs takes most of an hour):
+    python3 -I scripts/check_packs.py --root . --write [--since <commit>]
 In a pull request (read-only; scripts come from the base branch, not from the PR):
     python3 -I base/scripts/check_packs.py --root pr --base base --validator base/scripts/validate_pack.py
 Locally, before opening a pull request:
@@ -303,6 +304,23 @@ def hide(meta: dict | None, folder: str, reason: str) -> dict:
     return out
 
 
+def packs_changed_since(root: str, since: str) -> set[str] | None:
+    """Folders whose pack.lilitetheme was added or changed after `since` (git), or None if git can't tell."""
+    try:
+        out = subprocess.run(
+            ["git", "-C", root, "diff", "--name-only", "--no-renames", "--diff-filter=AMT", since, "HEAD", "--", "themes/"],
+            capture_output=True, text=True, check=True, timeout=300,
+        ).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    changed = set()
+    for line in out.splitlines():
+        parts = line.split("/")
+        if len(parts) == 3 and parts[0] == "themes" and parts[2] == "pack.lilitetheme":
+            changed.add(parts[1])
+    return changed
+
+
 def changed_folders(root: str, base: str) -> tuple[list[str], list[str]]:
     """Folders under themes/ that differ between the PR checkout and the base checkout."""
 
@@ -337,6 +355,7 @@ def main() -> int:
     parser.add_argument("--write", action="store_true", help="补全 meta.json、生成 preview.png、隐藏不合格的主题")
     parser.add_argument("--base", help="PR 模式：目标分支的检出目录，只检查有改动的主题")
     parser.add_argument("--validator", help="validate_pack.py 的路径（默认与本脚本同目录）")
+    parser.add_argument("--since", help="只检查这个提交之后主题包有增改的目录；git 认不出这个提交时检查全部")
     args = parser.parse_args()
     if args.write and args.base:
         print("错误：--write 与 --base 不能同时使用", file=sys.stderr)
@@ -360,6 +379,13 @@ def main() -> int:
             continue
         folders.append(f)
     base_dir = os.path.abspath(args.base) if args.base else None
+    if args.since and not base_dir:
+        changed = packs_changed_since(root, args.since)
+        if changed is None:
+            print(f"提示：git 认不出 {args.since}，检查全部主题")
+        else:
+            folders = [f for f in folders if f in changed]
+            print(f"只检查 {args.since[:12]} 之后主题包有变化的 {len(folders)} 个主题")
     if base_dir:
         folders, removed = changed_folders(root, base_dir)
         for folder in removed:
