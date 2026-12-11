@@ -9,7 +9,9 @@
     "created": "2026-12-10T23:27:41Z",
     "updated": "2026-12-10T23:27:41Z",
     "uploader": null,
-    "hidden": false,
+    "hidden": true,
+    "hiddenReason": "只换加载动画、进度条图标、空白页插画或点赞特效，没有配色和头图，商店里看起来像没换主题",
+    "hiddenBy": "admin",
     "hasPreview": false,
     "official": true,
     "vipOnly": true
