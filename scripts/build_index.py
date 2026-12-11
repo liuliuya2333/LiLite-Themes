@@ -5,8 +5,9 @@
 
 * Lists every theme whose meta.json is well formed and not hidden, newest "updated" first
   (ties by id).
-* Drops ownerKey, hiddenReason and hiddenBy; adds "pack", "preview" (null without a preview)
-  and "downloads" (always 0 here, the relay at czryz.ink fills in live counts).
+* Drops ownerKey, hiddenReason, hiddenBy and coverOf; adds "pack", "preview" (null without a
+  preview), "cover" (cover.jpg while coverOf equals sha256, else null; see make_covers.py) and
+  "downloads" (always 0 here, the relay at czryz.ink fills in live counts).
 * "commit" names the commit whose themes/ the index describes (default: git rev-parse HEAD).
   It must contain every listed file, so CI runs this after committing its own meta.json fixes.
 * index.json is left alone when the list of themes is unchanged, so re-runs make no commits.
@@ -36,9 +37,9 @@ COMMIT_RE = re.compile(r"\A[0-9a-f]{40}\Z")
 TIME_RE = re.compile(r"\A\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z\Z")
 ORDER = [
     "id", "name", "author", "version", "description", "sha256", "size", "created", "updated",
-    "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview",
+    "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview", "coverOf",
 ]
-PRIVATE = {"ownerKey", "hiddenReason", "hiddenBy"}
+PRIVATE = {"ownerKey", "hiddenReason", "hiddenBy", "coverOf"}
 
 
 def warn(message: str) -> None:
@@ -61,6 +62,8 @@ def entry(meta: dict) -> dict:
     theme_id = meta["id"]
     out["pack"] = f"themes/{theme_id}/pack.lilitetheme"
     out["preview"] = f"themes/{theme_id}/preview.png" if meta.get("hasPreview") is True else None
+    # The store cover (scripts/make_covers.py), only while it was made from the published pack.
+    out["cover"] = f"themes/{theme_id}/cover.jpg" if meta.get("coverOf") == meta.get("sha256") else None
     out["downloads"] = 0
     return out
 
@@ -110,6 +113,8 @@ def collect(root: str) -> list[dict]:
             continue
         if meta.get("hidden") is True:
             continue
+        if "coverOf" in meta and not os.path.isfile(os.path.join(path, "cover.jpg")):
+            meta.pop("coverOf")
         themes.append(entry(meta))
     themes.sort(key=lambda t: t["id"])
     themes.sort(key=lambda t: t["updated"], reverse=True)

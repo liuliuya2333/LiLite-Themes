@@ -9,7 +9,7 @@
 3. 目录里只放两个文件：
    - `pack.lilitetheme`：主题包
    - `meta.json`：见下文
-   不需要放 `preview.png`，也不要改 `index.json`，合并后 CI 会自动生成。
+   不需要放 `preview.png`、`cover.jpg`，也不要改 `index.json`，合并后 CI 会自动生成。
 4. 本地检查（可选，需要 Python 3.10+）：
 
    ```bash

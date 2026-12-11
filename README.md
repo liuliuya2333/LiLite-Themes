@@ -18,6 +18,7 @@
 themes/<id>/pack.lilitetheme   主题包（≤ 20 MiB）
 themes/<id>/meta.json          元数据（CI 按主题包补全）
 themes/<id>/preview.png        商店里的预览图（从主题包里取，可能没有）
+themes/<id>/cover.jpg          商店封面：「我的」头图的小图（CI 用 scripts/make_covers.py 生成，可能没有）
 index.json                     主题列表（CI 生成，请勿手改）
 scripts/                       校验与生成索引的脚本
 skill/                         AI 制作主题用的说明

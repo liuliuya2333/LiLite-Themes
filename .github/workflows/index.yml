@@ -33,6 +33,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 准备封面工具
+        # make_covers.py 用 Pillow 缩小「我的」头图；固定版本。
+        run: python3 -m pip install --quiet --disable-pip-version-check "pillow==11.3.0"
+
       - name: 提交者身份
         run: |
           git config user.name "github-actions[bot]"
@@ -52,6 +56,12 @@ jobs:
             check_status=$?
             if [ "$check_status" -ge 2 ]; then
               echo "::error::check_packs.py 无法运行（退出码 $check_status）"
+              exit 1
+            fi
+            # 按主题包的「我的」头图生成商店封面 cover.jpg（只做缺少或过期的）；生成失败的主题只是没有封面。
+            python3 -I scripts/make_covers.py --root . --write
+            if [ "$?" -ge 2 ]; then
+              echo "::error::make_covers.py 无法运行"
               exit 1
             fi
             git add -A themes

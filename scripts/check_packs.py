@@ -8,7 +8,8 @@ In a pull request (read-only; scripts come from the base branch, not from the PR
 Locally, before opening a pull request:
     python3 -I scripts/check_packs.py --root .
 
-Each themes/<id>/ may hold only pack.lilitetheme, meta.json and preview.png. The pack must be at
+Each themes/<id>/ may hold only pack.lilitetheme, meta.json, preview.png and cover.jpg (the store
+cover made by scripts/make_covers.py: a JPEG of at most 300 KB). The pack must be at
 most 20 MiB and pass `python3 -I scripts/validate_pack.py <pack> --json`; its theme.json id must
 equal the folder name. meta.json needs "id" (the folder name); "ownerKey" (Base64 of a 32-byte
 Ed25519 key) and "uploader" ({"mid","name","face","level"}) are optional.
@@ -17,7 +18,9 @@ Ed25519 key) and "uploader" ({"mid","name","face","level"}) are optional.
 size, layout, accent, page, hasPreview, created, updated), writes preview.png from the pack (its
 "preview" PNG, else the light home.header PNG, else none) and hides a theme that fails
 (hidden / hiddenReason / hiddenBy "ci"). A theme hidden by CI is shown again once it passes;
-themes hidden by reports or an administrator are left alone. The rules match the relay's
+themes hidden by reports or an administrator are left alone. A cover.jpg that is not a small JPEG
+is an error in a pull request; with --write it is deleted (with coverOf) and made again by
+make_covers.py. The rules match the relay's
 Server/themes/lib/Meta.php in the app repository.
 
 Exit status: 0 fine; 1 a check failed (with --write: only problems that could not be recorded
@@ -39,7 +42,8 @@ import tempfile
 import zipfile
 
 MAX_PACK = 20 * 1024 * 1024
-ALLOWED_FILES = {"pack.lilitetheme", "meta.json", "preview.png"}
+ALLOWED_FILES = {"pack.lilitetheme", "meta.json", "preview.png", "cover.jpg"}
+MAX_COVER = 300 * 1024
 ID_RE = re.compile(
     r"\A(?:[a-z][a-z0-9-]*(?:\.[a-z][a-z0-9-]*)+"
     r"|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\Z"
@@ -49,7 +53,7 @@ TIME_RE = re.compile(r"\A\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z\Z")
 FACE_HOST_RE = re.compile(r"\Ai[0-9]\.hdslb\.com\Z")
 ORDER = [
     "id", "name", "author", "version", "description", "sha256", "size", "created", "updated",
-    "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview",
+    "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview", "coverOf",
 ]
 LAYOUT_KEYS = ["tabLabels", "mineHeader", "cards", "font"]
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
@@ -142,6 +146,16 @@ def run_validator(validator: str, pack: str) -> tuple[bool, list[str], list[str]
     return ok, errors, warnings
 
 
+def valid_cover(path: str) -> bool:
+    """A JPEG (SOI marker first, EOI last) of at most 300 KB."""
+    size = os.path.getsize(path)
+    if size < 4 or size > MAX_COVER:
+        return False
+    with open(path, "rb") as fh:
+        data = fh.read()
+    return data[:3] == b"\xff\xd8\xff" and data.rstrip(b"\0")[-2:] == b"\xff\xd9"
+
+
 def derive(pack: str) -> tuple[dict, bytes | None]:
     """Fields taken from a pack that already passed validate_pack.py, and its preview bytes."""
     with open(pack, "rb") as fh:
@@ -210,9 +224,10 @@ def check_folder(root: str, folder: str, validator: str) -> dict:
         if os.path.islink(os.path.join(path, name)):
             errors.append(f"{rel}/{name} 不能是符号链接")
         elif name not in ALLOWED_FILES or not os.path.isfile(os.path.join(path, name)):
-            errors.append(f"{rel}/ 里只能放 pack.lilitetheme、meta.json 和 preview.png，发现 {name}")
+            errors.append(f"{rel}/ 里只能放 pack.lilitetheme、meta.json、preview.png 和 cover.jpg，发现 {name}")
     if errors:
         return report
+    report["bad_cover"] = "cover.jpg" in names and not valid_cover(os.path.join(path, "cover.jpg"))
     meta, meta_error = read_meta(os.path.join(path, "meta.json"))
     report["meta_error"] = meta_error
     report["meta"] = meta
@@ -362,6 +377,15 @@ def main() -> int:
         report = check_folder(root, folder, validator)
         for w in report["warnings"]:
             annotate("warning", rel + "/pack.lilitetheme", w)
+        if report.get("bad_cover"):
+            if args.write:
+                # Not the theme's fault: drop it, make_covers.py makes a new one.
+                os.unlink(os.path.join(root, "themes", folder, "cover.jpg"))
+                if isinstance(report["meta"], dict):
+                    report["meta"].pop("coverOf", None)
+                    write_atomic(os.path.join(root, "themes", folder, "meta.json"), dump(report["meta"]))
+            else:
+                report["errors"].append("cover.jpg 需要是不超过 300 KB 的 JPEG（通常不用自己提交，CI 会生成）")
         if base_dir:
             base_meta, _ = read_meta(os.path.join(base_dir, "themes", folder, "meta.json"))
             if base_meta is not None:

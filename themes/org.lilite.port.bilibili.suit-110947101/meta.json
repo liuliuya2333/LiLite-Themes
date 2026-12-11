@@ -17,5 +17,6 @@
         "light": "#CD122D",
         "dark": "#F48595"
     },
-    "hasPreview": true
+    "hasPreview": true,
+    "coverOf": "3bc4bdd69c38de909408949d65226ff35dd4a72f9e78aa91e88e8ca39a77f80d"
 }
