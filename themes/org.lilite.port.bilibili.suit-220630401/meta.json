@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-220630401",
     "name": "猪猫日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猪猫日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "abebb456e0ba05cfb841c6a3b17f81884ff5eb1b95fe32fd1464d0a606d092c6",
@@ -18,5 +18,7 @@
         "dark": "#F8A6B2"
     },
     "hasPreview": true,
-    "coverOf": "abebb456e0ba05cfb841c6a3b17f81884ff5eb1b95fe32fd1464d0a606d092c6"
+    "coverOf": "abebb456e0ba05cfb841c6a3b17f81884ff5eb1b95fe32fd1464d0a606d092c6",
+    "official": true,
+    "vipOnly": true
 }

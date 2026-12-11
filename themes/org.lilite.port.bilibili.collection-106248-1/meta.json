@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106248-1",
     "name": "软软riu收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（软软个性主图、软软动态点赞、软软加载动画、软软进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f7d1b4ae692bc6448ed1a4cf8d0934b8ecc4f4a5aa4087994e1d02efd1fbbe0d",
@@ -18,5 +18,7 @@
         "dark": "#F1F1FC"
     },
     "hasPreview": true,
-    "coverOf": "f7d1b4ae692bc6448ed1a4cf8d0934b8ecc4f4a5aa4087994e1d02efd1fbbe0d"
+    "coverOf": "f7d1b4ae692bc6448ed1a4cf8d0934b8ecc4f4a5aa4087994e1d02efd1fbbe0d",
+    "official": true,
+    "vipOnly": true
 }

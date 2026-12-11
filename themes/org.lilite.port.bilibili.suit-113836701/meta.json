@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113836701",
     "name": "墨清弦五周年生日纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（墨清弦五周年生日纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "95c79108300dc3ac23ce711e2b157c36f3a897289ee6c94dcff8a764dc0c50e5",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "95c79108300dc3ac23ce711e2b157c36f3a897289ee6c94dcff8a764dc0c50e5"
+    "coverOf": "95c79108300dc3ac23ce711e2b157c36f3a897289ee6c94dcff8a764dc0c50e5",
+    "official": true,
+    "vipOnly": true
 }

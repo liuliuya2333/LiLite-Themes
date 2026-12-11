@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107669801",
     "name": "老骚豆腐1.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（老骚豆腐1.0、老骚豆腐1.0、老骚豆腐1.0、老骚豆腐1.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e0a7e5368f93f3c36547a181006b5400422009402cbd3b3cbab8a43aca18e255",
@@ -18,5 +18,7 @@
         "dark": "#F5C284"
     },
     "hasPreview": true,
-    "coverOf": "e0a7e5368f93f3c36547a181006b5400422009402cbd3b3cbab8a43aca18e255"
+    "coverOf": "e0a7e5368f93f3c36547a181006b5400422009402cbd3b3cbab8a43aca18e255",
+    "official": true,
+    "vipOnly": true
 }

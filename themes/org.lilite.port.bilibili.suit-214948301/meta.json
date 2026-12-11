@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214948301",
     "name": "懒羊羊的一天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（开心懒羊羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9c7375e5b4cf331f8811c3d026f142b11d4fbb5897c0b6c90b2a2a23a1c2efdc",
@@ -18,5 +18,7 @@
         "dark": "#F5EA84"
     },
     "hasPreview": true,
-    "coverOf": "9c7375e5b4cf331f8811c3d026f142b11d4fbb5897c0b6c90b2a2a23a1c2efdc"
+    "coverOf": "9c7375e5b4cf331f8811c3d026f142b11d4fbb5897c0b6c90b2a2a23a1c2efdc",
+    "official": true,
+    "vipOnly": true
 }

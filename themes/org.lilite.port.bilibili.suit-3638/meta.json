@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3638",
     "name": "绯赤艾莉欧",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绯赤艾莉欧、绯赤艾莉欧、绯赤艾莉欧、绯赤艾莉欧）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "992182edfa561b16e01f9dc7ef66df216aef86e36081c30536d102cd53d3184e",
@@ -18,5 +18,7 @@
         "dark": "#EB8E95"
     },
     "hasPreview": true,
-    "coverOf": "992182edfa561b16e01f9dc7ef66df216aef86e36081c30536d102cd53d3184e"
+    "coverOf": "992182edfa561b16e01f9dc7ef66df216aef86e36081c30536d102cd53d3184e",
+    "official": true,
+    "vipOnly": true
 }

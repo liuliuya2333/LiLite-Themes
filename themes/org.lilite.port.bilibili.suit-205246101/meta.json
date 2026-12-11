@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205246101",
     "name": "呆呆萨卡班甲鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呆呆萨卡班甲鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "43140994c1c80b68671a81e44f49ebfea7be5ea3ca9d3757215a27c336b42f98",
@@ -18,5 +18,7 @@
         "dark": "#9BC6DE"
     },
     "hasPreview": true,
-    "coverOf": "43140994c1c80b68671a81e44f49ebfea7be5ea3ca9d3757215a27c336b42f98"
+    "coverOf": "43140994c1c80b68671a81e44f49ebfea7be5ea3ca9d3757215a27c336b42f98",
+    "official": true,
+    "vipOnly": true
 }

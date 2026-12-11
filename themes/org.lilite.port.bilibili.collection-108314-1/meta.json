@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108314-1",
     "name": "优米雅的炼金工房",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（优米雅的炼金工房、优米雅、优米雅、优米雅的炼金工房）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c0e9b64de62db132108a5f79b8031c141fe6b3bbe368db5b396f902909aab050",
@@ -18,5 +18,7 @@
         "dark": "#D9A0A0"
     },
     "hasPreview": true,
-    "coverOf": "c0e9b64de62db132108a5f79b8031c141fe6b3bbe368db5b396f902909aab050"
+    "coverOf": "c0e9b64de62db132108a5f79b8031c141fe6b3bbe368db5b396f902909aab050",
+    "official": true,
+    "vipOnly": true
 }

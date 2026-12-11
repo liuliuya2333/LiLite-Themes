@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103007-1",
     "name": "唐九夏-伴你一夏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（唐九夏_伴你一夏_动态主题、唐九夏-伴你一夏、唐九夏-伴你一夏、唐九夏-伴你一夏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "da7754ef73c0a0f28fa1b450672da657bcc4da0e7d29d7e7345c608d070eea4d",
@@ -18,5 +18,7 @@
         "dark": "#CEC5D6"
     },
     "hasPreview": true,
-    "coverOf": "da7754ef73c0a0f28fa1b450672da657bcc4da0e7d29d7e7345c608d070eea4d"
+    "coverOf": "da7754ef73c0a0f28fa1b450672da657bcc4da0e7d29d7e7345c608d070eea4d",
+    "official": true,
+    "vipOnly": true
 }

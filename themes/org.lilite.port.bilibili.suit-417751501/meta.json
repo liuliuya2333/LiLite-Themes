@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417751501",
     "name": "弥咔Mika·装扮集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（弥咔Mika）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6618a970750673ff5a0ad2201ba4a7f5eb855567a15fea6bfc861613544170e",
@@ -18,5 +18,7 @@
         "dark": "#D2A8A9"
     },
     "hasPreview": true,
-    "coverOf": "a6618a970750673ff5a0ad2201ba4a7f5eb855567a15fea6bfc861613544170e"
+    "coverOf": "a6618a970750673ff5a0ad2201ba4a7f5eb855567a15fea6bfc861613544170e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101221-1",
     "name": "主播女孩重度依赖收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（超天酱个性主题、超天酱动态点赞、超天酱加载动画、超天酱进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "824f66d22bbecf8606b7604149fafd3e53b5daa53e2056d3fbee197155a7dc27",
@@ -18,5 +18,7 @@
         "dark": "#F584E0"
     },
     "hasPreview": true,
-    "coverOf": "824f66d22bbecf8606b7604149fafd3e53b5daa53e2056d3fbee197155a7dc27"
+    "coverOf": "824f66d22bbecf8606b7604149fafd3e53b5daa53e2056d3fbee197155a7dc27",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131131901",
     "name": "修狗的漫画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（修狗的漫画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "540dd483b7dad07bdb422a440e8951b75720a2427905dd259d0d7bf06f8a01ab",
@@ -18,5 +18,7 @@
         "dark": "#86F389"
     },
     "hasPreview": true,
-    "coverOf": "540dd483b7dad07bdb422a440e8951b75720a2427905dd259d0d7bf06f8a01ab"
+    "coverOf": "540dd483b7dad07bdb422a440e8951b75720a2427905dd259d0d7bf06f8a01ab",
+    "official": true,
+    "vipOnly": true
 }

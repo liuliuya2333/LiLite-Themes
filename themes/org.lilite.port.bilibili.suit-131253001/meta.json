@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131253001",
     "name": "护士我精神状态很好啊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（护士我精神状态很好啊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "286634dbb94fc7579d2e016bb58eb1686f56f06207a212d62873333cbbdc1116",
@@ -18,5 +18,7 @@
         "dark": "#84B3F5"
     },
     "hasPreview": true,
-    "coverOf": "286634dbb94fc7579d2e016bb58eb1686f56f06207a212d62873333cbbdc1116"
+    "coverOf": "286634dbb94fc7579d2e016bb58eb1686f56f06207a212d62873333cbbdc1116",
+    "official": true,
+    "vipOnly": true
 }

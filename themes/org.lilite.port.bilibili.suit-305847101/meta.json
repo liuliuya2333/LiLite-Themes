@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-305847101",
     "name": "出游青白蛇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（出游青白蛇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "83bb852810a3f1f7ac7e9546e1a08c20eb69665ff44e8f793218f8ec62255378",
@@ -18,5 +18,7 @@
         "dark": "#A3D7CE"
     },
     "hasPreview": true,
-    "coverOf": "83bb852810a3f1f7ac7e9546e1a08c20eb69665ff44e8f793218f8ec62255378"
+    "coverOf": "83bb852810a3f1f7ac7e9546e1a08c20eb69665ff44e8f793218f8ec62255378",
+    "official": true,
+    "vipOnly": true
 }

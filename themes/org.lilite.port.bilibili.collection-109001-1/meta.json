@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109001-1",
     "name": "池年悠米·双生回响",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（双生回响、池年x悠米·双生回响、池年x悠米·双生回响、池年x悠米·双生回响）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "30220b3bb54978404736c96dd305e28228feedda58cb89598e10b80ef0ff0170",
@@ -18,5 +18,7 @@
         "dark": "#FBD0D0"
     },
     "hasPreview": true,
-    "coverOf": "30220b3bb54978404736c96dd305e28228feedda58cb89598e10b80ef0ff0170"
+    "coverOf": "30220b3bb54978404736c96dd305e28228feedda58cb89598e10b80ef0ff0170",
+    "official": true,
+    "vipOnly": true
 }

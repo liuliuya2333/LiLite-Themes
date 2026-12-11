@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103586-1",
     "name": "主播女孩重度依赖Ⅱ",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（主播女孩重度依赖第二弹、主播女孩重度依赖第二弹、主播女孩重度依赖第二弹、主播女孩重度依赖第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6d85e40e236c6937373b62e7e1694e1e9492945af7bce75e453914dba2d0900f",
@@ -18,5 +18,7 @@
         "dark": "#AEA6D3"
     },
     "hasPreview": true,
-    "coverOf": "6d85e40e236c6937373b62e7e1694e1e9492945af7bce75e453914dba2d0900f"
+    "coverOf": "6d85e40e236c6937373b62e7e1694e1e9492945af7bce75e453914dba2d0900f",
+    "official": true,
+    "vipOnly": true
 }

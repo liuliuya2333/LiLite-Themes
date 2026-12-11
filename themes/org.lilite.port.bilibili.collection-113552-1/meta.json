@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113552-1",
     "name": "洛天依·新像集-闪耀",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（洛天依闪耀动态主题、洛天依闪耀点赞动画、洛天依闪耀加载动画、洛天依闪耀进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e76547ec07e870ceb1db008928e593bf356508590c9013f5f8a085e97f2b1ec0",
@@ -18,5 +18,7 @@
         "dark": "#F584C7"
     },
     "hasPreview": true,
-    "coverOf": "e76547ec07e870ceb1db008928e593bf356508590c9013f5f8a085e97f2b1ec0"
+    "coverOf": "e76547ec07e870ceb1db008928e593bf356508590c9013f5f8a085e97f2b1ec0",
+    "official": true,
+    "vipOnly": true
 }

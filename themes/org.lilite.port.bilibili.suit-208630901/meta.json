@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208630901",
     "name": "物华弥新-春芳沐桃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（超萌个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0b7c26fbc85a7209e6cccd9e2f3db165b4b7bc89948c006eff7461aa2c25ab84",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "0b7c26fbc85a7209e6cccd9e2f3db165b4b7bc89948c006eff7461aa2c25ab84"
+    "coverOf": "0b7c26fbc85a7209e6cccd9e2f3db165b4b7bc89948c006eff7461aa2c25ab84",
+    "official": true,
+    "vipOnly": true
 }

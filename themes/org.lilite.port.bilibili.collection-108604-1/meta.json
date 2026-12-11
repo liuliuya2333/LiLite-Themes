@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108604-1",
     "name": "爱上火车收藏集-8620",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱上火车个性主题、86动态点赞、86加载动画、86进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e6f56b283df9581b0406625bdc4150a37bd7cdd307eb59429964c19cba2641ea",
@@ -18,5 +18,7 @@
         "dark": "#F4868C"
     },
     "hasPreview": true,
-    "coverOf": "e6f56b283df9581b0406625bdc4150a37bd7cdd307eb59429964c19cba2641ea"
+    "coverOf": "e6f56b283df9581b0406625bdc4150a37bd7cdd307eb59429964c19cba2641ea",
+    "official": true,
+    "vipOnly": true
 }

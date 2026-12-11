@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113785-1",
     "name": "时光代理人「Dream Out!」",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（时光代理人 Dream Out! 主题、时光代理人 Dream out! 点赞、时光代理人 Dream Out! 加载、时光代理人 Dream Out! 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d6578b850477e67a2f6fc5a7db63650420c3aeb25bea136f93b26de8d2d23e48",
@@ -18,5 +18,7 @@
         "dark": "#86F1F4"
     },
     "hasPreview": true,
-    "coverOf": "d6578b850477e67a2f6fc5a7db63650420c3aeb25bea136f93b26de8d2d23e48"
+    "coverOf": "d6578b850477e67a2f6fc5a7db63650420c3aeb25bea136f93b26de8d2d23e48",
+    "official": true,
+    "vipOnly": true
 }

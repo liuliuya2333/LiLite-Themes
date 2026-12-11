@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-262-2",
     "name": "机动战士高达SEED收藏集-机动战士高达SEED第二弹 · 点赞＆加载＆进度条＆个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（高达机动战士SEED、高达机动战士SEED、机动战士高达SEED、机动战士高达SEED）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5f34f40aaaedb938fa03c61071b3e444604fde9eb305c6360fd9bf9490c846c0",
@@ -18,5 +18,7 @@
         "dark": "#F486A7"
     },
     "hasPreview": true,
-    "coverOf": "5f34f40aaaedb938fa03c61071b3e444604fde9eb305c6360fd9bf9490c846c0"
+    "coverOf": "5f34f40aaaedb938fa03c61071b3e444604fde9eb305c6360fd9bf9490c846c0",
+    "official": true,
+    "vipOnly": true
 }

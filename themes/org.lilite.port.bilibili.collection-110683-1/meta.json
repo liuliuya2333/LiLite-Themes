@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110683-1",
     "name": "我独自升级",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（我独自升级2、我独自升级2·点赞、我独自升级2·加载、我独自升级2·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a1c421e933f474e35c2e6470f0043d9f053a41182b62c0c6b1ef263b05be8d61",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "a1c421e933f474e35c2e6470f0043d9f053a41182b62c0c6b1ef263b05be8d61"
+    "coverOf": "a1c421e933f474e35c2e6470f0043d9f053a41182b62c0c6b1ef263b05be8d61",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-307051801",
     "name": "打工恶魔教师北柚香",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（北柚香）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e4f39ee99d86ecef34eb7a06926b182350dfcb7e5edad0af90ac25736ac5332c",
@@ -18,5 +18,7 @@
         "dark": "#84C1F5"
     },
     "hasPreview": true,
-    "coverOf": "e4f39ee99d86ecef34eb7a06926b182350dfcb7e5edad0af90ac25736ac5332c"
+    "coverOf": "e4f39ee99d86ecef34eb7a06926b182350dfcb7e5edad0af90ac25736ac5332c",
+    "official": true,
+    "vipOnly": true
 }

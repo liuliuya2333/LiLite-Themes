@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111997-1",
     "name": "箱中尘梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（法弥拉箱中尘梦、法弥拉箱中尘梦、法弥拉箱中尘梦、法弥拉箱中尘梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "11cf0c851cbc744279bf68a61a3732e5c3842f223a47762e7fd352eb20c544a1",
@@ -18,5 +18,7 @@
         "dark": "#E89198"
     },
     "hasPreview": true,
-    "coverOf": "11cf0c851cbc744279bf68a61a3732e5c3842f223a47762e7fd352eb20c544a1"
+    "coverOf": "11cf0c851cbc744279bf68a61a3732e5c3842f223a47762e7fd352eb20c544a1",
+    "official": true,
+    "vipOnly": true
 }

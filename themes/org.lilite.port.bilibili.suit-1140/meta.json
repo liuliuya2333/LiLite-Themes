@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-1140",
     "name": "阴阳师·平安物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阴阳师·平安物语、阴阳师·平安物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "091adfb5dd91ada27c452c22d15fc041975eabdda85425410e89964ae20fbf44",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "091adfb5dd91ada27c452c22d15fc041975eabdda85425410e89964ae20fbf44"
+    "coverOf": "091adfb5dd91ada27c452c22d15fc041975eabdda85425410e89964ae20fbf44",
+    "official": true,
+    "vipOnly": true
 }

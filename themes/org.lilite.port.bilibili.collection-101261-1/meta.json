@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101261-1",
     "name": "呼噜呼噜星野怜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呼噜呼噜星野怜个性主题、呼噜呼噜星野怜动态点赞、呼噜呼噜星野怜加载动画、呼噜呼噜星野怜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cb2f23ef496276e8b1d1dc659bb62e0692c575c49d783a02ec52aa93512c6910",
@@ -18,5 +18,7 @@
         "dark": "#ECA9BC"
     },
     "hasPreview": true,
-    "coverOf": "cb2f23ef496276e8b1d1dc659bb62e0692c575c49d783a02ec52aa93512c6910"
+    "coverOf": "cb2f23ef496276e8b1d1dc659bb62e0692c575c49d783a02ec52aa93512c6910",
+    "official": true,
+    "vipOnly": true
 }

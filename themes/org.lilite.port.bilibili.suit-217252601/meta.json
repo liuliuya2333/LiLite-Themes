@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217252601",
     "name": "幽灵车尔尼桑装扮-粉色海洋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幽灵车·加载动画、幽灵车·进度条、幽灵车尔尼桑、幽灵车·点赞动态）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5071b859dc5767a0df679abbb7266bb51f8baadd4b3f467265cbbc946f22443a",
@@ -18,5 +18,7 @@
         "dark": "#FAFAC7"
     },
     "hasPreview": true,
-    "coverOf": "5071b859dc5767a0df679abbb7266bb51f8baadd4b3f467265cbbc946f22443a"
+    "coverOf": "5071b859dc5767a0df679abbb7266bb51f8baadd4b3f467265cbbc946f22443a",
+    "official": true,
+    "vipOnly": true
 }

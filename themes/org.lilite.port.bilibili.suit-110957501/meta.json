@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110957501",
     "name": "星川铃春日主题装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星川铃静态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "91490daee194b23807005ca39bfa44296d33633e4b9c7669174234d05344032c",
@@ -18,5 +18,7 @@
         "dark": "#D2E199"
     },
     "hasPreview": true,
-    "coverOf": "91490daee194b23807005ca39bfa44296d33633e4b9c7669174234d05344032c"
+    "coverOf": "91490daee194b23807005ca39bfa44296d33633e4b9c7669174234d05344032c",
+    "official": true,
+    "vipOnly": true
 }

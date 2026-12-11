@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-162-4",
     "name": "白夜极光收藏集-反叛灼燃之日 · 孟冬之约·点赞&进度条&个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（白夜极光·孟冬之约、白夜极光·孟冬之约、白夜极光·孟冬之约）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0325831d6c496c05eebd278173980d004736070134987adb8cc554cd1f61aa4f",
@@ -18,5 +18,7 @@
         "dark": "#C8CFAB"
     },
     "hasPreview": true,
-    "coverOf": "0325831d6c496c05eebd278173980d004736070134987adb8cc554cd1f61aa4f"
+    "coverOf": "0325831d6c496c05eebd278173980d004736070134987adb8cc554cd1f61aa4f",
+    "official": true,
+    "vipOnly": true
 }

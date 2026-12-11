@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114950901",
     "name": "神秘星曲 处女座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（神秘星曲 处女座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "672683a47c286a9ca889f27d7c3fdc9a2290c3a226764fa1509ac993b24b6d77",
@@ -18,5 +18,7 @@
         "dark": "#AFCBB9"
     },
     "hasPreview": true,
-    "coverOf": "672683a47c286a9ca889f27d7c3fdc9a2290c3a226764fa1509ac993b24b6d77"
+    "coverOf": "672683a47c286a9ca889f27d7c3fdc9a2290c3a226764fa1509ac993b24b6d77",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105371-1",
     "name": "玵木anmua收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（玵木收藏集个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d69b41986fecf627290325adbc3781f9edde065b7f2def0a3f6bd5818900c3bc",
@@ -18,5 +18,7 @@
         "dark": "#F5EB84"
     },
     "hasPreview": true,
-    "coverOf": "d69b41986fecf627290325adbc3781f9edde065b7f2def0a3f6bd5818900c3bc"
+    "coverOf": "d69b41986fecf627290325adbc3781f9edde065b7f2def0a3f6bd5818900c3bc",
+    "official": true,
+    "vipOnly": true
 }

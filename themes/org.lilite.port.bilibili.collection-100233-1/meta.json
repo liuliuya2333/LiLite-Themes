@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100233-1",
     "name": "QUIN和他的朋友们收藏集-摸鱼新春会 · 摸鱼进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（QUIN和他的朋友们进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "db546bcec9b2b5aaae7a6bb50857f0de38d58668f5a164b39d98bef381d60d9d",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:21:18Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

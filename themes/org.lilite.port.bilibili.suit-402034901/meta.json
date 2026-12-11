@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-402034901",
     "name": "芒星Mieya_初遇与相识",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（芒星Mieya_初遇与相识）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1241c171f1558f5c993feb90fb81ec5e64c95b0c5193b74ca6b1cd34185f11c0",
@@ -18,5 +18,7 @@
         "dark": "#F2F584"
     },
     "hasPreview": true,
-    "coverOf": "1241c171f1558f5c993feb90fb81ec5e64c95b0c5193b74ca6b1cd34185f11c0"
+    "coverOf": "1241c171f1558f5c993feb90fb81ec5e64c95b0c5193b74ca6b1cd34185f11c0",
+    "official": true,
+    "vipOnly": true
 }

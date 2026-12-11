@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107052-1",
     "name": "魔狼咪莉娅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（瑰色圣辉个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "58ad261e26574c11b6feb8e94fc9bfb9a3989fbf6b588ae312b0e1ba3937c0d7",
@@ -18,5 +18,7 @@
         "dark": "#F5D484"
     },
     "hasPreview": true,
-    "coverOf": "58ad261e26574c11b6feb8e94fc9bfb9a3989fbf6b588ae312b0e1ba3937c0d7"
+    "coverOf": "58ad261e26574c11b6feb8e94fc9bfb9a3989fbf6b588ae312b0e1ba3937c0d7",
+    "official": true,
+    "vipOnly": true
 }

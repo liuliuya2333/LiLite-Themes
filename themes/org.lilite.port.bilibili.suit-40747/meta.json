@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40747",
     "name": "莞儿睡不醒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莞儿睡不醒、莞儿睡不醒、莞儿睡不醒、莞儿睡不醒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3d2406a99a692c2a23cc70fca105d5bf59f46a403e3975a86fcee5d5e6af0b83",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "3d2406a99a692c2a23cc70fca105d5bf59f46a403e3975a86fcee5d5e6af0b83"
+    "coverOf": "3d2406a99a692c2a23cc70fca105d5bf59f46a403e3975a86fcee5d5e6af0b83",
+    "official": true,
+    "vipOnly": true
 }

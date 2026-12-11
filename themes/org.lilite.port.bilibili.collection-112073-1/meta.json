@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112073-1",
     "name": "鸭乃桥论的禁忌推理",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸭乃桥论的禁忌推理、鸭乃桥论的禁忌推理点赞、鸭乃桥论的禁忌推理加载动画、鸭乃桥论的禁忌推理进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "009e6b8d1f79f9544ccd33bbfd123fa876016db96891507d705b8ed19ec9a077",
@@ -18,5 +18,7 @@
         "dark": "#8D84F5"
     },
     "hasPreview": true,
-    "coverOf": "009e6b8d1f79f9544ccd33bbfd123fa876016db96891507d705b8ed19ec9a077"
+    "coverOf": "009e6b8d1f79f9544ccd33bbfd123fa876016db96891507d705b8ed19ec9a077",
+    "official": true,
+    "vipOnly": true
 }

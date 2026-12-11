@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115856401",
     "name": "窝窝兔第一弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（窝窝兔个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e826abc59b398a2f540cc95bc813b18fbf3a23739664b97b06bd9607e09b0f7",
@@ -18,5 +18,7 @@
         "dark": "#F5D984"
     },
     "hasPreview": true,
-    "coverOf": "1e826abc59b398a2f540cc95bc813b18fbf3a23739664b97b06bd9607e09b0f7"
+    "coverOf": "1e826abc59b398a2f540cc95bc813b18fbf3a23739664b97b06bd9607e09b0f7",
+    "official": true,
+    "vipOnly": true
 }

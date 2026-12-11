@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-207251601",
     "name": "百变流银",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（银酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "28ce696f1fef3a2aca97909d23852025027c3153aece7efc492d935b9f973cbd",
@@ -18,5 +18,7 @@
         "dark": "#EAB7B7"
     },
     "hasPreview": true,
-    "coverOf": "28ce696f1fef3a2aca97909d23852025027c3153aece7efc492d935b9f973cbd"
+    "coverOf": "28ce696f1fef3a2aca97909d23852025027c3153aece7efc492d935b9f973cbd",
+    "official": true,
+    "vipOnly": true
 }

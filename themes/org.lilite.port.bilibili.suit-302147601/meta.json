@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302147601",
     "name": "新年mikko",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（新年mikko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2c3677d74aec7a92bb0ab5f92046567164584b3acb9d98df3ee36786819243dd",
@@ -18,5 +18,7 @@
         "dark": "#F5848C"
     },
     "hasPreview": true,
-    "coverOf": "2c3677d74aec7a92bb0ab5f92046567164584b3acb9d98df3ee36786819243dd"
+    "coverOf": "2c3677d74aec7a92bb0ab5f92046567164584b3acb9d98df3ee36786819243dd",
+    "official": true,
+    "vipOnly": true
 }

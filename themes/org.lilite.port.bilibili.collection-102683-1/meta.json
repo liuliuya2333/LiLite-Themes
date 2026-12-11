@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102683-1",
     "name": "哈鹿hallu收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哈鹿个性主题、哈鹿动态点赞、哈鹿加载、哈鹿进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dbbda4da702638a667f17afdc652566e5321f9096d29398e85d9610d66f28a11",
@@ -18,5 +18,7 @@
         "dark": "#CEACAD"
     },
     "hasPreview": true,
-    "coverOf": "dbbda4da702638a667f17afdc652566e5321f9096d29398e85d9610d66f28a11"
+    "coverOf": "dbbda4da702638a667f17afdc652566e5321f9096d29398e85d9610d66f28a11",
+    "official": true,
+    "vipOnly": true
 }

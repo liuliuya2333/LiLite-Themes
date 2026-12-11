@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112997-1",
     "name": "初音未来：缤纷舞台第二弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（虚拟歌手组合个性主题、虚拟歌手组合点赞、虚拟歌手组合加载、虚拟歌手组合进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "792836750a5ed5d2955a82fe384e90e1413a570d1d9cc0d628c74d8c4361f263",
@@ -18,5 +18,7 @@
         "dark": "#E9FDFD"
     },
     "hasPreview": true,
-    "coverOf": "792836750a5ed5d2955a82fe384e90e1413a570d1d9cc0d628c74d8c4361f263"
+    "coverOf": "792836750a5ed5d2955a82fe384e90e1413a570d1d9cc0d628c74d8c4361f263",
+    "official": true,
+    "vipOnly": true
 }

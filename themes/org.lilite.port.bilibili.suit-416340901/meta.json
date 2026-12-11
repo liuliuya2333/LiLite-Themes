@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416340901",
     "name": "雾岛眠·晴日与你",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雾岛眠nemuri、雾岛眠nemuri、雾岛眠nemuri、雾岛眠nemuri）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "25448c2f347429280d745ba8a12ba14a7d200d472a6572d65c891a6e5072c000",
@@ -18,5 +18,7 @@
         "dark": "#9DBFDD"
     },
     "hasPreview": true,
-    "coverOf": "25448c2f347429280d745ba8a12ba14a7d200d472a6572d65c891a6e5072c000"
+    "coverOf": "25448c2f347429280d745ba8a12ba14a7d200d472a6572d65c891a6e5072c000",
+    "official": true,
+    "vipOnly": true
 }

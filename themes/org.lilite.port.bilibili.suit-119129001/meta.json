@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119129001",
     "name": "涂鸦灰太狼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌萌灰太狼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aa239c08a038b1e2b67937599ea25d6df9e943025a117918d29e37c5bf637c81",
@@ -18,5 +18,7 @@
         "dark": "#F5A884"
     },
     "hasPreview": true,
-    "coverOf": "aa239c08a038b1e2b67937599ea25d6df9e943025a117918d29e37c5bf637c81"
+    "coverOf": "aa239c08a038b1e2b67937599ea25d6df9e943025a117918d29e37c5bf637c81",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-236146101",
     "name": "小美满",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小美满）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4297c63a12422497371fecad5df1451dc7ecf899274f2ace7d93141c12040c36",
@@ -18,5 +18,7 @@
         "dark": "#95CBE4"
     },
     "hasPreview": true,
-    "coverOf": "4297c63a12422497371fecad5df1451dc7ecf899274f2ace7d93141c12040c36"
+    "coverOf": "4297c63a12422497371fecad5df1451dc7ecf899274f2ace7d93141c12040c36",
+    "official": true,
+    "vipOnly": true
 }

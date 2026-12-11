@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-228944901",
     "name": "来打羽毛球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（来打羽毛球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "351e9ec573b791db2c027ffd9d3e6ea3c323cbdf77fb0d6d8a85eeec440b5a82",
@@ -18,5 +18,7 @@
         "dark": "#85F4AF"
     },
     "hasPreview": true,
-    "coverOf": "351e9ec573b791db2c027ffd9d3e6ea3c323cbdf77fb0d6d8a85eeec440b5a82"
+    "coverOf": "351e9ec573b791db2c027ffd9d3e6ea3c323cbdf77fb0d6d8a85eeec440b5a82",
+    "official": true,
+    "vipOnly": true
 }

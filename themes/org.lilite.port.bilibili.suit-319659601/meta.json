@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-319659601",
     "name": "蛙蛙之声",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蛙蛙之声）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d41de518934b1129a3ad6258bf2617016a509b60b4de7d23431e3f104f54a95b",
@@ -18,5 +18,7 @@
         "dark": "#DFED8C"
     },
     "hasPreview": true,
-    "coverOf": "d41de518934b1129a3ad6258bf2617016a509b60b4de7d23431e3f104f54a95b"
+    "coverOf": "d41de518934b1129a3ad6258bf2617016a509b60b4de7d23431e3f104f54a95b",
+    "official": true,
+    "vipOnly": true
 }

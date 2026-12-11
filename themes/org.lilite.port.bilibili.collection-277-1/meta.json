@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-277-1",
     "name": "ATEEZ收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（ATEEZ个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f3bf3f82f096899001501dec3ba7828484bacb4277fbe2085ac6577286debc80",
@@ -18,5 +18,7 @@
         "dark": "#DBD3FB"
     },
     "hasPreview": true,
-    "coverOf": "f3bf3f82f096899001501dec3ba7828484bacb4277fbe2085ac6577286debc80"
+    "coverOf": "f3bf3f82f096899001501dec3ba7828484bacb4277fbe2085ac6577286debc80",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-51001",
     "name": "女神有点灵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（女神有点灵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ed064915eeb1fe9142b8bbfcd3250472e057cc905900f26f23e9f85c523f8982",
@@ -18,5 +18,7 @@
         "dark": "#84F5E1"
     },
     "hasPreview": true,
-    "coverOf": "ed064915eeb1fe9142b8bbfcd3250472e057cc905900f26f23e9f85c523f8982"
+    "coverOf": "ed064915eeb1fe9142b8bbfcd3250472e057cc905900f26f23e9f85c523f8982",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100685-1",
     "name": "十元酱收藏集-2026限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十元酱收藏集2026限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "04fdd9e4d7cb3019033a4c545b60acebf6712971c9c0de0d33ea5d3aa5de4bbc",
@@ -18,5 +18,7 @@
         "dark": "#A0B5DA"
     },
     "hasPreview": true,
-    "coverOf": "04fdd9e4d7cb3019033a4c545b60acebf6712971c9c0de0d33ea5d3aa5de4bbc"
+    "coverOf": "04fdd9e4d7cb3019033a4c545b60acebf6712971c9c0de0d33ea5d3aa5de4bbc",
+    "official": true,
+    "vipOnly": true
 }

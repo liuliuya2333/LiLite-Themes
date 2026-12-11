@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-219328701",
     "name": "夏威夷小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏威夷小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89c5877521c0ae386ba75fd84968cebc297cc9319d4dcab5820322525eaaf637",
@@ -18,5 +18,7 @@
         "dark": "#D2BBA8"
     },
     "hasPreview": true,
-    "coverOf": "89c5877521c0ae386ba75fd84968cebc297cc9319d4dcab5820322525eaaf637"
+    "coverOf": "89c5877521c0ae386ba75fd84968cebc297cc9319d4dcab5820322525eaaf637",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115434-1",
     "name": "薄荷Miint",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（薄荷Miint个性主题、薄荷Miint动态点赞、薄荷Miint加载动画、薄荷Miint进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "369da6b440d052d81af43a277fbc990f9b59c190a622ca6e63091a4b33f2c289",
@@ -18,5 +18,7 @@
         "dark": "#84CAF5"
     },
     "hasPreview": true,
-    "coverOf": "369da6b440d052d81af43a277fbc990f9b59c190a622ca6e63091a4b33f2c289"
+    "coverOf": "369da6b440d052d81af43a277fbc990f9b59c190a622ca6e63091a4b33f2c289",
+    "official": true,
+    "vipOnly": true
 }

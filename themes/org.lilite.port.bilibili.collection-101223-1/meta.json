@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101223-1",
     "name": "萌娘百科收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌百娘-夜曲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "67a07bb70455f7fcac511cc1afb59aac1e95101bcad5aaae3b1428a6153fa6d5",
@@ -18,5 +18,7 @@
         "dark": "#92F584"
     },
     "hasPreview": true,
-    "coverOf": "67a07bb70455f7fcac511cc1afb59aac1e95101bcad5aaae3b1428a6153fa6d5"
+    "coverOf": "67a07bb70455f7fcac511cc1afb59aac1e95101bcad5aaae3b1428a6153fa6d5",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114789-1",
     "name": "AL2026LPL出征收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（AL2026LPL出征收藏集、AL2026LPL出征收藏集、AL2026LPL出征收藏集、AL2026LPL出征收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aa3eb15b0af7e88b9d0768f8e985490e532d378d564c61bedf2fafce34a03c3c",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "aa3eb15b0af7e88b9d0768f8e985490e532d378d564c61bedf2fafce34a03c3c"
+    "coverOf": "aa3eb15b0af7e88b9d0768f8e985490e532d378d564c61bedf2fafce34a03c3c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-45737",
     "name": "今天鸽子球咕咕了吗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸽子球、鸽子球、今天鸽子球咕咕了吗、今天鸽子球咕咕了吗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "709d086bda1fda365fe0a778b58729961ae07d963df93fc43578109176dcadc0",
@@ -18,5 +18,7 @@
         "dark": "#E89191"
     },
     "hasPreview": true,
-    "coverOf": "709d086bda1fda365fe0a778b58729961ae07d963df93fc43578109176dcadc0"
+    "coverOf": "709d086bda1fda365fe0a778b58729961ae07d963df93fc43578109176dcadc0",
+    "official": true,
+    "vipOnly": true
 }

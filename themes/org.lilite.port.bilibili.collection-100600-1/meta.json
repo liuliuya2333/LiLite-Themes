@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100600-1",
     "name": "RO姬偶像收藏集-RO姬·仲夏光影 · RO姬偶像收藏集-个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（RO姬个性主题、RO姬偶像收藏集动态点赞、RO姬偶像收藏集加载动画、RO姬偶像收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "be784652fa400b40ffc312e8eb26d55dbe684da351ddae948204e5896d67a1f7",
@@ -18,5 +18,7 @@
         "dark": "#F5849C"
     },
     "hasPreview": true,
-    "coverOf": "be784652fa400b40ffc312e8eb26d55dbe684da351ddae948204e5896d67a1f7"
+    "coverOf": "be784652fa400b40ffc312e8eb26d55dbe684da351ddae948204e5896d67a1f7",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-207248301",
     "name": "来自魔法星球的姆Q",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（来自魔法星球的姆Q）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e22c2677cbf15907650fee105a79bbd2abb87a1f336e7838e287a2717d0f1053",
@@ -18,5 +18,7 @@
         "dark": "#979CE3"
     },
     "hasPreview": true,
-    "coverOf": "e22c2677cbf15907650fee105a79bbd2abb87a1f336e7838e287a2717d0f1053"
+    "coverOf": "e22c2677cbf15907650fee105a79bbd2abb87a1f336e7838e287a2717d0f1053",
+    "official": true,
+    "vipOnly": true
 }

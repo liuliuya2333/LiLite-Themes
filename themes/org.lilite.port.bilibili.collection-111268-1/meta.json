@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111268-1",
     "name": "鱼子酱不能睡懒觉收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鱼子酱不能睡懒觉动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "006a8278956cea48fe96b54e5cf320be80281e5ae995a7e9a1f47f323d771cf6",
@@ -18,5 +18,7 @@
         "dark": "#95CDE5"
     },
     "hasPreview": true,
-    "coverOf": "006a8278956cea48fe96b54e5cf320be80281e5ae995a7e9a1f47f323d771cf6"
+    "coverOf": "006a8278956cea48fe96b54e5cf320be80281e5ae995a7e9a1f47f323d771cf6",
+    "official": true,
+    "vipOnly": true
 }

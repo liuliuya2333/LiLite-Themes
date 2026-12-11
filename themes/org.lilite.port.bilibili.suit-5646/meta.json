@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5646",
     "name": "2233魔法学院",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔法学院、魔法学院）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2bf7b5d5acb635aaaf93eb55f456c114d0751b959b59f95a30df210146d2539",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "a2bf7b5d5acb635aaaf93eb55f456c114d0751b959b59f95a30df210146d2539"
+    "coverOf": "a2bf7b5d5acb635aaaf93eb55f456c114d0751b959b59f95a30df210146d2539",
+    "official": true,
+    "vipOnly": true
 }

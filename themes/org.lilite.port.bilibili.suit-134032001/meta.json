@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134032001",
     "name": "圣诞快乐 冬日可爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞快乐 冬日可爱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "904f2922d074e76f00984f38e4cce6f83690d42cfa0b9b81cb3a71d3decaa377",
@@ -18,5 +18,7 @@
         "dark": "#F59484"
     },
     "hasPreview": true,
-    "coverOf": "904f2922d074e76f00984f38e4cce6f83690d42cfa0b9b81cb3a71d3decaa377"
+    "coverOf": "904f2922d074e76f00984f38e4cce6f83690d42cfa0b9b81cb3a71d3decaa377",
+    "official": true,
+    "vipOnly": true
 }

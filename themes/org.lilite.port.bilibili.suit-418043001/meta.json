@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-418043001",
     "name": "满满音符日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（咻咻满、咻咻满、咻咻满、咻咻满）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f89806bdd79766f287899e3f28d3315e5c28ec11a8bffcdf8488dbb8b8dbb86f",
@@ -18,5 +18,7 @@
         "dark": "#A0B4E0"
     },
     "hasPreview": true,
-    "coverOf": "f89806bdd79766f287899e3f28d3315e5c28ec11a8bffcdf8488dbb8b8dbb86f"
+    "coverOf": "f89806bdd79766f287899e3f28d3315e5c28ec11a8bffcdf8488dbb8b8dbb86f",
+    "official": true,
+    "vipOnly": true
 }

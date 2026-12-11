@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-60633",
     "name": "BLG·2023LPL出征",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BLG2023LPL）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d4278cffb31d27207a3e221bc5e468f9b166e93ba21072e53e9d1eb3b4659215",
@@ -18,5 +18,7 @@
         "dark": "#84E0F5"
     },
     "hasPreview": true,
-    "coverOf": "d4278cffb31d27207a3e221bc5e468f9b166e93ba21072e53e9d1eb3b4659215"
+    "coverOf": "d4278cffb31d27207a3e221bc5e468f9b166e93ba21072e53e9d1eb3b4659215",
+    "official": true,
+    "vipOnly": true
 }

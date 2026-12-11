@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-307235401",
     "name": "蒸汽波甜心少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蒸汽波甜心少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8d6ea1da8a753ae250907148f576875442c33d18049761a699541c00c2bd5a9d",
@@ -18,5 +18,7 @@
         "dark": "#F584E8"
     },
     "hasPreview": true,
-    "coverOf": "8d6ea1da8a753ae250907148f576875442c33d18049761a699541c00c2bd5a9d"
+    "coverOf": "8d6ea1da8a753ae250907148f576875442c33d18049761a699541c00c2bd5a9d",
+    "official": true,
+    "vipOnly": true
 }

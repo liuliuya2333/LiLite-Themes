@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105080-1",
     "name": "蝶蝶Hikari收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（·蝶蝶Hikari·、蝶蝶Hikari点赞动态、蝶蝶Hikari加载动画、蝶蝶Hikari进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38cb6d5418c1bca2935382a42f5a6c9bef9167f96b722305866d34575b91f721",
@@ -18,5 +18,7 @@
         "dark": "#84F1F5"
     },
     "hasPreview": true,
-    "coverOf": "38cb6d5418c1bca2935382a42f5a6c9bef9167f96b722305866d34575b91f721"
+    "coverOf": "38cb6d5418c1bca2935382a42f5a6c9bef9167f96b722305866d34575b91f721",
+    "official": true,
+    "vipOnly": true
 }

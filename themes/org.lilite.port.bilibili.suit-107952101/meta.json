@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107952101",
     "name": "呆呆白阿鹅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呆呆白阿鹅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "391edb360860b0592d6c8d62c45d3874bffdf3c0210c9bd9d1affae62d5981af",
@@ -18,5 +18,7 @@
         "dark": "#FDF0EB"
     },
     "hasPreview": true,
-    "coverOf": "391edb360860b0592d6c8d62c45d3874bffdf3c0210c9bd9d1affae62d5981af"
+    "coverOf": "391edb360860b0592d6c8d62c45d3874bffdf3c0210c9bd9d1affae62d5981af",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100893-1",
     "name": "多特蒙德-黄黑无间",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（多特蒙德-黄黑无间、多特蒙德-黄黑无间、多特蒙德-黄黑无间、多特蒙德-黄黑无间）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "208b169fe6c81a9c32108da988c4a1537728de56f0d693b73791e8d937f2c4a2",
@@ -18,5 +18,7 @@
         "dark": "#F59984"
     },
     "hasPreview": true,
-    "coverOf": "208b169fe6c81a9c32108da988c4a1537728de56f0d693b73791e8d937f2c4a2"
+    "coverOf": "208b169fe6c81a9c32108da988c4a1537728de56f0d693b73791e8d937f2c4a2",
+    "official": true,
+    "vipOnly": true
 }

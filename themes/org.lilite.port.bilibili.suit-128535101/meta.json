@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128535101",
     "name": "尊嘟假嘟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（尊嘟假嘟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "29bbdb9737a1d939c66d804ba03250e6c6121923e151e965c8f148a8f61fec2a",
@@ -18,5 +18,7 @@
         "dark": "#C6BCB3"
     },
     "hasPreview": true,
-    "coverOf": "29bbdb9737a1d939c66d804ba03250e6c6121923e151e965c8f148a8f61fec2a"
+    "coverOf": "29bbdb9737a1d939c66d804ba03250e6c6121923e151e965c8f148a8f61fec2a",
+    "official": true,
+    "vipOnly": true
 }

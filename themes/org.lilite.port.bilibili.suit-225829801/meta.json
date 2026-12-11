@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-225829801",
     "name": "花海少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花海少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "61178fb91fbdef7878cb58cd047defd2aca20cb115c4dad593e528f8e7f82775",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "61178fb91fbdef7878cb58cd047defd2aca20cb115c4dad593e528f8e7f82775"
+    "coverOf": "61178fb91fbdef7878cb58cd047defd2aca20cb115c4dad593e528f8e7f82775",
+    "official": true,
+    "vipOnly": true
 }

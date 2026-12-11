@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112541-1",
     "name": "侯华山庄",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（侯华山庄主题、侯华山庄点赞、侯华山庄加载、侯华山庄进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bef44140a6dee028356952ac743e3ad9fc7fa0eab634d28cc7f2214fbd2fa50c",
@@ -18,5 +18,7 @@
         "dark": "#F5DD84"
     },
     "hasPreview": true,
-    "coverOf": "bef44140a6dee028356952ac743e3ad9fc7fa0eab634d28cc7f2214fbd2fa50c"
+    "coverOf": "bef44140a6dee028356952ac743e3ad9fc7fa0eab634d28cc7f2214fbd2fa50c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208549001",
     "name": "蝴蝶修狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蝴蝶修狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bcb7ff6e93cf39cba6701f221c2a1e35d22758d1e0b236bc837130d90a196d9b",
@@ -18,5 +18,7 @@
         "dark": "#DA9FB8"
     },
     "hasPreview": true,
-    "coverOf": "bcb7ff6e93cf39cba6701f221c2a1e35d22758d1e0b236bc837130d90a196d9b"
+    "coverOf": "bcb7ff6e93cf39cba6701f221c2a1e35d22758d1e0b236bc837130d90a196d9b",
+    "official": true,
+    "vipOnly": true
 }

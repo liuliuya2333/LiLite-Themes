@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109531-1",
     "name": "这狗·萌萌登场",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（这狗收藏集、这狗收藏集、这狗收藏集、这狗收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9f81addc8bfd5064dd3a9298319d899f07e33246bb6c09127de8dd4f1aaf19fd",
@@ -18,5 +18,7 @@
         "dark": "#DAA2A0"
     },
     "hasPreview": true,
-    "coverOf": "9f81addc8bfd5064dd3a9298319d899f07e33246bb6c09127de8dd4f1aaf19fd"
+    "coverOf": "9f81addc8bfd5064dd3a9298319d899f07e33246bb6c09127de8dd4f1aaf19fd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202954701",
     "name": "香奈美·追寻那道光 应援装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（香奈美·追寻那道光 应援装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b24841813c2261df9b98e2284c0399fc2270ae0e8fb9287eacd27bc6e7a2f958",
@@ -18,5 +18,7 @@
         "dark": "#E495DE"
     },
     "hasPreview": true,
-    "coverOf": "b24841813c2261df9b98e2284c0399fc2270ae0e8fb9287eacd27bc6e7a2f958"
+    "coverOf": "b24841813c2261df9b98e2284c0399fc2270ae0e8fb9287eacd27bc6e7a2f958",
+    "official": true,
+    "vipOnly": true
 }

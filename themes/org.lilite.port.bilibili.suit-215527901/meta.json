@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-215527901",
     "name": "不秃狐狐-夏日乐悠悠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不秃狐狐-夏日乐悠悠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5c6c59d038e88f9f01109c1c5e165335dfed5195483c2353872b1fb41373e4a4",
@@ -18,5 +18,7 @@
         "dark": "#84F5E6"
     },
     "hasPreview": true,
-    "coverOf": "5c6c59d038e88f9f01109c1c5e165335dfed5195483c2353872b1fb41373e4a4"
+    "coverOf": "5c6c59d038e88f9f01109c1c5e165335dfed5195483c2353872b1fb41373e4a4",
+    "official": true,
+    "vipOnly": true
 }

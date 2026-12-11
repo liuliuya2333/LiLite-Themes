@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103883-1",
     "name": "月色回响",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月色回响）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89594eaf788a766983c6a031c061252677b46e988805023ff0eefb11db20fcad",
@@ -18,5 +18,7 @@
         "dark": "#BF98E2"
     },
     "hasPreview": true,
-    "coverOf": "89594eaf788a766983c6a031c061252677b46e988805023ff0eefb11db20fcad"
+    "coverOf": "89594eaf788a766983c6a031c061252677b46e988805023ff0eefb11db20fcad",
+    "official": true,
+    "vipOnly": true
 }

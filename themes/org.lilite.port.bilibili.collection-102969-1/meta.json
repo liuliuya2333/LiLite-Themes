@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102969-1",
     "name": "芽衣子OwO收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（芽衣子OwO的个性主题、芽衣子OwO的点赞、芽衣子OwO的加载动画、芽衣子OwO的进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b230114ac99d50d7843a515c10030c2f372e90d3ecf98cf6ab050b142d8acaca",
@@ -18,5 +18,7 @@
         "dark": "#F48686"
     },
     "hasPreview": true,
-    "coverOf": "b230114ac99d50d7843a515c10030c2f372e90d3ecf98cf6ab050b142d8acaca"
+    "coverOf": "b230114ac99d50d7843a515c10030c2f372e90d3ecf98cf6ab050b142d8acaca",
+    "official": true,
+    "vipOnly": true
 }

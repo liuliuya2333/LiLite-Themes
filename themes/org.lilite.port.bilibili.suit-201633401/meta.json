@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201633401",
     "name": "闲闲的咸鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（闲闲的咸鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "26e789e9804cfc3148fe6a3d2e21c790d1ecae05b778332961168bb8a5c843a0",
@@ -18,5 +18,7 @@
         "dark": "#F5C184"
     },
     "hasPreview": true,
-    "coverOf": "26e789e9804cfc3148fe6a3d2e21c790d1ecae05b778332961168bb8a5c843a0"
+    "coverOf": "26e789e9804cfc3148fe6a3d2e21c790d1ecae05b778332961168bb8a5c843a0",
+    "official": true,
+    "vipOnly": true
 }

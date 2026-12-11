@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106598-1",
     "name": "AC米兰·红黑次元",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（AC米兰·红黑次元）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1af0c209907475ec5e2079d26e1672e52c3c616180735ed116e3d48d14f70b56",
@@ -18,5 +18,7 @@
         "dark": "#F5D184"
     },
     "hasPreview": true,
-    "coverOf": "1af0c209907475ec5e2079d26e1672e52c3c616180735ed116e3d48d14f70b56"
+    "coverOf": "1af0c209907475ec5e2079d26e1672e52c3c616180735ed116e3d48d14f70b56",
+    "official": true,
+    "vipOnly": true
 }

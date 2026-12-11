@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107289-1",
     "name": "龙的日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（龙的日记、龙的日记点赞、龙的日记加载、龙的日记进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "afa0f612940b9d9f052647619a27a8c2608f3eecef545487e90cc132fce5a4cd",
@@ -18,5 +18,7 @@
         "dark": "#F5D584"
     },
     "hasPreview": true,
-    "coverOf": "afa0f612940b9d9f052647619a27a8c2608f3eecef545487e90cc132fce5a4cd"
+    "coverOf": "afa0f612940b9d9f052647619a27a8c2608f3eecef545487e90cc132fce5a4cd",
+    "official": true,
+    "vipOnly": true
 }

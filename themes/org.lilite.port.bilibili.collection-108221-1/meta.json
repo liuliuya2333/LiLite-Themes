@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108221-1",
     "name": "西门小昭·昭遇实录",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（xz主题、xmxz点赞、xmxz加载、xz进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6c3f1432b1bcad665c43e5127328ee383fc86d7aa0945c48925cbe1f69b03c10",
@@ -18,5 +18,7 @@
         "dark": "#C6A3D6"
     },
     "hasPreview": true,
-    "coverOf": "6c3f1432b1bcad665c43e5127328ee383fc86d7aa0945c48925cbe1f69b03c10"
+    "coverOf": "6c3f1432b1bcad665c43e5127328ee383fc86d7aa0945c48925cbe1f69b03c10",
+    "official": true,
+    "vipOnly": true
 }

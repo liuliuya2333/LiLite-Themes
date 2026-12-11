@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104067-1",
     "name": "诛仙动画收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（诛仙、诛仙、诛仙、诛仙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9e2bba241c42bf15c93db6fca9ad2ece1f46bb67fb093d7ebee9b6b73dd6a6c",
@@ -18,5 +18,7 @@
         "dark": "#F485CB"
     },
     "hasPreview": true,
-    "coverOf": "f9e2bba241c42bf15c93db6fca9ad2ece1f46bb67fb093d7ebee9b6b73dd6a6c"
+    "coverOf": "f9e2bba241c42bf15c93db6fca9ad2ece1f46bb67fb093d7ebee9b6b73dd6a6c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111712-1",
     "name": "卡拉彼丘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡拉彼丘、卡拉彼丘、卡拉彼丘、卡拉彼丘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d42e584d38e5a6e555ce9db078f18b017ae253a4bd4899f4861f7acd9a96f6b1",
@@ -18,5 +18,7 @@
         "dark": "#E19A98"
     },
     "hasPreview": true,
-    "coverOf": "d42e584d38e5a6e555ce9db078f18b017ae253a4bd4899f4861f7acd9a96f6b1"
+    "coverOf": "d42e584d38e5a6e555ce9db078f18b017ae253a4bd4899f4861f7acd9a96f6b1",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120847401",
     "name": "香肠嘴阿熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（香肠嘴阿熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5237af78adb2bb46852aac5a19c0cdc06cbf7ec58ba518e3e4cb26733e5bbd92",
@@ -18,5 +18,7 @@
         "dark": "#F5E984"
     },
     "hasPreview": true,
-    "coverOf": "5237af78adb2bb46852aac5a19c0cdc06cbf7ec58ba518e3e4cb26733e5bbd92"
+    "coverOf": "5237af78adb2bb46852aac5a19c0cdc06cbf7ec58ba518e3e4cb26733e5bbd92",
+    "official": true,
+    "vipOnly": true
 }

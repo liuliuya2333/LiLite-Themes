@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40540",
     "name": "露早GOGO",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（露早GOGO、露早GOGO、露早GOGO、露早GOGO）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cedf108da1a79c3712b419a8a4c46292029bc491bcb7abaebf2bedd0f465924f",
@@ -18,5 +18,7 @@
         "dark": "#9BDFCB"
     },
     "hasPreview": true,
-    "coverOf": "cedf108da1a79c3712b419a8a4c46292029bc491bcb7abaebf2bedd0f465924f"
+    "coverOf": "cedf108da1a79c3712b419a8a4c46292029bc491bcb7abaebf2bedd0f465924f",
+    "official": true,
+    "vipOnly": true
 }

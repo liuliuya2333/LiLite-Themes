@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201957501",
     "name": "茶茶龙 龙腾四海",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（茶茶龙 五色限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "94871f3ad22e4bd65cbc0b992a5d5aaf8e8addd5fcb3a34590a9222d0cfd41cf",
@@ -18,5 +18,7 @@
         "dark": "#FBEDC9"
     },
     "hasPreview": true,
-    "coverOf": "94871f3ad22e4bd65cbc0b992a5d5aaf8e8addd5fcb3a34590a9222d0cfd41cf"
+    "coverOf": "94871f3ad22e4bd65cbc0b992a5d5aaf8e8addd5fcb3a34590a9222d0cfd41cf",
+    "official": true,
+    "vipOnly": true
 }

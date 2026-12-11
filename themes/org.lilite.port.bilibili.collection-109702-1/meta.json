@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109702-1",
     "name": "星粥·浮梦集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦境遐想曲动态主题、梦境遐想曲动态点赞、梦境遐想曲加载动画、梦境遐想曲进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "277c5e0ee0b73ac9e3a7d05b93a5988ad315d9b668debe6736be3c79c0045a07",
@@ -18,5 +18,7 @@
         "dark": "#E694D9"
     },
     "hasPreview": true,
-    "coverOf": "277c5e0ee0b73ac9e3a7d05b93a5988ad315d9b668debe6736be3c79c0045a07"
+    "coverOf": "277c5e0ee0b73ac9e3a7d05b93a5988ad315d9b668debe6736be3c79c0045a07",
+    "official": true,
+    "vipOnly": true
 }

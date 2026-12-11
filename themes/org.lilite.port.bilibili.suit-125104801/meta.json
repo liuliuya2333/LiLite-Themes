@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-125104801",
     "name": "柊真华",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柊真华Madoka）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "203386d058daf5ba5f59be9269434e4491d42164285d8f32f52c09521eb7d7af",
@@ -18,5 +18,7 @@
         "dark": "#C5EFEF"
     },
     "hasPreview": true,
-    "coverOf": "203386d058daf5ba5f59be9269434e4491d42164285d8f32f52c09521eb7d7af"
+    "coverOf": "203386d058daf5ba5f59be9269434e4491d42164285d8f32f52c09521eb7d7af",
+    "official": true,
+    "vipOnly": true
 }

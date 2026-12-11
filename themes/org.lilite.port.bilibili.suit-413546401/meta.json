@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413546401",
     "name": "团子 饼干派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（团子 饼干派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9c08f859a33da6d56c79750ccb9301c76864d05bdf1f2482bc4a4844b77ef7ce",
@@ -18,5 +18,7 @@
         "dark": "#90BAE9"
     },
     "hasPreview": true,
-    "coverOf": "9c08f859a33da6d56c79750ccb9301c76864d05bdf1f2482bc4a4844b77ef7ce"
+    "coverOf": "9c08f859a33da6d56c79750ccb9301c76864d05bdf1f2482bc4a4844b77ef7ce",
+    "official": true,
+    "vipOnly": true
 }

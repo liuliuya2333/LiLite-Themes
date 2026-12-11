@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106664101",
     "name": "夜樱协奏曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夜樱协奏曲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c5249fbbcc4afa66c2abcbcb45b1bfcf131809f38076e02748d1930a226c5389",
@@ -18,5 +18,7 @@
         "dark": "#8ECFEB"
     },
     "hasPreview": true,
-    "coverOf": "c5249fbbcc4afa66c2abcbcb45b1bfcf131809f38076e02748d1930a226c5389"
+    "coverOf": "c5249fbbcc4afa66c2abcbcb45b1bfcf131809f38076e02748d1930a226c5389",
+    "official": true,
+    "vipOnly": true
 }

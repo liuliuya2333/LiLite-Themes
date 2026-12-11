@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113671-1",
     "name": "蛙吹Keroro-心动次元",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蛙吹心动次元、蛙吹心动次元、蛙吹心动次元、蛙吹心动次元）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "54148798077c46f519f265054a5d10e9a7e303f958cea73c70c0b9094f04caa5",
@@ -18,5 +18,7 @@
         "dark": "#E2F2BB"
     },
     "hasPreview": true,
-    "coverOf": "54148798077c46f519f265054a5d10e9a7e303f958cea73c70c0b9094f04caa5"
+    "coverOf": "54148798077c46f519f265054a5d10e9a7e303f958cea73c70c0b9094f04caa5",
+    "official": true,
+    "vipOnly": true
 }

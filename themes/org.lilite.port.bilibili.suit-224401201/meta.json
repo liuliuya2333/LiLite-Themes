@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224401201",
     "name": "小猫女仆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小猫女仆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9ace7fbe9890bbb34a04e8706b932e6e7f8a8169b167ac9e165aa9cea2373c41",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "9ace7fbe9890bbb34a04e8706b932e6e7f8a8169b167ac9e165aa9cea2373c41"
+    "coverOf": "9ace7fbe9890bbb34a04e8706b932e6e7f8a8169b167ac9e165aa9cea2373c41",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105526-1",
     "name": "碎夜瑠璃LapisLazuli",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（碎夜瑠璃LapisLazuli）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1b5fab989031e12cfd8931576f74b4b41686f1c1483d16c14a0be82c0b404e9f",
@@ -18,5 +18,7 @@
         "dark": "#84F1F5"
     },
     "hasPreview": true,
-    "coverOf": "1b5fab989031e12cfd8931576f74b4b41686f1c1483d16c14a0be82c0b404e9f"
+    "coverOf": "1b5fab989031e12cfd8931576f74b4b41686f1c1483d16c14a0be82c0b404e9f",
+    "official": true,
+    "vipOnly": true
 }

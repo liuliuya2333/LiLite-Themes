@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108399-1",
     "name": "兜兜和毛毛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兜兜和毛毛、兜兜和毛毛、兜兜和毛毛、兜兜和毛毛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ebcb7bee55a78600e77a64582651b10026218ca771500c45cd9d665b2c7f7eb2",
@@ -18,5 +18,7 @@
         "dark": "#F5BB84"
     },
     "hasPreview": true,
-    "coverOf": "ebcb7bee55a78600e77a64582651b10026218ca771500c45cd9d665b2c7f7eb2"
+    "coverOf": "ebcb7bee55a78600e77a64582651b10026218ca771500c45cd9d665b2c7f7eb2",
+    "official": true,
+    "vipOnly": true
 }

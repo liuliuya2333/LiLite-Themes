@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208844501",
     "name": "愚人少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（愚人少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ba5dfd2830617eac87b6a2120b773c7f5e369cedf108a3bd11fd5e840091960b",
@@ -18,5 +18,7 @@
         "dark": "#F6E493"
     },
     "hasPreview": true,
-    "coverOf": "ba5dfd2830617eac87b6a2120b773c7f5e369cedf108a3bd11fd5e840091960b"
+    "coverOf": "ba5dfd2830617eac87b6a2120b773c7f5e369cedf108a3bd11fd5e840091960b",
+    "official": true,
+    "vipOnly": true
 }

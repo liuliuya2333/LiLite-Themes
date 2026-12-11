@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111826-1",
     "name": "小铃久绘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小铃久绘绘屿来信个性主题、小铃久绘绘屿来信动态点赞、小铃久绘绘屿来信加载动画、小铃久绘绘屿来信进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "35fd1fe5d5c9b6ce523a1a3d4a7e91ea1c21860eea88db50617ae20719cf6dd2",
@@ -18,5 +18,7 @@
         "dark": "#F5AF84"
     },
     "hasPreview": true,
-    "coverOf": "35fd1fe5d5c9b6ce523a1a3d4a7e91ea1c21860eea88db50617ae20719cf6dd2"
+    "coverOf": "35fd1fe5d5c9b6ce523a1a3d4a7e91ea1c21860eea88db50617ae20719cf6dd2",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-330253301",
     "name": "洛少爷之拾遗档案·残页一",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（洛少爷之拾遗档案·残页一）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1fe6e5e4d229a410bc6a8863ebf7552e4e3602644d0fbf21654ffb62de5c3158",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "1fe6e5e4d229a410bc6a8863ebf7552e4e3602644d0fbf21654ffb62de5c3158"
+    "coverOf": "1fe6e5e4d229a410bc6a8863ebf7552e4e3602644d0fbf21654ffb62de5c3158",
+    "official": true,
+    "vipOnly": true
 }

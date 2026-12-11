@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128440901",
     "name": "心斋桥Ocuto·不给糖就捣蛋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Ocuto）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d65a5bf1c347f36a3a35382ee495224775a40b46f3e066fe492a7b66e751423b",
@@ -18,5 +18,7 @@
         "dark": "#F5D684"
     },
     "hasPreview": true,
-    "coverOf": "d65a5bf1c347f36a3a35382ee495224775a40b46f3e066fe492a7b66e751423b"
+    "coverOf": "d65a5bf1c347f36a3a35382ee495224775a40b46f3e066fe492a7b66e751423b",
+    "official": true,
+    "vipOnly": true
 }

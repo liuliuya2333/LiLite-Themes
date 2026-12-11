@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126247701",
     "name": "腮红小鸡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（腮红小鸡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "abe50c59f08499a68b39f9c714cfd756784fbe3d83e1d48dcbe0f7e2b706271f",
@@ -18,5 +18,7 @@
         "dark": "#F5AC84"
     },
     "hasPreview": true,
-    "coverOf": "abe50c59f08499a68b39f9c714cfd756784fbe3d83e1d48dcbe0f7e2b706271f"
+    "coverOf": "abe50c59f08499a68b39f9c714cfd756784fbe3d83e1d48dcbe0f7e2b706271f",
+    "official": true,
+    "vipOnly": true
 }

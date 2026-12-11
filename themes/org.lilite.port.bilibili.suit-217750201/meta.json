@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217750201",
     "name": "来自未来的阿克提克",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（来自未来的阿克提克）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "005346f39edc9c64f9f1239d1ede5d1b297f65094ef9f65f805f27f849e62b3c",
@@ -18,5 +18,7 @@
         "dark": "#84F5F5"
     },
     "hasPreview": true,
-    "coverOf": "005346f39edc9c64f9f1239d1ede5d1b297f65094ef9f65f805f27f849e62b3c"
+    "coverOf": "005346f39edc9c64f9f1239d1ede5d1b297f65094ef9f65f805f27f849e62b3c",
+    "official": true,
+    "vipOnly": true
 }

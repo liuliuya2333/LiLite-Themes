@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233048901",
     "name": "圣诞萌语颂",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞萌语颂）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2e5d84e4eef001c4bf87e265de4cc8c580f7b95a70072bb784598d9afeeaee9b",
@@ -18,5 +18,7 @@
         "dark": "#84D5F5"
     },
     "hasPreview": true,
-    "coverOf": "2e5d84e4eef001c4bf87e265de4cc8c580f7b95a70072bb784598d9afeeaee9b"
+    "coverOf": "2e5d84e4eef001c4bf87e265de4cc8c580f7b95a70072bb784598d9afeeaee9b",
+    "official": true,
+    "vipOnly": true
 }

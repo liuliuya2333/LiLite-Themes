@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100352-1",
     "name": "Akie秋绘·璀璨星辰",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Akie秋绘璀璨星辰、Akie秋绘璀璨星辰、Akie秋绘璀璨星辰、Akie秋绘璀璨星辰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fbf7f81f417d89820559873a5eb89fd519b8af46f0addb66daf5e9b25580d610",
@@ -18,5 +18,7 @@
         "dark": "#F9E5BB"
     },
     "hasPreview": true,
-    "coverOf": "fbf7f81f417d89820559873a5eb89fd519b8af46f0addb66daf5e9b25580d610"
+    "coverOf": "fbf7f81f417d89820559873a5eb89fd519b8af46f0addb66daf5e9b25580d610",
+    "official": true,
+    "vipOnly": true
 }

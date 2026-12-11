@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-36739",
     "name": "猫雷Nyaru",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫雷Nyaru、猫雷Nyaru、猫雷Nyaru、猫雷Nyaru）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b0b5c5c884a83758be67bc6781f372e1bf033ad51d6d1c406f80795886d63c6f",
@@ -18,5 +18,7 @@
         "dark": "#DF84F5"
     },
     "hasPreview": true,
-    "coverOf": "b0b5c5c884a83758be67bc6781f372e1bf033ad51d6d1c406f80795886d63c6f"
+    "coverOf": "b0b5c5c884a83758be67bc6781f372e1bf033ad51d6d1c406f80795886d63c6f",
+    "official": true,
+    "vipOnly": true
 }

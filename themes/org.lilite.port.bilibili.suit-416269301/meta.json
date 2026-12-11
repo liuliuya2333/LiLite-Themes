@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416269301",
     "name": "荔枝困",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（荔枝kouun主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "63b718e5b2701574d99c88a62bdbada868f47c2e028b73efc540c0f8a894a8f9",
@@ -18,5 +18,7 @@
         "dark": "#8EB5EB"
     },
     "hasPreview": true,
-    "coverOf": "63b718e5b2701574d99c88a62bdbada868f47c2e028b73efc540c0f8a894a8f9"
+    "coverOf": "63b718e5b2701574d99c88a62bdbada868f47c2e028b73efc540c0f8a894a8f9",
+    "official": true,
+    "vipOnly": true
 }

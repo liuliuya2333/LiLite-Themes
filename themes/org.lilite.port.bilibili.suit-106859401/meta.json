@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106859401",
     "name": "catzz 雨夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（catzz 雨夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "36c220c483c4650c146a9186c38f27fdb1bb4746fd7131a04cd03db7f532a991",
@@ -18,5 +18,7 @@
         "dark": "#F8E2AF"
     },
     "hasPreview": true,
-    "coverOf": "36c220c483c4650c146a9186c38f27fdb1bb4746fd7131a04cd03db7f532a991"
+    "coverOf": "36c220c483c4650c146a9186c38f27fdb1bb4746fd7131a04cd03db7f532a991",
+    "official": true,
+    "vipOnly": true
 }

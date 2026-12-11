@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113100-3",
     "name": "封茗囧菌·不同的你 · 动态个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（封茗囧菌收藏集·不同的你）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dddd52058d10a30055671e8ee407d18c91a335cbf3ee59e84fc1e998b259db1e",
@@ -18,5 +18,7 @@
         "dark": "#CDB0AC"
     },
     "hasPreview": true,
-    "coverOf": "dddd52058d10a30055671e8ee407d18c91a335cbf3ee59e84fc1e998b259db1e"
+    "coverOf": "dddd52058d10a30055671e8ee407d18c91a335cbf3ee59e84fc1e998b259db1e",
+    "official": true,
+    "vipOnly": true
 }

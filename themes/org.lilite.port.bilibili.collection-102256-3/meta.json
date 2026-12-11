@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102256-3",
     "name": "美味中华 · 美味中华动态点赞",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（美味中华）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8b3d55f25d1691d79c33a099232039542c6cbfa38d11780b227d0e9ba51bcde1",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:21:27Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135456501",
     "name": "圣诞幼稚园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞幼稚园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "70f2e255285368fb7c7e58f048b273bf752ab0d61619fc355c4441773db46ee1",
@@ -18,5 +18,7 @@
         "dark": "#F5B184"
     },
     "hasPreview": true,
-    "coverOf": "70f2e255285368fb7c7e58f048b273bf752ab0d61619fc355c4441773db46ee1"
+    "coverOf": "70f2e255285368fb7c7e58f048b273bf752ab0d61619fc355c4441773db46ee1",
+    "official": true,
+    "vipOnly": true
 }

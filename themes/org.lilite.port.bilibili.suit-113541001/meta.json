@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113541001",
     "name": "艺术馆-搞怪名画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艺术馆-搞怪名画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "50b43db0af1dca0c864a1c6f2bcdfd2e07a026402b8e8f542c482e89d9d349fb",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "50b43db0af1dca0c864a1c6f2bcdfd2e07a026402b8e8f542c482e89d9d349fb"
+    "coverOf": "50b43db0af1dca0c864a1c6f2bcdfd2e07a026402b8e8f542c482e89d9d349fb",
+    "official": true,
+    "vipOnly": true
 }

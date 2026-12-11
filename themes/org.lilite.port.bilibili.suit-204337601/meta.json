@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-204337601",
     "name": "铃当Reito",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（铃当Reito、铃当Reito、铃当Reito、铃当Reito）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "32cdc11c6f5f30519b8203c8ebbc881942e17144cc8b9d679cfdb686b77db35f",
@@ -18,5 +18,7 @@
         "dark": "#F5E284"
     },
     "hasPreview": true,
-    "coverOf": "32cdc11c6f5f30519b8203c8ebbc881942e17144cc8b9d679cfdb686b77db35f"
+    "coverOf": "32cdc11c6f5f30519b8203c8ebbc881942e17144cc8b9d679cfdb686b77db35f",
+    "official": true,
+    "vipOnly": true
 }

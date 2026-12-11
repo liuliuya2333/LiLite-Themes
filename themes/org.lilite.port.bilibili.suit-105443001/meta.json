@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105443001",
     "name": "阿鲨和他的朋友们",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鲨鲨和朋友们）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "af54e4931ba6cab4fc478280d2beb050109631262ae11060ef5fbb7e9edff8be",
@@ -18,5 +18,7 @@
         "dark": "#F58D84"
     },
     "hasPreview": true,
-    "coverOf": "af54e4931ba6cab4fc478280d2beb050109631262ae11060ef5fbb7e9edff8be"
+    "coverOf": "af54e4931ba6cab4fc478280d2beb050109631262ae11060ef5fbb7e9edff8be",
+    "official": true,
+    "vipOnly": true
 }

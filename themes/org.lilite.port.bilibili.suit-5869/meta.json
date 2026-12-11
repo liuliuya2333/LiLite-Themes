@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5869",
     "name": "中国绊爱2nd纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中国绊爱2nd纪念、中国绊爱2nd纪念、中国绊爱2nd纪念、中国绊爱2nd纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "60b570508081927f97ed290c833032644b9dd4119c236a32262c9c6dd9ef6e39",
@@ -18,5 +18,7 @@
         "dark": "#DC90E9"
     },
     "hasPreview": true,
-    "coverOf": "60b570508081927f97ed290c833032644b9dd4119c236a32262c9c6dd9ef6e39"
+    "coverOf": "60b570508081927f97ed290c833032644b9dd4119c236a32262c9c6dd9ef6e39",
+    "official": true,
+    "vipOnly": true
 }

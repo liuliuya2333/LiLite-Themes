@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415246301",
     "name": "海盐雪糕小猫烧",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海盐雪糕小猫烧、海盐雪糕小猫烧、海盐雪糕小猫烧、海盐雪糕小猫烧）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e8eceac6ab2b9b2da63be62aa531e4d9023907e083111070b697b8190dcfd8db",
@@ -18,5 +18,7 @@
         "dark": "#84B7F5"
     },
     "hasPreview": true,
-    "coverOf": "e8eceac6ab2b9b2da63be62aa531e4d9023907e083111070b697b8190dcfd8db"
+    "coverOf": "e8eceac6ab2b9b2da63be62aa531e4d9023907e083111070b697b8190dcfd8db",
+    "official": true,
+    "vipOnly": true
 }

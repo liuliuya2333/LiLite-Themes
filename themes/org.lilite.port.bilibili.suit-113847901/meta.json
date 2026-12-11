@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113847901",
     "name": "她不当女主很多年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（她不当女主很多年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9f70e212b5cfc8ff74f9b89f9b664a37876953ed02b0790c8e587d3580e7fea1",
@@ -18,5 +18,7 @@
         "dark": "#FBF5D1"
     },
     "hasPreview": true,
-    "coverOf": "9f70e212b5cfc8ff74f9b89f9b664a37876953ed02b0790c8e587d3580e7fea1"
+    "coverOf": "9f70e212b5cfc8ff74f9b89f9b664a37876953ed02b0790c8e587d3580e7fea1",
+    "official": true,
+    "vipOnly": true
 }

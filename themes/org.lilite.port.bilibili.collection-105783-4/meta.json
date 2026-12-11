@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105783-4",
     "name": "东方Project收藏集2025 · 东方2025妖妖梦进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（东方收藏集2025幽幽子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "94dd95f97f1bac81bd98568611c3a3115466cba4ce15a89c5d143d03d91666e8",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:11:31Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

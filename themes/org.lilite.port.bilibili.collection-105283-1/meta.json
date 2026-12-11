@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105283-1",
     "name": "不稳定发电机收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不稳定发电机收藏集、不稳定发电机收藏集、不稳定发电机收藏集、不稳定发电机收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "75067098235afd01ce695e6bedcb39b86e755b1692bead03beedd61ba06ffa5e",
@@ -18,5 +18,7 @@
         "dark": "#FFFEF9"
     },
     "hasPreview": true,
-    "coverOf": "75067098235afd01ce695e6bedcb39b86e755b1692bead03beedd61ba06ffa5e"
+    "coverOf": "75067098235afd01ce695e6bedcb39b86e755b1692bead03beedd61ba06ffa5e",
+    "official": true,
+    "vipOnly": true
 }

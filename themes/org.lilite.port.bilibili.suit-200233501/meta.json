@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-200233501",
     "name": "蟑小螂2",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蟑小螂2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9476a6b80b4a1df93b8a19667b14f42883d50e06b95dabadd49ecadf7a9ddd9b",
@@ -18,5 +18,7 @@
         "dark": "#F5D484"
     },
     "hasPreview": true,
-    "coverOf": "9476a6b80b4a1df93b8a19667b14f42883d50e06b95dabadd49ecadf7a9ddd9b"
+    "coverOf": "9476a6b80b4a1df93b8a19667b14f42883d50e06b95dabadd49ecadf7a9ddd9b",
+    "official": true,
+    "vipOnly": true
 }

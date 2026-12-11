@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114746-1",
     "name": "水果篮子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水果篮子个性主题、水果篮子动态点赞、水果篮子加载动画、水果篮子进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1425dccb77f37f2e169c68bb2ec54aa431353efe6271f8fff5d552abaecd54d7",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "1425dccb77f37f2e169c68bb2ec54aa431353efe6271f8fff5d552abaecd54d7"
+    "coverOf": "1425dccb77f37f2e169c68bb2ec54aa431353efe6271f8fff5d552abaecd54d7",
+    "official": true,
+    "vipOnly": true
 }

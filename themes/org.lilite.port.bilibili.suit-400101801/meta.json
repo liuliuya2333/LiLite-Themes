@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-400101801",
     "name": "月朝歌·月夜挽歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月朝歌·月夜挽歌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0909eeeea798007234a43b2ec88c8710cb4c3e606f17ed845db6744262a0712e",
@@ -18,5 +18,7 @@
         "dark": "#8488F5"
     },
     "hasPreview": true,
-    "coverOf": "0909eeeea798007234a43b2ec88c8710cb4c3e606f17ed845db6744262a0712e"
+    "coverOf": "0909eeeea798007234a43b2ec88c8710cb4c3e606f17ed845db6744262a0712e",
+    "official": true,
+    "vipOnly": true
 }

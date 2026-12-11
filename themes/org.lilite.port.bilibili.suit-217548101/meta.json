@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217548101",
     "name": "兔兔藕花深处",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔藕花深处）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ef938ceab506970e3730defacbb89e35bbd35a47ed60ae398f45f83f82c0f223",
@@ -18,5 +18,7 @@
         "dark": "#95E4D9"
     },
     "hasPreview": true,
-    "coverOf": "ef938ceab506970e3730defacbb89e35bbd35a47ed60ae398f45f83f82c0f223"
+    "coverOf": "ef938ceab506970e3730defacbb89e35bbd35a47ed60ae398f45f83f82c0f223",
+    "official": true,
+    "vipOnly": true
 }

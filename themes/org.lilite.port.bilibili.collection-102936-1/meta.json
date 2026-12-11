@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102936-1",
     "name": "虫娘ver.盛夏收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萤火虫收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a471a410346483cf888b617f3a88656c0c7331d9935722197b278cf42d396a42",
@@ -18,5 +18,7 @@
         "dark": "#F9F2C7"
     },
     "hasPreview": true,
-    "coverOf": "a471a410346483cf888b617f3a88656c0c7331d9935722197b278cf42d396a42"
+    "coverOf": "a471a410346483cf888b617f3a88656c0c7331d9935722197b278cf42d396a42",
+    "official": true,
+    "vipOnly": true
 }

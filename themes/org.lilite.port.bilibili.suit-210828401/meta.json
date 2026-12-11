@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210828401",
     "name": "绘画接稿综合征",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绘画接稿综合征）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c50925947fabee741e8228f960733ee87bd26b7e522349aeeca158c67485f687",
@@ -18,5 +18,7 @@
         "dark": "#F5CC84"
     },
     "hasPreview": true,
-    "coverOf": "c50925947fabee741e8228f960733ee87bd26b7e522349aeeca158c67485f687"
+    "coverOf": "c50925947fabee741e8228f960733ee87bd26b7e522349aeeca158c67485f687",
+    "official": true,
+    "vipOnly": true
 }

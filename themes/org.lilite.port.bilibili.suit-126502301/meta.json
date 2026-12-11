@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126502301",
     "name": "辻蓝佳音瑠·花束",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（辻蓝佳音瑠-加载动画、辻蓝佳音瑠-进度条、辻蓝佳音瑠-个性主题2、辻蓝佳音瑠-动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b08f04c870d3d719bf45ae8c47839d9caa03709b7a1410f81764b48a71c50b61",
@@ -18,5 +18,7 @@
         "dark": "#F2CCCC"
     },
     "hasPreview": true,
-    "coverOf": "b08f04c870d3d719bf45ae8c47839d9caa03709b7a1410f81764b48a71c50b61"
+    "coverOf": "b08f04c870d3d719bf45ae8c47839d9caa03709b7a1410f81764b48a71c50b61",
+    "official": true,
+    "vipOnly": true
 }

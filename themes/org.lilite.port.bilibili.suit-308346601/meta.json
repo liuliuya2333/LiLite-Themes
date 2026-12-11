@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-308346601",
     "name": "良人·今宵良辰",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（良人加载动画、良人进度条、良人·个性主题、良人动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5218014d53aed95e4c76e1886293c7d0e9f3493b63d25e1f8cb237fe8838a3fe",
@@ -18,5 +18,7 @@
         "dark": "#E7B993"
     },
     "hasPreview": true,
-    "coverOf": "5218014d53aed95e4c76e1886293c7d0e9f3493b63d25e1f8cb237fe8838a3fe"
+    "coverOf": "5218014d53aed95e4c76e1886293c7d0e9f3493b63d25e1f8cb237fe8838a3fe",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100904-1",
     "name": "米哦收藏集-花朝月夕",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（米哦收藏集花朝月夕、米哦收藏集花朝月夕、米哦花朝月夕、米哦收藏集花朝月夕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "50fdadc30af499a9911794e361c6d2896a009184b2b5e18299a12d72c797448e",
@@ -18,5 +18,7 @@
         "dark": "#85F5AD"
     },
     "hasPreview": true,
-    "coverOf": "50fdadc30af499a9911794e361c6d2896a009184b2b5e18299a12d72c797448e"
+    "coverOf": "50fdadc30af499a9911794e361c6d2896a009184b2b5e18299a12d72c797448e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-324428401",
     "name": "兔兔四叶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔四叶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5ab3bce76590cf9001c040295facb12084f6d992da3d35e4fa38d110ba0b9594",
@@ -18,5 +18,7 @@
         "dark": "#C6DC9E"
     },
     "hasPreview": true,
-    "coverOf": "5ab3bce76590cf9001c040295facb12084f6d992da3d35e4fa38d110ba0b9594"
+    "coverOf": "5ab3bce76590cf9001c040295facb12084f6d992da3d35e4fa38d110ba0b9594",
+    "official": true,
+    "vipOnly": true
 }

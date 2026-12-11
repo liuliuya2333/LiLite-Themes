@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124367301",
     "name": "友利Mori",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（友利Mori、友利Mori、友利Mori、友利Mori）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3d5f3023800ef9efdff4d65247c47862075370ecbfebeea5049e10cad46d23eb",
@@ -18,5 +18,7 @@
         "dark": "#84F5DA"
     },
     "hasPreview": true,
-    "coverOf": "3d5f3023800ef9efdff4d65247c47862075370ecbfebeea5049e10cad46d23eb"
+    "coverOf": "3d5f3023800ef9efdff4d65247c47862075370ecbfebeea5049e10cad46d23eb",
+    "official": true,
+    "vipOnly": true
 }

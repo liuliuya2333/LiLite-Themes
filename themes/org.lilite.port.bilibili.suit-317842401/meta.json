@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-317842401",
     "name": "Fulaco艾芽芽·游戏时间装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾芽芽个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1fa7d5202c12049b36d04e2a29dc22b3fa236c968157e648b9a34c75f68c97aa",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "1fa7d5202c12049b36d04e2a29dc22b3fa236c968157e648b9a34c75f68c97aa"
+    "coverOf": "1fa7d5202c12049b36d04e2a29dc22b3fa236c968157e648b9a34c75f68c97aa",
+    "official": true,
+    "vipOnly": true
 }

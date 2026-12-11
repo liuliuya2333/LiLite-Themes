@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217852801",
     "name": "叽叽哇哇哈哈镜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（叽叽哇哇哈哈镜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4c07957a949c39017e803b4f45b38d6b5bfb9c316302d0d71b65fedb302c90ea",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "4c07957a949c39017e803b4f45b38d6b5bfb9c316302d0d71b65fedb302c90ea"
+    "coverOf": "4c07957a949c39017e803b4f45b38d6b5bfb9c316302d0d71b65fedb302c90ea",
+    "official": true,
+    "vipOnly": true
 }

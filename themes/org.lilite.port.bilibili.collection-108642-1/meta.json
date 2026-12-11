@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108642-1",
     "name": "猛男舞团IconX-BML2025",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猛男舞团IconX主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9a77ae9b8f34b6761b2dfbaf66c73ddd70f8f12b4a9055fdf15ec925b721bb0d",
@@ -18,5 +18,7 @@
         "dark": "#84F5EA"
     },
     "hasPreview": true,
-    "coverOf": "9a77ae9b8f34b6761b2dfbaf66c73ddd70f8f12b4a9055fdf15ec925b721bb0d"
+    "coverOf": "9a77ae9b8f34b6761b2dfbaf66c73ddd70f8f12b4a9055fdf15ec925b721bb0d",
+    "official": true,
+    "vipOnly": true
 }

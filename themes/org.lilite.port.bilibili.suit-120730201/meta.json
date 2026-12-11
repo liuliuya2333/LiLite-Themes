@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120730201",
     "name": "欧皇萨卡班甲鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（欧皇甲鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2db19cbecb092beace9193b46821a24dde50af7eb5d5616b55966d10c58506c5",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "2db19cbecb092beace9193b46821a24dde50af7eb5d5616b55966d10c58506c5"
+    "coverOf": "2db19cbecb092beace9193b46821a24dde50af7eb5d5616b55966d10c58506c5",
+    "official": true,
+    "vipOnly": true
 }

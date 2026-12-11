@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-328752501",
     "name": "圣咏希丝奈",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（希丝奈三周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cf81d4f58158b86a2dd5c31e6cc5270de68e64daebd6e5b241831a02fef863e2",
@@ -18,5 +18,7 @@
         "dark": "#909CEA"
     },
     "hasPreview": true,
-    "coverOf": "cf81d4f58158b86a2dd5c31e6cc5270de68e64daebd6e5b241831a02fef863e2"
+    "coverOf": "cf81d4f58158b86a2dd5c31e6cc5270de68e64daebd6e5b241831a02fef863e2",
+    "official": true,
+    "vipOnly": true
 }

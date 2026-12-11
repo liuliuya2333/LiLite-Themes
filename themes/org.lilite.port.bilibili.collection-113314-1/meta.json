@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113314-1",
     "name": "蛋黄mayo_",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蛋黄mayo_）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5be284750cb496889bad81935735b8e5294c3c4f671b30e70dae9db72db9f143",
@@ -18,5 +18,7 @@
         "dark": "#F5D884"
     },
     "hasPreview": true,
-    "coverOf": "5be284750cb496889bad81935735b8e5294c3c4f671b30e70dae9db72db9f143"
+    "coverOf": "5be284750cb496889bad81935735b8e5294c3c4f671b30e70dae9db72db9f143",
+    "official": true,
+    "vipOnly": true
 }

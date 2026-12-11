@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111510-1",
     "name": "你的名字。",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（你的名字、你的名字动态点赞、你的名字加载动画、你的名字进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "49bbd9d1e72e7c30c8dc8a7cd6f88be0e639bf12abda24d27b649b790c7b1f54",
@@ -18,5 +18,7 @@
         "dark": "#F5ED84"
     },
     "hasPreview": true,
-    "coverOf": "49bbd9d1e72e7c30c8dc8a7cd6f88be0e639bf12abda24d27b649b790c7b1f54"
+    "coverOf": "49bbd9d1e72e7c30c8dc8a7cd6f88be0e639bf12abda24d27b649b790c7b1f54",
+    "official": true,
+    "vipOnly": true
 }

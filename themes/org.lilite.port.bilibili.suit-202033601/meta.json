@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202033601",
     "name": "像素游戏冒险",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（像素游戏冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "715c25bced82af21ccceb13b18dd696e944870ab72d5c938b396be257f555ad0",
@@ -18,5 +18,7 @@
         "dark": "#F5DB84"
     },
     "hasPreview": true,
-    "coverOf": "715c25bced82af21ccceb13b18dd696e944870ab72d5c938b396be257f555ad0"
+    "coverOf": "715c25bced82af21ccceb13b18dd696e944870ab72d5c938b396be257f555ad0",
+    "official": true,
+    "vipOnly": true
 }

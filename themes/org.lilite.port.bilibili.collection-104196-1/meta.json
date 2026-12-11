@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104196-1",
     "name": "小米童鞋噢OOo收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小米童鞋、小米童鞋、小米童鞋、小米童鞋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6250f4487ab6aa5c1d261ba59ac354daf2d87538fbfb7ecd4a60acfbcd793586",
@@ -18,5 +18,7 @@
         "dark": "#869FF3"
     },
     "hasPreview": true,
-    "coverOf": "6250f4487ab6aa5c1d261ba59ac354daf2d87538fbfb7ecd4a60acfbcd793586"
+    "coverOf": "6250f4487ab6aa5c1d261ba59ac354daf2d87538fbfb7ecd4a60acfbcd793586",
+    "official": true,
+    "vipOnly": true
 }

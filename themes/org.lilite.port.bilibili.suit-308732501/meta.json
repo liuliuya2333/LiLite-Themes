@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-308732501",
     "name": "6699愚人节太空限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（6699愚人节太空限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b1e4518dba75439d30a8fe0db19cf4bfb5f04ade606859f655d9f3288bde06f8",
@@ -18,5 +18,7 @@
         "dark": "#F8DFAB"
     },
     "hasPreview": true,
-    "coverOf": "b1e4518dba75439d30a8fe0db19cf4bfb5f04ade606859f655d9f3288bde06f8"
+    "coverOf": "b1e4518dba75439d30a8fe0db19cf4bfb5f04ade606859f655d9f3288bde06f8",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-65411",
     "name": "Kirikosama",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Kirikosama）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "07fca56a3414169ad685955097a219870c7c99c8b8ad34429f9b365f6f0b0f4b",
@@ -18,5 +18,7 @@
         "dark": "#F7F09F"
     },
     "hasPreview": true,
-    "coverOf": "07fca56a3414169ad685955097a219870c7c99c8b8ad34429f9b365f6f0b0f4b"
+    "coverOf": "07fca56a3414169ad685955097a219870c7c99c8b8ad34429f9b365f6f0b0f4b",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-300255601",
     "name": "朝",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（朝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c7009c24bec91287e506cf7a329705310e8eb393c6027df2dc9d57f6a030f29d",
@@ -18,5 +18,7 @@
         "dark": "#84E6F5"
     },
     "hasPreview": true,
-    "coverOf": "c7009c24bec91287e506cf7a329705310e8eb393c6027df2dc9d57f6a030f29d"
+    "coverOf": "c7009c24bec91287e506cf7a329705310e8eb393c6027df2dc9d57f6a030f29d",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-429841301",
     "name": "天使小白猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天使小白猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e2c92e5b104e588d73e8b93cf928d18f5944e32b551455ff028f41f66570c604",
@@ -18,5 +18,7 @@
         "dark": "#8FA0EA"
     },
     "hasPreview": true,
-    "coverOf": "e2c92e5b104e588d73e8b93cf928d18f5944e32b551455ff028f41f66570c604"
+    "coverOf": "e2c92e5b104e588d73e8b93cf928d18f5944e32b551455ff028f41f66570c604",
+    "official": true,
+    "vipOnly": true
 }

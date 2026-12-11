@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203051201",
     "name": "MerciFriends 快餐店",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（MerciFriends 快餐店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "24dfd5fe3eb37e728153eb3e40f42413167a8baa6fe4363a0802e5551ff0a054",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "24dfd5fe3eb37e728153eb3e40f42413167a8baa6fe4363a0802e5551ff0a054"
+    "coverOf": "24dfd5fe3eb37e728153eb3e40f42413167a8baa6fe4363a0802e5551ff0a054",
+    "official": true,
+    "vipOnly": true
 }

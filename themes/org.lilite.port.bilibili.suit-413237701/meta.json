@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413237701",
     "name": "等待",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（等待）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a128399b90d03fd738187a89c77aba80d27a4432aaeb5d32852f9c636d75d9dc",
@@ -18,5 +18,7 @@
         "dark": "#B798E2"
     },
     "hasPreview": true,
-    "coverOf": "a128399b90d03fd738187a89c77aba80d27a4432aaeb5d32852f9c636d75d9dc"
+    "coverOf": "a128399b90d03fd738187a89c77aba80d27a4432aaeb5d32852f9c636d75d9dc",
+    "official": true,
+    "vipOnly": true
 }

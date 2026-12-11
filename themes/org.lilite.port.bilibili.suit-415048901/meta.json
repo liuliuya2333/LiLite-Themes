@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415048901",
     "name": "花里夜宵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花里夜宵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "584d2a2a6f79f2f914c8a500311f636ebf43da11ca01efb0eb1aec08a3d15f45",
@@ -18,5 +18,7 @@
         "dark": "#E991B1"
     },
     "hasPreview": true,
-    "coverOf": "584d2a2a6f79f2f914c8a500311f636ebf43da11ca01efb0eb1aec08a3d15f45"
+    "coverOf": "584d2a2a6f79f2f914c8a500311f636ebf43da11ca01efb0eb1aec08a3d15f45",
+    "official": true,
+    "vipOnly": true
 }

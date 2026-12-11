@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-42409",
     "name": "冥冥meichan",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冥冥meichan、冥冥meichan、冥冥meichan、冥冥meichan）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9394a57e4d2451f2adc31e995b6339457419c96307093eec3553f3db698c6c75",
@@ -18,5 +18,7 @@
         "dark": "#ED8C91"
     },
     "hasPreview": true,
-    "coverOf": "9394a57e4d2451f2adc31e995b6339457419c96307093eec3553f3db698c6c75"
+    "coverOf": "9394a57e4d2451f2adc31e995b6339457419c96307093eec3553f3db698c6c75",
+    "official": true,
+    "vipOnly": true
 }

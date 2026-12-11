@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108430-1",
     "name": "思小柒UMI收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（思小柒UMI）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d4a70205af10660be1123174a958767a165596add1316386b9cc78575ba99c12",
@@ -18,5 +18,7 @@
         "dark": "#E5A3D8"
     },
     "hasPreview": true,
-    "coverOf": "d4a70205af10660be1123174a958767a165596add1316386b9cc78575ba99c12"
+    "coverOf": "d4a70205af10660be1123174a958767a165596add1316386b9cc78575ba99c12",
+    "official": true,
+    "vipOnly": true
 }

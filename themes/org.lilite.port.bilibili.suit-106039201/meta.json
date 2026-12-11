@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106039201",
     "name": "熊熊便利贴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（熊熊便利贴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cffcc876dce30df67e0ac85fd7c33e527285adbea0ebd646f932414e3bf27892",
@@ -18,5 +18,7 @@
         "dark": "#E79792"
     },
     "hasPreview": true,
-    "coverOf": "cffcc876dce30df67e0ac85fd7c33e527285adbea0ebd646f932414e3bf27892"
+    "coverOf": "cffcc876dce30df67e0ac85fd7c33e527285adbea0ebd646f932414e3bf27892",
+    "official": true,
+    "vipOnly": true
 }

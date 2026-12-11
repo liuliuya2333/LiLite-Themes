@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102615-1",
     "name": "眠眠兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（眠眠兔收藏集、眠眠兔、眠眠兔、眠眠兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "62afcec7ce8346ba4e36b579688129573dbf69ce76b1155f8970c248452d87c5",
@@ -18,5 +18,7 @@
         "dark": "#F4D0FB"
     },
     "hasPreview": true,
-    "coverOf": "62afcec7ce8346ba4e36b579688129573dbf69ce76b1155f8970c248452d87c5"
+    "coverOf": "62afcec7ce8346ba4e36b579688129573dbf69ce76b1155f8970c248452d87c5",
+    "official": true,
+    "vipOnly": true
 }

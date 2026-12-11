@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112297-1",
     "name": "米茜绮想集·迷梦茜影",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（迷梦茜影·个性主题、迷梦茜影·点赞、迷梦茜影·加载动画、迷梦茜影·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "923afe95da98639801bf581869cf28ac083fd3c2cf9ac549ce32492823d97ab9",
@@ -18,5 +18,7 @@
         "dark": "#A0DAF7"
     },
     "hasPreview": true,
-    "coverOf": "923afe95da98639801bf581869cf28ac083fd3c2cf9ac549ce32492823d97ab9"
+    "coverOf": "923afe95da98639801bf581869cf28ac083fd3c2cf9ac549ce32492823d97ab9",
+    "official": true,
+    "vipOnly": true
 }

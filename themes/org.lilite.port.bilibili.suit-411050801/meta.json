@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-411050801",
     "name": "猫猫大天使",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大天使猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b2d52d20bc68e21d21cc7976cd85cff3ae056afe8a5e227da77834cb23079483",
@@ -18,5 +18,7 @@
         "dark": "#F584B5"
     },
     "hasPreview": true,
-    "coverOf": "b2d52d20bc68e21d21cc7976cd85cff3ae056afe8a5e227da77834cb23079483"
+    "coverOf": "b2d52d20bc68e21d21cc7976cd85cff3ae056afe8a5e227da77834cb23079483",
+    "official": true,
+    "vipOnly": true
 }

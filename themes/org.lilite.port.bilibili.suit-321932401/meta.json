@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-321932401",
     "name": "tuanzer超级管道",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（tuanzer超级管道）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "741474d039044da9ec3149bd0017dfd5d0be3c363244e437c66933eb97b6e81f",
@@ -18,5 +18,7 @@
         "dark": "#F8ECA7"
     },
     "hasPreview": true,
-    "coverOf": "741474d039044da9ec3149bd0017dfd5d0be3c363244e437c66933eb97b6e81f"
+    "coverOf": "741474d039044da9ec3149bd0017dfd5d0be3c363244e437c66933eb97b6e81f",
+    "official": true,
+    "vipOnly": true
 }

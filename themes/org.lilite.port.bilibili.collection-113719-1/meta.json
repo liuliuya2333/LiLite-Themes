@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113719-1",
     "name": "東雪蓮Official",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莲个性主题、莲宵映月动态点赞、莲宵映月加载动画、莲宵映月进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "32c92d22b24a02d55b1ce895f919b230f749d55e20b00084974031f4d9043316",
@@ -18,5 +18,7 @@
         "dark": "#A4A8D5"
     },
     "hasPreview": true,
-    "coverOf": "32c92d22b24a02d55b1ce895f919b230f749d55e20b00084974031f4d9043316"
+    "coverOf": "32c92d22b24a02d55b1ce895f919b230f749d55e20b00084974031f4d9043316",
+    "official": true,
+    "vipOnly": true
 }

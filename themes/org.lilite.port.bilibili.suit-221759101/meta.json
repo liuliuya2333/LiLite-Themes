@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-221759101",
     "name": "小星星来了",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小星星来了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "29901b59c6ef47c5e0c3116a0d4d03625effe3e986077f2bd4f0a054629f9f81",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "29901b59c6ef47c5e0c3116a0d4d03625effe3e986077f2bd4f0a054629f9f81"
+    "coverOf": "29901b59c6ef47c5e0c3116a0d4d03625effe3e986077f2bd4f0a054629f9f81",
+    "official": true,
+    "vipOnly": true
 }

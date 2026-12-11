@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-109901801",
     "name": "fa漠的小花园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（fa漠的小花园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2550498295c752d13a38db5a3fe733f0d726ca27d615ba578b4eecd0137e6e31",
@@ -18,5 +18,7 @@
         "dark": "#C8B3B2"
     },
     "hasPreview": true,
-    "coverOf": "2550498295c752d13a38db5a3fe733f0d726ca27d615ba578b4eecd0137e6e31"
+    "coverOf": "2550498295c752d13a38db5a3fe733f0d726ca27d615ba578b4eecd0137e6e31",
+    "official": true,
+    "vipOnly": true
 }

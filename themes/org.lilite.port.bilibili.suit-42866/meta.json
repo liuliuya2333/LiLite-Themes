@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-42866",
     "name": "高田熊圣诞特辑",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（高田熊圣诞特辑、高田熊圣诞特辑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f6f5ab59b9951bb7e06e563a577c9a186c66da321328ecdc4b9f605cb63d8e40",
@@ -18,5 +18,7 @@
         "dark": "#9AD8DF"
     },
     "hasPreview": true,
-    "coverOf": "f6f5ab59b9951bb7e06e563a577c9a186c66da321328ecdc4b9f605cb63d8e40"
+    "coverOf": "f6f5ab59b9951bb7e06e563a577c9a186c66da321328ecdc4b9f605cb63d8e40",
+    "official": true,
+    "vipOnly": true
 }

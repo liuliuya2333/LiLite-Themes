@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205051801",
     "name": "桃姆Q吃手手",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（桃姆Q）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6c7c47306a4c8b9800421cb14146de2bddde67f3d5a0c9c9ecbf82a1c17c077",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "a6c7c47306a4c8b9800421cb14146de2bddde67f3d5a0c9c9ecbf82a1c17c077"
+    "coverOf": "a6c7c47306a4c8b9800421cb14146de2bddde67f3d5a0c9c9ecbf82a1c17c077",
+    "official": true,
+    "vipOnly": true
 }

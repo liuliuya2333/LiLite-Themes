@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114064-1",
     "name": "迷柚mio",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（迷柚mio、迷柚mio、迷柚mio、迷柚mio）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f93e9485090f529e98edf656e1ac6894adb91832a9053c89ae9f42dd01e91406",
@@ -18,5 +18,7 @@
         "dark": "#A6AED4"
     },
     "hasPreview": true,
-    "coverOf": "f93e9485090f529e98edf656e1ac6894adb91832a9053c89ae9f42dd01e91406"
+    "coverOf": "f93e9485090f529e98edf656e1ac6894adb91832a9053c89ae9f42dd01e91406",
+    "official": true,
+    "vipOnly": true
 }

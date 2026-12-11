@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-428754101",
     "name": "蝴蝶兰.少女泪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蝴蝶兰.少女泪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0c3f4a8ec52024b32d757fadd03755c45a723fcfcd958df6eac85cf8a80fd0dd",
@@ -18,5 +18,7 @@
         "dark": "#F584AC"
     },
     "hasPreview": true,
-    "coverOf": "0c3f4a8ec52024b32d757fadd03755c45a723fcfcd958df6eac85cf8a80fd0dd"
+    "coverOf": "0c3f4a8ec52024b32d757fadd03755c45a723fcfcd958df6eac85cf8a80fd0dd",
+    "official": true,
+    "vipOnly": true
 }

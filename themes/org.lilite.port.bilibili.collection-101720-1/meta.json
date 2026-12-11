@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101720-1",
     "name": "朝仓鱼块收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（朝仓鱼块AsakuraYukai收藏集、朝仓鱼块AsakuraYukai收藏集、朝仓鱼块AsakuraYukai收藏集、朝仓鱼块AsakuraYukai收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9b4fab615b47742fde4c3799c25bcd576a465c2fa83552783d74b2e394c6846b",
@@ -18,5 +18,7 @@
         "dark": "#F1F584"
     },
     "hasPreview": true,
-    "coverOf": "9b4fab615b47742fde4c3799c25bcd576a465c2fa83552783d74b2e394c6846b"
+    "coverOf": "9b4fab615b47742fde4c3799c25bcd576a465c2fa83552783d74b2e394c6846b",
+    "official": true,
+    "vipOnly": true
 }

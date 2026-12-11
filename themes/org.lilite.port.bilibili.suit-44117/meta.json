@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-44117",
     "name": "小矛动物园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小矛动物园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9a25872a64fc871d51f7c87452e4fe07021e02ff88c98b9bc305eb56dc5ad0db",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9a25872a64fc871d51f7c87452e4fe07021e02ff88c98b9bc305eb56dc5ad0db"
+    "coverOf": "9a25872a64fc871d51f7c87452e4fe07021e02ff88c98b9bc305eb56dc5ad0db",
+    "official": true,
+    "vipOnly": true
 }

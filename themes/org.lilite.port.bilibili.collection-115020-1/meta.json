@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115020-1",
     "name": "德古拉丝Draculas",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（德古拉丝Draculas、德古拉丝Draculas、德古拉丝Draculas、德古拉丝Draculas）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e7d6406fae26fb753b78db916ca45ac3f007ba2a5f886eeb9c6952f0248e990d",
@@ -18,5 +18,7 @@
         "dark": "#F79999"
     },
     "hasPreview": true,
-    "coverOf": "e7d6406fae26fb753b78db916ca45ac3f007ba2a5f886eeb9c6952f0248e990d"
+    "coverOf": "e7d6406fae26fb753b78db916ca45ac3f007ba2a5f886eeb9c6952f0248e990d",
+    "official": true,
+    "vipOnly": true
 }

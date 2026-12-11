@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-412051401",
     "name": "萎靡小鸟球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萎靡小鸟球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2547c3555212a37492505783132f88a647b9cd226a10e431c4436d24e80ed8a7",
@@ -18,5 +18,7 @@
         "dark": "#90C9E9"
     },
     "hasPreview": true,
-    "coverOf": "2547c3555212a37492505783132f88a647b9cd226a10e431c4436d24e80ed8a7"
+    "coverOf": "2547c3555212a37492505783132f88a647b9cd226a10e431c4436d24e80ed8a7",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111527-1",
     "name": "akAgi",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜夏绮梦 主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4f70b45e78f3f6bb8958879a327bc8415479a5c292b049e0b2e94e55d24c0328",
@@ -18,5 +18,7 @@
         "dark": "#F5B384"
     },
     "hasPreview": true,
-    "coverOf": "4f70b45e78f3f6bb8958879a327bc8415479a5c292b049e0b2e94e55d24c0328"
+    "coverOf": "4f70b45e78f3f6bb8958879a327bc8415479a5c292b049e0b2e94e55d24c0328",
+    "official": true,
+    "vipOnly": true
 }

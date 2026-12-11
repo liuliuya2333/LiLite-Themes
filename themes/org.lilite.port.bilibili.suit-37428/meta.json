@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-37428",
     "name": "仙剑奇侠传七",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（仙剑奇侠传七、仙剑奇侠传七、仙剑奇侠传七、仙剑奇侠传七）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dad84ad0c058746e757cd108a6898ee9ee5983889d1ec39b27113edfc967582b",
@@ -18,5 +18,7 @@
         "dark": "#FDFCEC"
     },
     "hasPreview": true,
-    "coverOf": "dad84ad0c058746e757cd108a6898ee9ee5983889d1ec39b27113edfc967582b"
+    "coverOf": "dad84ad0c058746e757cd108a6898ee9ee5983889d1ec39b27113edfc967582b",
+    "official": true,
+    "vipOnly": true
 }

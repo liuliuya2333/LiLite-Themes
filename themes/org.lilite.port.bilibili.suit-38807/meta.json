@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-38807",
     "name": "JDG·2022LPL出征",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（JDG·2022、JDG·2022LPL出征）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cdae2ee9b12ba2cf6cb1d1bc68b04212acd79ae1e826d752c6faf8d73ac63617",
@@ -18,5 +18,7 @@
         "dark": "#F58497"
     },
     "hasPreview": true,
-    "coverOf": "cdae2ee9b12ba2cf6cb1d1bc68b04212acd79ae1e826d752c6faf8d73ac63617"
+    "coverOf": "cdae2ee9b12ba2cf6cb1d1bc68b04212acd79ae1e826d752c6faf8d73ac63617",
+    "official": true,
+    "vipOnly": true
 }

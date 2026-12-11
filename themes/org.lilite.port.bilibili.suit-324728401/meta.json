@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-324728401",
     "name": "对线小白人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（对线小白人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b92bad461a7f55d16376e9f4894a5efdaa836a9e15bc8a27ab1336c45429fb09",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "b92bad461a7f55d16376e9f4894a5efdaa836a9e15bc8a27ab1336c45429fb09"
+    "coverOf": "b92bad461a7f55d16376e9f4894a5efdaa836a9e15bc8a27ab1336c45429fb09",
+    "official": true,
+    "vipOnly": true
 }

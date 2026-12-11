@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111200-1",
     "name": "不/存在的你，和我",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莉莉丝、莉莉丝、莉莉丝、莉莉丝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e6641491e8e734ac1c5188ecfee1411c694dded4a720a9baecf838fdc7a4c1b",
@@ -18,5 +18,7 @@
         "dark": "#F58498"
     },
     "hasPreview": true,
-    "coverOf": "1e6641491e8e734ac1c5188ecfee1411c694dded4a720a9baecf838fdc7a4c1b"
+    "coverOf": "1e6641491e8e734ac1c5188ecfee1411c694dded4a720a9baecf838fdc7a4c1b",
+    "official": true,
+    "vipOnly": true
 }

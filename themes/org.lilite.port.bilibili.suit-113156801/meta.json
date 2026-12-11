@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113156801",
     "name": "万拓普TOP",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（万拓普TOP、万拓普TOP、万拓普TOP、万拓普TOP）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "34366521b59676f0f64eda277fca0236acf0f717b1f9281b1d32d0cf94690012",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "34366521b59676f0f64eda277fca0236acf0f717b1f9281b1d32d0cf94690012"
+    "coverOf": "34366521b59676f0f64eda277fca0236acf0f717b1f9281b1d32d0cf94690012",
+    "official": true,
+    "vipOnly": true
 }

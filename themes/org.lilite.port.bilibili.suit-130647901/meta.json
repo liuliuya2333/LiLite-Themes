@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130647901",
     "name": "小紫才没有摸鱼2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小紫才没有摸鱼2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e23f72d1c0b2c6bedb32ed6fd2a9072c9ce7503103f286c4f662fb7f8b9e6ffa",
@@ -18,5 +18,7 @@
         "dark": "#DAE792"
     },
     "hasPreview": true,
-    "coverOf": "e23f72d1c0b2c6bedb32ed6fd2a9072c9ce7503103f286c4f662fb7f8b9e6ffa"
+    "coverOf": "e23f72d1c0b2c6bedb32ed6fd2a9072c9ce7503103f286c4f662fb7f8b9e6ffa",
+    "official": true,
+    "vipOnly": true
 }

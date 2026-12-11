@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210950901",
     "name": "愚人小丑2",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（愚人小丑2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e18c276a7acb70789c7a1f5b3157cf1e013886082d1f9d076a312bd366680a97",
@@ -18,5 +18,7 @@
         "dark": "#F8E1AD"
     },
     "hasPreview": true,
-    "coverOf": "e18c276a7acb70789c7a1f5b3157cf1e013886082d1f9d076a312bd366680a97"
+    "coverOf": "e18c276a7acb70789c7a1f5b3157cf1e013886082d1f9d076a312bd366680a97",
+    "official": true,
+    "vipOnly": true
 }

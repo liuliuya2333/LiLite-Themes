@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114227201",
     "name": "幸运绵绵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幸运绵羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b2791f1122875fec76929fa76c5823f191a7645de603b62845c69253043255f5",
@@ -18,5 +18,7 @@
         "dark": "#B1CAAF"
     },
     "hasPreview": true,
-    "coverOf": "b2791f1122875fec76929fa76c5823f191a7645de603b62845c69253043255f5"
+    "coverOf": "b2791f1122875fec76929fa76c5823f191a7645de603b62845c69253043255f5",
+    "official": true,
+    "vipOnly": true
 }

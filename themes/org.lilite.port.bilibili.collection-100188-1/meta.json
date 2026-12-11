@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100188-1",
     "name": "Minicatty收藏集·初遇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Minicatty收藏集、Minicatty收藏集、Minicatty收藏集、Minicatty收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4b99b1032a591a6b1b5455dc416b96c98c0513376c10e7a3a8989682c9497e05",
@@ -18,5 +18,7 @@
         "dark": "#F0BC8A"
     },
     "hasPreview": true,
-    "coverOf": "4b99b1032a591a6b1b5455dc416b96c98c0513376c10e7a3a8989682c9497e05"
+    "coverOf": "4b99b1032a591a6b1b5455dc416b96c98c0513376c10e7a3a8989682c9497e05",
+    "official": true,
+    "vipOnly": true
 }

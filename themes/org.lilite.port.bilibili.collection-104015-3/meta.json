@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104015-3",
     "name": "盒中之海收藏集 · 个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（盒中之海）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "00136bffd1297c8062e25289acd93619351efec23e89a89005e1acf4bda73fd4",
@@ -18,5 +18,7 @@
         "dark": "#CEF8F1"
     },
     "hasPreview": true,
-    "coverOf": "00136bffd1297c8062e25289acd93619351efec23e89a89005e1acf4bda73fd4"
+    "coverOf": "00136bffd1297c8062e25289acd93619351efec23e89a89005e1acf4bda73fd4",
+    "official": true,
+    "vipOnly": true
 }

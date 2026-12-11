@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136145601",
     "name": "宅系学妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哦哈哟·宅系学妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5e4fc1d4698097e0441fae73fb6707b89fe2b8fd3a20317579597835191264d0",
@@ -18,5 +18,7 @@
         "dark": "#F584A2"
     },
     "hasPreview": true,
-    "coverOf": "5e4fc1d4698097e0441fae73fb6707b89fe2b8fd3a20317579597835191264d0"
+    "coverOf": "5e4fc1d4698097e0441fae73fb6707b89fe2b8fd3a20317579597835191264d0",
+    "official": true,
+    "vipOnly": true
 }

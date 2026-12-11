@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109323-1",
     "name": "演剧星世界",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦想舞台 主题、梦想舞台 点赞、梦想舞台 加载、梦想舞台 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "525135d68a5959e871b13a9b7a9ed6335de217727af259b0c868c2b48451b702",
@@ -18,5 +18,7 @@
         "dark": "#C0D6FA"
     },
     "hasPreview": true,
-    "coverOf": "525135d68a5959e871b13a9b7a9ed6335de217727af259b0c868c2b48451b702"
+    "coverOf": "525135d68a5959e871b13a9b7a9ed6335de217727af259b0c868c2b48451b702",
+    "official": true,
+    "vipOnly": true
 }

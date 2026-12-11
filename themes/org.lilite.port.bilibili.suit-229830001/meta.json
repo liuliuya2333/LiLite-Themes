@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-229830001",
     "name": "小熊joy水果王国",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小熊joy水果王国）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ae3e73a0f3bc50c0e37d3c6bfde2e89a835e7ea203d55a0c02766ec2d5492c12",
@@ -18,5 +18,7 @@
         "dark": "#F1D088"
     },
     "hasPreview": true,
-    "coverOf": "ae3e73a0f3bc50c0e37d3c6bfde2e89a835e7ea203d55a0c02766ec2d5492c12"
+    "coverOf": "ae3e73a0f3bc50c0e37d3c6bfde2e89a835e7ea203d55a0c02766ec2d5492c12",
+    "official": true,
+    "vipOnly": true
 }

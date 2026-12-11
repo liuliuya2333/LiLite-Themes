@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210235201",
     "name": "摆烂小猫 宅家版",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（摆烂小猫 宅家版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e58f21175e1cd4fc5e90b68b6f6ca8657ed59b77d0c38303ee8284c0962073b5",
@@ -18,5 +18,7 @@
         "dark": "#F7FAFE"
     },
     "hasPreview": true,
-    "coverOf": "e58f21175e1cd4fc5e90b68b6f6ca8657ed59b77d0c38303ee8284c0962073b5"
+    "coverOf": "e58f21175e1cd4fc5e90b68b6f6ca8657ed59b77d0c38303ee8284c0962073b5",
+    "official": true,
+    "vipOnly": true
 }

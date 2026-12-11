@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111581-1",
     "name": "小朵宝藏日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小朵宝藏日记、小朵宝藏日记、小朵宝藏日记、小朵宝藏日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ba0baae9a7cf53692a311e7ce954def3a2ff60df5f913fc30bd0915b36d6f402",
@@ -18,5 +18,7 @@
         "dark": "#C3C8B1"
     },
     "hasPreview": true,
-    "coverOf": "ba0baae9a7cf53692a311e7ce954def3a2ff60df5f913fc30bd0915b36d6f402"
+    "coverOf": "ba0baae9a7cf53692a311e7ce954def3a2ff60df5f913fc30bd0915b36d6f402",
+    "official": true,
+    "vipOnly": true
 }

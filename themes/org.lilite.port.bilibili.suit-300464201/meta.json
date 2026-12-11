@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-300464201",
     "name": "冬日树下的回忆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日树下的回忆、冬日树下的回忆、冬日树下的回忆、冬日树下的回忆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "85c6bad83133e45b84f089c35e82b92cc4228c5f39db0e42205727f040911788",
@@ -18,5 +18,7 @@
         "dark": "#97CBE2"
     },
     "hasPreview": true,
-    "coverOf": "85c6bad83133e45b84f089c35e82b92cc4228c5f39db0e42205727f040911788"
+    "coverOf": "85c6bad83133e45b84f089c35e82b92cc4228c5f39db0e42205727f040911788",
+    "official": true,
+    "vipOnly": true
 }

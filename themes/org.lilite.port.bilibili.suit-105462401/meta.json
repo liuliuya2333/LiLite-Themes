@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105462401",
     "name": "油画海岸线",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（油画海岸线）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4fc2ec52601fed1f9d5ad73030bacd0539fcb207283bcaaadbff5a6b11e54a30",
@@ -18,5 +18,7 @@
         "dark": "#AAC7D0"
     },
     "hasPreview": true,
-    "coverOf": "4fc2ec52601fed1f9d5ad73030bacd0539fcb207283bcaaadbff5a6b11e54a30"
+    "coverOf": "4fc2ec52601fed1f9d5ad73030bacd0539fcb207283bcaaadbff5a6b11e54a30",
+    "official": true,
+    "vipOnly": true
 }

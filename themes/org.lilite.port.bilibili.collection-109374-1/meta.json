@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109374-1",
     "name": "名侦探柯南·独眼的残像",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（名侦探柯南M28剧场版、名侦探柯南M28剧场版、名侦探柯南M28剧场版、名侦探柯南M28剧场版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8de1e2cc76de3ae6b4966b630cbce15dc4d1678029c13ae0a414ca7cacad8261",
@@ -18,5 +18,7 @@
         "dark": "#BE84F5"
     },
     "hasPreview": true,
-    "coverOf": "8de1e2cc76de3ae6b4966b630cbce15dc4d1678029c13ae0a414ca7cacad8261"
+    "coverOf": "8de1e2cc76de3ae6b4966b630cbce15dc4d1678029c13ae0a414ca7cacad8261",
+    "official": true,
+    "vipOnly": true
 }

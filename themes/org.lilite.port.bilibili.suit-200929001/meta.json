@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-200929001",
     "name": "十二生肖庆龙年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十二生肖庆龙年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2923ba7a2d04880962c49671e6077eed8349b60801b25744d33358455a874df",
@@ -18,5 +18,7 @@
         "dark": "#ED8D8D"
     },
     "hasPreview": true,
-    "coverOf": "a2923ba7a2d04880962c49671e6077eed8349b60801b25744d33358455a874df"
+    "coverOf": "a2923ba7a2d04880962c49671e6077eed8349b60801b25744d33358455a874df",
+    "official": true,
+    "vipOnly": true
 }

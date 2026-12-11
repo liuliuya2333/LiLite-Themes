@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301665801",
     "name": "2025好事发生",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2025好事发生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9b3c5e1a10910a4a053bcc335292354cb3f7939818722b0e8fbdffd28e6e40a6",
@@ -18,5 +18,7 @@
         "dark": "#F49D86"
     },
     "hasPreview": true,
-    "coverOf": "9b3c5e1a10910a4a053bcc335292354cb3f7939818722b0e8fbdffd28e6e40a6"
+    "coverOf": "9b3c5e1a10910a4a053bcc335292354cb3f7939818722b0e8fbdffd28e6e40a6",
+    "official": true,
+    "vipOnly": true
 }

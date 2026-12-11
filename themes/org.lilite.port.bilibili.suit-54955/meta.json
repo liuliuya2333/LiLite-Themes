@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-54955",
     "name": "布朗熊2233·夏日游园会",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（布朗熊2233、布朗熊2233、布朗熊2233、布朗熊2233）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9582c5619ca769018eabe8fe2c75886efbeb87e8d769faee06f4d5bd33459243",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "9582c5619ca769018eabe8fe2c75886efbeb87e8d769faee06f4d5bd33459243"
+    "coverOf": "9582c5619ca769018eabe8fe2c75886efbeb87e8d769faee06f4d5bd33459243",
+    "official": true,
+    "vipOnly": true
 }

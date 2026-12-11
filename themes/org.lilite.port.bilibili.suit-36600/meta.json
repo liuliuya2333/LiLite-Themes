@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-36600",
     "name": "黑之召唤士",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑之召唤士、黑之召唤士、黑之召唤士、黑之召唤士）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2a36d0a6b1dfd51afcd8e76d25e04af8669b954b5444feb5244bd06dbaa8a5e",
@@ -18,5 +18,7 @@
         "dark": "#ADE8F4"
     },
     "hasPreview": true,
-    "coverOf": "a2a36d0a6b1dfd51afcd8e76d25e04af8669b954b5444feb5244bd06dbaa8a5e"
+    "coverOf": "a2a36d0a6b1dfd51afcd8e76d25e04af8669b954b5444feb5244bd06dbaa8a5e",
+    "official": true,
+    "vipOnly": true
 }

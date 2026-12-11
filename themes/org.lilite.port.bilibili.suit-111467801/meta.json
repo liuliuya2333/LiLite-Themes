@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111467801",
     "name": "眠眠兔的百变夏日",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（眠眠兔的百变夏日、眠眠兔的百变夏日、眠眠兔的百变夏日、眠眠兔的百变夏日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "057c97080ff8bfd4e0791ea6f24f4de18862b5ed6b4c23cb01aae9d87e8f242f",
@@ -18,5 +18,7 @@
         "dark": "#E7939C"
     },
     "hasPreview": true,
-    "coverOf": "057c97080ff8bfd4e0791ea6f24f4de18862b5ed6b4c23cb01aae9d87e8f242f"
+    "coverOf": "057c97080ff8bfd4e0791ea6f24f4de18862b5ed6b4c23cb01aae9d87e8f242f",
+    "official": true,
+    "vipOnly": true
 }

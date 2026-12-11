@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112091-1",
     "name": "水镜Beryl",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水漫声 个性主题、水漫声动态点赞、水漫声加载动画、水漫声进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "532ebbb4419656193012886fb95b95afaf082d9fda4542c6281b32d75bf41abb",
@@ -18,5 +18,7 @@
         "dark": "#9999E0"
     },
     "hasPreview": true,
-    "coverOf": "532ebbb4419656193012886fb95b95afaf082d9fda4542c6281b32d75bf41abb"
+    "coverOf": "532ebbb4419656193012886fb95b95afaf082d9fda4542c6281b32d75bf41abb",
+    "official": true,
+    "vipOnly": true
 }

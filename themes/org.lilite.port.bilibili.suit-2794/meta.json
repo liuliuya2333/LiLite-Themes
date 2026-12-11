@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2794",
     "name": "一起看电竞",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一起看电竞、一起看电竞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d3467ca69d36f7ca8cc012723866cbd5bb99e7a379d50137fd33690fdaf9332e",
@@ -18,5 +18,7 @@
         "dark": "#8FEBD6"
     },
     "hasPreview": true,
-    "coverOf": "d3467ca69d36f7ca8cc012723866cbd5bb99e7a379d50137fd33690fdaf9332e"
+    "coverOf": "d3467ca69d36f7ca8cc012723866cbd5bb99e7a379d50137fd33690fdaf9332e",
+    "official": true,
+    "vipOnly": true
 }

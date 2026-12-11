@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108948802",
     "name": "古灵精怪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（古灵精怪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "15487234c230d55a02afa4a23ccd3008b5091e20b110d92e6d25fb7d6083e11b",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "15487234c230d55a02afa4a23ccd3008b5091e20b110d92e6d25fb7d6083e11b"
+    "coverOf": "15487234c230d55a02afa4a23ccd3008b5091e20b110d92e6d25fb7d6083e11b",
+    "official": true,
+    "vipOnly": true
 }

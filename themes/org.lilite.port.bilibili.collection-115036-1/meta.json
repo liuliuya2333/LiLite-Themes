@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115036-1",
     "name": "恰恰恰蘑菇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蘑菇魔女恰恰、蘑菇魔女恰恰、蘑菇魔女恰恰、蘑菇魔女恰恰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b74fb19a3ef9ed28916145707496246344680ee67de0e09486aa39ba2c59435f",
@@ -18,5 +18,7 @@
         "dark": "#F1D588"
     },
     "hasPreview": true,
-    "coverOf": "b74fb19a3ef9ed28916145707496246344680ee67de0e09486aa39ba2c59435f"
+    "coverOf": "b74fb19a3ef9ed28916145707496246344680ee67de0e09486aa39ba2c59435f",
+    "official": true,
+    "vipOnly": true
 }

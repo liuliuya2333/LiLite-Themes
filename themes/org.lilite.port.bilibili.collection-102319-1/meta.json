@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102319-1",
     "name": "hololive0期生收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（hololive0期生收藏集、hololive0期生收藏集、hololive0期生收藏集、hololive0期生收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "179a61fa6d1a1661a149e419d6db3c0d6d86edd17741ad85ae85489ff1bfed64",
@@ -18,5 +18,7 @@
         "dark": "#FDFBE6"
     },
     "hasPreview": true,
-    "coverOf": "179a61fa6d1a1661a149e419d6db3c0d6d86edd17741ad85ae85489ff1bfed64"
+    "coverOf": "179a61fa6d1a1661a149e419d6db3c0d6d86edd17741ad85ae85489ff1bfed64",
+    "official": true,
+    "vipOnly": true
 }

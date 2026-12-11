@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107229-1",
     "name": "Akie秋绘·以I之名",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋绘个性主题、秋绘动态点赞、秋绘加载动画、秋绘进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "99f1c72c76bba63d1db11bc9e94ad38876d4de07ebdd7904b7d6c301cb3f207d",
@@ -18,5 +18,7 @@
         "dark": "#F5C984"
     },
     "hasPreview": true,
-    "coverOf": "99f1c72c76bba63d1db11bc9e94ad38876d4de07ebdd7904b7d6c301cb3f207d"
+    "coverOf": "99f1c72c76bba63d1db11bc9e94ad38876d4de07ebdd7904b7d6c301cb3f207d",
+    "official": true,
+    "vipOnly": true
 }

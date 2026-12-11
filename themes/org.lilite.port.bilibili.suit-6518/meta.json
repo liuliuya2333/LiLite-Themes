@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6518",
     "name": "白蛇2：青蛇劫起",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（白蛇2：青蛇劫起、青蛇劫起）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "17acd181591e9e750e6db8edd325954cfc69c72cff7361ef2845b2388b495d20",
@@ -18,5 +18,7 @@
         "dark": "#84E7F5"
     },
     "hasPreview": true,
-    "coverOf": "17acd181591e9e750e6db8edd325954cfc69c72cff7361ef2845b2388b495d20"
+    "coverOf": "17acd181591e9e750e6db8edd325954cfc69c72cff7361ef2845b2388b495d20",
+    "official": true,
+    "vipOnly": true
 }

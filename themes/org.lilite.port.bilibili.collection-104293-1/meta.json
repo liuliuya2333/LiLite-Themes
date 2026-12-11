@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104293-1",
     "name": "帕莎Pasha收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（帕莎Pasha收藏集、帕莎Pasha收藏集、帕莎Pasha收藏集、帕莎Pasha收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ad469729e0fbf9215e27adfe9ce1a30e1560a126ec011c013912fc809f915103",
@@ -18,5 +18,7 @@
         "dark": "#F5E284"
     },
     "hasPreview": true,
-    "coverOf": "ad469729e0fbf9215e27adfe9ce1a30e1560a126ec011c013912fc809f915103"
+    "coverOf": "ad469729e0fbf9215e27adfe9ce1a30e1560a126ec011c013912fc809f915103",
+    "official": true,
+    "vipOnly": true
 }

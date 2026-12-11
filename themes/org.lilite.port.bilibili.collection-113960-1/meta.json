@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113960-1",
     "name": "伊莱莎Ireza-41.20Hz",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（41.20Hz伊莱莎主题、41.20Hz点赞、伊莱莎41.20Hz加载、41.20Hz进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6a0cfc66540f68d22694887fe7cdcae2a0bf3945e22bf9e55955efc6782cd2d3",
@@ -18,5 +18,7 @@
         "dark": "#BBC7FA"
     },
     "hasPreview": true,
-    "coverOf": "6a0cfc66540f68d22694887fe7cdcae2a0bf3945e22bf9e55955efc6782cd2d3"
+    "coverOf": "6a0cfc66540f68d22694887fe7cdcae2a0bf3945e22bf9e55955efc6782cd2d3",
+    "official": true,
+    "vipOnly": true
 }

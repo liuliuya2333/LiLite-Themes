@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102546-1",
     "name": "兔眠可可收藏集 · 碧波荡漾动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（碧波荡漾动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8e03e9d3363d6d17eb2ad4288b1f6ef54c222c750b754afcdcc73a8696354951",
@@ -18,5 +18,7 @@
         "dark": "#96C4E3"
     },
     "hasPreview": true,
-    "coverOf": "8e03e9d3363d6d17eb2ad4288b1f6ef54c222c750b754afcdcc73a8696354951"
+    "coverOf": "8e03e9d3363d6d17eb2ad4288b1f6ef54c222c750b754afcdcc73a8696354951",
+    "official": true,
+    "vipOnly": true
 }

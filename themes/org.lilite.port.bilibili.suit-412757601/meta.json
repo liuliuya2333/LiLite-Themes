@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-412757601",
     "name": "别说我吃的多",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（多多超人正在为你加载中、可爱多多的进度条、跟多多一起打游戏吧、多多觉得这个很赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7bcbbfe0650c2997e15206dd84967431e124bba356b3af4641e169f82002252e",
@@ -18,5 +18,7 @@
         "dark": "#F5B784"
     },
     "hasPreview": true,
-    "coverOf": "7bcbbfe0650c2997e15206dd84967431e124bba356b3af4641e169f82002252e"
+    "coverOf": "7bcbbfe0650c2997e15206dd84967431e124bba356b3af4641e169f82002252e",
+    "official": true,
+    "vipOnly": true
 }

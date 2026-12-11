@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111645802",
     "name": "三重人格少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（三重人格少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aa1bf32ea9532d824e106f72b1118d6f17dd87f121504294026eeb1b3a8b6bb8",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "aa1bf32ea9532d824e106f72b1118d6f17dd87f121504294026eeb1b3a8b6bb8"
+    "coverOf": "aa1bf32ea9532d824e106f72b1118d6f17dd87f121504294026eeb1b3a8b6bb8",
+    "official": true,
+    "vipOnly": true
 }

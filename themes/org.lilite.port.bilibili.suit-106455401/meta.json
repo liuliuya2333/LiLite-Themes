@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106455401",
     "name": "neko喵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（neko喵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "04c6bd06505fae9a0cdaacb09612d15b0e8365add7a28f486376cd197c87750a",
@@ -18,5 +18,7 @@
         "dark": "#F7A3A3"
     },
     "hasPreview": true,
-    "coverOf": "04c6bd06505fae9a0cdaacb09612d15b0e8365add7a28f486376cd197c87750a"
+    "coverOf": "04c6bd06505fae9a0cdaacb09612d15b0e8365add7a28f486376cd197c87750a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126352801",
     "name": "夜与魔法师",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夜与魔法师）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bee47980a060ce13a8ad2abfca02adb76238bf0ac5a0dc66b123b58b0c9c897d",
@@ -18,5 +18,7 @@
         "dark": "#C3E5FA"
     },
     "hasPreview": true,
-    "coverOf": "bee47980a060ce13a8ad2abfca02adb76238bf0ac5a0dc66b123b58b0c9c897d"
+    "coverOf": "bee47980a060ce13a8ad2abfca02adb76238bf0ac5a0dc66b123b58b0c9c897d",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111471-1",
     "name": "真白花音甜菜物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（真白花音2026收藏集、真白花音2026收藏集点赞、真白花音2026收藏集加载、真白花音2026收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e436034a7693015187dafdd738e89c03bdd0f7c4c2c0863c759f91d29b769169",
@@ -18,5 +18,7 @@
         "dark": "#E891AB"
     },
     "hasPreview": true,
-    "coverOf": "e436034a7693015187dafdd738e89c03bdd0f7c4c2c0863c759f91d29b769169"
+    "coverOf": "e436034a7693015187dafdd738e89c03bdd0f7c4c2c0863c759f91d29b769169",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104519-1",
     "name": "我滴个龟儿哟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（我滴个龟儿哟、我滴个龟儿、我滴龟儿哟、我滴龟儿哟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5b689529803ae714561430c876f8a345e4d600c1ef4faf9f63b216f5db59e06f",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "5b689529803ae714561430c876f8a345e4d600c1ef4faf9f63b216f5db59e06f"
+    "coverOf": "5b689529803ae714561430c876f8a345e4d600c1ef4faf9f63b216f5db59e06f",
+    "official": true,
+    "vipOnly": true
 }

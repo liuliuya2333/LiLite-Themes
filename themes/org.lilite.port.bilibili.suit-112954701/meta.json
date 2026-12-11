@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112954701",
     "name": "心情日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（心情日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "37eb417a20ccc6bf76570fd3636f482322b22ca943a14bacf4f276dd573a437e",
@@ -18,5 +18,7 @@
         "dark": "#EE8CA1"
     },
     "hasPreview": true,
-    "coverOf": "37eb417a20ccc6bf76570fd3636f482322b22ca943a14bacf4f276dd573a437e"
+    "coverOf": "37eb417a20ccc6bf76570fd3636f482322b22ca943a14bacf4f276dd573a437e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-225035601",
     "name": "焦虑猫独处日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（焦虑猫独处日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1d3068a678cfcad918982621bb61ee81b9aa9808768269a90bcc533709935c7",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "d1d3068a678cfcad918982621bb61ee81b9aa9808768269a90bcc533709935c7"
+    "coverOf": "d1d3068a678cfcad918982621bb61ee81b9aa9808768269a90bcc533709935c7",
+    "official": true,
+    "vipOnly": true
 }

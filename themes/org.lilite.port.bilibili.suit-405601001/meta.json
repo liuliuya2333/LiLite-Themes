@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-405601001",
     "name": "曙光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（曙光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12931a0a0c4690affd0a2f4c13a5fd9e313e4868936cde0efbb43833dd49ab97",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "12931a0a0c4690affd0a2f4c13a5fd9e313e4868936cde0efbb43833dd49ab97"
+    "coverOf": "12931a0a0c4690affd0a2f4c13a5fd9e313e4868936cde0efbb43833dd49ab97",
+    "official": true,
+    "vipOnly": true
 }

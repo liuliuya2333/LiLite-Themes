@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-319845401",
     "name": "永昼之诗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（永昼之诗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "07f02af30721577b2a1efb41a12a86d01d35f9cebaf3b4b3fe581d59d6d5b88d",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "07f02af30721577b2a1efb41a12a86d01d35f9cebaf3b4b3fe581d59d6d5b88d"
+    "coverOf": "07f02af30721577b2a1efb41a12a86d01d35f9cebaf3b4b3fe581d59d6d5b88d",
+    "official": true,
+    "vipOnly": true
 }

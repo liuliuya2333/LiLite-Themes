@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-414454101",
     "name": "半熟煎蛋君来啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（半熟煎蛋君来啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9170175e90fcfb126304b3529844f0966834807c807757fb44f4baf67756840f",
@@ -18,5 +18,7 @@
         "dark": "#F3D48A"
     },
     "hasPreview": true,
-    "coverOf": "9170175e90fcfb126304b3529844f0966834807c807757fb44f4baf67756840f"
+    "coverOf": "9170175e90fcfb126304b3529844f0966834807c807757fb44f4baf67756840f",
+    "official": true,
+    "vipOnly": true
 }

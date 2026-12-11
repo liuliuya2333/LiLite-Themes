@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-56291",
     "name": "樱桃小丸子樱花系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱桃小丸子樱花系列、樱桃小丸子樱花系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f12f60ec8f8f24164ae938954da29d5c37c3aa8eed5513fb7b480936ad96563a",
@@ -18,5 +18,7 @@
         "dark": "#F5E584"
     },
     "hasPreview": true,
-    "coverOf": "f12f60ec8f8f24164ae938954da29d5c37c3aa8eed5513fb7b480936ad96563a"
+    "coverOf": "f12f60ec8f8f24164ae938954da29d5c37c3aa8eed5513fb7b480936ad96563a",
+    "official": true,
+    "vipOnly": true
 }

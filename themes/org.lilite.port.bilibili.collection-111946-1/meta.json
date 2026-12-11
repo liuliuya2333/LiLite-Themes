@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111946-1",
     "name": "夏目友人帐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏目友人帐、夏目友人帐点赞、夏目友人帐加载、夏目友人帐进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ec18887142ab0fa2a2aa1602b0c6ef8aba7b2d330edcce186347b2afbbe11612",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "ec18887142ab0fa2a2aa1602b0c6ef8aba7b2d330edcce186347b2afbbe11612"
+    "coverOf": "ec18887142ab0fa2a2aa1602b0c6ef8aba7b2d330edcce186347b2afbbe11612",
+    "official": true,
+    "vipOnly": true
 }

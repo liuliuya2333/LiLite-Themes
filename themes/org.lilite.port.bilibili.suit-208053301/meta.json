@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208053301",
     "name": "2023年度表情",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（年度表情）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5b9c3a651db2ab9cb25da3f73a10d8c7345bab8ecbd69215ea564ce46eb24e31",
@@ -18,5 +18,7 @@
         "dark": "#FEFAF1"
     },
     "hasPreview": true,
-    "coverOf": "5b9c3a651db2ab9cb25da3f73a10d8c7345bab8ecbd69215ea564ce46eb24e31"
+    "coverOf": "5b9c3a651db2ab9cb25da3f73a10d8c7345bab8ecbd69215ea564ce46eb24e31",
+    "official": true,
+    "vipOnly": true
 }

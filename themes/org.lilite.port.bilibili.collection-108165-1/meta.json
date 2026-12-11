@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108165-1",
     "name": "爱丽丝十七号",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱丽丝十七号个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2f27bb0ad277b190d2cf044f35f635d8c6f629f39f9f149c991094842b414159",
@@ -18,5 +18,7 @@
         "dark": "#99C1E0"
     },
     "hasPreview": true,
-    "coverOf": "2f27bb0ad277b190d2cf044f35f635d8c6f629f39f9f149c991094842b414159"
+    "coverOf": "2f27bb0ad277b190d2cf044f35f635d8c6f629f39f9f149c991094842b414159",
+    "official": true,
+    "vipOnly": true
 }

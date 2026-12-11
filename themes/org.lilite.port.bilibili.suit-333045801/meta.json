@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-333045801",
     "name": "粉狗Doro宇宙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Doro）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "86210800de0eb094765be41d0b91c8e330476c3cb89a9b00b16de338de372f0e",
@@ -18,5 +18,7 @@
         "dark": "#F386B0"
     },
     "hasPreview": true,
-    "coverOf": "86210800de0eb094765be41d0b91c8e330476c3cb89a9b00b16de338de372f0e"
+    "coverOf": "86210800de0eb094765be41d0b91c8e330476c3cb89a9b00b16de338de372f0e",
+    "official": true,
+    "vipOnly": true
 }

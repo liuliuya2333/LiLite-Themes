@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233938601",
     "name": "天使的颂鸽装扮集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天使的颂鸽加载动画、天使的颂鸽进度条、天使的颂鸽、天使的颂鸽动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12c27c706534b25ce19a97f1d3738126da5abe25899cffafa608af9b8a989671",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "12c27c706534b25ce19a97f1d3738126da5abe25899cffafa608af9b8a989671"
+    "coverOf": "12c27c706534b25ce19a97f1d3738126da5abe25899cffafa608af9b8a989671",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-207-1",
     "name": "大话西游收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大话西游、大话西游、大话西游、大话西游）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bb94c207cf707b06a2c54b229095d03c269f93d287670b681643bf185e0f0325",
@@ -18,5 +18,7 @@
         "dark": "#E29898"
     },
     "hasPreview": true,
-    "coverOf": "bb94c207cf707b06a2c54b229095d03c269f93d287670b681643bf185e0f0325"
+    "coverOf": "bb94c207cf707b06a2c54b229095d03c269f93d287670b681643bf185e0f0325",
+    "official": true,
+    "vipOnly": true
 }

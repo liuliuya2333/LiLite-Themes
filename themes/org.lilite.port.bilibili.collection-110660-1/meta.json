@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110660-1",
     "name": "胜利女神金秋庆典",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（胜利女神金秋庆典个性主题、胜利女神金秋庆典动态点赞、胜利女神金秋庆典加载动画、胜利女神金秋庆典进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4bb3b5fb034bcd0490079c868b2765774e1c4ce6d23ee82914f58844170a0669",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "4bb3b5fb034bcd0490079c868b2765774e1c4ce6d23ee82914f58844170a0669"
+    "coverOf": "4bb3b5fb034bcd0490079c868b2765774e1c4ce6d23ee82914f58844170a0669",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114564201",
     "name": "颜文大赛·厚米小熊猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（颜文大赛·厚米小熊猫、颜文大赛·厚米小熊猫、颜文大赛·厚米小熊猫、颜文大赛·厚米小熊猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "25f809afa99739437a267b361dcf20d9ddf340d0f8bc17c46bd783b26d5c654c",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "25f809afa99739437a267b361dcf20d9ddf340d0f8bc17c46bd783b26d5c654c"
+    "coverOf": "25f809afa99739437a267b361dcf20d9ddf340d0f8bc17c46bd783b26d5c654c",
+    "official": true,
+    "vipOnly": true
 }

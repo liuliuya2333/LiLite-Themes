@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-42686",
     "name": "Stella&Dianna",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（斯特拉和戴安娜、Stella和Dianna）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a97b44ed8969c789bda8dcff52d7aabb538bf25a35234ab8884dc8ae5cef64e3",
@@ -18,5 +18,7 @@
         "dark": "#F584AB"
     },
     "hasPreview": true,
-    "coverOf": "a97b44ed8969c789bda8dcff52d7aabb538bf25a35234ab8884dc8ae5cef64e3"
+    "coverOf": "a97b44ed8969c789bda8dcff52d7aabb538bf25a35234ab8884dc8ae5cef64e3",
+    "official": true,
+    "vipOnly": true
 }

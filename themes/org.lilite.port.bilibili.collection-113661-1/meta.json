@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113661-1",
     "name": "晕晕电波症候群",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晕晕动态主题、晕晕动态点赞、晕晕加载动画、晕晕进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e2889b3adfc053add61ee3731278b465aa7e6dd61c8095d83b0f5745bbb7b6f6",
@@ -18,5 +18,7 @@
         "dark": "#F384F5"
     },
     "hasPreview": true,
-    "coverOf": "e2889b3adfc053add61ee3731278b465aa7e6dd61c8095d83b0f5745bbb7b6f6"
+    "coverOf": "e2889b3adfc053add61ee3731278b465aa7e6dd61c8095d83b0f5745bbb7b6f6",
+    "official": true,
+    "vipOnly": true
 }

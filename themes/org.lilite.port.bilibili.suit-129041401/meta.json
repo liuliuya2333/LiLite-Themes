@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129041401",
     "name": "星际漫游宇航员",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星际漫游宇航员）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ac8b8e15315a9c163e6a1bdc6f63d0b0bd93cdb50b31e67ca6374bfe9034597b",
@@ -18,5 +18,7 @@
         "dark": "#F5BF84"
     },
     "hasPreview": true,
-    "coverOf": "ac8b8e15315a9c163e6a1bdc6f63d0b0bd93cdb50b31e67ca6374bfe9034597b"
+    "coverOf": "ac8b8e15315a9c163e6a1bdc6f63d0b0bd93cdb50b31e67ca6374bfe9034597b",
+    "official": true,
+    "vipOnly": true
 }

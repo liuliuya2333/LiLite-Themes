@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40140",
     "name": "小樱花and小年糕",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小樱花and小年糕、小樱花and小年糕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8984faad9a661aca5132035dc819101faac6fc4f661eaf85380799ad36611e1f",
@@ -18,5 +18,7 @@
         "dark": "#D4A9A6"
     },
     "hasPreview": true,
-    "coverOf": "8984faad9a661aca5132035dc819101faac6fc4f661eaf85380799ad36611e1f"
+    "coverOf": "8984faad9a661aca5132035dc819101faac6fc4f661eaf85380799ad36611e1f",
+    "official": true,
+    "vipOnly": true
 }

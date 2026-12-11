@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-218329601",
     "name": "歪嘴小猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（歪嘴小猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8ea73a575d42a2d92b9704948c21f7b369888a7289265340965bb8cccaf7f168",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "8ea73a575d42a2d92b9704948c21f7b369888a7289265340965bb8cccaf7f168"
+    "coverOf": "8ea73a575d42a2d92b9704948c21f7b369888a7289265340965bb8cccaf7f168",
+    "official": true,
+    "vipOnly": true
 }

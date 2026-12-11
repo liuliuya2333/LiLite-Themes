@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120555501",
     "name": "小猫舔舔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小猫舔舔、小猫舔舔、小猫舔舔、小猫舔舔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8840d22223970e49fd41e1cb4c9f863ea7502f1bb0498d16ea6eb199f782fef5",
@@ -18,5 +18,7 @@
         "dark": "#EDB18D"
     },
     "hasPreview": true,
-    "coverOf": "8840d22223970e49fd41e1cb4c9f863ea7502f1bb0498d16ea6eb199f782fef5"
+    "coverOf": "8840d22223970e49fd41e1cb4c9f863ea7502f1bb0498d16ea6eb199f782fef5",
+    "official": true,
+    "vipOnly": true
 }

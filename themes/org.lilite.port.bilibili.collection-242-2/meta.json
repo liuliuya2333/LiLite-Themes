@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-242-2",
     "name": "美依礼芽收藏集-百变MARiA · 美依礼芽个性主题&点赞&加载&进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（美依礼芽进度条、美依礼芽点赞、美依礼芽MARiA、美依礼芽加载动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "077694e8e7bbf269f2f50d3070f8937cfbcc9febb082ec64a0531c2056dfb12d",
@@ -18,5 +18,7 @@
         "dark": "#F5849E"
     },
     "hasPreview": true,
-    "coverOf": "077694e8e7bbf269f2f50d3070f8937cfbcc9febb082ec64a0531c2056dfb12d"
+    "coverOf": "077694e8e7bbf269f2f50d3070f8937cfbcc9febb082ec64a0531c2056dfb12d",
+    "official": true,
+    "vipOnly": true
 }

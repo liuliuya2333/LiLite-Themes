@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114561601",
     "name": "桃妧Haruka",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（桃妧Haruka、桃妧Haruka、桃妧Haruka、桃妧Haruka）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a8642eee9e2c64e55f0710b01545dcec9bcc97111c2d3e4ea4d46c82db2f94c5",
@@ -18,5 +18,7 @@
         "dark": "#E9A390"
     },
     "hasPreview": true,
-    "coverOf": "a8642eee9e2c64e55f0710b01545dcec9bcc97111c2d3e4ea4d46c82db2f94c5"
+    "coverOf": "a8642eee9e2c64e55f0710b01545dcec9bcc97111c2d3e4ea4d46c82db2f94c5",
+    "official": true,
+    "vipOnly": true
 }

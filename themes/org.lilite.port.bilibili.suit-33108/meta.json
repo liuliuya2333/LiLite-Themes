@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-33108",
     "name": "猫灵相册",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫灵相册、猫灵相册）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7b0f3602fd3ad30ce0432fbfa98d75762c31b08a63e4e6f63cfdc29df0fba24b",
@@ -18,5 +18,7 @@
         "dark": "#CDACBD"
     },
     "hasPreview": true,
-    "coverOf": "7b0f3602fd3ad30ce0432fbfa98d75762c31b08a63e4e6f63cfdc29df0fba24b"
+    "coverOf": "7b0f3602fd3ad30ce0432fbfa98d75762c31b08a63e4e6f63cfdc29df0fba24b",
+    "official": true,
+    "vipOnly": true
 }

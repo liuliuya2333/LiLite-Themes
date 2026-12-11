@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107251101",
     "name": "鱼人小分队",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鱼人小分队）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "74985f5ecb3cba1f18b6f9e0e87859640b2d6166624ac287b9b36989d8fc376c",
@@ -18,5 +18,7 @@
         "dark": "#CEC4AC"
     },
     "hasPreview": true,
-    "coverOf": "74985f5ecb3cba1f18b6f9e0e87859640b2d6166624ac287b9b36989d8fc376c"
+    "coverOf": "74985f5ecb3cba1f18b6f9e0e87859640b2d6166624ac287b9b36989d8fc376c",
+    "official": true,
+    "vipOnly": true
 }

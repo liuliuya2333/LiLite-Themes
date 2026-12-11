@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301649601",
     "name": "郁金香与羔羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（郁金香与羔羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7adc2b3e9bf377a13f980ea37674e41ab33386bbccf52f0bcaf9e92eebed7322",
@@ -18,5 +18,7 @@
         "dark": "#F0CE89"
     },
     "hasPreview": true,
-    "coverOf": "7adc2b3e9bf377a13f980ea37674e41ab33386bbccf52f0bcaf9e92eebed7322"
+    "coverOf": "7adc2b3e9bf377a13f980ea37674e41ab33386bbccf52f0bcaf9e92eebed7322",
+    "official": true,
+    "vipOnly": true
 }

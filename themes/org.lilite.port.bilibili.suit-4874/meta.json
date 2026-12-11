@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-4874",
     "name": "物述有栖",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（物述有栖、物述有栖、物述有栖、物述有栖）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3c1094665c2211b711feebd07ab6c59f15d2a97870f52f8bc5870977d4113307",
@@ -18,5 +18,7 @@
         "dark": "#CDB8AC"
     },
     "hasPreview": true,
-    "coverOf": "3c1094665c2211b711feebd07ab6c59f15d2a97870f52f8bc5870977d4113307"
+    "coverOf": "3c1094665c2211b711feebd07ab6c59f15d2a97870f52f8bc5870977d4113307",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-133249301",
     "name": "中老年网上冲浪2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中老年网上冲浪2.0修改）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "82770ec04d07caec0d495ab255c13b8da37bc9048fa15736c88aa006caac0882",
@@ -18,5 +18,7 @@
         "dark": "#CBE694"
     },
     "hasPreview": true,
-    "coverOf": "82770ec04d07caec0d495ab255c13b8da37bc9048fa15736c88aa006caac0882"
+    "coverOf": "82770ec04d07caec0d495ab255c13b8da37bc9048fa15736c88aa006caac0882",
+    "official": true,
+    "vipOnly": true
 }

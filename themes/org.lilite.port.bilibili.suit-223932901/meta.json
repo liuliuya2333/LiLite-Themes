@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223932901",
     "name": "这个肥肥鲨不太冷",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（这个肥肥鲨不太冷）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "25902c8936e4d57ddf7478780bcce36e87fd4ba701356e8d92767fb3ecb08411",
@@ -18,5 +18,7 @@
         "dark": "#84D7F5"
     },
     "hasPreview": true,
-    "coverOf": "25902c8936e4d57ddf7478780bcce36e87fd4ba701356e8d92767fb3ecb08411"
+    "coverOf": "25902c8936e4d57ddf7478780bcce36e87fd4ba701356e8d92767fb3ecb08411",
+    "official": true,
+    "vipOnly": true
 }

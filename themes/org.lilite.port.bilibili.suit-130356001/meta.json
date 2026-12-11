@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130356001",
     "name": "可可佩莉Koko",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（可可佩莉Koko、可可佩莉Koko、可可佩莉Koko 个性主题、可可佩莉Koko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "65f97a97c92cb439c8556e442719544d8beeb2ce639d72cc7ac9423b40a91c3f",
@@ -18,5 +18,7 @@
         "dark": "#E2C7FA"
     },
     "hasPreview": true,
-    "coverOf": "65f97a97c92cb439c8556e442719544d8beeb2ce639d72cc7ac9423b40a91c3f"
+    "coverOf": "65f97a97c92cb439c8556e442719544d8beeb2ce639d72cc7ac9423b40a91c3f",
+    "official": true,
+    "vipOnly": true
 }

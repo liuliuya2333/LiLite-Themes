@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224349701",
     "name": "梦境中的小奶油",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦境中的小奶油）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "31156642ae5d0debf89433d349900410a92e2dc4a7f5e2fd9c4147471926dbb8",
@@ -18,5 +18,7 @@
         "dark": "#B8ACCE"
     },
     "hasPreview": true,
-    "coverOf": "31156642ae5d0debf89433d349900410a92e2dc4a7f5e2fd9c4147471926dbb8"
+    "coverOf": "31156642ae5d0debf89433d349900410a92e2dc4a7f5e2fd9c4147471926dbb8",
+    "official": true,
+    "vipOnly": true
 }

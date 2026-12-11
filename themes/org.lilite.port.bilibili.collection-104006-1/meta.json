@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104006-1",
     "name": "炎辰收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（炎辰大鸽子个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0e9dddc33d7313a629f5c077caade4eb853e6cf0e26da0cb6c687ef830015113",
@@ -18,5 +18,7 @@
         "dark": "#F5EBB1"
     },
     "hasPreview": true,
-    "coverOf": "0e9dddc33d7313a629f5c077caade4eb853e6cf0e26da0cb6c687ef830015113"
+    "coverOf": "0e9dddc33d7313a629f5c077caade4eb853e6cf0e26da0cb6c687ef830015113",
+    "official": true,
+    "vipOnly": true
 }

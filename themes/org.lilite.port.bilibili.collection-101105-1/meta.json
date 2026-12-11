@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101105-1",
     "name": "大D特D第二弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大D特D第二弹、大D特D第二弹、大D特D第二弹加载动画、大D特D第二弹进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b1db5f3f1b7b4cc24363736593a1259371ce60782154fd5cc9760f69eb00e1fe",
@@ -18,5 +18,7 @@
         "dark": "#9999E1"
     },
     "hasPreview": true,
-    "coverOf": "b1db5f3f1b7b4cc24363736593a1259371ce60782154fd5cc9760f69eb00e1fe"
+    "coverOf": "b1db5f3f1b7b4cc24363736593a1259371ce60782154fd5cc9760f69eb00e1fe",
+    "official": true,
+    "vipOnly": true
 }

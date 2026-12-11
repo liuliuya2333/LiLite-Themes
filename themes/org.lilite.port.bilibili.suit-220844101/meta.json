@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-220844101",
     "name": "卷卷猫草莓甜心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卷卷猫草莓甜心）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8acb9b25b56318faabb64ab4d3f4522ed4c16c646488c8799d047070d36c378c",
@@ -18,5 +18,7 @@
         "dark": "#F584A2"
     },
     "hasPreview": true,
-    "coverOf": "8acb9b25b56318faabb64ab4d3f4522ed4c16c646488c8799d047070d36c378c"
+    "coverOf": "8acb9b25b56318faabb64ab4d3f4522ed4c16c646488c8799d047070d36c378c",
+    "official": true,
+    "vipOnly": true
 }

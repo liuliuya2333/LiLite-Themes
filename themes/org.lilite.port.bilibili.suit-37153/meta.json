@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-37153",
     "name": "Vox Akuma",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Vox Akuma、Vox Akuma、Vox Akuma、Vox Akuma）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2710f41a7c102d75a89356f779dea8ecdc7d1fa70942de65ce994c17a75514d",
@@ -18,5 +18,7 @@
         "dark": "#F58495"
     },
     "hasPreview": true,
-    "coverOf": "a2710f41a7c102d75a89356f779dea8ecdc7d1fa70942de65ce994c17a75514d"
+    "coverOf": "a2710f41a7c102d75a89356f779dea8ecdc7d1fa70942de65ce994c17a75514d",
+    "official": true,
+    "vipOnly": true
 }

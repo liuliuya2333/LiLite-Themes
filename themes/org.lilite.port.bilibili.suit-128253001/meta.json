@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128253001",
     "name": "黏糊小猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黏糊小猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "26664a8e43ea1ff15ac4e974d7d76f8095dc8bd52d3d701765e9bb8fef4bec83",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "26664a8e43ea1ff15ac4e974d7d76f8095dc8bd52d3d701765e9bb8fef4bec83"
+    "coverOf": "26664a8e43ea1ff15ac4e974d7d76f8095dc8bd52d3d701765e9bb8fef4bec83",
+    "official": true,
+    "vipOnly": true
 }

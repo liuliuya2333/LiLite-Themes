@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-226754601",
     "name": "灰烬战线·Me262A-1a雨燕",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（灰烬战线·Me262A-1a雨燕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "362635705f7c1e4948b0753e643efba1673466fc7fa48841ac4715cf46c90e27",
@@ -18,5 +18,7 @@
         "dark": "#AAAECF"
     },
     "hasPreview": true,
-    "coverOf": "362635705f7c1e4948b0753e643efba1673466fc7fa48841ac4715cf46c90e27"
+    "coverOf": "362635705f7c1e4948b0753e643efba1673466fc7fa48841ac4715cf46c90e27",
+    "official": true,
+    "vipOnly": true
 }

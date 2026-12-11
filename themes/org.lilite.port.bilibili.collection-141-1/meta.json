@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-141-1",
     "name": "梦音茶糯收藏集 · 骑士荣耀动态个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦音茶糯骑士荣耀）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "55f68310f66ac90bba0899f976eb0b9b1ce85481c391aa0e259a46b8f2bceb17",
@@ -18,5 +18,7 @@
         "dark": "#D7BBA3"
     },
     "hasPreview": true,
-    "coverOf": "55f68310f66ac90bba0899f976eb0b9b1ce85481c391aa0e259a46b8f2bceb17"
+    "coverOf": "55f68310f66ac90bba0899f976eb0b9b1ce85481c391aa0e259a46b8f2bceb17",
+    "official": true,
+    "vipOnly": true
 }

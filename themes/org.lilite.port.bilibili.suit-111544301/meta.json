@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111544301",
     "name": "漂洋过海",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（漂洋过海2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6163036b7ec60e84a0e1e70e58e3dbda58a3019c8253b19b29ed41422e48c98",
@@ -18,5 +18,7 @@
         "dark": "#EBB88E"
     },
     "hasPreview": true,
-    "coverOf": "a6163036b7ec60e84a0e1e70e58e3dbda58a3019c8253b19b29ed41422e48c98"
+    "coverOf": "a6163036b7ec60e84a0e1e70e58e3dbda58a3019c8253b19b29ed41422e48c98",
+    "official": true,
+    "vipOnly": true
 }

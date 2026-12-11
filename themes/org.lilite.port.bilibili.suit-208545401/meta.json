@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208545401",
     "name": "奇异几维鸟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奇异几维鸟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c483ec7bf20989b8e42708d0ee736409db55feca51c6c779fa1620ca32d1f20c",
@@ -18,5 +18,7 @@
         "dark": "#F5C984"
     },
     "hasPreview": true,
-    "coverOf": "c483ec7bf20989b8e42708d0ee736409db55feca51c6c779fa1620ca32d1f20c"
+    "coverOf": "c483ec7bf20989b8e42708d0ee736409db55feca51c6c779fa1620ca32d1f20c",
+    "official": true,
+    "vipOnly": true
 }

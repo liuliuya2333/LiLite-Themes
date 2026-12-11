@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206147101",
     "name": "国风贴纸·你赢过吗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（国风贴纸·你赢过吗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9755e86ded84390b452218e8160172457f6ad118786163ed195c65666a91d96a",
@@ -18,5 +18,7 @@
         "dark": "#E59B95"
     },
     "hasPreview": true,
-    "coverOf": "9755e86ded84390b452218e8160172457f6ad118786163ed195c65666a91d96a"
+    "coverOf": "9755e86ded84390b452218e8160172457f6ad118786163ed195c65666a91d96a",
+    "official": true,
+    "vipOnly": true
 }

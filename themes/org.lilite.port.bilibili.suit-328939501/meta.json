@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-328939501",
     "name": "九曜·四季之旅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（九曜·四季之旅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2e80f64241f27f5178d987695fa8afa810acc49549b27f974a809044deed8907",
@@ -18,5 +18,7 @@
         "dark": "#F5A484"
     },
     "hasPreview": true,
-    "coverOf": "2e80f64241f27f5178d987695fa8afa810acc49549b27f974a809044deed8907"
+    "coverOf": "2e80f64241f27f5178d987695fa8afa810acc49549b27f974a809044deed8907",
+    "official": true,
+    "vipOnly": true
 }

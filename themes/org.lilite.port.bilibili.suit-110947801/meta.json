@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110947801",
     "name": "kk9700·春日幻想",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（kk-9700 个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "462d10e29443d1a370b6efcc9caad8a2236926e963e05ebd304c187fc1a4ddcb",
@@ -18,5 +18,7 @@
         "dark": "#F5C684"
     },
     "hasPreview": true,
-    "coverOf": "462d10e29443d1a370b6efcc9caad8a2236926e963e05ebd304c187fc1a4ddcb"
+    "coverOf": "462d10e29443d1a370b6efcc9caad8a2236926e963e05ebd304c187fc1a4ddcb",
+    "official": true,
+    "vipOnly": true
 }

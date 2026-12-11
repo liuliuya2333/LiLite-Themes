@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131334501",
     "name": "小黄豆宇宙0.o",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黄豆宇宙、黄豆宇宙、黄豆宇宙、黄豆宇宙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d07e2db915f61d8da815fe8a53f08b34a3340a4668b76b631e6a2b42910ea456",
@@ -18,5 +18,7 @@
         "dark": "#84D3F5"
     },
     "hasPreview": true,
-    "coverOf": "d07e2db915f61d8da815fe8a53f08b34a3340a4668b76b631e6a2b42910ea456"
+    "coverOf": "d07e2db915f61d8da815fe8a53f08b34a3340a4668b76b631e6a2b42910ea456",
+    "official": true,
+    "vipOnly": true
 }

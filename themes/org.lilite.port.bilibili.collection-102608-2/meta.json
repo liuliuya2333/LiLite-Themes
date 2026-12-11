@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102608-2",
     "name": "新无无心收藏集 · 主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（新无无心 心绘语空、新无无心 心绘语空、新无无心 心绘语空、新无无心 心绘语空）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "71b9a6000c7be643755b6babb8523cccae616c6ce40422f8cf645cc5d0391a78",
@@ -18,5 +18,7 @@
         "dark": "#FDFBE5"
     },
     "hasPreview": true,
-    "coverOf": "71b9a6000c7be643755b6babb8523cccae616c6ce40422f8cf645cc5d0391a78"
+    "coverOf": "71b9a6000c7be643755b6babb8523cccae616c6ce40422f8cf645cc5d0391a78",
+    "official": true,
+    "vipOnly": true
 }

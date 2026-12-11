@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222033601",
     "name": "咸鱼人生",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（咸鱼人生）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "31c657efa825b839a593d8d8bbfefbb88225c0ffeb0a75aafb43d4738f2e63a7",
@@ -18,5 +18,7 @@
         "dark": "#ABC6CE"
     },
     "hasPreview": true,
-    "coverOf": "31c657efa825b839a593d8d8bbfefbb88225c0ffeb0a75aafb43d4738f2e63a7"
+    "coverOf": "31c657efa825b839a593d8d8bbfefbb88225c0ffeb0a75aafb43d4738f2e63a7",
+    "official": true,
+    "vipOnly": true
 }

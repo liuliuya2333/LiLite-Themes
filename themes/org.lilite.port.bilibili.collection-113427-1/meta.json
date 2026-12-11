@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113427-1",
     "name": "克克莉丝收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（克克莉丝收藏集、克克莉丝收藏集、克克莉丝收藏集、克克莉丝收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e9a156375d49c08f066df44dc3855f73d9b071a9ef3eaf926057d432b266554a",
@@ -18,5 +18,7 @@
         "dark": "#9AB3DF"
     },
     "hasPreview": true,
-    "coverOf": "e9a156375d49c08f066df44dc3855f73d9b071a9ef3eaf926057d432b266554a"
+    "coverOf": "e9a156375d49c08f066df44dc3855f73d9b071a9ef3eaf926057d432b266554a",
+    "official": true,
+    "vipOnly": true
 }

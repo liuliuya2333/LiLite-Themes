@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213156301",
     "name": "紗耶_sayako·星光圆舞曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纱耶·舞会加载动画、纱耶·舞会进度条、纱耶·舞会主题、纱耶·舞会点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7894a708b2cb247051dbcded7bb22a49da5c41ad5e673e4bfef486a64925e404",
@@ -18,5 +18,7 @@
         "dark": "#84F5E1"
     },
     "hasPreview": true,
-    "coverOf": "7894a708b2cb247051dbcded7bb22a49da5c41ad5e673e4bfef486a64925e404"
+    "coverOf": "7894a708b2cb247051dbcded7bb22a49da5c41ad5e673e4bfef486a64925e404",
+    "official": true,
+    "vipOnly": true
 }

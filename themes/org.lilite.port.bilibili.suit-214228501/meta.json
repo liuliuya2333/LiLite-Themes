@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214228501",
     "name": "甜酷poni猫2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（poni猫2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5d8e0f2c4d1ea614399de397b75fda735d05c9196333421b774073c74977784c",
@@ -18,5 +18,7 @@
         "dark": "#F4B5C5"
     },
     "hasPreview": true,
-    "coverOf": "5d8e0f2c4d1ea614399de397b75fda735d05c9196333421b774073c74977784c"
+    "coverOf": "5d8e0f2c4d1ea614399de397b75fda735d05c9196333421b774073c74977784c",
+    "official": true,
+    "vipOnly": true
 }

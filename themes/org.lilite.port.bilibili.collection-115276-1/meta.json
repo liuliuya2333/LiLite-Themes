@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115276-1",
     "name": "怪想和你聊天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（怪想和你聊天·见怪不怪、怪想和你聊天·见怪不怪、见怪不怪、怪想和你聊天·见怪不怪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9e1bbadb53739b8d9be7eb6865cf6c0263860b16eeb3f6e717039381fa68edbd",
@@ -18,5 +18,7 @@
         "dark": "#F5C484"
     },
     "hasPreview": true,
-    "coverOf": "9e1bbadb53739b8d9be7eb6865cf6c0263860b16eeb3f6e717039381fa68edbd"
+    "coverOf": "9e1bbadb53739b8d9be7eb6865cf6c0263860b16eeb3f6e717039381fa68edbd",
+    "official": true,
+    "vipOnly": true
 }

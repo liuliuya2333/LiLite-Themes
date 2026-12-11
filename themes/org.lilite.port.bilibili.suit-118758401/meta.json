@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118758401",
     "name": "眠铃Neruno",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（眠铃Neruno）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "065e7556e8bf6edbf32cd6ca07f169a2da224a330850efcbf79febae8b8516f7",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "065e7556e8bf6edbf32cd6ca07f169a2da224a330850efcbf79febae8b8516f7"
+    "coverOf": "065e7556e8bf6edbf32cd6ca07f169a2da224a330850efcbf79febae8b8516f7",
+    "official": true,
+    "vipOnly": true
 }

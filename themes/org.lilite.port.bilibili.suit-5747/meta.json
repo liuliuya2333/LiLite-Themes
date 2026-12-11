@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5747",
     "name": "屁屁鼓",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（屁屁鼓、屁屁鼓、屁屁鼓、屁屁鼓）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ce18622b1e70f194cfc36388e62363aab83929e2bf369dbf9bbd946ca002325",
@@ -18,5 +18,7 @@
         "dark": "#ED9F8D"
     },
     "hasPreview": true,
-    "coverOf": "3ce18622b1e70f194cfc36388e62363aab83929e2bf369dbf9bbd946ca002325"
+    "coverOf": "3ce18622b1e70f194cfc36388e62363aab83929e2bf369dbf9bbd946ca002325",
+    "official": true,
+    "vipOnly": true
 }

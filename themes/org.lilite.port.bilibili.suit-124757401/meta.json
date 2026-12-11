@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124757401",
     "name": "真实球迷汇GOAT主题第一套",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（真实球迷汇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e4cc2815598c621bc08ed264224cec180363cfdece41f761ffb17cfbaca79724",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "e4cc2815598c621bc08ed264224cec180363cfdece41f761ffb17cfbaca79724"
+    "coverOf": "e4cc2815598c621bc08ed264224cec180363cfdece41f761ffb17cfbaca79724",
+    "official": true,
+    "vipOnly": true
 }

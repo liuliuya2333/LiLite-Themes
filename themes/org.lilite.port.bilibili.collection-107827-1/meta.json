@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107827-1",
     "name": "明前奶绿·童话梦境 · 童话梦境·加载动画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（明前奶绿收藏集加载动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "46c136d4ecd13508d753b3e82a2e8c96b2bd6dde86b0c698389d7b0e67190a47",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:11:41Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108335601",
     "name": "一二和布布日常篇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一二和布布日常篇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ae8e39f89bcd3fa47835ddb50d83d1d2ee1a2635ea4290e93ffc5cd6f469913f",
@@ -18,5 +18,7 @@
         "dark": "#E3B296"
     },
     "hasPreview": true,
-    "coverOf": "ae8e39f89bcd3fa47835ddb50d83d1d2ee1a2635ea4290e93ffc5cd6f469913f"
+    "coverOf": "ae8e39f89bcd3fa47835ddb50d83d1d2ee1a2635ea4290e93ffc5cd6f469913f",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100406-1",
     "name": "是姬拉kira的收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（是姬拉kira的收藏集、是姬拉kira点赞动画、是姬拉kira的收藏集、是姬拉kira的收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cee810d9c6b6783e22883d91de3ab9fb76689f64e8237b8e48117c397a6f00e7",
@@ -18,5 +18,7 @@
         "dark": "#E9E9E9"
     },
     "hasPreview": true,
-    "coverOf": "cee810d9c6b6783e22883d91de3ab9fb76689f64e8237b8e48117c397a6f00e7"
+    "coverOf": "cee810d9c6b6783e22883d91de3ab9fb76689f64e8237b8e48117c397a6f00e7",
+    "official": true,
+    "vipOnly": true
 }

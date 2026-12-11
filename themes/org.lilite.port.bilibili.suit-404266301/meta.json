@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-404266301",
     "name": "新春喜乐会",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（新春喜乐会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a5185262c38393083809c7d06a7f6eba9065826d4b3466b178ef9e903385ea8c",
@@ -18,5 +18,7 @@
         "dark": "#F08989"
     },
     "hasPreview": true,
-    "coverOf": "a5185262c38393083809c7d06a7f6eba9065826d4b3466b178ef9e903385ea8c"
+    "coverOf": "a5185262c38393083809c7d06a7f6eba9065826d4b3466b178ef9e903385ea8c",
+    "official": true,
+    "vipOnly": true
 }

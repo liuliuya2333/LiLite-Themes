@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-305149801",
     "name": "好运连连小哪吒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（好运连连小哪吒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3f35bdd15c91f6e0617f3814df84e65dd74759b9aa329f4e3180e2fd87e78a60",
@@ -18,5 +18,7 @@
         "dark": "#E09A9A"
     },
     "hasPreview": true,
-    "coverOf": "3f35bdd15c91f6e0617f3814df84e65dd74759b9aa329f4e3180e2fd87e78a60"
+    "coverOf": "3f35bdd15c91f6e0617f3814df84e65dd74759b9aa329f4e3180e2fd87e78a60",
+    "official": true,
+    "vipOnly": true
 }

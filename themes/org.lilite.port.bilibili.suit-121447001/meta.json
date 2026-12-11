@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-121447001",
     "name": "陌海幽蓝",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（陌海幽蓝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6e11f4e6b0834025e950ad11165e001b60e6444860d1b5ec0c880b9340f1c624",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "6e11f4e6b0834025e950ad11165e001b60e6444860d1b5ec0c880b9340f1c624"
+    "coverOf": "6e11f4e6b0834025e950ad11165e001b60e6444860d1b5ec0c880b9340f1c624",
+    "official": true,
+    "vipOnly": true
 }

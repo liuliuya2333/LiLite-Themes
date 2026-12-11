@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-414904401",
     "name": "撕梓咩吗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（撕梓咩吗、撕梓咩吗、撕梓咩吗、撕梓咩吗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b199cd92eddb234745807dd99c599d59be55a819c4a4bde1f90e3f6aad2bf3a1",
@@ -18,5 +18,7 @@
         "dark": "#9EDBCE"
     },
     "hasPreview": true,
-    "coverOf": "b199cd92eddb234745807dd99c599d59be55a819c4a4bde1f90e3f6aad2bf3a1"
+    "coverOf": "b199cd92eddb234745807dd99c599d59be55a819c4a4bde1f90e3f6aad2bf3a1",
+    "official": true,
+    "vipOnly": true
 }

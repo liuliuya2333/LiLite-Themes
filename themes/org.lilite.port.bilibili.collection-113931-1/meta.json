@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113931-1",
     "name": "名侦探柯南黑暗组织系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（名侦探柯南黑暗组织主题、名侦探柯南黑暗组织点赞、名侦探柯南黑暗组织加载、名侦探柯南黑暗组织进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12ed2b55d60ea29722d8527aa55de704bccb63d51b532bbf7e09d6e67a3e0e76",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "12ed2b55d60ea29722d8527aa55de704bccb63d51b532bbf7e09d6e67a3e0e76"
+    "coverOf": "12ed2b55d60ea29722d8527aa55de704bccb63d51b532bbf7e09d6e67a3e0e76",
+    "official": true,
+    "vipOnly": true
 }

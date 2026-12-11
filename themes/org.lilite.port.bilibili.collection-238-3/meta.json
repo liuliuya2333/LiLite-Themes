@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-238-3",
     "name": "幻夜魔法收藏集 · 幻夜魔法-茉吱mojuko点赞&加载&进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻夜魔法-茉吱mojuko、幻夜茉吱mojuko、幻夜茉吱mojuko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9cde460a98cc207d359939230f14792cf47be0dfe54f2e741e50f8574133248b",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:28:46Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301953101",
     "name": "冬日鼠球球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日鼠球球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d478be32e02e84cea321884809af8a7647ea6de684f31a1e623e0448b6e14ccb",
@@ -18,5 +18,7 @@
         "dark": "#A5BFD5"
     },
     "hasPreview": true,
-    "coverOf": "d478be32e02e84cea321884809af8a7647ea6de684f31a1e623e0448b6e14ccb"
+    "coverOf": "d478be32e02e84cea321884809af8a7647ea6de684f31a1e623e0448b6e14ccb",
+    "official": true,
+    "vipOnly": true
 }

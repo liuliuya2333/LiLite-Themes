@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118852201",
     "name": "尼奈·米虫之夏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（尼奈·米虫之夏、尼奈·米虫之夏、尼奈·米虫之夏、尼奈·米虫之夏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "45bae0e437f6f3a8d6eda2637a741ba2dacd48b828d3ddfe772011e27800beb5",
@@ -18,5 +18,7 @@
         "dark": "#F58784"
     },
     "hasPreview": true,
-    "coverOf": "45bae0e437f6f3a8d6eda2637a741ba2dacd48b828d3ddfe772011e27800beb5"
+    "coverOf": "45bae0e437f6f3a8d6eda2637a741ba2dacd48b828d3ddfe772011e27800beb5",
+    "official": true,
+    "vipOnly": true
 }

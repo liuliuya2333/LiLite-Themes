@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106663-1",
     "name": "StarHoney",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（StarHoney）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "86dda3348bcfa505622184fd196195c3f5a955d983f4c958b05220891bada244",
@@ -18,5 +18,7 @@
         "dark": "#ED8CCA"
     },
     "hasPreview": true,
-    "coverOf": "86dda3348bcfa505622184fd196195c3f5a955d983f4c958b05220891bada244"
+    "coverOf": "86dda3348bcfa505622184fd196195c3f5a955d983f4c958b05220891bada244",
+    "official": true,
+    "vipOnly": true
 }

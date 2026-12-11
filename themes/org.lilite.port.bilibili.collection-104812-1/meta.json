@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104812-1",
     "name": "Spirit 2024上海Major",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（major赛事Team spirit）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7e41118afa2291a37c4d7cae61c3d607d523bb1135310fbb898e4f8b66862807",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "7e41118afa2291a37c4d7cae61c3d607d523bb1135310fbb898e4f8b66862807"
+    "coverOf": "7e41118afa2291a37c4d7cae61c3d607d523bb1135310fbb898e4f8b66862807",
+    "official": true,
+    "vipOnly": true
 }

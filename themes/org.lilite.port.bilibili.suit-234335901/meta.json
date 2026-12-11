@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-234335901",
     "name": "白银莉莉小恶魔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（白银莉莉、白银莉莉、万圣节猫猫、白银莉莉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dc56c87ffbd6b780c99e9c9225dc29ac850acb9dd32da6f0fd568b97fe388420",
@@ -18,5 +18,7 @@
         "dark": "#F5F584"
     },
     "hasPreview": true,
-    "coverOf": "dc56c87ffbd6b780c99e9c9225dc29ac850acb9dd32da6f0fd568b97fe388420"
+    "coverOf": "dc56c87ffbd6b780c99e9c9225dc29ac850acb9dd32da6f0fd568b97fe388420",
+    "official": true,
+    "vipOnly": true
 }

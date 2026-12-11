@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107468001",
     "name": "纸上竹马",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纸上竹马）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "153ca9da0b5b23fdd9df8b0659cda7b2e20abdd3cf522c7ce56c78ceb993f56b",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "153ca9da0b5b23fdd9df8b0659cda7b2e20abdd3cf522c7ce56c78ceb993f56b"
+    "coverOf": "153ca9da0b5b23fdd9df8b0659cda7b2e20abdd3cf522c7ce56c78ceb993f56b",
+    "official": true,
+    "vipOnly": true
 }

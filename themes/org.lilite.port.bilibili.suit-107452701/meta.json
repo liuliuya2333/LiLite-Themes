@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107452701",
     "name": "茶鸣拾贰律",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（茶鸣拾贰律、茶鸣拾贰律、茶鸣拾贰律、茶鸣拾贰律）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f31f22a4de7817eee3d7f8cf93eaea3f0733945273887f855b6e9b4a34391015",
@@ -18,5 +18,7 @@
         "dark": "#C6D7A3"
     },
     "hasPreview": true,
-    "coverOf": "f31f22a4de7817eee3d7f8cf93eaea3f0733945273887f855b6e9b4a34391015"
+    "coverOf": "f31f22a4de7817eee3d7f8cf93eaea3f0733945273887f855b6e9b4a34391015",
+    "official": true,
+    "vipOnly": true
 }

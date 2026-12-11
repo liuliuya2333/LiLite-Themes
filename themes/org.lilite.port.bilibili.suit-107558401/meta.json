@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107558401",
     "name": "黑白女仆漫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑白女仆漫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9399f7b3679d0fcfe5cfc7c808b5886758168757a1b35ff4c27f0f0097e142e9",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9399f7b3679d0fcfe5cfc7c808b5886758168757a1b35ff4c27f0f0097e142e9"
+    "coverOf": "9399f7b3679d0fcfe5cfc7c808b5886758168757a1b35ff4c27f0f0097e142e9",
+    "official": true,
+    "vipOnly": true
 }

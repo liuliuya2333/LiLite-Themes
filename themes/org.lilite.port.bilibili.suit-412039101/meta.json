@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-412039101",
     "name": "音无星花·地瓜五元一斤",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（地瓜六元一斤、地瓜五元一斤、地瓜八元一斤、地瓜五元一斤）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7a5ae9c54b0e22656a318c0d18b26e155f7a7451f49c78f2f61766b52df6396a",
@@ -18,5 +18,7 @@
         "dark": "#F5E084"
     },
     "hasPreview": true,
-    "coverOf": "7a5ae9c54b0e22656a318c0d18b26e155f7a7451f49c78f2f61766b52df6396a"
+    "coverOf": "7a5ae9c54b0e22656a318c0d18b26e155f7a7451f49c78f2f61766b52df6396a",
+    "official": true,
+    "vipOnly": true
 }

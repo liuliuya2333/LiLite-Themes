@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-33397",
     "name": "奈姬niki",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奈姬niki、奈姬niki、奈姬niki、奈姬niki）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4125c667eac570405eb7a66242261269cda08a149b335d83c4e720749568f076",
@@ -18,5 +18,7 @@
         "dark": "#89F0B2"
     },
     "hasPreview": true,
-    "coverOf": "4125c667eac570405eb7a66242261269cda08a149b335d83c4e720749568f076"
+    "coverOf": "4125c667eac570405eb7a66242261269cda08a149b335d83c4e720749568f076",
+    "official": true,
+    "vipOnly": true
 }

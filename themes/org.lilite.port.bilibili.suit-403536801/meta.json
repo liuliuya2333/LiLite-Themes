@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-403536801",
     "name": "马年大吉·放我一马",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（马年大吉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ce7d6c8b48b9659245d5028deac99a4629a22161e2fc5609ea1cc4e520080483",
@@ -18,5 +18,7 @@
         "dark": "#F5D784"
     },
     "hasPreview": true,
-    "coverOf": "ce7d6c8b48b9659245d5028deac99a4629a22161e2fc5609ea1cc4e520080483"
+    "coverOf": "ce7d6c8b48b9659245d5028deac99a4629a22161e2fc5609ea1cc4e520080483",
+    "official": true,
+    "vipOnly": true
 }

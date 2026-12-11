@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131746101",
     "name": "青早-草宇宙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（草宇宙-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b56ccbcebb9038f4cd617839061747b1d1694bfc9148a41603090831d459c1cd",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "b56ccbcebb9038f4cd617839061747b1d1694bfc9148a41603090831d459c1cd"
+    "coverOf": "b56ccbcebb9038f4cd617839061747b1d1694bfc9148a41603090831d459c1cd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223950801",
     "name": "捏到软柿子了",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（捏到软柿子了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7e416c07f821694ece787767a3783f8f49b34c0798e2bb4fd08b1546ef361e48",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "7e416c07f821694ece787767a3783f8f49b34c0798e2bb4fd08b1546ef361e48"
+    "coverOf": "7e416c07f821694ece787767a3783f8f49b34c0798e2bb4fd08b1546ef361e48",
+    "official": true,
+    "vipOnly": true
 }

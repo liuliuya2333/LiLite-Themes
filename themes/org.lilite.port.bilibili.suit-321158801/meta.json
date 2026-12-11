@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-321158801",
     "name": "晚安天使",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晚安天使）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "202397009ae6d6df4ba8f9b31a4f73e69d5d9cf165325f7cfaf898c3317ffbdf",
@@ -18,5 +18,7 @@
         "dark": "#D4C7A6"
     },
     "hasPreview": true,
-    "coverOf": "202397009ae6d6df4ba8f9b31a4f73e69d5d9cf165325f7cfaf898c3317ffbdf"
+    "coverOf": "202397009ae6d6df4ba8f9b31a4f73e69d5d9cf165325f7cfaf898c3317ffbdf",
+    "official": true,
+    "vipOnly": true
 }

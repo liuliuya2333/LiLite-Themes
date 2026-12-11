@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126530701",
     "name": "多肉小世界",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（多肉小世界）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c17abde65e5b5914789bcd60681496bdb7b9528daa9b3127568a077387f9a163",
@@ -18,5 +18,7 @@
         "dark": "#C2EA8F"
     },
     "hasPreview": true,
-    "coverOf": "c17abde65e5b5914789bcd60681496bdb7b9528daa9b3127568a077387f9a163"
+    "coverOf": "c17abde65e5b5914789bcd60681496bdb7b9528daa9b3127568a077387f9a163",
+    "official": true,
+    "vipOnly": true
 }

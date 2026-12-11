@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233751602",
     "name": "企鹅宝宝的雪人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（企鹅宝宝的雪人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4ba776a87034f5ffe93aa048372516fa60b16ff2e835d6b23cdd67022e56a4ec",
@@ -18,5 +18,7 @@
         "dark": "#ADBDCC"
     },
     "hasPreview": true,
-    "coverOf": "4ba776a87034f5ffe93aa048372516fa60b16ff2e835d6b23cdd67022e56a4ec"
+    "coverOf": "4ba776a87034f5ffe93aa048372516fa60b16ff2e835d6b23cdd67022e56a4ec",
+    "official": true,
+    "vipOnly": true
 }

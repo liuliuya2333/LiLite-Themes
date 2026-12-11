@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-331443401",
     "name": "冬日星星",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日星星1）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0e953324bb33b77abeb1d2da0cec79fea68cc0c3530b6467eeddc5b6dfe7a0f8",
@@ -18,5 +18,7 @@
         "dark": "#EFC18B"
     },
     "hasPreview": true,
-    "coverOf": "0e953324bb33b77abeb1d2da0cec79fea68cc0c3530b6467eeddc5b6dfe7a0f8"
+    "coverOf": "0e953324bb33b77abeb1d2da0cec79fea68cc0c3530b6467eeddc5b6dfe7a0f8",
+    "official": true,
+    "vipOnly": true
 }

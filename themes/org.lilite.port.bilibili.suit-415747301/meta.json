@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415747301",
     "name": "挞咪mibi回忆录",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（挞咪mibi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ebef34f9bbc0800cb83275c4f5e6712ecfd53b4622f52323d69eee53bd8625c",
@@ -18,5 +18,7 @@
         "dark": "#AC84F5"
     },
     "hasPreview": true,
-    "coverOf": "3ebef34f9bbc0800cb83275c4f5e6712ecfd53b4622f52323d69eee53bd8625c"
+    "coverOf": "3ebef34f9bbc0800cb83275c4f5e6712ecfd53b4622f52323d69eee53bd8625c",
+    "official": true,
+    "vipOnly": true
 }

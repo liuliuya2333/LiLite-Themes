@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108995-1",
     "name": "普罗糖·末后世界",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（普罗糖·末后世界、果糖收藏集·末后世界、果糖收藏集·末后世界、果糖收藏集·末后世界）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "52a641bd42d95e64bbebc3f78080f18d93c16f4378e20c0eb620fd73ac37572e",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "52a641bd42d95e64bbebc3f78080f18d93c16f4378e20c0eb620fd73ac37572e"
+    "coverOf": "52a641bd42d95e64bbebc3f78080f18d93c16f4378e20c0eb620fd73ac37572e",
+    "official": true,
+    "vipOnly": true
 }

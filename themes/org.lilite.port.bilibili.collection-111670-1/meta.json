@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111670-1",
     "name": "雪糕cheese·星罗棋布",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪糕cheese个性主题、雪糕cheese动态点赞、雪糕cheese加载动画、雪糕cheese进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "02609b5f11b060b03c08de080bfde4d678e889a759d4ae4a8f88e9d1273d9d0e",
@@ -18,5 +18,7 @@
         "dark": "#F59984"
     },
     "hasPreview": true,
-    "coverOf": "02609b5f11b060b03c08de080bfde4d678e889a759d4ae4a8f88e9d1273d9d0e"
+    "coverOf": "02609b5f11b060b03c08de080bfde4d678e889a759d4ae4a8f88e9d1273d9d0e",
+    "official": true,
+    "vipOnly": true
 }

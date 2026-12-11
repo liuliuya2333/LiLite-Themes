@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100671-1",
     "name": "夢冬oTo·百变狐狐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（百变狐狐·个性主题、梦冬动态点赞、梦冬加载动画、梦冬进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "baa162434542cbec2935430d4f6480d250b087e51287ef38c9f378eec18c154f",
@@ -18,5 +18,7 @@
         "dark": "#C4B8B5"
     },
     "hasPreview": true,
-    "coverOf": "baa162434542cbec2935430d4f6480d250b087e51287ef38c9f378eec18c154f"
+    "coverOf": "baa162434542cbec2935430d4f6480d250b087e51287ef38c9f378eec18c154f",
+    "official": true,
+    "vipOnly": true
 }

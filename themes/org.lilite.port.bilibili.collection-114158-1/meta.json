@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114158-1",
     "name": "野良神",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（野良神主题、野良神点赞、野良神加载、野良神进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d7d0d899e7930816b7e93965664da6e65bda3cfe89db9a00a7139b717632a729",
@@ -18,5 +18,7 @@
         "dark": "#E099B0"
     },
     "hasPreview": true,
-    "coverOf": "d7d0d899e7930816b7e93965664da6e65bda3cfe89db9a00a7139b717632a729"
+    "coverOf": "d7d0d899e7930816b7e93965664da6e65bda3cfe89db9a00a7139b717632a729",
+    "official": true,
+    "vipOnly": true
 }

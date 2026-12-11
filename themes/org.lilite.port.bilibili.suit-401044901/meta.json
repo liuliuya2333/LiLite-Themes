@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-401044901",
     "name": "是虾虾的契约书",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（加载中、虾虾的进度条、初见潮汐、动态点赞动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2ecfa016328b9aa70be3b377d7bff1d3d3bdfbf43d4ff105eaf60945c5f929b9",
@@ -18,5 +18,7 @@
         "dark": "#9C90E9"
     },
     "hasPreview": true,
-    "coverOf": "2ecfa016328b9aa70be3b377d7bff1d3d3bdfbf43d4ff105eaf60945c5f929b9"
+    "coverOf": "2ecfa016328b9aa70be3b377d7bff1d3d3bdfbf43d4ff105eaf60945c5f929b9",
+    "official": true,
+    "vipOnly": true
 }

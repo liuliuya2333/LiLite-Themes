@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113973-1",
     "name": "2026上海WF纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（WF）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "45134a7ff01e1cc28cfed488d37427880552987a849c7d544c07b2370eb17458",
@@ -18,5 +18,7 @@
         "dark": "#F7DBB5"
     },
     "hasPreview": true,
-    "coverOf": "45134a7ff01e1cc28cfed488d37427880552987a849c7d544c07b2370eb17458"
+    "coverOf": "45134a7ff01e1cc28cfed488d37427880552987a849c7d544c07b2370eb17458",
+    "official": true,
+    "vipOnly": true
 }

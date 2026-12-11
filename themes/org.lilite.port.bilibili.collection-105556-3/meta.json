@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105556-3",
     "name": "BLG信念不熄收藏集-BLG无畏契约 · BLG信念不熄点赞动画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BLG七周年点赞动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e1b274c3048c67f3dd1f2dea7db6d74eea76535f19f58c0c4728cec2b3fb346b",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:14:17Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

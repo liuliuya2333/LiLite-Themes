@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108540-1",
     "name": "一杆青空2025",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一杆青空、一杆青空2025动态点赞、一杆青空2025加载动画、一杆青空2025进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9df6830972eb7df7911f33fc9dc03f8366df6ea0038ec628993e2836de262512",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9df6830972eb7df7911f33fc9dc03f8366df6ea0038ec628993e2836de262512"
+    "coverOf": "9df6830972eb7df7911f33fc9dc03f8366df6ea0038ec628993e2836de262512",
+    "official": true,
+    "vipOnly": true
 }

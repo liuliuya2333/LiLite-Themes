@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-43802",
     "name": "2233人生百戏·白蛇传",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（人生百戏·白蛇传、2233人生百戏·白蛇传）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b758798a30dedc8917884e9d4f7d35d2817cd27dd170e44c2a8cea8e21a571ea",
@@ -18,5 +18,7 @@
         "dark": "#ED8CA8"
     },
     "hasPreview": true,
-    "coverOf": "b758798a30dedc8917884e9d4f7d35d2817cd27dd170e44c2a8cea8e21a571ea"
+    "coverOf": "b758798a30dedc8917884e9d4f7d35d2817cd27dd170e44c2a8cea8e21a571ea",
+    "official": true,
+    "vipOnly": true
 }

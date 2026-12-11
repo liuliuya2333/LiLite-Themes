@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112943501",
     "name": "魔法狐娘·沙滩排球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔法狐娘·沙滩排球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "23bed919245b12d13eb67aced93c5868603b4e63bc07422d8fadb4f9574a6fb0",
@@ -18,5 +18,7 @@
         "dark": "#F59684"
     },
     "hasPreview": true,
-    "coverOf": "23bed919245b12d13eb67aced93c5868603b4e63bc07422d8fadb4f9574a6fb0"
+    "coverOf": "23bed919245b12d13eb67aced93c5868603b4e63bc07422d8fadb4f9574a6fb0",
+    "official": true,
+    "vipOnly": true
 }

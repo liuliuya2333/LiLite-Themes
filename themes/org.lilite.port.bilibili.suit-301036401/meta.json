@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301036401",
     "name": "烤鱼子·四季相随",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（四季相随烤鱼下落、四季相随进度条、烤鱼子四季相随、四季相随烤鱼哎嘿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c3a79b71c58818e3ea9e394a2a0a4aae66d5af84b3006b259fd1b64ae9d348ce",
@@ -18,5 +18,7 @@
         "dark": "#F3F28A"
     },
     "hasPreview": true,
-    "coverOf": "c3a79b71c58818e3ea9e394a2a0a4aae66d5af84b3006b259fd1b64ae9d348ce"
+    "coverOf": "c3a79b71c58818e3ea9e394a2a0a4aae66d5af84b3006b259fd1b64ae9d348ce",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-47724",
     "name": "Tingus猪的选美",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Tingus、Tingus、Tingus1、Tingus猪的选美）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9007432254eafc28394dbb4c6753eacd915a69be17a470ac6e67b400a36edc56",
@@ -18,5 +18,7 @@
         "dark": "#F5F584"
     },
     "hasPreview": true,
-    "coverOf": "9007432254eafc28394dbb4c6753eacd915a69be17a470ac6e67b400a36edc56"
+    "coverOf": "9007432254eafc28394dbb4c6753eacd915a69be17a470ac6e67b400a36edc56",
+    "official": true,
+    "vipOnly": true
 }

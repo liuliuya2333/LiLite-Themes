@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-323757001",
     "name": "防风草Kazane",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（防风草Kazane、防风草Kazane、防风草Kazane、防风草Kazane）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "504b6283395a4eed9eb4d7f987ca2f6aff1fb82813ef9366f7f8bf794820fa54",
@@ -18,5 +18,7 @@
         "dark": "#D1F584"
     },
     "hasPreview": true,
-    "coverOf": "504b6283395a4eed9eb4d7f987ca2f6aff1fb82813ef9366f7f8bf794820fa54"
+    "coverOf": "504b6283395a4eed9eb4d7f987ca2f6aff1fb82813ef9366f7f8bf794820fa54",
+    "official": true,
+    "vipOnly": true
 }

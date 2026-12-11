@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-310848401",
     "name": "温馨午后",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（温馨午后）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "96351c449de04ebf2321906c2218c55f66b7bd6e6c00148a8364edc61657b6ad",
@@ -18,5 +18,7 @@
         "dark": "#F3B186"
     },
     "hasPreview": true,
-    "coverOf": "96351c449de04ebf2321906c2218c55f66b7bd6e6c00148a8364edc61657b6ad"
+    "coverOf": "96351c449de04ebf2321906c2218c55f66b7bd6e6c00148a8364edc61657b6ad",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5957",
     "name": "小希小桃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小希小桃、小希小桃、小希小桃、小希小桃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d110c8eefe6cb838e61be1f74a6752f432930bc9469aa02c08b0f2071dc52fd2",
@@ -18,5 +18,7 @@
         "dark": "#E09AA6"
     },
     "hasPreview": true,
-    "coverOf": "d110c8eefe6cb838e61be1f74a6752f432930bc9469aa02c08b0f2071dc52fd2"
+    "coverOf": "d110c8eefe6cb838e61be1f74a6752f432930bc9469aa02c08b0f2071dc52fd2",
+    "official": true,
+    "vipOnly": true
 }

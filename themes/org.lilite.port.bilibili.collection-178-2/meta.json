@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-178-2",
     "name": "红蓝巴萨-新赛季征程 · 点赞＆加载＆进度条＆个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（红蓝巴萨主题、红蓝巴萨进度条、红蓝巴萨加载动画、红蓝巴萨动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0209a13a8d1bbbe5a9ab882ae29505f2ec41f269cf5f434187cc09824f7878c4",
@@ -18,5 +18,7 @@
         "dark": "#F4F584"
     },
     "hasPreview": true,
-    "coverOf": "0209a13a8d1bbbe5a9ab882ae29505f2ec41f269cf5f434187cc09824f7878c4"
+    "coverOf": "0209a13a8d1bbbe5a9ab882ae29505f2ec41f269cf5f434187cc09824f7878c4",
+    "official": true,
+    "vipOnly": true
 }

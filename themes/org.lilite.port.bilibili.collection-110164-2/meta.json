@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110164-2",
     "name": "小满的流浪日记 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小满的流浪日记、小满的流浪日记、小满的流浪日记、小满的流浪日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b9180e9dc19fbbf1f692d084b5c98cbbf03abf31055db58f1761bfd79dccfab8",
@@ -18,5 +18,7 @@
         "dark": "#F584D1"
     },
     "hasPreview": true,
-    "coverOf": "b9180e9dc19fbbf1f692d084b5c98cbbf03abf31055db58f1761bfd79dccfab8"
+    "coverOf": "b9180e9dc19fbbf1f692d084b5c98cbbf03abf31055db58f1761bfd79dccfab8",
+    "official": true,
+    "vipOnly": true
 }

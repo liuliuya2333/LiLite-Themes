@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302662801",
     "name": "小毛球2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小毛球2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5fdbb6d815fe1a622599a04e04661a3008f19eae127e8812d8904a2d5d8aa10c",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "5fdbb6d815fe1a622599a04e04661a3008f19eae127e8812d8904a2d5d8aa10c"
+    "coverOf": "5fdbb6d815fe1a622599a04e04661a3008f19eae127e8812d8904a2d5d8aa10c",
+    "official": true,
+    "vipOnly": true
 }

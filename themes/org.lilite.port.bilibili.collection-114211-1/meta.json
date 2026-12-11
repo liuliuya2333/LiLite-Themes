@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114211-1",
     "name": "吉小8与吉美",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吉小8与吉美、吉小8与吉美、吉小8与吉美、吉小8与吉美）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cfd8c735ec42e4d5497cb1aa39b3768e3287d0692f7107852d5523013aafd499",
@@ -18,5 +18,7 @@
         "dark": "#9C84F5"
     },
     "hasPreview": true,
-    "coverOf": "cfd8c735ec42e4d5497cb1aa39b3768e3287d0692f7107852d5523013aafd499"
+    "coverOf": "cfd8c735ec42e4d5497cb1aa39b3768e3287d0692f7107852d5523013aafd499",
+    "official": true,
+    "vipOnly": true
 }

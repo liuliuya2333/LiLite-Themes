@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100564-1",
     "name": "织月黛黛收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（见习爱神个性主题、见习爱神动态点赞、见习爱神加载动画、见习爱神进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d6dd00e59f6947b6f97d5194a808bd23df4f4763954256526a3d9f4cff912b19",
@@ -18,5 +18,7 @@
         "dark": "#C1B9BB"
     },
     "hasPreview": true,
-    "coverOf": "d6dd00e59f6947b6f97d5194a808bd23df4f4763954256526a3d9f4cff912b19"
+    "coverOf": "d6dd00e59f6947b6f97d5194a808bd23df4f4763954256526a3d9f4cff912b19",
+    "official": true,
+    "vipOnly": true
 }

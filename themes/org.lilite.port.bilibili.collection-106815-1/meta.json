@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106815-1",
     "name": "紫氯氯",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（紫氯氯个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "63136d84d635b31fee1e609703417093347ed3289ec10ed0ac776a2f8c6f6b7c",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "63136d84d635b31fee1e609703417093347ed3289ec10ed0ac776a2f8c6f6b7c"
+    "coverOf": "63136d84d635b31fee1e609703417093347ed3289ec10ed0ac776a2f8c6f6b7c",
+    "official": true,
+    "vipOnly": true
 }

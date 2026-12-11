@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111726-1",
     "name": "绮想花语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（菠菜花个性主题、菠菜花花怪点赞动画、菠菜花加载动画、菠菜花进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "03d9dceaef86df32c65ba4c517a9a00de34869a30e94fc58c48b566ef8e8998f",
@@ -18,5 +18,7 @@
         "dark": "#F584AD"
     },
     "hasPreview": true,
-    "coverOf": "03d9dceaef86df32c65ba4c517a9a00de34869a30e94fc58c48b566ef8e8998f"
+    "coverOf": "03d9dceaef86df32c65ba4c517a9a00de34869a30e94fc58c48b566ef8e8998f",
+    "official": true,
+    "vipOnly": true
 }

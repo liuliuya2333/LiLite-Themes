@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107993-1",
     "name": "宫濑真寻东方集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（风舞早苗录、风舞早苗录、风舞早苗录、风舞早苗录）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9db5a192e71bc161d78d23223fddb6d7cf1433db1b47c4d892da3748c597c351",
@@ -18,5 +18,7 @@
         "dark": "#B6E495"
     },
     "hasPreview": true,
-    "coverOf": "9db5a192e71bc161d78d23223fddb6d7cf1433db1b47c4d892da3748c597c351"
+    "coverOf": "9db5a192e71bc161d78d23223fddb6d7cf1433db1b47c4d892da3748c597c351",
+    "official": true,
+    "vipOnly": true
 }

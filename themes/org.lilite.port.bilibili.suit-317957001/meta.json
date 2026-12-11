@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-317957001",
     "name": "碧月狐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（碧月狐、碧月狐、碧月狐、碧月狐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6968a49ced9c63bac11ea90cf7cb7d55be65d3c7765da19c5cd8d29d61672680",
@@ -18,5 +18,7 @@
         "dark": "#849FF5"
     },
     "hasPreview": true,
-    "coverOf": "6968a49ced9c63bac11ea90cf7cb7d55be65d3c7765da19c5cd8d29d61672680"
+    "coverOf": "6968a49ced9c63bac11ea90cf7cb7d55be65d3c7765da19c5cd8d29d61672680",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115059-1",
     "name": "苏米米·巨大宝箱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（苏米米·巨大宝箱、巨大宝箱点赞、巨大宝箱 加载、苏米米·巨大宝箱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2388a5713c2b8f8e58920535d707de27c8fcc65ca87bfec031ba2329964bcff1",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "2388a5713c2b8f8e58920535d707de27c8fcc65ca87bfec031ba2329964bcff1"
+    "coverOf": "2388a5713c2b8f8e58920535d707de27c8fcc65ca87bfec031ba2329964bcff1",
+    "official": true,
+    "vipOnly": true
 }

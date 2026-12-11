@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211452801",
     "name": "天堂或地狱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天堂或地狱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a8c84c7a7677f49700a63c55da518e771c7d2220bd0339ebc013c81889defe74",
@@ -18,5 +18,7 @@
         "dark": "#F5C085"
     },
     "hasPreview": true,
-    "coverOf": "a8c84c7a7677f49700a63c55da518e771c7d2220bd0339ebc013c81889defe74"
+    "coverOf": "a8c84c7a7677f49700a63c55da518e771c7d2220bd0339ebc013c81889defe74",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118748901",
     "name": "幸运塔罗星 摩羯座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幸运塔罗星 摩羯座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8791d80971f9c93154800ba40245e48d516822023891d17c645a2f070b34782a",
@@ -18,5 +18,7 @@
         "dark": "#FDE9EF"
     },
     "hasPreview": true,
-    "coverOf": "8791d80971f9c93154800ba40245e48d516822023891d17c645a2f070b34782a"
+    "coverOf": "8791d80971f9c93154800ba40245e48d516822023891d17c645a2f070b34782a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100231-1",
     "name": "喜羊羊与灰太狼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喜羊羊与灰太狼动画、小灰灰、喜羊羊与灰太狼动画、喜羊羊与灰太狼动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c9ad516b96cf6496ba73965633795f77e65cf47e94f5a709cb42a663a3d5f0c2",
@@ -18,5 +18,7 @@
         "dark": "#BAEB8E"
     },
     "hasPreview": true,
-    "coverOf": "c9ad516b96cf6496ba73965633795f77e65cf47e94f5a709cb42a663a3d5f0c2"
+    "coverOf": "c9ad516b96cf6496ba73965633795f77e65cf47e94f5a709cb42a663a3d5f0c2",
+    "official": true,
+    "vipOnly": true
 }

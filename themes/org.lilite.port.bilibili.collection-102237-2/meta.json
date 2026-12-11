@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102237-2",
     "name": "星空列车与白的旅行收藏集 · 星空列车与白的旅行加载动画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星空列车与白的旅行加载动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fb4b3daafc957d9cd090df52db6224158cbba20f7acc982a9c7f0bbd3b532e95",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:19:24Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-311548101",
     "name": "绮梦全知羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绮梦全知羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e01e6e8ba854a1a46b936d0a117c52b5a71a41bb46000ebb14293020b5e6fbc3",
@@ -18,5 +18,7 @@
         "dark": "#D3A1D8"
     },
     "hasPreview": true,
-    "coverOf": "e01e6e8ba854a1a46b936d0a117c52b5a71a41bb46000ebb14293020b5e6fbc3"
+    "coverOf": "e01e6e8ba854a1a46b936d0a117c52b5a71a41bb46000ebb14293020b5e6fbc3",
+    "official": true,
+    "vipOnly": true
 }

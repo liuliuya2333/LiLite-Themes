@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108154701",
     "name": "瓦尔基里",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（瓦尔基里）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f474052dde304a3d1d74477a500a8d9ea424864e5f87d89565707c1079dad896",
@@ -18,5 +18,7 @@
         "dark": "#CAAAD0"
     },
     "hasPreview": true,
-    "coverOf": "f474052dde304a3d1d74477a500a8d9ea424864e5f87d89565707c1079dad896"
+    "coverOf": "f474052dde304a3d1d74477a500a8d9ea424864e5f87d89565707c1079dad896",
+    "official": true,
+    "vipOnly": true
 }

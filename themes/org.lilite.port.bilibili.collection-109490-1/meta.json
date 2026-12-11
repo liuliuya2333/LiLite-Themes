@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109490-1",
     "name": "kaka新星·猫绒陷阱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（kaka新星、kaka新星·动态点赞、kaka新星·加载动画、kaka新星·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2d4c76fe4164195cf6838920493b39315556379070fc4d4f05899e2ccd9dbfab",
@@ -18,5 +18,7 @@
         "dark": "#C984F5"
     },
     "hasPreview": true,
-    "coverOf": "2d4c76fe4164195cf6838920493b39315556379070fc4d4f05899e2ccd9dbfab"
+    "coverOf": "2d4c76fe4164195cf6838920493b39315556379070fc4d4f05899e2ccd9dbfab",
+    "official": true,
+    "vipOnly": true
 }

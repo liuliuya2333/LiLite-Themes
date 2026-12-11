@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100197-1",
     "name": "艾尔莎_Channel收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾尔莎收藏集、艾尔莎收藏集、艾尔莎收藏集、艾尔莎收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "43eba25bab8c90624228bbfd1be1b0f12bd8530dac01ded459ec6f9014772b07",
@@ -18,5 +18,7 @@
         "dark": "#BFBABA"
     },
     "hasPreview": true,
-    "coverOf": "43eba25bab8c90624228bbfd1be1b0f12bd8530dac01ded459ec6f9014772b07"
+    "coverOf": "43eba25bab8c90624228bbfd1be1b0f12bd8530dac01ded459ec6f9014772b07",
+    "official": true,
+    "vipOnly": true
 }

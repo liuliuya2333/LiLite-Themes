@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107329601",
     "name": "复古猫耳少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（复古猫耳少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cfb56771e984ce4d2608be599ebf3bf08b65b53afe033ece246b52dd4d790fb3",
@@ -18,5 +18,7 @@
         "dark": "#F58493"
     },
     "hasPreview": true,
-    "coverOf": "cfb56771e984ce4d2608be599ebf3bf08b65b53afe033ece246b52dd4d790fb3"
+    "coverOf": "cfb56771e984ce4d2608be599ebf3bf08b65b53afe033ece246b52dd4d790fb3",
+    "official": true,
+    "vipOnly": true
 }

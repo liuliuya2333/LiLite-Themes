@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-433656701",
     "name": "日蚀启示录",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（日蚀牧师白昼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d63d15d0b6b064dcc6126ef8387125adc6269cf065dba1a83c7a3a9b859b858a",
@@ -18,5 +18,7 @@
         "dark": "#ECF584"
     },
     "hasPreview": true,
-    "coverOf": "d63d15d0b6b064dcc6126ef8387125adc6269cf065dba1a83c7a3a9b859b858a"
+    "coverOf": "d63d15d0b6b064dcc6126ef8387125adc6269cf065dba1a83c7a3a9b859b858a",
+    "official": true,
+    "vipOnly": true
 }

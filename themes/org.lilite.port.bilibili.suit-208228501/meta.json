@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208228501",
     "name": "呆呆蝾螈",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呆呆蝾螈）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b97d80015825bdc4bccf569365d3fb739b213fd0b41432cca183608d7c1014f",
@@ -18,5 +18,7 @@
         "dark": "#F9FCD5"
     },
     "hasPreview": true,
-    "coverOf": "2b97d80015825bdc4bccf569365d3fb739b213fd0b41432cca183608d7c1014f"
+    "coverOf": "2b97d80015825bdc4bccf569365d3fb739b213fd0b41432cca183608d7c1014f",
+    "official": true,
+    "vipOnly": true
 }

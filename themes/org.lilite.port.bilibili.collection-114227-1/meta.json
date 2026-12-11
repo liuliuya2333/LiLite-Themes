@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114227-1",
     "name": "千界万象 因果轮回",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（千界万象、千界万象 动态点赞、千界万象 加载动画、千界万象）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1475992eeccb3b115efce886d85c7fdcad1ce6300a858e49dedeb51ff293d5e8",
@@ -18,5 +18,7 @@
         "dark": "#F5DC84"
     },
     "hasPreview": true,
-    "coverOf": "1475992eeccb3b115efce886d85c7fdcad1ce6300a858e49dedeb51ff293d5e8"
+    "coverOf": "1475992eeccb3b115efce886d85c7fdcad1ce6300a858e49dedeb51ff293d5e8",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110678-1",
     "name": "战双帕弥什·漫旅纪行",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（战双帕弥什·漫旅纪行、战双帕弥什·漫旅纪行、战双帕弥什·漫旅纪行、战双帕弥什·漫旅纪行）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5ba91fa4914f3226719c25797e47c717e888a980bca98a91bb465a54caea9bc0",
@@ -18,5 +18,7 @@
         "dark": "#BACFAB"
     },
     "hasPreview": true,
-    "coverOf": "5ba91fa4914f3226719c25797e47c717e888a980bca98a91bb465a54caea9bc0"
+    "coverOf": "5ba91fa4914f3226719c25797e47c717e888a980bca98a91bb465a54caea9bc0",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106691-1",
     "name": "豆梓Dora梓属于你",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梓属于你）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "77e9a39e48c13f8dd14dfb61d7ceca7968fa3582ec3f0bd331910a5bba06d750",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "77e9a39e48c13f8dd14dfb61d7ceca7968fa3582ec3f0bd331910a5bba06d750"
+    "coverOf": "77e9a39e48c13f8dd14dfb61d7ceca7968fa3582ec3f0bd331910a5bba06d750",
+    "official": true,
+    "vipOnly": true
 }

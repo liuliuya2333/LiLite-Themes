@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-34151",
     "name": "异想少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（异想少女、异想少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ab723f27f7f20962ac1bae96a9723c3b1144a5d51b6e472476e71cb1dc2b6cce",
@@ -18,5 +18,7 @@
         "dark": "#E9E9E9"
     },
     "hasPreview": true,
-    "coverOf": "ab723f27f7f20962ac1bae96a9723c3b1144a5d51b6e472476e71cb1dc2b6cce"
+    "coverOf": "ab723f27f7f20962ac1bae96a9723c3b1144a5d51b6e472476e71cb1dc2b6cce",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211766501",
     "name": "童话里的小动物",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（童话里的小动物）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "787d6e58b6ed0e48969261786b4627ef2996099631dfec7195c6650e9806568c",
@@ -18,5 +18,7 @@
         "dark": "#8A96EF"
     },
     "hasPreview": true,
-    "coverOf": "787d6e58b6ed0e48969261786b4627ef2996099631dfec7195c6650e9806568c"
+    "coverOf": "787d6e58b6ed0e48969261786b4627ef2996099631dfec7195c6650e9806568c",
+    "official": true,
+    "vipOnly": true
 }

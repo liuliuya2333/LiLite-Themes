@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106851001",
     "name": "Lirin兔耳娘 夏日限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Lirin兔耳娘 夏日限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "92de8920d204b83b2b95b88a56fb0551339f1928f0b28070578b7da77eb3bc98",
@@ -18,5 +18,7 @@
         "dark": "#EB8EA3"
     },
     "hasPreview": true,
-    "coverOf": "92de8920d204b83b2b95b88a56fb0551339f1928f0b28070578b7da77eb3bc98"
+    "coverOf": "92de8920d204b83b2b95b88a56fb0551339f1928f0b28070578b7da77eb3bc98",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432202001",
     "name": "美术生的调色盘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（美术生调色盘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1dc54e9218e7884b714c9c1c4870ac798949af41a987950f182d472239fe8571",
@@ -18,5 +18,7 @@
         "dark": "#84AEF5"
     },
     "hasPreview": true,
-    "coverOf": "1dc54e9218e7884b714c9c1c4870ac798949af41a987950f182d472239fe8571"
+    "coverOf": "1dc54e9218e7884b714c9c1c4870ac798949af41a987950f182d472239fe8571",
+    "official": true,
+    "vipOnly": true
 }

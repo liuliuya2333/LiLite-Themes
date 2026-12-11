@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208133201",
     "name": "企鹅带带北极熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（北极熊个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c6d8484bdc7ecb0fc7d7c263d8cac8170ade907334ddefa033259e5fc4f8d71d",
@@ -18,5 +18,7 @@
         "dark": "#87B0F2"
     },
     "hasPreview": true,
-    "coverOf": "c6d8484bdc7ecb0fc7d7c263d8cac8170ade907334ddefa033259e5fc4f8d71d"
+    "coverOf": "c6d8484bdc7ecb0fc7d7c263d8cac8170ade907334ddefa033259e5fc4f8d71d",
+    "official": true,
+    "vipOnly": true
 }

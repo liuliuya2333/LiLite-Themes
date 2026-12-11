@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103549-1",
     "name": "随一Suiii收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（随一个性主题、随一动态点赞、随一加载动画、随一进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "14eeac45b477e9643f477ef4756221de2b790033b98855bcac0b9aca36c4486f",
@@ -18,5 +18,7 @@
         "dark": "#B89CDE"
     },
     "hasPreview": true,
-    "coverOf": "14eeac45b477e9643f477ef4756221de2b790033b98855bcac0b9aca36c4486f"
+    "coverOf": "14eeac45b477e9643f477ef4756221de2b790033b98855bcac0b9aca36c4486f",
+    "official": true,
+    "vipOnly": true
 }

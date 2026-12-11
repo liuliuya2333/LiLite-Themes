@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-420007701",
     "name": "亚伯汗个性装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（亚伯汗粉丝个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1434ef3a5a29b7e254e2fce6311acc2ca6ba325ccdc3f01a05460077f9b44955",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "1434ef3a5a29b7e254e2fce6311acc2ca6ba325ccdc3f01a05460077f9b44955"
+    "coverOf": "1434ef3a5a29b7e254e2fce6311acc2ca6ba325ccdc3f01a05460077f9b44955",
+    "official": true,
+    "vipOnly": true
 }

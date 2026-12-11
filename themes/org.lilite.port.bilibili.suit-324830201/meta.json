@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-324830201",
     "name": "开奶瓶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（开奶瓶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d613fb84f1a7806ee747fa30b252ea63c2d40a1db024a743cd9da2af4d031421",
@@ -18,5 +18,7 @@
         "dark": "#F1CA89"
     },
     "hasPreview": true,
-    "coverOf": "d613fb84f1a7806ee747fa30b252ea63c2d40a1db024a743cd9da2af4d031421"
+    "coverOf": "d613fb84f1a7806ee747fa30b252ea63c2d40a1db024a743cd9da2af4d031421",
+    "official": true,
+    "vipOnly": true
 }

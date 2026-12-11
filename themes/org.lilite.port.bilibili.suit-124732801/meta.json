@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124732801",
     "name": "熊守夕子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（熊守夕子-加载动画、熊守夕子-进度条、熊守夕子、熊守夕子-动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "279b76b3a302258dc593d9ce8be3d2399226e8d33a8e23c1b90779339a690dfe",
@@ -18,5 +18,7 @@
         "dark": "#E496A0"
     },
     "hasPreview": true,
-    "coverOf": "279b76b3a302258dc593d9ce8be3d2399226e8d33a8e23c1b90779339a690dfe"
+    "coverOf": "279b76b3a302258dc593d9ce8be3d2399226e8d33a8e23c1b90779339a690dfe",
+    "official": true,
+    "vipOnly": true
 }

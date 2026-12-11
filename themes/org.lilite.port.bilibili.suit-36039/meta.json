@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-36039",
     "name": "喜羊羊·筐出未来",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喜羊羊·筐出未来、喜羊羊·筐出未来、喜羊羊·筐出未来、喜羊羊·筐出未来）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1174db59122a7bcab700b35da7c89107f041563b2f6456ab941e2df68ca0651",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "d1174db59122a7bcab700b35da7c89107f041563b2f6456ab941e2df68ca0651"
+    "coverOf": "d1174db59122a7bcab700b35da7c89107f041563b2f6456ab941e2df68ca0651",
+    "official": true,
+    "vipOnly": true
 }

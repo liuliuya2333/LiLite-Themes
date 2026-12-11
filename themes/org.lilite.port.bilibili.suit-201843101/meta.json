@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201843101",
     "name": "想不长肉的喵小泽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喵小泽加载动画、喵小泽、喵小泽、喵小泽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "752238672c1e7c34c6c7cd182114c5d992e9415950ff1b14ac6287be105d7974",
@@ -18,5 +18,7 @@
         "dark": "#F5DF84"
     },
     "hasPreview": true,
-    "coverOf": "752238672c1e7c34c6c7cd182114c5d992e9415950ff1b14ac6287be105d7974"
+    "coverOf": "752238672c1e7c34c6c7cd182114c5d992e9415950ff1b14ac6287be105d7974",
+    "official": true,
+    "vipOnly": true
 }

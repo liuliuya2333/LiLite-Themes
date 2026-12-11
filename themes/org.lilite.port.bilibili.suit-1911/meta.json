@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-1911",
     "name": "泠鸢yousa个性装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（泠鸢yousa、泠鸢yousa）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1c9bcfb1b889c6cada8022b45f0f7f8c78b7c8c483bd1544d853d7369f0d4b2f",
@@ -18,5 +18,7 @@
         "dark": "#F5AF84"
     },
     "hasPreview": true,
-    "coverOf": "1c9bcfb1b889c6cada8022b45f0f7f8c78b7c8c483bd1544d853d7369f0d4b2f"
+    "coverOf": "1c9bcfb1b889c6cada8022b45f0f7f8c78b7c8c483bd1544d853d7369f0d4b2f",
+    "official": true,
+    "vipOnly": true
 }

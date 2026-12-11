@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114315-1",
     "name": "伽蓝KING-松月川收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（千夜万象、千夜万象、千夜万象、千夜万象）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6932e1a9d9455202f143f66471c7bacde882cdd9efb30f128d5c6d5036849df8",
@@ -18,5 +18,7 @@
         "dark": "#A0F7F6"
     },
     "hasPreview": true,
-    "coverOf": "6932e1a9d9455202f143f66471c7bacde882cdd9efb30f128d5c6d5036849df8"
+    "coverOf": "6932e1a9d9455202f143f66471c7bacde882cdd9efb30f128d5c6d5036849df8",
+    "official": true,
+    "vipOnly": true
 }

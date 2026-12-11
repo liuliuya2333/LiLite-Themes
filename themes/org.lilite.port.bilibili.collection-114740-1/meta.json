@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114740-1",
     "name": "机动战士Gundam GQuuuuuuX",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Gundam GQuuuuuuX、GQX点赞、GQX加载、GQX进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "998677cdbd7381a84e16bf05b34e0a747798f15c091d0eaa0b40cc4d68d90fee",
@@ -18,5 +18,7 @@
         "dark": "#ECF584"
     },
     "hasPreview": true,
-    "coverOf": "998677cdbd7381a84e16bf05b34e0a747798f15c091d0eaa0b40cc4d68d90fee"
+    "coverOf": "998677cdbd7381a84e16bf05b34e0a747798f15c091d0eaa0b40cc4d68d90fee",
+    "official": true,
+    "vipOnly": true
 }

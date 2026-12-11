@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110083-1",
     "name": "灵笼-玛娜之下",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烬土群像、乌兰麦朵雀跃、马克·后坐力、冉冰·雏菊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c5f749446b923ee30bcc02288c5addaf84a1b69982609ee62f2eac7757566c58",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "c5f749446b923ee30bcc02288c5addaf84a1b69982609ee62f2eac7757566c58"
+    "coverOf": "c5f749446b923ee30bcc02288c5addaf84a1b69982609ee62f2eac7757566c58",
+    "official": true,
+    "vipOnly": true
 }

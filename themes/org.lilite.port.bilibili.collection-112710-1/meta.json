@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112710-1",
     "name": "鸽一品·鸽星幻想集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸽星幻想集、鸽星幻想集、鸽星幻想集、鸽星幻想集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5b1875d57006c76f856d6d5101f8d0f18c1ace0abd843155920246965be22449",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "5b1875d57006c76f856d6d5101f8d0f18c1ace0abd843155920246965be22449"
+    "coverOf": "5b1875d57006c76f856d6d5101f8d0f18c1ace0abd843155920246965be22449",
+    "official": true,
+    "vipOnly": true
 }

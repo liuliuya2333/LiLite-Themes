@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109759-1",
     "name": "alt·SPECTRUM7限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（all light主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5d4891b675b4441023baaf8f2984088099b7b10344052ace6f61665498ee9fd1",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "5d4891b675b4441023baaf8f2984088099b7b10344052ace6f61665498ee9fd1"
+    "coverOf": "5d4891b675b4441023baaf8f2984088099b7b10344052ace6f61665498ee9fd1",
+    "official": true,
+    "vipOnly": true
 }

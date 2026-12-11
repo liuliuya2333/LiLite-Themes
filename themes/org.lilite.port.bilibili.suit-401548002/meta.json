@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-401548002",
     "name": "马上有钱小黑猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（马上有钱小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "49324eb30005224253070140d97a6910fa9a68048e44ee8cded22cbfb7a66c94",
@@ -18,5 +18,7 @@
         "dark": "#EE8C8C"
     },
     "hasPreview": true,
-    "coverOf": "49324eb30005224253070140d97a6910fa9a68048e44ee8cded22cbfb7a66c94"
+    "coverOf": "49324eb30005224253070140d97a6910fa9a68048e44ee8cded22cbfb7a66c94",
+    "official": true,
+    "vipOnly": true
 }

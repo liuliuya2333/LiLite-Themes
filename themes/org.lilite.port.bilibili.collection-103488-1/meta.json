@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103488-1",
     "name": "罗塞菈Rosella收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏夜幻梦-个性主题-新、夏夜幻梦-动态点赞、夏夜幻梦-加载动画、夏夜幻梦-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b808010973d4bddf300b33eb84a68aeb2e2800ae74b8366b33f907bf43fea276",
@@ -18,5 +18,7 @@
         "dark": "#D6A3CE"
     },
     "hasPreview": true,
-    "coverOf": "b808010973d4bddf300b33eb84a68aeb2e2800ae74b8366b33f907bf43fea276"
+    "coverOf": "b808010973d4bddf300b33eb84a68aeb2e2800ae74b8366b33f907bf43fea276",
+    "official": true,
+    "vipOnly": true
 }

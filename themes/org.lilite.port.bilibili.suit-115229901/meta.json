@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115229901",
     "name": "小黄豆3.0 怪味豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小黄豆3.0 怪味豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c28434ca47d9c572b10a9f4e6485ca6cd76a4824d6baaed01d8cbfe4abd6e908",
@@ -18,5 +18,7 @@
         "dark": "#F5A684"
     },
     "hasPreview": true,
-    "coverOf": "c28434ca47d9c572b10a9f4e6485ca6cd76a4824d6baaed01d8cbfe4abd6e908"
+    "coverOf": "c28434ca47d9c572b10a9f4e6485ca6cd76a4824d6baaed01d8cbfe4abd6e908",
+    "official": true,
+    "vipOnly": true
 }

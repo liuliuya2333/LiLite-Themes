@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223248001",
     "name": "捏碳小剧场",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（捏碳小剧场、捏碳小剧场、捏碳小剧场、捏碳小剧场）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f442ef9c43a7af2de40cf62a4eaa43027e9a2787dc67a4c2635df10c849fc9bb",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "f442ef9c43a7af2de40cf62a4eaa43027e9a2787dc67a4c2635df10c849fc9bb"
+    "coverOf": "f442ef9c43a7af2de40cf62a4eaa43027e9a2787dc67a4c2635df10c849fc9bb",
+    "official": true,
+    "vipOnly": true
 }

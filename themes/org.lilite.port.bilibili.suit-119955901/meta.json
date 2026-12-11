@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119955901",
     "name": "盐咪yami",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（盐咪yami）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "41875a3a80dd463b0409034d4e941a3d7ca4ce1b54afb46e88ee0c50e05c2539",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "41875a3a80dd463b0409034d4e941a3d7ca4ce1b54afb46e88ee0c50e05c2539"
+    "coverOf": "41875a3a80dd463b0409034d4e941a3d7ca4ce1b54afb46e88ee0c50e05c2539",
+    "official": true,
+    "vipOnly": true
 }

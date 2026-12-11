@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135354001",
     "name": "圣诞蜜桃猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞蜜桃猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "749753249cdca5b1d7e342cb3903d601a4993cf4aead4eef388a6c50a7246f73",
@@ -18,5 +18,7 @@
         "dark": "#F8E9AC"
     },
     "hasPreview": true,
-    "coverOf": "749753249cdca5b1d7e342cb3903d601a4993cf4aead4eef388a6c50a7246f73"
+    "coverOf": "749753249cdca5b1d7e342cb3903d601a4993cf4aead4eef388a6c50a7246f73",
+    "official": true,
+    "vipOnly": true
 }

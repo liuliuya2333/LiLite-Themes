@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105107-1",
     "name": "干杯！2024最美的夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（干杯跨晚主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d7ef4eaadc352b60e5e7419443456cc1125afc35bb539c9fafcc53ac2abc9bca",
@@ -18,5 +18,7 @@
         "dark": "#F4F584"
     },
     "hasPreview": true,
-    "coverOf": "d7ef4eaadc352b60e5e7419443456cc1125afc35bb539c9fafcc53ac2abc9bca"
+    "coverOf": "d7ef4eaadc352b60e5e7419443456cc1125afc35bb539c9fafcc53ac2abc9bca",
+    "official": true,
+    "vipOnly": true
 }

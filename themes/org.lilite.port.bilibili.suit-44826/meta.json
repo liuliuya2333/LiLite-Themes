@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-44826",
     "name": "Yommyko",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Yommyko、Yommyko、Yommyko1、Yommyko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f8ae1c8f70deaee29a0aab399dae72d1c6fb35d9cdb1783248b5f5960fa795f",
@@ -18,5 +18,7 @@
         "dark": "#FDF8E5"
     },
     "hasPreview": true,
-    "coverOf": "8f8ae1c8f70deaee29a0aab399dae72d1c6fb35d9cdb1783248b5f5960fa795f"
+    "coverOf": "8f8ae1c8f70deaee29a0aab399dae72d1c6fb35d9cdb1783248b5f5960fa795f",
+    "official": true,
+    "vipOnly": true
 }

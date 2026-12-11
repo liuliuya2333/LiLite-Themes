@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-136-4",
     "name": "普通小狗-千禧回忆 · 普通小狗·纪念邮册 点赞＆加载＆进度条＆主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（普通小狗·纪念邮册、普通小狗·纪念邮册、普通小狗·纪念邮册）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4410f2336956f54aca3f89af66a8835020d091dbd7b1c7ffb97887295d4ab944",
@@ -18,5 +18,7 @@
         "dark": "#E496A5"
     },
     "hasPreview": true,
-    "coverOf": "4410f2336956f54aca3f89af66a8835020d091dbd7b1c7ffb97887295d4ab944"
+    "coverOf": "4410f2336956f54aca3f89af66a8835020d091dbd7b1c7ffb97887295d4ab944",
+    "official": true,
+    "vipOnly": true
 }

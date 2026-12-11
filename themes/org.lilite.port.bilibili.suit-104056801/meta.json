@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104056801",
     "name": "周末小狼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（周末小狼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b7e60eafef1c51437f883bf573169296dd3cdf4fded4a873ee601ec98549145e",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "b7e60eafef1c51437f883bf573169296dd3cdf4fded4a873ee601ec98549145e"
+    "coverOf": "b7e60eafef1c51437f883bf573169296dd3cdf4fded4a873ee601ec98549145e",
+    "official": true,
+    "vipOnly": true
 }

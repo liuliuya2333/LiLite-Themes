@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106153-1",
     "name": "夢冬oTo·入夢",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦冬的个性主题、梦冬的动态点赞、梦冬的加载动画、梦冬的进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1cf47edb705cbc2334e151655fc39e4748dfe58f207a8798bb07d0656c3080e",
@@ -18,5 +18,7 @@
         "dark": "#92B5E8"
     },
     "hasPreview": true,
-    "coverOf": "d1cf47edb705cbc2334e151655fc39e4748dfe58f207a8798bb07d0656c3080e"
+    "coverOf": "d1cf47edb705cbc2334e151655fc39e4748dfe58f207a8798bb07d0656c3080e",
+    "official": true,
+    "vipOnly": true
 }

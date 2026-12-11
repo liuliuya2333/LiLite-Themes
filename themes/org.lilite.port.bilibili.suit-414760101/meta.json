@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-414760101",
     "name": "栗栗妮呀",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（栗栗妮呀）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "207f13546146c8ea19a509e722ff2f9e7914d9dc5b76adfaea3d3847daea29db",
@@ -18,5 +18,7 @@
         "dark": "#D2ABA8"
     },
     "hasPreview": true,
-    "coverOf": "207f13546146c8ea19a509e722ff2f9e7914d9dc5b76adfaea3d3847daea29db"
+    "coverOf": "207f13546146c8ea19a509e722ff2f9e7914d9dc5b76adfaea3d3847daea29db",
+    "official": true,
+    "vipOnly": true
 }

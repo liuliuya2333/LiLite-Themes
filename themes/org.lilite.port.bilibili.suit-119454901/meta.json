@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119454901",
     "name": "古埃及之旅·阿努比斯",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（古埃及之旅·阿努比斯）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cea29c511eb02bf8e909d9d487fe972e21275e80a0f60bc937a00f39eac38ec9",
@@ -18,5 +18,7 @@
         "dark": "#F5CC84"
     },
     "hasPreview": true,
-    "coverOf": "cea29c511eb02bf8e909d9d487fe972e21275e80a0f60bc937a00f39eac38ec9"
+    "coverOf": "cea29c511eb02bf8e909d9d487fe972e21275e80a0f60bc937a00f39eac38ec9",
+    "official": true,
+    "vipOnly": true
 }

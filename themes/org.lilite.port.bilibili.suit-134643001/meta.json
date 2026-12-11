@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134643001",
     "name": "逍遥散人游戏大冒险",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（逍遥散人加载动画、逍遥散人 进度条、逍遥散人个性主题、逍遥散人动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cd5b8339b9dfcd4bd672759a9cfebc953212930f4714431dfd40fe04db557287",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "cd5b8339b9dfcd4bd672759a9cfebc953212930f4714431dfd40fe04db557287"
+    "coverOf": "cd5b8339b9dfcd4bd672759a9cfebc953212930f4714431dfd40fe04db557287",
+    "official": true,
+    "vipOnly": true
 }

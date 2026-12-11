@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-336331001",
     "name": "小狗神耶耶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小狗神耶耶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "af99097bebdbea6404f47a6071e2b4d52fcba71b2c99b063a1e397cd796b27b3",
@@ -18,5 +18,7 @@
         "dark": "#90C6E9"
     },
     "hasPreview": true,
-    "coverOf": "af99097bebdbea6404f47a6071e2b4d52fcba71b2c99b063a1e397cd796b27b3"
+    "coverOf": "af99097bebdbea6404f47a6071e2b4d52fcba71b2c99b063a1e397cd796b27b3",
+    "official": true,
+    "vipOnly": true
 }

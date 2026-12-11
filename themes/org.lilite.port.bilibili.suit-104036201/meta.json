@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104036201",
     "name": "黑白猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑白猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "15ea092482e43fd545e40d03ca4fdc80a2c1017a699f29d5b4e625436b066069",
@@ -18,5 +18,7 @@
         "dark": "#E0B49A"
     },
     "hasPreview": true,
-    "coverOf": "15ea092482e43fd545e40d03ca4fdc80a2c1017a699f29d5b4e625436b066069"
+    "coverOf": "15ea092482e43fd545e40d03ca4fdc80a2c1017a699f29d5b4e625436b066069",
+    "official": true,
+    "vipOnly": true
 }

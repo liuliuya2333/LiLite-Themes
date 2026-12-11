@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108632-1",
     "name": "动物餐厅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（动物餐厅1、动物餐厅、动餐、动物餐厅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "efe081290c6c1acf6cac116242ddde9398fa4dbe6bafbb57cf94d634f5523c2e",
@@ -18,5 +18,7 @@
         "dark": "#ED8DAF"
     },
     "hasPreview": true,
-    "coverOf": "efe081290c6c1acf6cac116242ddde9398fa4dbe6bafbb57cf94d634f5523c2e"
+    "coverOf": "efe081290c6c1acf6cac116242ddde9398fa4dbe6bafbb57cf94d634f5523c2e",
+    "official": true,
+    "vipOnly": true
 }

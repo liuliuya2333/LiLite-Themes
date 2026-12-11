@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101689-1",
     "name": "崔高兴收藏集-日历符卡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（崔高兴日历符卡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6358a1e5bf168968143a525c5ba0dbf6c62fd5fbd87fe4fb1f8e2bba1beb88e6",
@@ -18,5 +18,7 @@
         "dark": "#E696AC"
     },
     "hasPreview": true,
-    "coverOf": "6358a1e5bf168968143a525c5ba0dbf6c62fd5fbd87fe4fb1f8e2bba1beb88e6"
+    "coverOf": "6358a1e5bf168968143a525c5ba0dbf6c62fd5fbd87fe4fb1f8e2bba1beb88e6",
+    "official": true,
+    "vipOnly": true
 }

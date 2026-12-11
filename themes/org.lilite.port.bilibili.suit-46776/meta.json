@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-46776",
     "name": "Bao新春装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Bao新春装扮、Bao新春装扮、Bao新春装扮、Bao新春装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4077f342c57fdc2b9b7714a1580e455f65196e4a96171d775eff5a130a3b913e",
@@ -18,5 +18,7 @@
         "dark": "#84B3F5"
     },
     "hasPreview": true,
-    "coverOf": "4077f342c57fdc2b9b7714a1580e455f65196e4a96171d775eff5a130a3b913e"
+    "coverOf": "4077f342c57fdc2b9b7714a1580e455f65196e4a96171d775eff5a130a3b913e",
+    "official": true,
+    "vipOnly": true
 }

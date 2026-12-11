@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416366901",
     "name": "LazyReactor·D生走马",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（LAZY）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "115085eb8ab8fb83b6e5525a86e02c3770840bf33b0dccaf5fe59581285bdb45",
@@ -18,5 +18,7 @@
         "dark": "#8CEBEE"
     },
     "hasPreview": true,
-    "coverOf": "115085eb8ab8fb83b6e5525a86e02c3770840bf33b0dccaf5fe59581285bdb45"
+    "coverOf": "115085eb8ab8fb83b6e5525a86e02c3770840bf33b0dccaf5fe59581285bdb45",
+    "official": true,
+    "vipOnly": true
 }

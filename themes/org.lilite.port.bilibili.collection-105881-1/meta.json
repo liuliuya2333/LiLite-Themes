@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105881-1",
     "name": "北北miya收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（北北miya个性主题、北北miya动态点赞、北北miya加载动画、北北miya进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c54ff275c5d3bbd891e32468af9591a74b4263d06d5993c9c0b6d78b565d42ae",
@@ -18,5 +18,7 @@
         "dark": "#90D6E9"
     },
     "hasPreview": true,
-    "coverOf": "c54ff275c5d3bbd891e32468af9591a74b4263d06d5993c9c0b6d78b565d42ae"
+    "coverOf": "c54ff275c5d3bbd891e32468af9591a74b4263d06d5993c9c0b6d78b565d42ae",
+    "official": true,
+    "vipOnly": true
 }

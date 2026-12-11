@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111563-1",
     "name": "中国奇谭2",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中国奇谭2、中国奇谭2点赞、中国奇谭2加载、中国奇谭2进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "05cd6d03d466adb966b107b972c837ad2eff269cf4e19c87fc1e93205728d5f4",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "05cd6d03d466adb966b107b972c837ad2eff269cf4e19c87fc1e93205728d5f4"
+    "coverOf": "05cd6d03d466adb966b107b972c837ad2eff269cf4e19c87fc1e93205728d5f4",
+    "official": true,
+    "vipOnly": true
 }

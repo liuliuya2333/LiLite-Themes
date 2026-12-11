@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-133229701",
     "name": "关于狗把压力给到猫这件事",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（关于狗把压力给到佛系的猫这件事）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3648b142496e9ef0674cadee6c337b9447725427466f941d30b23bd3f0475c5c",
@@ -18,5 +18,7 @@
         "dark": "#F5C184"
     },
     "hasPreview": true,
-    "coverOf": "3648b142496e9ef0674cadee6c337b9447725427466f941d30b23bd3f0475c5c"
+    "coverOf": "3648b142496e9ef0674cadee6c337b9447725427466f941d30b23bd3f0475c5c",
+    "official": true,
+    "vipOnly": true
 }

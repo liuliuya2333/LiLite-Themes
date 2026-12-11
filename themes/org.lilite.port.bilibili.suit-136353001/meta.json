@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136353001",
     "name": "马喽喽喽喽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（马喽喽喽喽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6c21a3c24cf55b524df022e26bbd5a6d76743000f8ddbb8e289a5c5dd0f770f0",
@@ -18,5 +18,7 @@
         "dark": "#F5F084"
     },
     "hasPreview": true,
-    "coverOf": "6c21a3c24cf55b524df022e26bbd5a6d76743000f8ddbb8e289a5c5dd0f770f0"
+    "coverOf": "6c21a3c24cf55b524df022e26bbd5a6d76743000f8ddbb8e289a5c5dd0f770f0",
+    "official": true,
+    "vipOnly": true
 }

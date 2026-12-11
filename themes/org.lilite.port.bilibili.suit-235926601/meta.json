@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-235926601",
     "name": "肥肥鲨冬日贺岁",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（肥肥鲨冬日贺岁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "249d639351ae9818752bcc52587515964fde3f5e98de2bd650a9f43f7f5b5360",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "249d639351ae9818752bcc52587515964fde3f5e98de2bd650a9f43f7f5b5360"
+    "coverOf": "249d639351ae9818752bcc52587515964fde3f5e98de2bd650a9f43f7f5b5360",
+    "official": true,
+    "vipOnly": true
 }

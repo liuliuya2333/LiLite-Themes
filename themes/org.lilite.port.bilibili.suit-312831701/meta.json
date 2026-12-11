@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-312831701",
     "name": "白熊的日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（白熊的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "51be81e1112255e092ed558ededb8d92ef152d31bfdfcf9f11101d12512ca1c8",
@@ -18,5 +18,7 @@
         "dark": "#A6C2D3"
     },
     "hasPreview": true,
-    "coverOf": "51be81e1112255e092ed558ededb8d92ef152d31bfdfcf9f11101d12512ca1c8"
+    "coverOf": "51be81e1112255e092ed558ededb8d92ef152d31bfdfcf9f11101d12512ca1c8",
+    "official": true,
+    "vipOnly": true
 }

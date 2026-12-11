@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113375-1",
     "name": "辉夜大小姐想让我告白",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（辉夜大小姐想让我告白_究极浪漫、辉夜大小姐想让我告白点赞、辉夜大小姐想让我告白加载、辉夜大小姐想让我告白进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0c0985b06ac744f49647278f46f0a1cc6b8da8d8009351cd3945618b8e9c2ed4",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "0c0985b06ac744f49647278f46f0a1cc6b8da8d8009351cd3945618b8e9c2ed4"
+    "coverOf": "0c0985b06ac744f49647278f46f0a1cc6b8da8d8009351cd3945618b8e9c2ed4",
+    "official": true,
+    "vipOnly": true
 }

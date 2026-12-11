@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115738601",
     "name": "安州牧-大唐贞观",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（昭陵六骏、唐府兵、大唐贞观、太宗的肯定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2b468bf3727e5521606d826d15bdc899b69415d24b63bfb20cb07e18e982c16",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "a2b468bf3727e5521606d826d15bdc899b69415d24b63bfb20cb07e18e982c16"
+    "coverOf": "a2b468bf3727e5521606d826d15bdc899b69415d24b63bfb20cb07e18e982c16",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106178-1",
     "name": "颁勒一号机·画师收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（颁勒个性主题、颁勒点赞、颁勒加载、颁勒进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9aea719e1a9f112c589790d70e98f553e63d76f46feb8e703668026c50e763ac",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9aea719e1a9f112c589790d70e98f553e63d76f46feb8e703668026c50e763ac"
+    "coverOf": "9aea719e1a9f112c589790d70e98f553e63d76f46feb8e703668026c50e763ac",
+    "official": true,
+    "vipOnly": true
 }

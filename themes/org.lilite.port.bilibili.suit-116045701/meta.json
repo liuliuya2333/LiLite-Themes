@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116045701",
     "name": "奶蓝喵喵小可爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶蓝喵喵小可爱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "750bf23d945d88e490648d8384fd8fb718cd743f331c4af0adb38bad8cb6efc1",
@@ -18,5 +18,7 @@
         "dark": "#E59497"
     },
     "hasPreview": true,
-    "coverOf": "750bf23d945d88e490648d8384fd8fb718cd743f331c4af0adb38bad8cb6efc1"
+    "coverOf": "750bf23d945d88e490648d8384fd8fb718cd743f331c4af0adb38bad8cb6efc1",
+    "official": true,
+    "vipOnly": true
 }

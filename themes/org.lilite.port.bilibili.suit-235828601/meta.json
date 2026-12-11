@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-235828601",
     "name": "复古暹罗猫笔记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（复古暹罗猫笔记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ae9b7fe5a1373d1ad527c09b5aaa47348516466ce929bfa86fe665b2875b16d8",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "ae9b7fe5a1373d1ad527c09b5aaa47348516466ce929bfa86fe665b2875b16d8"
+    "coverOf": "ae9b7fe5a1373d1ad527c09b5aaa47348516466ce929bfa86fe665b2875b16d8",
+    "official": true,
+    "vipOnly": true
 }

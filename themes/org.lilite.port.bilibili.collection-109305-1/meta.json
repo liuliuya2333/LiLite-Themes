@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109305-1",
     "name": "阿萨Aza·棱中溢彩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿萨收藏集个性主题、阿萨收藏集动态点赞、阿萨收藏集加载动画、阿萨收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f950fb86e13e8fc6accb72ee9cfaaf48bb69813f47fceaf3ebc2be42f000df3",
@@ -18,5 +18,7 @@
         "dark": "#8AF0B6"
     },
     "hasPreview": true,
-    "coverOf": "8f950fb86e13e8fc6accb72ee9cfaaf48bb69813f47fceaf3ebc2be42f000df3"
+    "coverOf": "8f950fb86e13e8fc6accb72ee9cfaaf48bb69813f47fceaf3ebc2be42f000df3",
+    "official": true,
+    "vipOnly": true
 }

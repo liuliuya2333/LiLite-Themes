@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105512-1",
     "name": "2025拜年纪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2025拜年纪动态主题、拜年纪点赞、拜年纪加载动画、拜年纪进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "138546a674f5b448dd8c918e957cc7aa8f8b22822a0e2eda045eb24bf3777041",
@@ -18,5 +18,7 @@
         "dark": "#9CDEDE"
     },
     "hasPreview": true,
-    "coverOf": "138546a674f5b448dd8c918e957cc7aa8f8b22822a0e2eda045eb24bf3777041"
+    "coverOf": "138546a674f5b448dd8c918e957cc7aa8f8b22822a0e2eda045eb24bf3777041",
+    "official": true,
+    "vipOnly": true
 }

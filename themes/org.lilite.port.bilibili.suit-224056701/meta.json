@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224056701",
     "name": "仓鼠表情包DLC 抽象篇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（仓鼠抽象装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fbfa156014b75ad02f7ddb6056bb0e68323e2b5ca28c40f81eedc196621a3414",
@@ -18,5 +18,7 @@
         "dark": "#C9B1B1"
     },
     "hasPreview": true,
-    "coverOf": "fbfa156014b75ad02f7ddb6056bb0e68323e2b5ca28c40f81eedc196621a3414"
+    "coverOf": "fbfa156014b75ad02f7ddb6056bb0e68323e2b5ca28c40f81eedc196621a3414",
+    "official": true,
+    "vipOnly": true
 }

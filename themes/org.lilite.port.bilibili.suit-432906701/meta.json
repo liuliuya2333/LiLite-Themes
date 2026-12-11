@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432906701",
     "name": "樱桃的书包.萌萌国度",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（樱桃的书包.萌萌国度）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "83204fb06aad05794eba8ac75774b42d747df7d5312da9d40cb23caa235c4b24",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "83204fb06aad05794eba8ac75774b42d747df7d5312da9d40cb23caa235c4b24"
+    "coverOf": "83204fb06aad05794eba8ac75774b42d747df7d5312da9d40cb23caa235c4b24",
+    "official": true,
+    "vipOnly": true
 }

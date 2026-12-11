@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103653-1",
     "name": "夜王莉莉丝收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夜王莉莉丝蔷薇色午后、夜王莉莉丝蔷薇色午后、夜王莉莉丝蔷薇色午后、夜王莉莉丝蔷薇色午后）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0479c9b4fc0e7cb92135394b2e6ceab79c8e1807794b9b6aa9d4757adcf05b5c",
@@ -18,5 +18,7 @@
         "dark": "#F584C4"
     },
     "hasPreview": true,
-    "coverOf": "0479c9b4fc0e7cb92135394b2e6ceab79c8e1807794b9b6aa9d4757adcf05b5c"
+    "coverOf": "0479c9b4fc0e7cb92135394b2e6ceab79c8e1807794b9b6aa9d4757adcf05b5c",
+    "official": true,
+    "vipOnly": true
 }

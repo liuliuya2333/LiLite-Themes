@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107060501",
     "name": "春海记忆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春海记忆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e27340cb99f782e3290bd1bed603afbf1ae7268ebbbc460df09f0b4f33ba839c",
@@ -18,5 +18,7 @@
         "dark": "#DC9D9D"
     },
     "hasPreview": true,
-    "coverOf": "e27340cb99f782e3290bd1bed603afbf1ae7268ebbbc460df09f0b4f33ba839c"
+    "coverOf": "e27340cb99f782e3290bd1bed603afbf1ae7268ebbbc460df09f0b4f33ba839c",
+    "official": true,
+    "vipOnly": true
 }

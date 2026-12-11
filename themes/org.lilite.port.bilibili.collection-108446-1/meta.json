@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108446-1",
     "name": "莎布Shub欲望时刻",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莎布Shub个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4c9d3303f2a2911fc0e05a0d69efbce5013d7042d44d3ec74b3143846335c32f",
@@ -18,5 +18,7 @@
         "dark": "#A890E9"
     },
     "hasPreview": true,
-    "coverOf": "4c9d3303f2a2911fc0e05a0d69efbce5013d7042d44d3ec74b3143846335c32f"
+    "coverOf": "4c9d3303f2a2911fc0e05a0d69efbce5013d7042d44d3ec74b3143846335c32f",
+    "official": true,
+    "vipOnly": true
 }

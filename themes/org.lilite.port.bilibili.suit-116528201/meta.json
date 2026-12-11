@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116528201",
     "name": "漫画懒羊羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（懒羊羊漫画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "35bdec9e62bdb3847bb2d8c2ae3a8d643937cfd6ccbf326bbb521d49a1fa052d",
@@ -18,5 +18,7 @@
         "dark": "#DF9B9B"
     },
     "hasPreview": true,
-    "coverOf": "35bdec9e62bdb3847bb2d8c2ae3a8d643937cfd6ccbf326bbb521d49a1fa052d"
+    "coverOf": "35bdec9e62bdb3847bb2d8c2ae3a8d643937cfd6ccbf326bbb521d49a1fa052d",
+    "official": true,
+    "vipOnly": true
 }

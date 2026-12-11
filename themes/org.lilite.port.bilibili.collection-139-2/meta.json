@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-139-2",
     "name": "艾恺特AKT收藏集 · 艾恺特AKT个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾恺特AKT）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ea076e3685f5e3e26c4cf0b0d3de11833bd9d7c48eb7c93c6b19d9eb787e8665",
@@ -18,5 +18,7 @@
         "dark": "#88F2D1"
     },
     "hasPreview": true,
-    "coverOf": "ea076e3685f5e3e26c4cf0b0d3de11833bd9d7c48eb7c93c6b19d9eb787e8665"
+    "coverOf": "ea076e3685f5e3e26c4cf0b0d3de11833bd9d7c48eb7c93c6b19d9eb787e8665",
+    "official": true,
+    "vipOnly": true
 }

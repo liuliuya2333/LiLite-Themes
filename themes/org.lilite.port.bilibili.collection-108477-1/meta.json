@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108477-1",
     "name": "洛天依·珍藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（洛天依八音奇响）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6ebdd4e521075656feb5558e212cc2a22dc4043cd382148b898459cf663b6dd0",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "6ebdd4e521075656feb5558e212cc2a22dc4043cd382148b898459cf663b6dd0"
+    "coverOf": "6ebdd4e521075656feb5558e212cc2a22dc4043cd382148b898459cf663b6dd0",
+    "official": true,
+    "vipOnly": true
 }

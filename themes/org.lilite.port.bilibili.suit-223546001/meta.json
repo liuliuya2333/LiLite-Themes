@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223546001",
     "name": "青叶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（青叶黑夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "80883356394724b52278c7bed28f02987873b70f2fc5bd15861e6d0c223bd738",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "80883356394724b52278c7bed28f02987873b70f2fc5bd15861e6d0c223bd738"
+    "coverOf": "80883356394724b52278c7bed28f02987873b70f2fc5bd15861e6d0c223bd738",
+    "official": true,
+    "vipOnly": true
 }

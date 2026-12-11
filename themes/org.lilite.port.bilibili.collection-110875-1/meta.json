@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110875-1",
     "name": "小花仙闪光乐队系列收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（闪光乐队系列主题、小花仙闪光乐队系列点赞、小花仙闪光乐队系列加载动画、小花仙闪光乐队系列进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1be9d25757059bce03ae47eb45dd0320ec0e587d1db2aea4dceaa717ed1b2078",
@@ -18,5 +18,7 @@
         "dark": "#F5B8E6"
     },
     "hasPreview": true,
-    "coverOf": "1be9d25757059bce03ae47eb45dd0320ec0e587d1db2aea4dceaa717ed1b2078"
+    "coverOf": "1be9d25757059bce03ae47eb45dd0320ec0e587d1db2aea4dceaa717ed1b2078",
+    "official": true,
+    "vipOnly": true
 }

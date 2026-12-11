@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111370-1",
     "name": "沐霂是MUMU呀·沐色圣歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（沐霂收藏集个性主题、沐霂收藏集动态点赞、沐霂收藏集加载动画、沐霂收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "83f4c27626467b8ae48899adc070c5fc2c29296227cea00758a5e202d095f5b5",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "83f4c27626467b8ae48899adc070c5fc2c29296227cea00758a5e202d095f5b5"
+    "coverOf": "83f4c27626467b8ae48899adc070c5fc2c29296227cea00758a5e202d095f5b5",
+    "official": true,
+    "vipOnly": true
 }

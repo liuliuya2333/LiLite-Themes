@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104182-1",
     "name": "烛不遥-烛光绮梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烛不遥-烛光绮梦、烛不遥-烛光绮梦、烛不遥-烛光绮梦、烛不遥-烛光绮梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3b7220b4d364fcc11a056797e9ce8e503f72bfed251e526455eac073765026fb",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "3b7220b4d364fcc11a056797e9ce8e503f72bfed251e526455eac073765026fb"
+    "coverOf": "3b7220b4d364fcc11a056797e9ce8e503f72bfed251e526455eac073765026fb",
+    "official": true,
+    "vipOnly": true
 }

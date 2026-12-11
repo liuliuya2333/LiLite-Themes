@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108764-1",
     "name": "灵笼破局·棋局之上",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（破局·棋局之上、赞、追逐、滑动的目瘤）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3b798ef218fcfe44e78613ae29e8ec3bfe71b0386b7e22742685d6c025ab1d50",
@@ -18,5 +18,7 @@
         "dark": "#FDF5E1"
     },
     "hasPreview": true,
-    "coverOf": "3b798ef218fcfe44e78613ae29e8ec3bfe71b0386b7e22742685d6c025ab1d50"
+    "coverOf": "3b798ef218fcfe44e78613ae29e8ec3bfe71b0386b7e22742685d6c025ab1d50",
+    "official": true,
+    "vipOnly": true
 }

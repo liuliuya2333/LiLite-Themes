@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-230457301",
     "name": "萌宠之可爱团子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌宠之可爱团子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "04e6dee6ccfcca585a4d4bce8c6c9f92c7c63230d6529835c9965b0854ac8a06",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "04e6dee6ccfcca585a4d4bce8c6c9f92c7c63230d6529835c9965b0854ac8a06"
+    "coverOf": "04e6dee6ccfcca585a4d4bce8c6c9f92c7c63230d6529835c9965b0854ac8a06",
+    "official": true,
+    "vipOnly": true
 }

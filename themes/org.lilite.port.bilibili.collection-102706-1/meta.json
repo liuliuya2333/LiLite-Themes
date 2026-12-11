@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102706-1",
     "name": "江夫人KWKmia魔女收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（江夫人KWKmia魔女收藏集、江夫人KWKmia魔女收藏集动态点赞、江夫人KWKmia魔女收藏集加载动画、江夫人KWKmia魔女收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "13000eeb3a0ebb03b41275ac2330d8d4ee49e1e7a63807b5a7dc0a5cd51879a7",
@@ -18,5 +18,7 @@
         "dark": "#F8ACC8"
     },
     "hasPreview": true,
-    "coverOf": "13000eeb3a0ebb03b41275ac2330d8d4ee49e1e7a63807b5a7dc0a5cd51879a7"
+    "coverOf": "13000eeb3a0ebb03b41275ac2330d8d4ee49e1e7a63807b5a7dc0a5cd51879a7",
+    "official": true,
+    "vipOnly": true
 }

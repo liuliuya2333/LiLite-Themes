@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302349801",
     "name": "新年新气象",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（新年新气象）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1ba0cf91c2f86582fd7e873ac955af8d255529ed3944828d03167cc7dbc6f1ea",
@@ -18,5 +18,7 @@
         "dark": "#F5E884"
     },
     "hasPreview": true,
-    "coverOf": "1ba0cf91c2f86582fd7e873ac955af8d255529ed3944828d03167cc7dbc6f1ea"
+    "coverOf": "1ba0cf91c2f86582fd7e873ac955af8d255529ed3944828d03167cc7dbc6f1ea",
+    "official": true,
+    "vipOnly": true
 }

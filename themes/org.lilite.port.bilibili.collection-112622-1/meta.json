@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112622-1",
     "name": "歌之公主殿下",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（歌之公主殿下主题、花道铃点赞、风香加载、silent queen）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4840bf6a9c4e1e38409acd3fa15ae5dc4aa737e4ef69b5b5b8df6975af7e2028",
@@ -18,5 +18,7 @@
         "dark": "#BBB1DC"
     },
     "hasPreview": true,
-    "coverOf": "4840bf6a9c4e1e38409acd3fa15ae5dc4aa737e4ef69b5b5b8df6975af7e2028"
+    "coverOf": "4840bf6a9c4e1e38409acd3fa15ae5dc4aa737e4ef69b5b5b8df6975af7e2028",
+    "official": true,
+    "vipOnly": true
 }

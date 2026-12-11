@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106529-1",
     "name": "坂坂白",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（坂时日记个性主题、坂时日记动态点赞、坂时日记加载动画、坂时日记进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "82a366d73e50ae19bbd9ee76630cefd0262e6f4df9dee821034f2290d3ed5fee",
@@ -18,5 +18,7 @@
         "dark": "#F79AF5"
     },
     "hasPreview": true,
-    "coverOf": "82a366d73e50ae19bbd9ee76630cefd0262e6f4df9dee821034f2290d3ed5fee"
+    "coverOf": "82a366d73e50ae19bbd9ee76630cefd0262e6f4df9dee821034f2290d3ed5fee",
+    "official": true,
+    "vipOnly": true
 }

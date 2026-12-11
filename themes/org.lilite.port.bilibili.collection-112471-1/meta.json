@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112471-1",
     "name": "棕色尘埃2收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（棕色尘埃2收藏集个性主题、棕色尘埃2动态点赞、棕色尘埃2加载动画、棕色尘埃2收藏集 改）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6e61d802547cefc0bcbdae9a51876ebe17c9406a5e71d2a6461554327da7b27",
@@ -18,5 +18,7 @@
         "dark": "#BEB7C3"
     },
     "hasPreview": true,
-    "coverOf": "a6e61d802547cefc0bcbdae9a51876ebe17c9406a5e71d2a6461554327da7b27"
+    "coverOf": "a6e61d802547cefc0bcbdae9a51876ebe17c9406a5e71d2a6461554327da7b27",
+    "official": true,
+    "vipOnly": true
 }

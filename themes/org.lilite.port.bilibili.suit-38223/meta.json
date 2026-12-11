@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-38223",
     "name": "木糖纯最后的花嫁",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（木糖纯最后的花嫁、木糖纯最后的花嫁、木糖纯最后的花嫁、木糖纯最后的花嫁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "da8442ae26b75226fc8dc1434e19e645aa0a55f3b4258644a1c8e7ae988c8f4c",
@@ -18,5 +18,7 @@
         "dark": "#F089C3"
     },
     "hasPreview": true,
-    "coverOf": "da8442ae26b75226fc8dc1434e19e645aa0a55f3b4258644a1c8e7ae988c8f4c"
+    "coverOf": "da8442ae26b75226fc8dc1434e19e645aa0a55f3b4258644a1c8e7ae988c8f4c",
+    "official": true,
+    "vipOnly": true
 }

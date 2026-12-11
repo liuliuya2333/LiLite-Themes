@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-42535",
     "name": "Uzi",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Uzi、Uzi、Uzi、Uzi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "90b0537b27fb50b16f8de1e1e1f1a699db00e6938a7ce5fc4bd13dc65c9aa409",
@@ -18,5 +18,7 @@
         "dark": "#8AABF0"
     },
     "hasPreview": true,
-    "coverOf": "90b0537b27fb50b16f8de1e1e1f1a699db00e6938a7ce5fc4bd13dc65c9aa409"
+    "coverOf": "90b0537b27fb50b16f8de1e1e1f1a699db00e6938a7ce5fc4bd13dc65c9aa409",
+    "official": true,
+    "vipOnly": true
 }

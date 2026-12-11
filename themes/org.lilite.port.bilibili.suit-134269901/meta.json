@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134269901",
     "name": "氿氿ayumiko",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（氿氿ayumiko、氿氿ayumiko、-氿氿ayumiko-、氿氿ayumiko）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38b09eb7d37428c129ce7f847c6c310d6a959df2431dc7aa4ed71a8a019b3f93",
@@ -18,5 +18,7 @@
         "dark": "#E9919F"
     },
     "hasPreview": true,
-    "coverOf": "38b09eb7d37428c129ce7f847c6c310d6a959df2431dc7aa4ed71a8a019b3f93"
+    "coverOf": "38b09eb7d37428c129ce7f847c6c310d6a959df2431dc7aa4ed71a8a019b3f93",
+    "official": true,
+    "vipOnly": true
 }

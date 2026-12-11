@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-406861801",
     "name": "粉色修猫1.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（粉色修猫加载动画、粉色修猫进度条、粉色修猫个性主题、粉色修猫动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "92c77dbe25102a775bf61eb86724fc0f512c8e18af9d09e5497babf56260d625",
@@ -18,5 +18,7 @@
         "dark": "#BDAECB"
     },
     "hasPreview": true,
-    "coverOf": "92c77dbe25102a775bf61eb86724fc0f512c8e18af9d09e5497babf56260d625"
+    "coverOf": "92c77dbe25102a775bf61eb86724fc0f512c8e18af9d09e5497babf56260d625",
+    "official": true,
+    "vipOnly": true
 }

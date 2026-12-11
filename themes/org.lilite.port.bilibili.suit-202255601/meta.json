@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202255601",
     "name": "hangfook今天不营业",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（hangfook今天不营业）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6f6506f5c6f63022d866061ddec4e178a1722aedc0b25b163e6384a4fd4bea6a",
@@ -18,5 +18,7 @@
         "dark": "#90CFEA"
     },
     "hasPreview": true,
-    "coverOf": "6f6506f5c6f63022d866061ddec4e178a1722aedc0b25b163e6384a4fd4bea6a"
+    "coverOf": "6f6506f5c6f63022d866061ddec4e178a1722aedc0b25b163e6384a4fd4bea6a",
+    "official": true,
+    "vipOnly": true
 }

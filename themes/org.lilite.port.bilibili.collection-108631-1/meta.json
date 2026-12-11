@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108631-1",
     "name": "时光代理人M.O.D音乐专辑",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（时光代理人M.O.D音乐专辑个性主题、时光代理人M.O.D音乐专辑、时光代理人M.O.D音乐专辑、时光代理人M.O.D音乐专辑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "33463b4a8f8c8dfcbc4fb76c3cca49fc19622305b75df49a009c4d09f35283a0",
@@ -18,5 +18,7 @@
         "dark": "#F6E290"
     },
     "hasPreview": true,
-    "coverOf": "33463b4a8f8c8dfcbc4fb76c3cca49fc19622305b75df49a009c4d09f35283a0"
+    "coverOf": "33463b4a8f8c8dfcbc4fb76c3cca49fc19622305b75df49a009c4d09f35283a0",
+    "official": true,
+    "vipOnly": true
 }

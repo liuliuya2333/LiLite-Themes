@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101725-1",
     "name": "纱音Syanon收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纱音Syanon心动八音盒、纱音Syanon、纱音Syanon、纱音Syanon）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a29d8fbe64216b6a1b4929b6635ddf063918f8e95af206446373a6345e1d69e6",
@@ -18,5 +18,7 @@
         "dark": "#D2A7AD"
     },
     "hasPreview": true,
-    "coverOf": "a29d8fbe64216b6a1b4929b6635ddf063918f8e95af206446373a6345e1d69e6"
+    "coverOf": "a29d8fbe64216b6a1b4929b6635ddf063918f8e95af206446373a6345e1d69e6",
+    "official": true,
+    "vipOnly": true
 }

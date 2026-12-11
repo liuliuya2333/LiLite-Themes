@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129601001",
     "name": "饭团喵的装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（饭团喵的加载动画、饭团喵进度条、饭团喵的个性主题、饭团喵的动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "115b7bdeb8253affae6ac707c62bee3d1d564fbb13e7814cbe167a8490d6c54f",
@@ -18,5 +18,7 @@
         "dark": "#86F584"
     },
     "hasPreview": true,
-    "coverOf": "115b7bdeb8253affae6ac707c62bee3d1d564fbb13e7814cbe167a8490d6c54f"
+    "coverOf": "115b7bdeb8253affae6ac707c62bee3d1d564fbb13e7814cbe167a8490d6c54f",
+    "official": true,
+    "vipOnly": true
 }

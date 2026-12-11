@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-331163001",
     "name": "途",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（途）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "37fb1adf39578789ec951ae24cc7beae42252a9d78aef52bdce59e0f4c2b6688",
@@ -18,5 +18,7 @@
         "dark": "#C4C0B5"
     },
     "hasPreview": true,
-    "coverOf": "37fb1adf39578789ec951ae24cc7beae42252a9d78aef52bdce59e0f4c2b6688"
+    "coverOf": "37fb1adf39578789ec951ae24cc7beae42252a9d78aef52bdce59e0f4c2b6688",
+    "official": true,
+    "vipOnly": true
 }

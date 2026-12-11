@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123550201",
     "name": "3D可爱小动物",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（3D可爱小动物）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eb3e6733e9c2d7eafed735ea4467863cec2373a0700fa07141a50e689ad9733f",
@@ -18,5 +18,7 @@
         "dark": "#A6D3AB"
     },
     "hasPreview": true,
-    "coverOf": "eb3e6733e9c2d7eafed735ea4467863cec2373a0700fa07141a50e689ad9733f"
+    "coverOf": "eb3e6733e9c2d7eafed735ea4467863cec2373a0700fa07141a50e689ad9733f",
+    "official": true,
+    "vipOnly": true
 }

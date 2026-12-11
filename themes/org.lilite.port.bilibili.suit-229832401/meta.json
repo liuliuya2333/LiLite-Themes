@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-229832401",
     "name": "冬日抱豹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日抱豹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b6f04dd40ea72b1fb3fd97dd2104ae8bad40835452bbef1545ab98de72088d6f",
@@ -18,5 +18,7 @@
         "dark": "#A8B2D2"
     },
     "hasPreview": true,
-    "coverOf": "b6f04dd40ea72b1fb3fd97dd2104ae8bad40835452bbef1545ab98de72088d6f"
+    "coverOf": "b6f04dd40ea72b1fb3fd97dd2104ae8bad40835452bbef1545ab98de72088d6f",
+    "official": true,
+    "vipOnly": true
 }

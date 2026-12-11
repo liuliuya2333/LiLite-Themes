@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130333301",
     "name": "秋天快乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋天快乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "881c010eeefe7c8d5e753512c3d291c4f544abf649d1ac1f92283f8b24a9b153",
@@ -18,5 +18,7 @@
         "dark": "#F5A484"
     },
     "hasPreview": true,
-    "coverOf": "881c010eeefe7c8d5e753512c3d291c4f544abf649d1ac1f92283f8b24a9b153"
+    "coverOf": "881c010eeefe7c8d5e753512c3d291c4f544abf649d1ac1f92283f8b24a9b153",
+    "official": true,
+    "vipOnly": true
 }

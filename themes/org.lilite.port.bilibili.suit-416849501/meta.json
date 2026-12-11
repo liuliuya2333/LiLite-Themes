@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416849501",
     "name": "卡诺娅Kanoa个性装扮集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡诺娅加载动画、卡诺娅进度条、卡诺娅个性主题、卡诺娅动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9c5dd38268b43634bc4ff428e8460ba8d2e8944db62bbc2cae5aa8676fa5adba",
@@ -18,5 +18,7 @@
         "dark": "#F4D5F9"
     },
     "hasPreview": true,
-    "coverOf": "9c5dd38268b43634bc4ff428e8460ba8d2e8944db62bbc2cae5aa8676fa5adba"
+    "coverOf": "9c5dd38268b43634bc4ff428e8460ba8d2e8944db62bbc2cae5aa8676fa5adba",
+    "official": true,
+    "vipOnly": true
 }

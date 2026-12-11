@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416762501",
     "name": "校园小萌粒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（校园小萌粒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "565cde3a21311ed41fef6b7b2c495d5c904823ca4be1c5f8a7d3a969e85fa5c1",
@@ -18,5 +18,7 @@
         "dark": "#8BD4EF"
     },
     "hasPreview": true,
-    "coverOf": "565cde3a21311ed41fef6b7b2c495d5c904823ca4be1c5f8a7d3a969e85fa5c1"
+    "coverOf": "565cde3a21311ed41fef6b7b2c495d5c904823ca4be1c5f8a7d3a969e85fa5c1",
+    "official": true,
+    "vipOnly": true
 }

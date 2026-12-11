@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115164401",
     "name": "24节气·芒种",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（24节气·芒种）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0b7ffa3513a9443833fb1b6ac9483ec8087573082152e759d159b1e50e72161d",
@@ -18,5 +18,7 @@
         "dark": "#F7E398"
     },
     "hasPreview": true,
-    "coverOf": "0b7ffa3513a9443833fb1b6ac9483ec8087573082152e759d159b1e50e72161d"
+    "coverOf": "0b7ffa3513a9443833fb1b6ac9483ec8087573082152e759d159b1e50e72161d",
+    "official": true,
+    "vipOnly": true
 }

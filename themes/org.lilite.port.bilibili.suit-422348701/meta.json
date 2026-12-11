@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-422348701",
     "name": "拼凑草莓心钻",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（拼凑草莓心钻）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bcbd92f9e3f93c51dd9a103fed49b7388aac5d61cc2651dac8ddd639fe485172",
@@ -18,5 +18,7 @@
         "dark": "#8F93F4"
     },
     "hasPreview": true,
-    "coverOf": "bcbd92f9e3f93c51dd9a103fed49b7388aac5d61cc2651dac8ddd639fe485172"
+    "coverOf": "bcbd92f9e3f93c51dd9a103fed49b7388aac5d61cc2651dac8ddd639fe485172",
+    "official": true,
+    "vipOnly": true
 }

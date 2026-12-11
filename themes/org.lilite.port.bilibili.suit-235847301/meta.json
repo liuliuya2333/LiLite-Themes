@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-235847301",
     "name": "冰兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冰兔、冰兔、冰兔、冰兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e8a648d965aef155d038b682e07976b70a2241477bbdbfda7e9291a0aaaa512b",
@@ -18,5 +18,7 @@
         "dark": "#FEFCED"
     },
     "hasPreview": true,
-    "coverOf": "e8a648d965aef155d038b682e07976b70a2241477bbdbfda7e9291a0aaaa512b"
+    "coverOf": "e8a648d965aef155d038b682e07976b70a2241477bbdbfda7e9291a0aaaa512b",
+    "official": true,
+    "vipOnly": true
 }

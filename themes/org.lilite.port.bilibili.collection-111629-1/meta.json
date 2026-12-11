@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111629-1",
     "name": "《公主连结Re:Dive》：睡衣派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（公主连结ReDive、公主连结ReDive、公主连结ReDive、公主连结ReDive）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "33fc4c1d81401a40b7a4d560e738b84056c112eb0627624b842ca9198e6bea20",
@@ -18,5 +18,7 @@
         "dark": "#D48EEB"
     },
     "hasPreview": true,
-    "coverOf": "33fc4c1d81401a40b7a4d560e738b84056c112eb0627624b842ca9198e6bea20"
+    "coverOf": "33fc4c1d81401a40b7a4d560e738b84056c112eb0627624b842ca9198e6bea20",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222859001",
     "name": "赛博朋克",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（赛博朋克）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1f2de7f319dde8822291499e58cce0302ed0b60ea33f35fb4860158777e5765f",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "1f2de7f319dde8822291499e58cce0302ed0b60ea33f35fb4860158777e5765f"
+    "coverOf": "1f2de7f319dde8822291499e58cce0302ed0b60ea33f35fb4860158777e5765f",
+    "official": true,
+    "vipOnly": true
 }

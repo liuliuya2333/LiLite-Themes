@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302141701",
     "name": "蛇年小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蛇年小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6c2564057c736ac077bba5a37182f5881f83f5caee0bdb4faa500d6e45a406f7",
@@ -18,5 +18,7 @@
         "dark": "#E99D90"
     },
     "hasPreview": true,
-    "coverOf": "6c2564057c736ac077bba5a37182f5881f83f5caee0bdb4faa500d6e45a406f7"
+    "coverOf": "6c2564057c736ac077bba5a37182f5881f83f5caee0bdb4faa500d6e45a406f7",
+    "official": true,
+    "vipOnly": true
 }

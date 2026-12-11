@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109221-1",
     "name": "观鸟图鉴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（观鸟图鉴个性主题、观鸟图鉴动态点赞、观鸟图鉴加载动画、观鸟图鉴进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "441de7c86d711c1ae8342f1e5cd6a90b4765b11f263b205733cfe6f506ef65db",
@@ -18,5 +18,7 @@
         "dark": "#B2C9B0"
     },
     "hasPreview": true,
-    "coverOf": "441de7c86d711c1ae8342f1e5cd6a90b4765b11f263b205733cfe6f506ef65db"
+    "coverOf": "441de7c86d711c1ae8342f1e5cd6a90b4765b11f263b205733cfe6f506ef65db",
+    "official": true,
+    "vipOnly": true
 }

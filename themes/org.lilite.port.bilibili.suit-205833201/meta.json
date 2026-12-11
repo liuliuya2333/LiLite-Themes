@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205833201",
     "name": "TyrNoir白色情人节主题装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（TyrNoir白情装扮个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5866909ad810e626ea62979b33729ba4042124ea7163db623b752d6c32f89ff5",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "5866909ad810e626ea62979b33729ba4042124ea7163db623b752d6c32f89ff5"
+    "coverOf": "5866909ad810e626ea62979b33729ba4042124ea7163db623b752d6c32f89ff5",
+    "official": true,
+    "vipOnly": true
 }

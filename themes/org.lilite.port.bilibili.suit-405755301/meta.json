@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-405755301",
     "name": "好眠的黎黎",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（好眠的黎黎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "47cdb9c94a5f1588ce1b0868c80bf16fb14cb39edba32ec1cc9b9aed07307569",
@@ -18,5 +18,7 @@
         "dark": "#8E84F5"
     },
     "hasPreview": true,
-    "coverOf": "47cdb9c94a5f1588ce1b0868c80bf16fb14cb39edba32ec1cc9b9aed07307569"
+    "coverOf": "47cdb9c94a5f1588ce1b0868c80bf16fb14cb39edba32ec1cc9b9aed07307569",
+    "official": true,
+    "vipOnly": true
 }

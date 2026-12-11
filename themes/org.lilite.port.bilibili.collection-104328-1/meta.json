@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104328-1",
     "name": "Asaki收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Asaki动态个性主题、Asaki动态点赞、Asaki加载动画、asaki进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4bfe1e9fb93b04c43a229b68e34c12c24591e751bf31616308eb4a0bf74d7afc",
@@ -18,5 +18,7 @@
         "dark": "#DF9AA2"
     },
     "hasPreview": true,
-    "coverOf": "4bfe1e9fb93b04c43a229b68e34c12c24591e751bf31616308eb4a0bf74d7afc"
+    "coverOf": "4bfe1e9fb93b04c43a229b68e34c12c24591e751bf31616308eb4a0bf74d7afc",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118142801",
     "name": "生日派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（生日派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "34edcb1544c36de5ed53852af255c7171a0f30076cd0f06f4d0e256a0d7fdbbd",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "34edcb1544c36de5ed53852af255c7171a0f30076cd0f06f4d0e256a0d7fdbbd"
+    "coverOf": "34edcb1544c36de5ed53852af255c7171a0f30076cd0f06f4d0e256a0d7fdbbd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110237-1",
     "name": "易遥Hayes",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（易遥Hayes、易遥Hayes、易遥Hayes、易遥Hayes）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "37aed803749bc15e5f71b21eb3bc96d0119c515647829896f8b184b7a2c3f3a6",
@@ -18,5 +18,7 @@
         "dark": "#8A84F5"
     },
     "hasPreview": true,
-    "coverOf": "37aed803749bc15e5f71b21eb3bc96d0119c515647829896f8b184b7a2c3f3a6"
+    "coverOf": "37aed803749bc15e5f71b21eb3bc96d0119c515647829896f8b184b7a2c3f3a6",
+    "official": true,
+    "vipOnly": true
 }

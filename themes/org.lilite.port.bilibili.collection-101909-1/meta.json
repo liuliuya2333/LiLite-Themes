@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101909-1",
     "name": "狛纳世界龙腾虎跃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狛纳世界龙腾虎跃主题、狛纳世界龙腾虎跃点赞、狛纳世界龙腾虎跃加载动画、狛纳世界龙腾虎跃进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c0eabd8d3112319ad17adb8c5bce0f053185d083bb18553bdf3418af3bd2d4a1",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "c0eabd8d3112319ad17adb8c5bce0f053185d083bb18553bdf3418af3bd2d4a1"
+    "coverOf": "c0eabd8d3112319ad17adb8c5bce0f053185d083bb18553bdf3418af3bd2d4a1",
+    "official": true,
+    "vipOnly": true
 }

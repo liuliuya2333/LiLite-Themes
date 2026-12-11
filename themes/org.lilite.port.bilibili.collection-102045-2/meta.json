@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102045-2",
     "name": "然若星辰-猫猫情报局 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫猫情报局、献花传情、咩咩咩、乔若Anki）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "49dd81cbb9a987b30009019a90a19a87e5744efab9286cb7aea1d398a8a5c7b3",
@@ -18,5 +18,7 @@
         "dark": "#BCA8E6"
     },
     "hasPreview": true,
-    "coverOf": "49dd81cbb9a987b30009019a90a19a87e5744efab9286cb7aea1d398a8a5c7b3"
+    "coverOf": "49dd81cbb9a987b30009019a90a19a87e5744efab9286cb7aea1d398a8a5c7b3",
+    "official": true,
+    "vipOnly": true
 }

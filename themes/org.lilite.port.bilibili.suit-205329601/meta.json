@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205329601",
     "name": "春日薄巧小熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春日薄巧小熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bc408d18d25054128019a8a2a8985f07b75b198b5e17d8637b93d850e86633de",
@@ -18,5 +18,7 @@
         "dark": "#D4B3A6"
     },
     "hasPreview": true,
-    "coverOf": "bc408d18d25054128019a8a2a8985f07b75b198b5e17d8637b93d850e86633de"
+    "coverOf": "bc408d18d25054128019a8a2a8985f07b75b198b5e17d8637b93d850e86633de",
+    "official": true,
+    "vipOnly": true
 }

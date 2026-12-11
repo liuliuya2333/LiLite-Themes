@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112160-1",
     "name": "烛灵儿-烛影生香",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烛影生香个性主题、烛灵儿点赞、烛影生香加载动画、烛灵儿进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b5430f2f85793270ccb218b775ab65006769194e98ec9d139e7dfc7907bbaad5",
@@ -18,5 +18,7 @@
         "dark": "#DE84F5"
     },
     "hasPreview": true,
-    "coverOf": "b5430f2f85793270ccb218b775ab65006769194e98ec9d139e7dfc7907bbaad5"
+    "coverOf": "b5430f2f85793270ccb218b775ab65006769194e98ec9d139e7dfc7907bbaad5",
+    "official": true,
+    "vipOnly": true
 }

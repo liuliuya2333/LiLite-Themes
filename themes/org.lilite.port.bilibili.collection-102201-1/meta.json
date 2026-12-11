@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102201-1",
     "name": "柚恩不加糖收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柚恩不加糖收藏集、柚恩不加糖-点赞动态、柚恩不加糖-加载动画、柚恩不加糖-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aee0fd970d9dac8097eeeacb1b3bda70b8970d452490a8cb7294a9f4cd78a664",
@@ -18,5 +18,7 @@
         "dark": "#84F5EE"
     },
     "hasPreview": true,
-    "coverOf": "aee0fd970d9dac8097eeeacb1b3bda70b8970d452490a8cb7294a9f4cd78a664"
+    "coverOf": "aee0fd970d9dac8097eeeacb1b3bda70b8970d452490a8cb7294a9f4cd78a664",
+    "official": true,
+    "vipOnly": true
 }

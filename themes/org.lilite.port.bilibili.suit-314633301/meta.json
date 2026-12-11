@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-314633301",
     "name": "兔狐狗孙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔狐狗孙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "71cd5563c156666f55d003885c7f1c12b09942eb51ddd1ea9ef5868cdf9415bb",
@@ -18,5 +18,7 @@
         "dark": "#AEC2CC"
     },
     "hasPreview": true,
-    "coverOf": "71cd5563c156666f55d003885c7f1c12b09942eb51ddd1ea9ef5868cdf9415bb"
+    "coverOf": "71cd5563c156666f55d003885c7f1c12b09942eb51ddd1ea9ef5868cdf9415bb",
+    "official": true,
+    "vipOnly": true
 }

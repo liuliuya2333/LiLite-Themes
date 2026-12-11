@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-318930601",
     "name": "恶魔小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（恶魔小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eaec119829ce7d4d5b2c0a1700e93db22741e276b8843ea0e750f0de487ab189",
@@ -18,5 +18,7 @@
         "dark": "#F58485"
     },
     "hasPreview": true,
-    "coverOf": "eaec119829ce7d4d5b2c0a1700e93db22741e276b8843ea0e750f0de487ab189"
+    "coverOf": "eaec119829ce7d4d5b2c0a1700e93db22741e276b8843ea0e750f0de487ab189",
+    "official": true,
+    "vipOnly": true
 }

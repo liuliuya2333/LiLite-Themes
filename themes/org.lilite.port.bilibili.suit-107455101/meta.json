@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107455101",
     "name": "海盐色少年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海盐色少年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6cd1c683e26ad9b070571914e0059ba2a8156c59445293fe80f62749149a1597",
@@ -18,5 +18,7 @@
         "dark": "#84A1F5"
     },
     "hasPreview": true,
-    "coverOf": "6cd1c683e26ad9b070571914e0059ba2a8156c59445293fe80f62749149a1597"
+    "coverOf": "6cd1c683e26ad9b070571914e0059ba2a8156c59445293fe80f62749149a1597",
+    "official": true,
+    "vipOnly": true
 }

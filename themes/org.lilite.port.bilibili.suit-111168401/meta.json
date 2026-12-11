@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111168401",
     "name": "十二生肖·冷水兔泡温泉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十二生肖·冷水兔泡温泉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "63eec60854594e46c044e2f7829504d1241e4f23b09a10ba7ed1fa0dcb881ef2",
@@ -18,5 +18,7 @@
         "dark": "#F6DB93"
     },
     "hasPreview": true,
-    "coverOf": "63eec60854594e46c044e2f7829504d1241e4f23b09a10ba7ed1fa0dcb881ef2"
+    "coverOf": "63eec60854594e46c044e2f7829504d1241e4f23b09a10ba7ed1fa0dcb881ef2",
+    "official": true,
+    "vipOnly": true
 }

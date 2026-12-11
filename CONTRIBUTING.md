@@ -37,6 +37,8 @@
 
 `name`、`author`、`version`、`description`、`sha256`、`size`、`created`、`updated`、`layout`、`accent`、`page`、`hasPreview`、`hidden` 等字段由 CI 根据主题包填写，PR 里填了也会被改正。
 
+`official`（移植自哔哩哔哩官方装扮，作者统一显示为「哔哩哔哩官方」）和 `vipOnly`（App 里仅大会员账号可以下载）只由维护者设置，PR 里请不要填。
+
 ## 主题归属
 
 - **App 上传的主题**：第一次上传时，App 的发布密钥被记录为 `ownerKey`。之后只有同一把密钥能在 App 里更新或删除它。请不要通过 PR 修改别人从 App 发布的主题；这类 PR 会被标记出来，需要发布者本人确认。

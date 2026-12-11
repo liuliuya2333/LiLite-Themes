@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101552-1",
     "name": "晓丹个人收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（软玉温香）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5ec46b5ed1915337dc5cda4d17a0db3581dd04a0e22ff5e8033ae035284e067f",
@@ -18,5 +18,7 @@
         "dark": "#D8A1AA"
     },
     "hasPreview": true,
-    "coverOf": "5ec46b5ed1915337dc5cda4d17a0db3581dd04a0e22ff5e8033ae035284e067f"
+    "coverOf": "5ec46b5ed1915337dc5cda4d17a0db3581dd04a0e22ff5e8033ae035284e067f",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-430567201",
     "name": "潦草鼠鼠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（潦草鼠鼠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bc2b8e6cbae48c96105a50677f0ccd37e987443920fec86e69578118b3ce36af",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "bc2b8e6cbae48c96105a50677f0ccd37e987443920fec86e69578118b3ce36af"
+    "coverOf": "bc2b8e6cbae48c96105a50677f0ccd37e987443920fec86e69578118b3ce36af",
+    "official": true,
+    "vipOnly": true
 }

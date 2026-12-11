@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119835601",
     "name": "碧蓝航线礼服主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（碧蓝航线礼服主题-加载动画、碧蓝航线礼服主题-进度条、碧蓝航线礼服主题、碧蓝航线礼服主题-动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b52e493d2f6f6c00a4de5a5dbdbb31a38dfc7115b5112ade9132302f53d0d099",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "b52e493d2f6f6c00a4de5a5dbdbb31a38dfc7115b5112ade9132302f53d0d099"
+    "coverOf": "b52e493d2f6f6c00a4de5a5dbdbb31a38dfc7115b5112ade9132302f53d0d099",
+    "official": true,
+    "vipOnly": true
 }

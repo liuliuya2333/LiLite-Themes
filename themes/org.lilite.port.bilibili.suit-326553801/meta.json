@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-326553801",
     "name": "稀光不早睡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（稀光不早睡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d41013bd25a11aa341ebd9358097b5184b1aa3065fbb9b72c5866a74ed7a286f",
@@ -18,5 +18,7 @@
         "dark": "#84BAF5"
     },
     "hasPreview": true,
-    "coverOf": "d41013bd25a11aa341ebd9358097b5184b1aa3065fbb9b72c5866a74ed7a286f"
+    "coverOf": "d41013bd25a11aa341ebd9358097b5184b1aa3065fbb9b72c5866a74ed7a286f",
+    "official": true,
+    "vipOnly": true
 }

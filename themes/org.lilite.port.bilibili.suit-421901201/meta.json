@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-421901201",
     "name": "Taboo Claudez.北极之歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（北极之歌、北极之歌、北极之歌、北极之歌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5b622f65201f88c67c7aaac0b6ca302d7bdd6fac5bd18a4e22b59aec3a195219",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "5b622f65201f88c67c7aaac0b6ca302d7bdd6fac5bd18a4e22b59aec3a195219"
+    "coverOf": "5b622f65201f88c67c7aaac0b6ca302d7bdd6fac5bd18a4e22b59aec3a195219",
+    "official": true,
+    "vipOnly": true
 }

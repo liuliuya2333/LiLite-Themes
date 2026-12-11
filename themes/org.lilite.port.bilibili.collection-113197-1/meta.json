@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113197-1",
     "name": "青春猪头少年系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（青春猪头少年不会梦到兔女郎学姐、青猪动态点赞、青猪加载动画、青猪进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6af8caa8bab06827969934900f66076e503038a8e80c40bf9434d6dfbcef718c",
@@ -18,5 +18,7 @@
         "dark": "#84D7F5"
     },
     "hasPreview": true,
-    "coverOf": "6af8caa8bab06827969934900f66076e503038a8e80c40bf9434d6dfbcef718c"
+    "coverOf": "6af8caa8bab06827969934900f66076e503038a8e80c40bf9434d6dfbcef718c",
+    "official": true,
+    "vipOnly": true
 }

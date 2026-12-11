@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103382-1",
     "name": "加菲猫家族收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（加菲猫家族、加菲猫家族、加菲猫家族、加菲猫家族）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "301645168f91833e37799993616ccd1f4cd2cc1e8970a6ff46406847d18f2ebc",
@@ -18,5 +18,7 @@
         "dark": "#F59A84"
     },
     "hasPreview": true,
-    "coverOf": "301645168f91833e37799993616ccd1f4cd2cc1e8970a6ff46406847d18f2ebc"
+    "coverOf": "301645168f91833e37799993616ccd1f4cd2cc1e8970a6ff46406847d18f2ebc",
+    "official": true,
+    "vipOnly": true
 }

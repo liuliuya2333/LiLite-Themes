@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3556",
     "name": "总之就是非常可爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（总之就是非常可爱、总之就是非常可爱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "87f6bebe5541aee74141e53ed970c7ae149a64c2626b648cd5f2c284ec3cb05e",
@@ -18,5 +18,7 @@
         "dark": "#84BCF5"
     },
     "hasPreview": true,
-    "coverOf": "87f6bebe5541aee74141e53ed970c7ae149a64c2626b648cd5f2c284ec3cb05e"
+    "coverOf": "87f6bebe5541aee74141e53ed970c7ae149a64c2626b648cd5f2c284ec3cb05e",
+    "official": true,
+    "vipOnly": true
 }

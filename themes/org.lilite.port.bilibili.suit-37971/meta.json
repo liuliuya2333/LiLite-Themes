@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-37971",
     "name": "梦音茶糯",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梦音茶糯、梦音茶糯、梦音茶糯、梦音茶糯）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "67999f552affd5a271589efbd04ebfdc48631328acd5b86ad40c3f7a11053459",
@@ -18,5 +18,7 @@
         "dark": "#8BE9EE"
     },
     "hasPreview": true,
-    "coverOf": "67999f552affd5a271589efbd04ebfdc48631328acd5b86ad40c3f7a11053459"
+    "coverOf": "67999f552affd5a271589efbd04ebfdc48631328acd5b86ad40c3f7a11053459",
+    "official": true,
+    "vipOnly": true
 }

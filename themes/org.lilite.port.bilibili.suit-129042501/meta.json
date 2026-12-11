@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129042501",
     "name": "猫咪毛球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫咪毛球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1c610d97c7988a8fed79b7bc285ea5301b1833ececc8e02ccc49b74a1fe8a257",
@@ -18,5 +18,7 @@
         "dark": "#DCA79D"
     },
     "hasPreview": true,
-    "coverOf": "1c610d97c7988a8fed79b7bc285ea5301b1833ececc8e02ccc49b74a1fe8a257"
+    "coverOf": "1c610d97c7988a8fed79b7bc285ea5301b1833ececc8e02ccc49b74a1fe8a257",
+    "official": true,
+    "vipOnly": true
 }

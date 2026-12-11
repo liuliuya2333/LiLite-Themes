@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213402101",
     "name": "仓鼠表情包DLC 日常篇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（仓鼠表情包DLC日常篇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eb1662ac8627e0bc194513c3d43622fcbef2cfdb80af388f3db1b1205a23c27a",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "eb1662ac8627e0bc194513c3d43622fcbef2cfdb80af388f3db1b1205a23c27a"
+    "coverOf": "eb1662ac8627e0bc194513c3d43622fcbef2cfdb80af388f3db1b1205a23c27a",
+    "official": true,
+    "vipOnly": true
 }

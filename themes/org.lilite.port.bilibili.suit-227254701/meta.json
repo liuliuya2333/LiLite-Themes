@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-227254701",
     "name": "妖精管理局第一弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（妖精管理局第一弹、妖精管理局第一弹、妖精管理局第一弹、妖精管理局第一弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8911a3699cc98065e4fed221bb4f0b8910f12e1c3b27bd3234af2c0b7389cf4e",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "8911a3699cc98065e4fed221bb4f0b8910f12e1c3b27bd3234af2c0b7389cf4e"
+    "coverOf": "8911a3699cc98065e4fed221bb4f0b8910f12e1c3b27bd3234af2c0b7389cf4e",
+    "official": true,
+    "vipOnly": true
 }

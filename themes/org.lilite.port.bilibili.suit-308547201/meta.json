@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-308547201",
     "name": "ENTJ大姐头",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（ENTJ大姐头）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "05f294d8b3a06f570d8de3486e2f684a63df2777058cfb42234f661d2d542e06",
@@ -18,5 +18,7 @@
         "dark": "#F6EB8F"
     },
     "hasPreview": true,
-    "coverOf": "05f294d8b3a06f570d8de3486e2f684a63df2777058cfb42234f661d2d542e06"
+    "coverOf": "05f294d8b3a06f570d8de3486e2f684a63df2777058cfb42234f661d2d542e06",
+    "official": true,
+    "vipOnly": true
 }

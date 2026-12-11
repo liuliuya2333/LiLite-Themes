@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111828-1",
     "name": "猫忍之心1&2",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫忍之心个性主题、猫忍之心动态点赞、猫忍之心加载动画、猫忍之心进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "133c9837ef21b0905ec93d3e448485e6afc4fd5854fd78e0f9f73bf0e4b8fad5",
@@ -18,5 +18,7 @@
         "dark": "#F69195"
     },
     "hasPreview": true,
-    "coverOf": "133c9837ef21b0905ec93d3e448485e6afc4fd5854fd78e0f9f73bf0e4b8fad5"
+    "coverOf": "133c9837ef21b0905ec93d3e448485e6afc4fd5854fd78e0f9f73bf0e4b8fad5",
+    "official": true,
+    "vipOnly": true
 }

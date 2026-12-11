@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111335-1",
     "name": "LVG专属收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（LVG个性主题、LVG熊妹点赞、LVG熊妹加载动画、LVG熊妹进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b9e613c77a71bd1a2ed000b866847e3c8a6e0fdde873a1af193798991a6a95b4",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "b9e613c77a71bd1a2ed000b866847e3c8a6e0fdde873a1af193798991a6a95b4"
+    "coverOf": "b9e613c77a71bd1a2ed000b866847e3c8a6e0fdde873a1af193798991a6a95b4",
+    "official": true,
+    "vipOnly": true
 }

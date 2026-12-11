@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5301",
     "name": "魔兽世界·燃烧的远征",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔兽世界怀旧服、魔兽世界怀旧服、魔兽世界燃烧的远征、魔兽世界怀旧服）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f14e438f32f46a47383399ed1f0eab13389abd6bca5493951ff9276bff73181e",
@@ -18,5 +18,7 @@
         "dark": "#E9F584"
     },
     "hasPreview": true,
-    "coverOf": "f14e438f32f46a47383399ed1f0eab13389abd6bca5493951ff9276bff73181e"
+    "coverOf": "f14e438f32f46a47383399ed1f0eab13389abd6bca5493951ff9276bff73181e",
+    "official": true,
+    "vipOnly": true
 }

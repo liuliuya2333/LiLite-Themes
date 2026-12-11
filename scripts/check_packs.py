@@ -13,7 +13,10 @@ Each themes/<id>/ may hold only pack.lilitetheme, meta.json, preview.png and cov
 cover made by scripts/make_covers.py: a JPEG of at most 300 KB). The pack must be at
 most 20 MiB and pass `python3 -I scripts/validate_pack.py <pack> --json`; its theme.json id must
 equal the folder name. meta.json needs "id" (the folder name); "ownerKey" (Base64 of a 32-byte
-Ed25519 key) and "uploader" ({"mid","name","face","level"}) are optional.
+Ed25519 key) and "uploader" ({"mid","name","face","level"}) are optional. "official": true marks a
+port of an official 哔哩哔哩 装扮: its author is listed as 哔哩哔哩官方 whatever the pack says.
+"vipOnly": true makes the app download it for 大会员 accounts only. Both are set by the registry
+owner (packs are not rewritten for them) and pass into index.json unchanged.
 
 --write fills in the fields derived from the pack (name, author, version, description, sha256,
 size, layout, accent, page, hasPreview, created, updated), writes preview.png from the pack (its
@@ -57,6 +60,7 @@ ORDER = [
     "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview", "coverOf",
 ]
 LAYOUT_KEYS = ["tabLabels", "mineHeader", "cards", "font"]
+OFFICIAL_AUTHOR = "哔哩哔哩官方"
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
 
@@ -277,6 +281,8 @@ def normalized(meta: dict | None, fields: dict, folder: str) -> dict:
             out.pop(key, None)
         else:
             out[key] = value
+    if out.get("official") is True:
+        out["author"] = OFFICIAL_AUTHOR
     if not isinstance(out.get("created"), str) or not TIME_RE.match(out["created"]):
         out["created"] = now_iso()
     if previous_sha != fields["sha256"] or not isinstance(out.get("updated"), str) or not TIME_RE.match(out["updated"]):

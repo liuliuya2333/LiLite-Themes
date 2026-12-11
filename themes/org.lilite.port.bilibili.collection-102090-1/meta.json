@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102090-1",
     "name": "花末Luna·花时予你-花末家的日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星月之誓、花末家的日常、花末家的日常、花末家的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0ce45ab83cbad390247516828f625e64610bf9f924c8ae6550cc6a08c246f274",
@@ -18,5 +18,7 @@
         "dark": "#F6E096"
     },
     "hasPreview": true,
-    "coverOf": "0ce45ab83cbad390247516828f625e64610bf9f924c8ae6550cc6a08c246f274"
+    "coverOf": "0ce45ab83cbad390247516828f625e64610bf9f924c8ae6550cc6a08c246f274",
+    "official": true,
+    "vipOnly": true
 }

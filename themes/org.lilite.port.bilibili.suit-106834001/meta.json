@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106834001",
     "name": "等爱的讯号",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱的讯号）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ee422b9b28aba66fb21e6353c4473c1ce9f78b0b671062155d5d9a86e2559e12",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "ee422b9b28aba66fb21e6353c4473c1ce9f78b0b671062155d5d9a86e2559e12"
+    "coverOf": "ee422b9b28aba66fb21e6353c4473c1ce9f78b0b671062155d5d9a86e2559e12",
+    "official": true,
+    "vipOnly": true
 }

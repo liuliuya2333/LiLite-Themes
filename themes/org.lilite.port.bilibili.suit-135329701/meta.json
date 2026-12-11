@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135329701",
     "name": "暖暖冬日猫猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（暖暖冬日猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5627a491b85177ca32e7257db3322864f226a02b4439b273b2592a128fc85a3e",
@@ -18,5 +18,7 @@
         "dark": "#84C4F5"
     },
     "hasPreview": true,
-    "coverOf": "5627a491b85177ca32e7257db3322864f226a02b4439b273b2592a128fc85a3e"
+    "coverOf": "5627a491b85177ca32e7257db3322864f226a02b4439b273b2592a128fc85a3e",
+    "official": true,
+    "vipOnly": true
 }

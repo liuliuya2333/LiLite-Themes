@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301051501",
     "name": "森林小店",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（森林小店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e0cb8ae5586a41ce2c0686d45dfa1b34d4d03ce0233162fb1966bde323e3303",
@@ -18,5 +18,7 @@
         "dark": "#BACBAF"
     },
     "hasPreview": true,
-    "coverOf": "1e0cb8ae5586a41ce2c0686d45dfa1b34d4d03ce0233162fb1966bde323e3303"
+    "coverOf": "1e0cb8ae5586a41ce2c0686d45dfa1b34d4d03ce0233162fb1966bde323e3303",
+    "official": true,
+    "vipOnly": true
 }

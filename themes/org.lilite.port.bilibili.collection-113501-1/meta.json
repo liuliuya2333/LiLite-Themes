@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113501-1",
     "name": "狩伊Gari  |  存活千年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秘闻录像带动态主题、秘闻录像带动态点赞、秘闻录像带加载动画、秘闻录像带进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a3d78585edd6ddbc5725a6a0368e2fbf6829b3a22d7d27d11c26b7eb265462b2",
@@ -18,5 +18,7 @@
         "dark": "#84F5CE"
     },
     "hasPreview": true,
-    "coverOf": "a3d78585edd6ddbc5725a6a0368e2fbf6829b3a22d7d27d11c26b7eb265462b2"
+    "coverOf": "a3d78585edd6ddbc5725a6a0368e2fbf6829b3a22d7d27d11c26b7eb265462b2",
+    "official": true,
+    "vipOnly": true
 }

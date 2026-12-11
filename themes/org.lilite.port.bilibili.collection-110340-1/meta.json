@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110340-1",
     "name": "妮娅Nira·娅光昼梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（妮娅Nira、妮娅Nira·点赞动态、妮娅Nira·加载动画、妮娅Nira·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "407d9cd465c4518fe2deb7926216c8de581fa17d550da473d37ca057921ed9ca",
@@ -18,5 +18,7 @@
         "dark": "#98ACE1"
     },
     "hasPreview": true,
-    "coverOf": "407d9cd465c4518fe2deb7926216c8de581fa17d550da473d37ca057921ed9ca"
+    "coverOf": "407d9cd465c4518fe2deb7926216c8de581fa17d550da473d37ca057921ed9ca",
+    "official": true,
+    "vipOnly": true
 }

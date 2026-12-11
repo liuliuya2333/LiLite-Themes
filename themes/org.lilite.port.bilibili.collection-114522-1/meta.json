@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114522-1",
     "name": "哆啦A梦道具收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哆啦A梦悠闲草坪、哆啦A梦给你赞赞、哆啦A梦努力加载中、哆啦A梦道具进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2ba07998a7d44e23b1495ed9bd83da79883ae641284bcc39be95a24bb3df04f7",
@@ -18,5 +18,7 @@
         "dark": "#9CF584"
     },
     "hasPreview": true,
-    "coverOf": "2ba07998a7d44e23b1495ed9bd83da79883ae641284bcc39be95a24bb3df04f7"
+    "coverOf": "2ba07998a7d44e23b1495ed9bd83da79883ae641284bcc39be95a24bb3df04f7",
+    "official": true,
+    "vipOnly": true
 }

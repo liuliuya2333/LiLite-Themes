@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-304860601",
     "name": "法里达",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（法里达、法里达、法里达、法里达）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1bde90a5fa9f901cabda738647193008f8180f16da7ef879c25b557835c3cd98",
@@ -18,5 +18,7 @@
         "dark": "#D5E9FC"
     },
     "hasPreview": true,
-    "coverOf": "1bde90a5fa9f901cabda738647193008f8180f16da7ef879c25b557835c3cd98"
+    "coverOf": "1bde90a5fa9f901cabda738647193008f8180f16da7ef879c25b557835c3cd98",
+    "official": true,
+    "vipOnly": true
 }

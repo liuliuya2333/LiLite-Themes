@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104448301",
     "name": "The Boba Family 奶茶一家",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（The Boba Family 奶茶一家）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "699305d162d4bd7c27805f649199c6073d8b6f329293776250a73d78f026f6fa",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "699305d162d4bd7c27805f649199c6073d8b6f329293776250a73d78f026f6fa"
+    "coverOf": "699305d162d4bd7c27805f649199c6073d8b6f329293776250a73d78f026f6fa",
+    "official": true,
+    "vipOnly": true
 }

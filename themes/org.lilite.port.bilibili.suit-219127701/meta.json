@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-219127701",
     "name": "恶鬼少女日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（恶鬼少女和骷髅猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a620cd706041bb7577ec9855195e6de6cb89324112c84c04859f390072d7dff5",
@@ -18,5 +18,7 @@
         "dark": "#F188A1"
     },
     "hasPreview": true,
-    "coverOf": "a620cd706041bb7577ec9855195e6de6cb89324112c84c04859f390072d7dff5"
+    "coverOf": "a620cd706041bb7577ec9855195e6de6cb89324112c84c04859f390072d7dff5",
+    "official": true,
+    "vipOnly": true
 }

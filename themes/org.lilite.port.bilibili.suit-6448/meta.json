@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6448",
     "name": "阿梓从小就很可爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿梓、阿梓、阿梓从小就很可爱、阿梓）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d0c593c9ffc92f5f9bca1e3ae3bb1b42b37fe1b15f3afde33860f47abc486303",
@@ -18,5 +18,7 @@
         "dark": "#9D84F5"
     },
     "hasPreview": true,
-    "coverOf": "d0c593c9ffc92f5f9bca1e3ae3bb1b42b37fe1b15f3afde33860f47abc486303"
+    "coverOf": "d0c593c9ffc92f5f9bca1e3ae3bb1b42b37fe1b15f3afde33860f47abc486303",
+    "official": true,
+    "vipOnly": true
 }

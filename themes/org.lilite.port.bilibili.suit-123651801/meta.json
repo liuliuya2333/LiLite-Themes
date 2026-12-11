@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123651801",
     "name": "艺术馆-吻",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艺术馆-吻）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "10a2a278e2f3dee80a7d9607710e56db21bc220631ebb9feedc12c5bb562a6c5",
@@ -18,5 +18,7 @@
         "dark": "#D184F5"
     },
     "hasPreview": true,
-    "coverOf": "10a2a278e2f3dee80a7d9607710e56db21bc220631ebb9feedc12c5bb562a6c5"
+    "coverOf": "10a2a278e2f3dee80a7d9607710e56db21bc220631ebb9feedc12c5bb562a6c5",
+    "official": true,
+    "vipOnly": true
 }

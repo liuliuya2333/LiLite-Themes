@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-41216",
     "name": "小怪兽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小怪兽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38ab0d4ff09fd0f82a6070e84c958bb6aa8b82f0c1f5546cbcd980733c97630d",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "38ab0d4ff09fd0f82a6070e84c958bb6aa8b82f0c1f5546cbcd980733c97630d"
+    "coverOf": "38ab0d4ff09fd0f82a6070e84c958bb6aa8b82f0c1f5546cbcd980733c97630d",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124049401",
     "name": "兔子夏日时光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔子夏日时光、兔子夏日时光、兔子夏日时光、兔子夏日时光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7cd8efd78352a55b68e25f661043cb79f21e10e16fd0061500af06c44c22c599",
@@ -18,5 +18,7 @@
         "dark": "#8496F5"
     },
     "hasPreview": true,
-    "coverOf": "7cd8efd78352a55b68e25f661043cb79f21e10e16fd0061500af06c44c22c599"
+    "coverOf": "7cd8efd78352a55b68e25f661043cb79f21e10e16fd0061500af06c44c22c599",
+    "official": true,
+    "vipOnly": true
 }

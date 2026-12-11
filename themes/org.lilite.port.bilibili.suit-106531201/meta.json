@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106531201",
     "name": "半夏小狐仙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（半夏小狐仙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "59a6f46004e603f4fbf8cbb2a4bd467f02f0e67e717c355d202e0300a0b65062",
@@ -18,5 +18,7 @@
         "dark": "#E89198"
     },
     "hasPreview": true,
-    "coverOf": "59a6f46004e603f4fbf8cbb2a4bd467f02f0e67e717c355d202e0300a0b65062"
+    "coverOf": "59a6f46004e603f4fbf8cbb2a4bd467f02f0e67e717c355d202e0300a0b65062",
+    "official": true,
+    "vipOnly": true
 }

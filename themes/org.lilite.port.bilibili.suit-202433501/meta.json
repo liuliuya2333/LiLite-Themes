@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202433501",
     "name": "月明幻空",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月明幻空、月明幻空、月明幻空、月明幻空）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "206843d2d083dda38e40b1d4c51822ba358d2ae9a8f362f36454d54a81fa3773",
@@ -18,5 +18,7 @@
         "dark": "#F584D9"
     },
     "hasPreview": true,
-    "coverOf": "206843d2d083dda38e40b1d4c51822ba358d2ae9a8f362f36454d54a81fa3773"
+    "coverOf": "206843d2d083dda38e40b1d4c51822ba358d2ae9a8f362f36454d54a81fa3773",
+    "official": true,
+    "vipOnly": true
 }

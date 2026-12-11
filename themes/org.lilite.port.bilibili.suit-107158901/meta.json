@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107158901",
     "name": "春日宴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春日宴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b1391fe3243bc9d9e8302607818ebec9c519b1ae7ea7e9a058a40e3b5ac50c98",
@@ -18,5 +18,7 @@
         "dark": "#D7A2B5"
     },
     "hasPreview": true,
-    "coverOf": "b1391fe3243bc9d9e8302607818ebec9c519b1ae7ea7e9a058a40e3b5ac50c98"
+    "coverOf": "b1391fe3243bc9d9e8302607818ebec9c519b1ae7ea7e9a058a40e3b5ac50c98",
+    "official": true,
+    "vipOnly": true
 }

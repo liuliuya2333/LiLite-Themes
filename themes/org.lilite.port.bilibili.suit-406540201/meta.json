@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-406540201",
     "name": "啾桑 春日绒绒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（啾桑 春日绒绒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "73e5c5cdabee92e4e871b8a0090bb6a98c79fa3e710f69019e928d352fa4b1ae",
@@ -18,5 +18,7 @@
         "dark": "#DF9AB1"
     },
     "hasPreview": true,
-    "coverOf": "73e5c5cdabee92e4e871b8a0090bb6a98c79fa3e710f69019e928d352fa4b1ae"
+    "coverOf": "73e5c5cdabee92e4e871b8a0090bb6a98c79fa3e710f69019e928d352fa4b1ae",
+    "official": true,
+    "vipOnly": true
 }

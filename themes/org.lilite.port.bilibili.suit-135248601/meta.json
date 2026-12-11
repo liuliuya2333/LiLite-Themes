@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135248601",
     "name": "圣诞情书",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞情书）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c832c1600ae680260e34e85bdc451fb0453ca2f92655c5598241684aa50d2581",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "c832c1600ae680260e34e85bdc451fb0453ca2f92655c5598241684aa50d2581"
+    "coverOf": "c832c1600ae680260e34e85bdc451fb0453ca2f92655c5598241684aa50d2581",
+    "official": true,
+    "vipOnly": true
 }

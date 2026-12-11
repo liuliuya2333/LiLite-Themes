@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130646701",
     "name": "花园的秘密",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花园的秘密）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9433045354c8d4a96de9ea8de340d16cc5c609d4c33c53f954618fc5fc839774",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "9433045354c8d4a96de9ea8de340d16cc5c609d4c33c53f954618fc5fc839774"
+    "coverOf": "9433045354c8d4a96de9ea8de340d16cc5c609d4c33c53f954618fc5fc839774",
+    "official": true,
+    "vipOnly": true
 }

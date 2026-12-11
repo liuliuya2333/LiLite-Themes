@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113040-1",
     "name": "Re:从零开始的异世界生活",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（从零开始的异世界、Re0点赞、Re0加载、Re0进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "90979bec0c08109611d0293f25784ad032da7ea17a5a161f7604fb41f6bf802d",
@@ -18,5 +18,7 @@
         "dark": "#F584E7"
     },
     "hasPreview": true,
-    "coverOf": "90979bec0c08109611d0293f25784ad032da7ea17a5a161f7604fb41f6bf802d"
+    "coverOf": "90979bec0c08109611d0293f25784ad032da7ea17a5a161f7604fb41f6bf802d",
+    "official": true,
+    "vipOnly": true
 }

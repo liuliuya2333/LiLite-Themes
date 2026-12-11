@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104043301",
     "name": "花月小熊座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花月小熊座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b4d9e59ba4c2d7a217ccc831741d52314e158ce6fc356a49da0404a46bda560b",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "b4d9e59ba4c2d7a217ccc831741d52314e158ce6fc356a49da0404a46bda560b"
+    "coverOf": "b4d9e59ba4c2d7a217ccc831741d52314e158ce6fc356a49da0404a46bda560b",
+    "official": true,
+    "vipOnly": true
 }

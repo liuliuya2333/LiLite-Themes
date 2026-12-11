@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105076-1",
     "name": "Nanatsukaze收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Nanatsukaze主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cc3ff9e4628e4a9b0b3d6df18290957d84c127056a6dd11a25f9a4ffeddf3ca6",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "cc3ff9e4628e4a9b0b3d6df18290957d84c127056a6dd11a25f9a4ffeddf3ca6"
+    "coverOf": "cc3ff9e4628e4a9b0b3d6df18290957d84c127056a6dd11a25f9a4ffeddf3ca6",
+    "official": true,
+    "vipOnly": true
 }

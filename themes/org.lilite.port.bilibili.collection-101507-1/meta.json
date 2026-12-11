@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101507-1",
     "name": "是幼情呀收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幼情玫瑰动态主题、是幼情呀收藏集、是幼情呀收藏集、是幼情呀收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7eb14a5b6c83f2548244dc3e164f7aba6389f9194997a2b5965636207f39ea35",
@@ -18,5 +18,7 @@
         "dark": "#F0AB89"
     },
     "hasPreview": true,
-    "coverOf": "7eb14a5b6c83f2548244dc3e164f7aba6389f9194997a2b5965636207f39ea35"
+    "coverOf": "7eb14a5b6c83f2548244dc3e164f7aba6389f9194997a2b5965636207f39ea35",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2979",
     "name": "芯觉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（芯觉、芯觉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "46e6dce1d75583231b481f5e7c89a3058f081f28094ea8191b1abca3547a8f66",
@@ -18,5 +18,7 @@
         "dark": "#84E9F5"
     },
     "hasPreview": true,
-    "coverOf": "46e6dce1d75583231b481f5e7c89a3058f081f28094ea8191b1abca3547a8f66"
+    "coverOf": "46e6dce1d75583231b481f5e7c89a3058f081f28094ea8191b1abca3547a8f66",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-34444",
     "name": "叶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（叶、叶、叶、叶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c31d90d21fe6982826912f167d73a29dfe14bfdd8a1609f81f69abae11a23f74",
@@ -18,5 +18,7 @@
         "dark": "#E7A093"
     },
     "hasPreview": true,
-    "coverOf": "c31d90d21fe6982826912f167d73a29dfe14bfdd8a1609f81f69abae11a23f74"
+    "coverOf": "c31d90d21fe6982826912f167d73a29dfe14bfdd8a1609f81f69abae11a23f74",
+    "official": true,
+    "vipOnly": true
 }

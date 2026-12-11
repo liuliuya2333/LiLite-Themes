@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107103-1",
     "name": "嚼着软糖想昵称",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（软糖·N次方、嚼着软糖想昵称、嚼着软糖想昵称、嚼着软糖想昵称）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9cd68b8ed398ed7d66d717f66fe15b3016d58fc037c588fda2c08027391d2a46",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "9cd68b8ed398ed7d66d717f66fe15b3016d58fc037c588fda2c08027391d2a46"
+    "coverOf": "9cd68b8ed398ed7d66d717f66fe15b3016d58fc037c588fda2c08027391d2a46",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113999-5",
     "name": "福瑞朋友第一弹·Furry · 主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（福瑞朋友第一弹·沙滩派对、福瑞朋友第一弹·阿渣点赞、福瑞朋友第一弹·加载中、福瑞朋友第一弹·大虎进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9c12b01bbddc3d195267bc80cc10797644aaa1e8ed6b736c56d34064372158b9",
@@ -18,5 +18,7 @@
         "dark": "#F5B384"
     },
     "hasPreview": true,
-    "coverOf": "9c12b01bbddc3d195267bc80cc10797644aaa1e8ed6b736c56d34064372158b9"
+    "coverOf": "9c12b01bbddc3d195267bc80cc10797644aaa1e8ed6b736c56d34064372158b9",
+    "official": true,
+    "vipOnly": true
 }

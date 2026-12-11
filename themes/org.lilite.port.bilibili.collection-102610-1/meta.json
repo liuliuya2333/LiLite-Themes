@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102610-1",
     "name": "昼歌里宇宙乐章",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（昼歌里宇宙乐章、昼歌里宇宙乐章、昼歌里宇宙乐章、昼歌里宇宙乐章）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ae39908b0932e4fe72832a25be79a5bf33873eae022daece107f5f5dee076d12",
@@ -18,5 +18,7 @@
         "dark": "#B38EEB"
     },
     "hasPreview": true,
-    "coverOf": "ae39908b0932e4fe72832a25be79a5bf33873eae022daece107f5f5dee076d12"
+    "coverOf": "ae39908b0932e4fe72832a25be79a5bf33873eae022daece107f5f5dee076d12",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119150901",
     "name": "艺术馆-最后的晚餐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艺术馆-最后的晚餐、艺术馆-最后的晚餐、艺术馆-最后的晚餐、艺术馆-最后的晚餐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d83841d64cdb6263a3948991d9e64f55db8f82b9612f28d4019de36a8d4e73b1",
@@ -18,5 +18,7 @@
         "dark": "#F5BD84"
     },
     "hasPreview": true,
-    "coverOf": "d83841d64cdb6263a3948991d9e64f55db8f82b9612f28d4019de36a8d4e73b1"
+    "coverOf": "d83841d64cdb6263a3948991d9e64f55db8f82b9612f28d4019de36a8d4e73b1",
+    "official": true,
+    "vipOnly": true
 }

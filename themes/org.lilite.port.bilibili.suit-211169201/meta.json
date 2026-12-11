@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211169201",
     "name": "养生八段锦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（养生八段锦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aafa82d37369690bce8c8f727147bf40774170a8e081b8e125a828ede7ae234c",
@@ -18,5 +18,7 @@
         "dark": "#F5CF84"
     },
     "hasPreview": true,
-    "coverOf": "aafa82d37369690bce8c8f727147bf40774170a8e081b8e125a828ede7ae234c"
+    "coverOf": "aafa82d37369690bce8c8f727147bf40774170a8e081b8e125a828ede7ae234c",
+    "official": true,
+    "vipOnly": true
 }

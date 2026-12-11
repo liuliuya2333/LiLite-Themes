@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-308550601",
     "name": "愚人节小黄豆2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（愚人节小黄豆2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "61bd9715bc1763950ed23ff5fa31b7daa4cd4dc9e8a4366eb55a0d68167f56f5",
@@ -18,5 +18,7 @@
         "dark": "#FDF3E6"
     },
     "hasPreview": true,
-    "coverOf": "61bd9715bc1763950ed23ff5fa31b7daa4cd4dc9e8a4366eb55a0d68167f56f5"
+    "coverOf": "61bd9715bc1763950ed23ff5fa31b7daa4cd4dc9e8a4366eb55a0d68167f56f5",
+    "official": true,
+    "vipOnly": true
 }

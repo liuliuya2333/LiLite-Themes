@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101768-1",
     "name": "戏里戏外又逢卿·416收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（戏里戏外又逢卿·416主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a0b091167dff3e351d331d1ac661ef8fcf280940d303ae333298d8be941d0f1a",
@@ -18,5 +18,7 @@
         "dark": "#A9C9D1"
     },
     "hasPreview": true,
-    "coverOf": "a0b091167dff3e351d331d1ac661ef8fcf280940d303ae333298d8be941d0f1a"
+    "coverOf": "a0b091167dff3e351d331d1ac661ef8fcf280940d303ae333298d8be941d0f1a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113745701",
     "name": "三福兔敦煌装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（三福兔敦煌装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e93bc62727c10fcbfe0e92f7afbe6c5cb710a9e9ec52f51a01083622b7d96376",
@@ -18,5 +18,7 @@
         "dark": "#BEBBBB"
     },
     "hasPreview": true,
-    "coverOf": "e93bc62727c10fcbfe0e92f7afbe6c5cb710a9e9ec52f51a01083622b7d96376"
+    "coverOf": "e93bc62727c10fcbfe0e92f7afbe6c5cb710a9e9ec52f51a01083622b7d96376",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-219244601",
     "name": "程序崩溃中",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（程序崩溃中）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "48ddb210cb4b897cc5f20f1b1a3fee8337e7dfa0165119c26dba52b63ae522f3",
@@ -18,5 +18,7 @@
         "dark": "#E39696"
     },
     "hasPreview": true,
-    "coverOf": "48ddb210cb4b897cc5f20f1b1a3fee8337e7dfa0165119c26dba52b63ae522f3"
+    "coverOf": "48ddb210cb4b897cc5f20f1b1a3fee8337e7dfa0165119c26dba52b63ae522f3",
+    "official": true,
+    "vipOnly": true
 }

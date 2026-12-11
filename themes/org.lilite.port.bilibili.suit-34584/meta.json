@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-34584",
     "name": "非正式会谈7",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（非正式会谈、非正式会谈7、非正式会谈7、非正式会谈）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0c574de9f3146c791fa2ea322ea2492b88344ac72b5a767960b6894e28daa7cf",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "0c574de9f3146c791fa2ea322ea2492b88344ac72b5a767960b6894e28daa7cf"
+    "coverOf": "0c574de9f3146c791fa2ea322ea2492b88344ac72b5a767960b6894e28daa7cf",
+    "official": true,
+    "vipOnly": true
 }

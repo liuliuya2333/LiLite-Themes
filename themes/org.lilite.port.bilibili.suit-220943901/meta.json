@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-220943901",
     "name": "INFP西高地小狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（INFP西高地小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f26fb371684c1176b1847496004efbbd23a812f525337a089a4099845b3226fa",
@@ -18,5 +18,7 @@
         "dark": "#A3D6B4"
     },
     "hasPreview": true,
-    "coverOf": "f26fb371684c1176b1847496004efbbd23a812f525337a089a4099845b3226fa"
+    "coverOf": "f26fb371684c1176b1847496004efbbd23a812f525337a089a4099845b3226fa",
+    "official": true,
+    "vipOnly": true
 }

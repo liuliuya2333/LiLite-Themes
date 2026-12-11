@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105592-1",
     "name": "animate官方收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（A店长）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a3228b05bdf8177455f609a334ab2cc0ddf6fea88bd3491f6086ae6474e1cb41",
@@ -18,5 +18,7 @@
         "dark": "#F5E184"
     },
     "hasPreview": true,
-    "coverOf": "a3228b05bdf8177455f609a334ab2cc0ddf6fea88bd3491f6086ae6474e1cb41"
+    "coverOf": "a3228b05bdf8177455f609a334ab2cc0ddf6fea88bd3491f6086ae6474e1cb41",
+    "official": true,
+    "vipOnly": true
 }

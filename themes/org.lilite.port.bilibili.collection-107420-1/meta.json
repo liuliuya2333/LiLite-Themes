@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107420-1",
     "name": "北久Kyuu的绮梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（北久的绮梦个性主题、心跳梦境动态点赞、心跳梦境加载动画、心跳梦境进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cd691b34a79f39ddb06935999d0767e492b18e3ff674d0ecfa6a73ac63c374c5",
@@ -18,5 +18,7 @@
         "dark": "#F5A284"
     },
     "hasPreview": true,
-    "coverOf": "cd691b34a79f39ddb06935999d0767e492b18e3ff674d0ecfa6a73ac63c374c5"
+    "coverOf": "cd691b34a79f39ddb06935999d0767e492b18e3ff674d0ecfa6a73ac63c374c5",
+    "official": true,
+    "vipOnly": true
 }

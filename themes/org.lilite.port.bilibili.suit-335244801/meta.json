@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335244801",
     "name": "小小姜饼人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小小姜饼人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6e18e1eb2f7ba376c98fab812ec5f78fd8df5aecb25544ad2f3aec49d1f8b9f5",
@@ -18,5 +18,7 @@
         "dark": "#DEB59B"
     },
     "hasPreview": true,
-    "coverOf": "6e18e1eb2f7ba376c98fab812ec5f78fd8df5aecb25544ad2f3aec49d1f8b9f5"
+    "coverOf": "6e18e1eb2f7ba376c98fab812ec5f78fd8df5aecb25544ad2f3aec49d1f8b9f5",
+    "official": true,
+    "vipOnly": true
 }

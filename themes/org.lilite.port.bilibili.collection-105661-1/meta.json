@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105661-1",
     "name": "小花仙时空彼岸纪念系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（时空彼岸系列个性主题、时空彼岸系列点赞动画、时空彼岸系列加载动画、时空彼岸系列进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "34a30c722972dab1453401b029b1e57a46d90bee666d79cdf678b13e33b1b842",
@@ -18,5 +18,7 @@
         "dark": "#EFD1D1"
     },
     "hasPreview": true,
-    "coverOf": "34a30c722972dab1453401b029b1e57a46d90bee666d79cdf678b13e33b1b842"
+    "coverOf": "34a30c722972dab1453401b029b1e57a46d90bee666d79cdf678b13e33b1b842",
+    "official": true,
+    "vipOnly": true
 }

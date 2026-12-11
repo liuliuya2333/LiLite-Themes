@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123647001",
     "name": "超想吃番茄",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（加载动画1、进度条2、封面图1、动态点赞1）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b29e09a5a8acb2e4783ad70c9f3bc10b795f766f7f0772188d41e6dd8227897c",
@@ -18,5 +18,7 @@
         "dark": "#DE9B9B"
     },
     "hasPreview": true,
-    "coverOf": "b29e09a5a8acb2e4783ad70c9f3bc10b795f766f7f0772188d41e6dd8227897c"
+    "coverOf": "b29e09a5a8acb2e4783ad70c9f3bc10b795f766f7f0772188d41e6dd8227897c",
+    "official": true,
+    "vipOnly": true
 }

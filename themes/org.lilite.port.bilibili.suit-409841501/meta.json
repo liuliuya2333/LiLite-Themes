@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-409841501",
     "name": "花月夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花月夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c4800dd50791cf986827fa5d6047647bc7547193f728e00bcccdb92a6e088abb",
@@ -18,5 +18,7 @@
         "dark": "#F5EF84"
     },
     "hasPreview": true,
-    "coverOf": "c4800dd50791cf986827fa5d6047647bc7547193f728e00bcccdb92a6e088abb"
+    "coverOf": "c4800dd50791cf986827fa5d6047647bc7547193f728e00bcccdb92a6e088abb",
+    "official": true,
+    "vipOnly": true
 }

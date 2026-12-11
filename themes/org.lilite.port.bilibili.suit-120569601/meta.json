@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120569601",
     "name": "误入莫奈花园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（误入 莫奈花园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3f497b0d0119eb1006fc268cb2ad6e015ac62d09a9712f8933330ac48f5d5034",
@@ -18,5 +18,7 @@
         "dark": "#F5EE84"
     },
     "hasPreview": true,
-    "coverOf": "3f497b0d0119eb1006fc268cb2ad6e015ac62d09a9712f8933330ac48f5d5034"
+    "coverOf": "3f497b0d0119eb1006fc268cb2ad6e015ac62d09a9712f8933330ac48f5d5034",
+    "official": true,
+    "vipOnly": true
 }

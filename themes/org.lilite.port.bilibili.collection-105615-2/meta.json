@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105615-2",
     "name": "汤圆四水媚骨天成收藏集 · 个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（汤圆四水媚骨天成收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "046ca563b043ec6d426702e8a5ed80cbce8bcd606c27b78292a9df8a433d07ec",
@@ -18,5 +18,7 @@
         "dark": "#DAA0B5"
     },
     "hasPreview": true,
-    "coverOf": "046ca563b043ec6d426702e8a5ed80cbce8bcd606c27b78292a9df8a433d07ec"
+    "coverOf": "046ca563b043ec6d426702e8a5ed80cbce8bcd606c27b78292a9df8a433d07ec",
+    "official": true,
+    "vipOnly": true
 }

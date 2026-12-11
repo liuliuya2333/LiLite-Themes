@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106262901",
     "name": "紗耶_sayako·白色情人节",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纱耶sayo·白情加载动画、纱耶sayo·白情进度条、纱耶sayo·白情个性主题、纱耶sayo·白情动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2816bd782422bac94cf7d0c21168a697d650b52a97f400a1e2c494c289513d8a",
@@ -18,5 +18,7 @@
         "dark": "#AC95E4"
     },
     "hasPreview": true,
-    "coverOf": "2816bd782422bac94cf7d0c21168a697d650b52a97f400a1e2c494c289513d8a"
+    "coverOf": "2816bd782422bac94cf7d0c21168a697d650b52a97f400a1e2c494c289513d8a",
+    "official": true,
+    "vipOnly": true
 }

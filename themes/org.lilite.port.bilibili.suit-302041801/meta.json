@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302041801",
     "name": "口袋迷ag",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（口袋迷ag主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1fcfbfc3b9fe564073be6352c8ba2c6e2a320a736f96f80edf9084de00e58e9c",
@@ -18,5 +18,7 @@
         "dark": "#8CE2ED"
     },
     "hasPreview": true,
-    "coverOf": "1fcfbfc3b9fe564073be6352c8ba2c6e2a320a736f96f80edf9084de00e58e9c"
+    "coverOf": "1fcfbfc3b9fe564073be6352c8ba2c6e2a320a736f96f80edf9084de00e58e9c",
+    "official": true,
+    "vipOnly": true
 }

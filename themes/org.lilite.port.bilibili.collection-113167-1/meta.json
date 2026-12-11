@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113167-1",
     "name": "莱福黑石大明星",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莱福黑石大明星）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8ad4ca73bdbfe7b4d04ddff0b736e3e6608fabb519c113a884c790a2d44efe63",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "8ad4ca73bdbfe7b4d04ddff0b736e3e6608fabb519c113a884c790a2d44efe63"
+    "coverOf": "8ad4ca73bdbfe7b4d04ddff0b736e3e6608fabb519c113a884c790a2d44efe63",
+    "official": true,
+    "vipOnly": true
 }

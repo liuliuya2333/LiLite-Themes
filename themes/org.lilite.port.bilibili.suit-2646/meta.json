@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2646",
     "name": "会员购·3周年恋曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（三周年恋曲、三周年恋曲）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f2b8a941dc711eadd959922c3d6421ba75b95465d7854b515b4c57b3ed4522c7",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "f2b8a941dc711eadd959922c3d6421ba75b95465d7854b515b4c57b3ed4522c7"
+    "coverOf": "f2b8a941dc711eadd959922c3d6421ba75b95465d7854b515b4c57b3ed4522c7",
+    "official": true,
+    "vipOnly": true
 }

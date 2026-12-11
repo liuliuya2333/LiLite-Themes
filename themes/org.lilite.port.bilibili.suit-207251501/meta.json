@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-207251501",
     "name": "春日小狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春日小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "34c02ae0428a37da7aa7e512297711280624649306507fd11cb517a15dbe798c",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "34c02ae0428a37da7aa7e512297711280624649306507fd11cb517a15dbe798c"
+    "coverOf": "34c02ae0428a37da7aa7e512297711280624649306507fd11cb517a15dbe798c",
+    "official": true,
+    "vipOnly": true
 }

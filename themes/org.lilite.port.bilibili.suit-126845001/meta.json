@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126845001",
     "name": "在下小狐兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（在下小狐兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f48e8a33759aaa0d96237643824d64d01568af4599262a2f81f6b170467c7eff",
@@ -18,5 +18,7 @@
         "dark": "#F386A5"
     },
     "hasPreview": true,
-    "coverOf": "f48e8a33759aaa0d96237643824d64d01568af4599262a2f81f6b170467c7eff"
+    "coverOf": "f48e8a33759aaa0d96237643824d64d01568af4599262a2f81f6b170467c7eff",
+    "official": true,
+    "vipOnly": true
 }

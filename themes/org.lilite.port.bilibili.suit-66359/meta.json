@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-66359",
     "name": "原神-枫丹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（原神-枫丹、原神-枫丹、原神-枫丹、原神-枫丹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c2bf766a7bedaafefdfeaf3a6cb90c3108f11196316929034aae95850dbe9688",
@@ -18,5 +18,7 @@
         "dark": "#98BBE1"
     },
     "hasPreview": true,
-    "coverOf": "c2bf766a7bedaafefdfeaf3a6cb90c3108f11196316929034aae95850dbe9688"
+    "coverOf": "c2bf766a7bedaafefdfeaf3a6cb90c3108f11196316929034aae95850dbe9688",
+    "official": true,
+    "vipOnly": true
 }

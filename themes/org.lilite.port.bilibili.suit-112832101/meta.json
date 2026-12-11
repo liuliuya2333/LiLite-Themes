@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112832101",
     "name": "艺术馆-梵高",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梵高- 致敬大师）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dddb5ba10699b57e28e7cce8f43a19cd862da188887f70dcef186b6ad99444c8",
@@ -18,5 +18,7 @@
         "dark": "#F5E884"
     },
     "hasPreview": true,
-    "coverOf": "dddb5ba10699b57e28e7cce8f43a19cd862da188887f70dcef186b6ad99444c8"
+    "coverOf": "dddb5ba10699b57e28e7cce8f43a19cd862da188887f70dcef186b6ad99444c8",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-306229901",
     "name": "小熊猫菠萝包的春日影像集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小熊猫菠萝包的春日影像集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "03056b32f060a7ea4261ad6b834eb6744ee8bba957299828febb4bc02fc6aaf4",
@@ -18,5 +18,7 @@
         "dark": "#EB8E9E"
     },
     "hasPreview": true,
-    "coverOf": "03056b32f060a7ea4261ad6b834eb6744ee8bba957299828febb4bc02fc6aaf4"
+    "coverOf": "03056b32f060a7ea4261ad6b834eb6744ee8bba957299828febb4bc02fc6aaf4",
+    "official": true,
+    "vipOnly": true
 }

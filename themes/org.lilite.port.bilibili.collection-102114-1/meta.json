@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102114-1",
     "name": "《邂逅她的少女时代》收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（邂逅·动态主题、邂逅·动态点赞、邂逅·加载动画、邂逅·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f73b6a51a2e9aa39a52e11058c8844e8dcc7ace8f1ab15fb11444ff2baed580c",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "f73b6a51a2e9aa39a52e11058c8844e8dcc7ace8f1ab15fb11444ff2baed580c"
+    "coverOf": "f73b6a51a2e9aa39a52e11058c8844e8dcc7ace8f1ab15fb11444ff2baed580c",
+    "official": true,
+    "vipOnly": true
 }

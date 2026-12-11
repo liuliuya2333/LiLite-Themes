@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106385-1",
     "name": "十二朝代·米虫尼奈收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（尼奈收藏集、尼奈2502、尼奈2502、尼奈2502）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e4439d51bdb3ffe0cfcac17a08669bef1d7c3973608836b89843efe2c524682c",
@@ -18,5 +18,7 @@
         "dark": "#999CE1"
     },
     "hasPreview": true,
-    "coverOf": "e4439d51bdb3ffe0cfcac17a08669bef1d7c3973608836b89843efe2c524682c"
+    "coverOf": "e4439d51bdb3ffe0cfcac17a08669bef1d7c3973608836b89843efe2c524682c",
+    "official": true,
+    "vipOnly": true
 }

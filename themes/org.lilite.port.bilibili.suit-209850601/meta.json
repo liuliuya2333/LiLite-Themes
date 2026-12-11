@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-209850601",
     "name": "哇咔团-3D版日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哇咔团-3D版日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "978655e8932c761fcf90876e50efabc1e7ffd6a268d372e4ce7996961da01def",
@@ -18,5 +18,7 @@
         "dark": "#F584A2"
     },
     "hasPreview": true,
-    "coverOf": "978655e8932c761fcf90876e50efabc1e7ffd6a268d372e4ce7996961da01def"
+    "coverOf": "978655e8932c761fcf90876e50efabc1e7ffd6a268d372e4ce7996961da01def",
+    "official": true,
+    "vipOnly": true
 }

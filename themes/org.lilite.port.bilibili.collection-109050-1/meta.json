@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109050-1",
     "name": "宇清收藏集·契诃夫之枪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（宇清OC个性主题、宇清OC点赞动态、宇清OC加载动画、宇清OC进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "32d53e1e8873643803236703c440c9f88cfa7768077887f4f8ffb213598afd57",
@@ -18,5 +18,7 @@
         "dark": "#F5F184"
     },
     "hasPreview": true,
-    "coverOf": "32d53e1e8873643803236703c440c9f88cfa7768077887f4f8ffb213598afd57"
+    "coverOf": "32d53e1e8873643803236703c440c9f88cfa7768077887f4f8ffb213598afd57",
+    "official": true,
+    "vipOnly": true
 }

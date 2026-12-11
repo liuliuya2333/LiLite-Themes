@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114166901",
     "name": "十二生肖·春日朵朵羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十二生肖·春日朵朵羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b5ae2e3262c2e7ce2a84303d6ae5f11f21ddde43c0035ef368a8deb72a325445",
@@ -18,5 +18,7 @@
         "dark": "#F59784"
     },
     "hasPreview": true,
-    "coverOf": "b5ae2e3262c2e7ce2a84303d6ae5f11f21ddde43c0035ef368a8deb72a325445"
+    "coverOf": "b5ae2e3262c2e7ce2a84303d6ae5f11f21ddde43c0035ef368a8deb72a325445",
+    "official": true,
+    "vipOnly": true
 }

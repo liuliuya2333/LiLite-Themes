@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129163401",
     "name": "安心爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（安心爱加载动画、安心爱进度条、安心爱主题、安心爱点赞动态）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d90535cd476e35ce1c2edaa4b4ce6621334a206a3495f3043ea726c9ce82bbaa",
@@ -18,5 +18,7 @@
         "dark": "#89ABF0"
     },
     "hasPreview": true,
-    "coverOf": "d90535cd476e35ce1c2edaa4b4ce6621334a206a3495f3043ea726c9ce82bbaa"
+    "coverOf": "d90535cd476e35ce1c2edaa4b4ce6621334a206a3495f3043ea726c9ce82bbaa",
+    "official": true,
+    "vipOnly": true
 }

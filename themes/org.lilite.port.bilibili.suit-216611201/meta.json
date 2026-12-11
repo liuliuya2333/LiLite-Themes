@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-216611201",
     "name": "Kiko_Official装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Kiko_Official装扮、Kiko_Official装扮、Kiko_Official装扮、Kiko_Official装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fbadd4aea9052369018fc3aea10c8ca676c4bf14ea3820ff173e2b38415d2b7a",
@@ -18,5 +18,7 @@
         "dark": "#C5B5BE"
     },
     "hasPreview": true,
-    "coverOf": "fbadd4aea9052369018fc3aea10c8ca676c4bf14ea3820ff173e2b38415d2b7a"
+    "coverOf": "fbadd4aea9052369018fc3aea10c8ca676c4bf14ea3820ff173e2b38415d2b7a",
+    "official": true,
+    "vipOnly": true
 }

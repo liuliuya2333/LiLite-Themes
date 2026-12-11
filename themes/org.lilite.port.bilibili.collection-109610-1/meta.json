@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109610-1",
     "name": "恶魔角",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（恶魔角、恶魔角、恶魔角、恶魔角）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6d4676eec55ddd438e71bc0bae127192c7c1633e4bee7013b2978b9f9b78bf6a",
@@ -18,5 +18,7 @@
         "dark": "#F584C4"
     },
     "hasPreview": true,
-    "coverOf": "6d4676eec55ddd438e71bc0bae127192c7c1633e4bee7013b2978b9f9b78bf6a"
+    "coverOf": "6d4676eec55ddd438e71bc0bae127192c7c1633e4bee7013b2978b9f9b78bf6a",
+    "official": true,
+    "vipOnly": true
 }

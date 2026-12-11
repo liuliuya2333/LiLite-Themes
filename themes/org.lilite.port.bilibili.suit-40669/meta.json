@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40669",
     "name": "红蓝巴萨",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（巴萨俱乐部、巴萨俱乐部、巴萨俱乐部、巴萨俱乐部）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5b09fff56c14ba36be0043be2e8dcc7873af66908cf05c127eeb6e0d535d8779",
@@ -18,5 +18,7 @@
         "dark": "#F5D684"
     },
     "hasPreview": true,
-    "coverOf": "5b09fff56c14ba36be0043be2e8dcc7873af66908cf05c127eeb6e0d535d8779"
+    "coverOf": "5b09fff56c14ba36be0043be2e8dcc7873af66908cf05c127eeb6e0d535d8779",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123429201",
     "name": "饼饼猫饼 有猫饼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（饼饼猫饼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "14660b9663698d0bfb89fec8a4a6d2b098adbbde0b7691d1791ef8a04f6d850f",
@@ -18,5 +18,7 @@
         "dark": "#F1C289"
     },
     "hasPreview": true,
-    "coverOf": "14660b9663698d0bfb89fec8a4a6d2b098adbbde0b7691d1791ef8a04f6d850f"
+    "coverOf": "14660b9663698d0bfb89fec8a4a6d2b098adbbde0b7691d1791ef8a04f6d850f",
+    "official": true,
+    "vipOnly": true
 }

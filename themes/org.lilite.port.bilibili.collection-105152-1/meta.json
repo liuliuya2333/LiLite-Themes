@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105152-1",
     "name": "空海碧帆·阿久收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿久_Aku个性主题、阿久_Aku点赞、阿久_Aku加载动画、阿久_Aku进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5805c65d2ce515a5ce5a7b9e3753dc49502fc706c8c4336b685b724e2d071ee3",
@@ -18,5 +18,7 @@
         "dark": "#99EEF7"
     },
     "hasPreview": true,
-    "coverOf": "5805c65d2ce515a5ce5a7b9e3753dc49502fc706c8c4336b685b724e2d071ee3"
+    "coverOf": "5805c65d2ce515a5ce5a7b9e3753dc49502fc706c8c4336b685b724e2d071ee3",
+    "official": true,
+    "vipOnly": true
 }

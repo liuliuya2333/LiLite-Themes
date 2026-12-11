@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-209245901",
     "name": "电摇少女漫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（漫画少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "602e7476c74182d4cc8aa9cf4d47b7ac7714a713ff7c8f928543770a393a80ed",
@@ -18,5 +18,7 @@
         "dark": "#F584E7"
     },
     "hasPreview": true,
-    "coverOf": "602e7476c74182d4cc8aa9cf4d47b7ac7714a713ff7c8f928543770a393a80ed"
+    "coverOf": "602e7476c74182d4cc8aa9cf4d47b7ac7714a713ff7c8f928543770a393a80ed",
+    "official": true,
+    "vipOnly": true
 }

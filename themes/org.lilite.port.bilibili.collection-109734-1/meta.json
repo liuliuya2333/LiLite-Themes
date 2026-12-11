@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109734-1",
     "name": "绫濑光Official·四季如光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绫濑光Official、绫濑光Official·动态点赞、绫濑光Official·加载动画、绫濑光Official·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12cfb95622b17debc97bcb8cda2f459f3fca2c8b5e9dd9ee95969569ac9934bf",
@@ -18,5 +18,7 @@
         "dark": "#EC8DA1"
     },
     "hasPreview": true,
-    "coverOf": "12cfb95622b17debc97bcb8cda2f459f3fca2c8b5e9dd9ee95969569ac9934bf"
+    "coverOf": "12cfb95622b17debc97bcb8cda2f459f3fca2c8b5e9dd9ee95969569ac9934bf",
+    "official": true,
+    "vipOnly": true
 }

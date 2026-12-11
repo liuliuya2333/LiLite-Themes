@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108665-1",
     "name": "SNK-女神大乱斗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（女神大乱斗、女神大乱斗、女神大乱斗、女神大乱斗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e2a669829462766930c58406f2482ed5fdfc4f3723b2d7b5f9a5bf2053a2a493",
@@ -18,5 +18,7 @@
         "dark": "#F5CE84"
     },
     "hasPreview": true,
-    "coverOf": "e2a669829462766930c58406f2482ed5fdfc4f3723b2d7b5f9a5bf2053a2a493"
+    "coverOf": "e2a669829462766930c58406f2482ed5fdfc4f3723b2d7b5f9a5bf2053a2a493",
+    "official": true,
+    "vipOnly": true
 }

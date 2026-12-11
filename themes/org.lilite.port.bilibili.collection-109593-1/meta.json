@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109593-1",
     "name": "久苍穹东方Project收藏集 · 幻想的苍穹恋恋进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻想的苍穹之恋恋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "67ffc9ad3fdc9e52913f1458649c3e63f8f2cbd34f685af4f836d36c474bdf08",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T20:32:57Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

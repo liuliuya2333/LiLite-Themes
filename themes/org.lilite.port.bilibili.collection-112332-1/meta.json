@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112332-1",
     "name": "炎姬官方收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（炎姬个性主题、炎姬动态点赞、炎姬加载动画、炎姬收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2db539804e8c15c50d33e6f8c82f00d29298e3221fd59494fa5230906d1b1258",
@@ -18,5 +18,7 @@
         "dark": "#9385F5"
     },
     "hasPreview": true,
-    "coverOf": "2db539804e8c15c50d33e6f8c82f00d29298e3221fd59494fa5230906d1b1258"
+    "coverOf": "2db539804e8c15c50d33e6f8c82f00d29298e3221fd59494fa5230906d1b1258",
+    "official": true,
+    "vipOnly": true
 }

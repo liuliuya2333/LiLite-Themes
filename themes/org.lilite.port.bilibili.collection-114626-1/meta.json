@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114626-1",
     "name": "数码宝贝",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（数码宝贝主题、数码宝贝点赞、数码宝贝加载、数码宝贝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bd255b42031fb703206112d6e8e9605b64503e4a0b6c6a916ce46b44bf5aa83b",
@@ -18,5 +18,7 @@
         "dark": "#84ACF5"
     },
     "hasPreview": true,
-    "coverOf": "bd255b42031fb703206112d6e8e9605b64503e4a0b6c6a916ce46b44bf5aa83b"
+    "coverOf": "bd255b42031fb703206112d6e8e9605b64503e4a0b6c6a916ce46b44bf5aa83b",
+    "official": true,
+    "vipOnly": true
 }

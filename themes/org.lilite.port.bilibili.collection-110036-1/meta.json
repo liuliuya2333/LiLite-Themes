@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110036-1",
     "name": "鬼叔黍一代",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奇幻之旅新个性主题、鬼叔黍对你点个赞、奇幻之旅新加载动画、奇幻之旅新进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f7fd2e49964c6268e288b1671ec6c44bc61cea145b91cbfa532b7f539a23cdc",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "8f7fd2e49964c6268e288b1671ec6c44bc61cea145b91cbfa532b7f539a23cdc"
+    "coverOf": "8f7fd2e49964c6268e288b1671ec6c44bc61cea145b91cbfa532b7f539a23cdc",
+    "official": true,
+    "vipOnly": true
 }

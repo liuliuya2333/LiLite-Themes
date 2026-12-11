@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-412366301",
     "name": "茶乃悠Nayo",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（茶乃悠Nayo）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0d022d1db67d6d424da7d10aefbcc3a1855e54389cdd93027bcadfba1a5c2eab",
@@ -18,5 +18,7 @@
         "dark": "#B399E1"
     },
     "hasPreview": true,
-    "coverOf": "0d022d1db67d6d424da7d10aefbcc3a1855e54389cdd93027bcadfba1a5c2eab"
+    "coverOf": "0d022d1db67d6d424da7d10aefbcc3a1855e54389cdd93027bcadfba1a5c2eab",
+    "official": true,
+    "vipOnly": true
 }

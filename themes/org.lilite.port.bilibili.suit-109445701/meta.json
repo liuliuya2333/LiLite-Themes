@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-109445701",
     "name": "鸭嘴兽宝贝",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸭嘴兽宝贝、鸭嘴兽宝贝、鸭嘴兽宝贝、鸭嘴兽宝贝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bf73cf68d9e53a68137a194b90b0229f62619dc511d1bca896ca016c94a45774",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "bf73cf68d9e53a68137a194b90b0229f62619dc511d1bca896ca016c94a45774"
+    "coverOf": "bf73cf68d9e53a68137a194b90b0229f62619dc511d1bca896ca016c94a45774",
+    "official": true,
+    "vipOnly": true
 }

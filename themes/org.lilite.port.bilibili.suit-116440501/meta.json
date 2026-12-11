@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116440501",
     "name": "悠米_Yuumi",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（悠米_Yuumi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "be8a8782ec1f68b42eb82fc1f0193d665f2cd57c40f69e1ca4f83372cdc15df4",
@@ -18,5 +18,7 @@
         "dark": "#90ACE9"
     },
     "hasPreview": true,
-    "coverOf": "be8a8782ec1f68b42eb82fc1f0193d665f2cd57c40f69e1ca4f83372cdc15df4"
+    "coverOf": "be8a8782ec1f68b42eb82fc1f0193d665f2cd57c40f69e1ca4f83372cdc15df4",
+    "official": true,
+    "vipOnly": true
 }

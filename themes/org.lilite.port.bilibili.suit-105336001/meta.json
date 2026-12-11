@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105336001",
     "name": "花卷铃兰",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花卷铃兰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8243cc03b7ca1964222e7a99e51436482037cef0a9843db1f9c339c3d864043e",
@@ -18,5 +18,7 @@
         "dark": "#90BCE9"
     },
     "hasPreview": true,
-    "coverOf": "8243cc03b7ca1964222e7a99e51436482037cef0a9843db1f9c339c3d864043e"
+    "coverOf": "8243cc03b7ca1964222e7a99e51436482037cef0a9843db1f9c339c3d864043e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210140801",
     "name": "鸽友会咕咕咕",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸽友会咕咕咕）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "52c64f156a13f035560874a0d999800f57f43d15b7671bd223482a0c33cb9c5b",
@@ -18,5 +18,7 @@
         "dark": "#F5A884"
     },
     "hasPreview": true,
-    "coverOf": "52c64f156a13f035560874a0d999800f57f43d15b7671bd223482a0c33cb9c5b"
+    "coverOf": "52c64f156a13f035560874a0d999800f57f43d15b7671bd223482a0c33cb9c5b",
+    "official": true,
+    "vipOnly": true
 }

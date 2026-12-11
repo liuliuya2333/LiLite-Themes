@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110655-1",
     "name": "红蓝新章·巴萨数字收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（巴萨红蓝新章）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b1867747b2326afa21d1982e3ce33200272307b07c53ca1524f40ac18743d2b",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "2b1867747b2326afa21d1982e3ce33200272307b07c53ca1524f40ac18743d2b"
+    "coverOf": "2b1867747b2326afa21d1982e3ce33200272307b07c53ca1524f40ac18743d2b",
+    "official": true,
+    "vipOnly": true
 }

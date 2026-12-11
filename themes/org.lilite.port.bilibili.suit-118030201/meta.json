@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118030201",
     "name": "萌芽熊·夏日瓜呱乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌芽熊·夏日瓜呱乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a8881acabf9e76dae333b575d56b754e57ea3dfcd4e50ac20d87a17fcf0c3a33",
@@ -18,5 +18,7 @@
         "dark": "#F287A2"
     },
     "hasPreview": true,
-    "coverOf": "a8881acabf9e76dae333b575d56b754e57ea3dfcd4e50ac20d87a17fcf0c3a33"
+    "coverOf": "a8881acabf9e76dae333b575d56b754e57ea3dfcd4e50ac20d87a17fcf0c3a33",
+    "official": true,
+    "vipOnly": true
 }

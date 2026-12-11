@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110467-1",
     "name": "胆大党收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（胆大党·个性主题、胆大党·动态点赞、胆大党·加载动画、胆大党·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6450766e4c484c83c663dc056abfa66ae4ba85e55ae466bb394e069b3f62bd29",
@@ -18,5 +18,7 @@
         "dark": "#D784F5"
     },
     "hasPreview": true,
-    "coverOf": "6450766e4c484c83c663dc056abfa66ae4ba85e55ae466bb394e069b3f62bd29"
+    "coverOf": "6450766e4c484c83c663dc056abfa66ae4ba85e55ae466bb394e069b3f62bd29",
+    "official": true,
+    "vipOnly": true
 }

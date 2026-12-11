@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-4019",
     "name": "良辰美景·不问天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（良辰美景·不问天、良辰美景·不问天、良辰美景·不问天、良辰美景·不问天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6f6aec8c44641dea2b76a72da1de81b3250e280bd5d2d1b67683d9251ced5e64",
@@ -18,5 +18,7 @@
         "dark": "#F9E7B1"
     },
     "hasPreview": true,
-    "coverOf": "6f6aec8c44641dea2b76a72da1de81b3250e280bd5d2d1b67683d9251ced5e64"
+    "coverOf": "6f6aec8c44641dea2b76a72da1de81b3250e280bd5d2d1b67683d9251ced5e64",
+    "official": true,
+    "vipOnly": true
 }

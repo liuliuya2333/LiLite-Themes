@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6023",
     "name": "夏日冰品",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日、夏日冰品、2233夏日冰品、2233夏日冰品）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12cedd7605437aca89e5c003d6b4342732a11d05e40d87b9bb6149c921d290c0",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "12cedd7605437aca89e5c003d6b4342732a11d05e40d87b9bb6149c921d290c0"
+    "coverOf": "12cedd7605437aca89e5c003d6b4342732a11d05e40d87b9bb6149c921d290c0",
+    "official": true,
+    "vipOnly": true
 }

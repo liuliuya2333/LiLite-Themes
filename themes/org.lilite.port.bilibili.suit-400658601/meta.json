@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-400658601",
     "name": "鹿野葵·织为遇见",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鹿野葵的悠闲午后）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b4e2858c455addaca2dca065c06135ef011dd7964bd7766d8f31863bf5453e67",
@@ -18,5 +18,7 @@
         "dark": "#84B0F5"
     },
     "hasPreview": true,
-    "coverOf": "b4e2858c455addaca2dca065c06135ef011dd7964bd7766d8f31863bf5453e67"
+    "coverOf": "b4e2858c455addaca2dca065c06135ef011dd7964bd7766d8f31863bf5453e67",
+    "official": true,
+    "vipOnly": true
 }

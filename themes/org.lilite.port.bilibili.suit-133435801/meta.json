@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-133435801",
     "name": "字母甜蜜派对·第一弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（字母甜蜜派对第一弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ddb52f41bb56ae9a9769c6fc41473da85e41684cce5d4f21962faf345758245d",
@@ -18,5 +18,7 @@
         "dark": "#AFA2D7"
     },
     "hasPreview": true,
-    "coverOf": "ddb52f41bb56ae9a9769c6fc41473da85e41684cce5d4f21962faf345758245d"
+    "coverOf": "ddb52f41bb56ae9a9769c6fc41473da85e41684cce5d4f21962faf345758245d",
+    "official": true,
+    "vipOnly": true
 }

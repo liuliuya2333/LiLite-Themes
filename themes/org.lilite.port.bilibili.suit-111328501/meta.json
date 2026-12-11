@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111328501",
     "name": "Animal萌萌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Animal萌萌们）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "01e03c75ba9af4a9c97926800d1903b298c5f638fb4311c499b2ccee22cd266f",
@@ -18,5 +18,7 @@
         "dark": "#E694B4"
     },
     "hasPreview": true,
-    "coverOf": "01e03c75ba9af4a9c97926800d1903b298c5f638fb4311c499b2ccee22cd266f"
+    "coverOf": "01e03c75ba9af4a9c97926800d1903b298c5f638fb4311c499b2ccee22cd266f",
+    "official": true,
+    "vipOnly": true
 }

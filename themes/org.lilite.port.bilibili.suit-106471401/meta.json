@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106471401",
     "name": "红晓音Akane",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（红晓音）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f18976194ed3cbd0cfbd6f89412e3fa53da4710d6c45fe4c868a8738262599f1",
@@ -18,5 +18,7 @@
         "dark": "#FBFBFB"
     },
     "hasPreview": true,
-    "coverOf": "f18976194ed3cbd0cfbd6f89412e3fa53da4710d6c45fe4c868a8738262599f1"
+    "coverOf": "f18976194ed3cbd0cfbd6f89412e3fa53da4710d6c45fe4c868a8738262599f1",
+    "official": true,
+    "vipOnly": true
 }

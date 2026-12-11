@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102108-1",
     "name": "神妖惑众·梨安收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梨安不迷路收藏集、梨安不迷路收藏集、梨安不迷路收藏集、梨安不迷路收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "347f67aec427b59bcbd0c33d2a915e99559a3d6b17d6a761dd22c01fa1b47b98",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "347f67aec427b59bcbd0c33d2a915e99559a3d6b17d6a761dd22c01fa1b47b98"
+    "coverOf": "347f67aec427b59bcbd0c33d2a915e99559a3d6b17d6a761dd22c01fa1b47b98",
+    "official": true,
+    "vipOnly": true
 }

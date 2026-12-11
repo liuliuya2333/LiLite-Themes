@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202948101",
     "name": "爱狗狗安可的日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱狗狗的日常、爱狗狗的日常、爱狗狗的日常、爱狗狗的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "19e64e77d307dbc7f562122392d894c2964d692bda85345a4c45037f12a3d72d",
@@ -18,5 +18,7 @@
         "dark": "#8CB1ED"
     },
     "hasPreview": true,
-    "coverOf": "19e64e77d307dbc7f562122392d894c2964d692bda85345a4c45037f12a3d72d"
+    "coverOf": "19e64e77d307dbc7f562122392d894c2964d692bda85345a4c45037f12a3d72d",
+    "official": true,
+    "vipOnly": true
 }

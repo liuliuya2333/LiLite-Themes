@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113659-1",
     "name": "p19收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（p19个性主题、p19收藏集动态点赞、p19收藏集加载动画、p19收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e87191b02c2fd6b2c1c7d84e3773892cbb68445aa5e47a224c609f16c717445",
@@ -18,5 +18,7 @@
         "dark": "#F5F184"
     },
     "hasPreview": true,
-    "coverOf": "1e87191b02c2fd6b2c1c7d84e3773892cbb68445aa5e47a224c609f16c717445"
+    "coverOf": "1e87191b02c2fd6b2c1c7d84e3773892cbb68445aa5e47a224c609f16c717445",
+    "official": true,
+    "vipOnly": true
 }

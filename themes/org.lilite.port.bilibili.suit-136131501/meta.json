@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136131501",
     "name": "苹狗大派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（苹狗派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "437a70273598169dffd13aec23eeafdb1a53ae49f798bf82fdf2570fcc94e799",
@@ -18,5 +18,7 @@
         "dark": "#ED8D8D"
     },
     "hasPreview": true,
-    "coverOf": "437a70273598169dffd13aec23eeafdb1a53ae49f798bf82fdf2570fcc94e799"
+    "coverOf": "437a70273598169dffd13aec23eeafdb1a53ae49f798bf82fdf2570fcc94e799",
+    "official": true,
+    "vipOnly": true
 }

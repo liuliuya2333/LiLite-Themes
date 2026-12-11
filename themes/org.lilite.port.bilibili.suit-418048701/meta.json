@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-418048701",
     "name": "奥拉维尔的新日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奥拉维尔_OoOoOlavil）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dd5a86145bc266fce4efc7f54a6dc1b1359af51a700df97b0bca7974e51f3fe7",
@@ -18,5 +18,7 @@
         "dark": "#F5CC84"
     },
     "hasPreview": true,
-    "coverOf": "dd5a86145bc266fce4efc7f54a6dc1b1359af51a700df97b0bca7974e51f3fe7"
+    "coverOf": "dd5a86145bc266fce4efc7f54a6dc1b1359af51a700df97b0bca7974e51f3fe7",
+    "official": true,
+    "vipOnly": true
 }

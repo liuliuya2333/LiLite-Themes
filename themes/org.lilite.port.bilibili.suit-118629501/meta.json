@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118629501",
     "name": "三星堆陶猪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（三星堆陶猪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "60bf3f46c3f1ecc8ee0819dbf57ece81b60b2f8d61f483340f6e2ee3b59d3765",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "60bf3f46c3f1ecc8ee0819dbf57ece81b60b2f8d61f483340f6e2ee3b59d3765"
+    "coverOf": "60bf3f46c3f1ecc8ee0819dbf57ece81b60b2f8d61f483340f6e2ee3b59d3765",
+    "official": true,
+    "vipOnly": true
 }

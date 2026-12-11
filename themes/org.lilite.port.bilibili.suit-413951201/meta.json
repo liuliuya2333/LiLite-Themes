@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413951201",
     "name": "甜心日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜心手账）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "02f6dd4ab01ec517cf6e1854fc089dcf2ec8598a579141c53a8c1bb9003c8406",
@@ -18,5 +18,7 @@
         "dark": "#F584BB"
     },
     "hasPreview": true,
-    "coverOf": "02f6dd4ab01ec517cf6e1854fc089dcf2ec8598a579141c53a8c1bb9003c8406"
+    "coverOf": "02f6dd4ab01ec517cf6e1854fc089dcf2ec8598a579141c53a8c1bb9003c8406",
+    "official": true,
+    "vipOnly": true
 }

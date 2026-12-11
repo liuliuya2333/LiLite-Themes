@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100327-1",
     "name": "白粥nina收藏集·呢喃梦境",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呢喃梦境·个性主题、呢喃梦境·动态点赞、呢喃梦境·加载动画、呢喃梦境·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7823b64f7329f17a18d1c1e1c5557c87a2e6dd2faff391c4c27a4819b1690ecd",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "7823b64f7329f17a18d1c1e1c5557c87a2e6dd2faff391c4c27a4819b1690ecd"
+    "coverOf": "7823b64f7329f17a18d1c1e1c5557c87a2e6dd2faff391c4c27a4819b1690ecd",
+    "official": true,
+    "vipOnly": true
 }

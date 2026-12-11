@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114391-1",
     "name": "酱油哇u",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烟雨知遇、烟雨知遇、烟雨知遇、烟雨知遇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d03e91ea87611b308ac94dda6caa66a57e95c78e6df8676ca8ceded0ac1f4499",
@@ -18,5 +18,7 @@
         "dark": "#F1D0FB"
     },
     "hasPreview": true,
-    "coverOf": "d03e91ea87611b308ac94dda6caa66a57e95c78e6df8676ca8ceded0ac1f4499"
+    "coverOf": "d03e91ea87611b308ac94dda6caa66a57e95c78e6df8676ca8ceded0ac1f4499",
+    "official": true,
+    "vipOnly": true
 }

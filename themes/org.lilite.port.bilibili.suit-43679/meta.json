@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-43679",
     "name": "狸喵唤太子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狸喵唤太子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "97da0b4438427f55cdaa7888bdc62f06cc66516c388d051454f7b836253b5e3e",
@@ -18,5 +18,7 @@
         "dark": "#E89292"
     },
     "hasPreview": true,
-    "coverOf": "97da0b4438427f55cdaa7888bdc62f06cc66516c388d051454f7b836253b5e3e"
+    "coverOf": "97da0b4438427f55cdaa7888bdc62f06cc66516c388d051454f7b836253b5e3e",
+    "official": true,
+    "vipOnly": true
 }

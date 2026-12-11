@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108232401",
     "name": "团团小黑猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（可爱小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dd7fd34f84263bb1ec99d93a8869adbcb62945ff8b458614239057e3ab29fe22",
@@ -18,5 +18,7 @@
         "dark": "#F68D8D"
     },
     "hasPreview": true,
-    "coverOf": "dd7fd34f84263bb1ec99d93a8869adbcb62945ff8b458614239057e3ab29fe22"
+    "coverOf": "dd7fd34f84263bb1ec99d93a8869adbcb62945ff8b458614239057e3ab29fe22",
+    "official": true,
+    "vipOnly": true
 }

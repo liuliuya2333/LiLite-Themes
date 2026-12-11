@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-404141401",
     "name": "晴雨伞小猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晴雨伞小猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d8ab2ae7a25ccb63cf2fb79b5fb8b0b3ef229a3ffaf8a8f23fe83f780f9556a8",
@@ -18,5 +18,7 @@
         "dark": "#FEFEF2"
     },
     "hasPreview": true,
-    "coverOf": "d8ab2ae7a25ccb63cf2fb79b5fb8b0b3ef229a3ffaf8a8f23fe83f780f9556a8"
+    "coverOf": "d8ab2ae7a25ccb63cf2fb79b5fb8b0b3ef229a3ffaf8a8f23fe83f780f9556a8",
+    "official": true,
+    "vipOnly": true
 }

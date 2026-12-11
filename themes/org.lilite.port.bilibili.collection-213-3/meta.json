@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-213-3",
     "name": "鎏金之夜收藏集 · 小柔Channel点赞&加载&进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鎏金之夜收藏集-小柔、鎏金之夜收藏集小柔、鎏金之夜收藏集小柔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9db84a7fd03a299fef182b4199caaff95ac91731149db936732378e31fa4138",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:28:44Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106197-1",
     "name": "以爱生花 青鸟集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（以爱生花个性主题、以爱生花点赞、以爱生花加载、以爱生花进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6d55f561be818ef77f4f84cc560e19f038e981aa57dc4ab077fb366122cbaa89",
@@ -18,5 +18,7 @@
         "dark": "#939BE7"
     },
     "hasPreview": true,
-    "coverOf": "6d55f561be818ef77f4f84cc560e19f038e981aa57dc4ab077fb366122cbaa89"
+    "coverOf": "6d55f561be818ef77f4f84cc560e19f038e981aa57dc4ab077fb366122cbaa89",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116741401",
     "name": "脑洞波系列主题装扮-嘉然",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（脑洞波系列主题装扮-嘉然）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d01f4654f15ad1fc8655f564e43fa4ff8ba95a0282586d8b0e1ba66605615415",
@@ -18,5 +18,7 @@
         "dark": "#FAC4E2"
     },
     "hasPreview": true,
-    "coverOf": "d01f4654f15ad1fc8655f564e43fa4ff8ba95a0282586d8b0e1ba66605615415"
+    "coverOf": "d01f4654f15ad1fc8655f564e43fa4ff8ba95a0282586d8b0e1ba66605615415",
+    "official": true,
+    "vipOnly": true
 }

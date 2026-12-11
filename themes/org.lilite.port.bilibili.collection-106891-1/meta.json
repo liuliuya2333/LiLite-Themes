@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106891-1",
     "name": "亭子ww羁绊永续",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（亭子ww羁绊永续个性主题、亭子ww羁绊永续动态点赞、亭子ww羁绊永续加载动画、亭子ww羁绊永续进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b2d458bee43940e38574c5fc4b5cd43c0942acfa65a7e5a369902fe74b1ccc76",
@@ -18,5 +18,7 @@
         "dark": "#CD96E4"
     },
     "hasPreview": true,
-    "coverOf": "b2d458bee43940e38574c5fc4b5cd43c0942acfa65a7e5a369902fe74b1ccc76"
+    "coverOf": "b2d458bee43940e38574c5fc4b5cd43c0942acfa65a7e5a369902fe74b1ccc76",
+    "official": true,
+    "vipOnly": true
 }

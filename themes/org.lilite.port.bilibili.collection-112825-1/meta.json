@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112825-1",
     "name": "《胜利女神：新的希望》1周年庆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（胜利女神一周年庆典个性主题、胜利女神一周年庆典动态点赞、胜利女神一周年庆典加载动画、胜利女神一周年庆典进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b442863ce84034192fbd0f515108e7bf2271f8f6ffc009cc24e2d6fefeb051b7",
@@ -18,5 +18,7 @@
         "dark": "#D4CECE"
     },
     "hasPreview": true,
-    "coverOf": "b442863ce84034192fbd0f515108e7bf2271f8f6ffc009cc24e2d6fefeb051b7"
+    "coverOf": "b442863ce84034192fbd0f515108e7bf2271f8f6ffc009cc24e2d6fefeb051b7",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115046-1",
     "name": "恶德挽歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（恶德挽歌个性主题、恶德挽歌点赞、恶德挽歌加载、恶德挽歌进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e776ff34d3853da8cbf049b5f437863f8746a8e5a1de749e6a99fb6e20ef4e1",
@@ -18,5 +18,7 @@
         "dark": "#F584C0"
     },
     "hasPreview": true,
-    "coverOf": "1e776ff34d3853da8cbf049b5f437863f8746a8e5a1de749e6a99fb6e20ef4e1"
+    "coverOf": "1e776ff34d3853da8cbf049b5f437863f8746a8e5a1de749e6a99fb6e20ef4e1",
+    "official": true,
+    "vipOnly": true
 }

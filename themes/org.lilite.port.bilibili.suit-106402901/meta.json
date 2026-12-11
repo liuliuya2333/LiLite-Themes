@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106402901",
     "name": "可妮koni",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（可妮koni、可妮koni、可妮K、可妮koni）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c81bfab99716ec7cfa87126c09180cc7a09664e35f18e6cd42b09b7a8c682848",
@@ -18,5 +18,7 @@
         "dark": "#C1B8B8"
     },
     "hasPreview": true,
-    "coverOf": "c81bfab99716ec7cfa87126c09180cc7a09664e35f18e6cd42b09b7a8c682848"
+    "coverOf": "c81bfab99716ec7cfa87126c09180cc7a09664e35f18e6cd42b09b7a8c682848",
+    "official": true,
+    "vipOnly": true
 }

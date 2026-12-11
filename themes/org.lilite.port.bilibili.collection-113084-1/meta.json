@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113084-1",
     "name": "MANTA",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（manta个性主题、manta点赞、manta加载、manta进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b4b071b1f4b8ab1281fca0ff93e5aa2cc0110e4d25f25d9c41e000050433a25",
@@ -18,5 +18,7 @@
         "dark": "#EF8A94"
     },
     "hasPreview": true,
-    "coverOf": "2b4b071b1f4b8ab1281fca0ff93e5aa2cc0110e4d25f25d9c41e000050433a25"
+    "coverOf": "2b4b071b1f4b8ab1281fca0ff93e5aa2cc0110e4d25f25d9c41e000050433a25",
+    "official": true,
+    "vipOnly": true
 }

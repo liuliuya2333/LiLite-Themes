@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107957801",
     "name": "草莓物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（草莓物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2fb4b3ad9aa5b574cef1a385182f8a93be7326730f9c9b55c20b63a513cd7eb6",
@@ -18,5 +18,7 @@
         "dark": "#EC8E9D"
     },
     "hasPreview": true,
-    "coverOf": "2fb4b3ad9aa5b574cef1a385182f8a93be7326730f9c9b55c20b63a513cd7eb6"
+    "coverOf": "2fb4b3ad9aa5b574cef1a385182f8a93be7326730f9c9b55c20b63a513cd7eb6",
+    "official": true,
+    "vipOnly": true
 }

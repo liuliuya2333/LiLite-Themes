@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-336402601",
     "name": "黑粉可爱猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑粉可爱猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a764c27c9003e60c5a9eb7bf91bf3f5d188ed459a3359c4669c5a4d69b3e181c",
@@ -18,5 +18,7 @@
         "dark": "#F188BB"
     },
     "hasPreview": true,
-    "coverOf": "a764c27c9003e60c5a9eb7bf91bf3f5d188ed459a3359c4669c5a4d69b3e181c"
+    "coverOf": "a764c27c9003e60c5a9eb7bf91bf3f5d188ed459a3359c4669c5a4d69b3e181c",
+    "official": true,
+    "vipOnly": true
 }

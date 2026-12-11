@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301053901",
     "name": "国风少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（国风少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "532c53607b300247bcb7e3011715abfe9b434bb955d6c3ef7f1edd4bf135b863",
@@ -18,5 +18,7 @@
         "dark": "#E1999D"
     },
     "hasPreview": true,
-    "coverOf": "532c53607b300247bcb7e3011715abfe9b434bb955d6c3ef7f1edd4bf135b863"
+    "coverOf": "532c53607b300247bcb7e3011715abfe9b434bb955d6c3ef7f1edd4bf135b863",
+    "official": true,
+    "vipOnly": true
 }

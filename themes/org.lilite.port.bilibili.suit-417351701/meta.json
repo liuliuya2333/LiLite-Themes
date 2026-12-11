@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417351701",
     "name": "V是本巨大历史机遇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小Bee登xbeed、小Bee登xbeed、小Bee登xbeed、小Bee登xbeed）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c215e4d08e2e737daa80618dd97a6d9a5908c37f603d8141a630f86a362f4668",
@@ -18,5 +18,7 @@
         "dark": "#ACBECD"
     },
     "hasPreview": true,
-    "coverOf": "c215e4d08e2e737daa80618dd97a6d9a5908c37f603d8141a630f86a362f4668"
+    "coverOf": "c215e4d08e2e737daa80618dd97a6d9a5908c37f603d8141a630f86a362f4668",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-329744601",
     "name": "冬日正经狼咖",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日正经狼咖）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "388121327a56372d80e857479e2cba7dff9bf76f8b16147e76f63442b411bc46",
@@ -18,5 +18,7 @@
         "dark": "#89C7F0"
     },
     "hasPreview": true,
-    "coverOf": "388121327a56372d80e857479e2cba7dff9bf76f8b16147e76f63442b411bc46"
+    "coverOf": "388121327a56372d80e857479e2cba7dff9bf76f8b16147e76f63442b411bc46",
+    "official": true,
+    "vipOnly": true
 }

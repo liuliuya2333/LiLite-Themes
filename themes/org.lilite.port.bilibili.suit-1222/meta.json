@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-1222",
     "name": "天选之子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（汉化日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "013157977871c3c5cc9579a13a6bbbf45fc38e69c654d2a74e0c3e6021e581e9",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:21:13Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

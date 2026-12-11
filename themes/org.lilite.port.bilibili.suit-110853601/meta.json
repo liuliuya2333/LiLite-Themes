@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110853601",
     "name": "芭蕾情书",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（芭蕾情书）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bd2056193806174be8ef3e1b41613e521456adb9e436a2005d3cceda91768507",
@@ -18,5 +18,7 @@
         "dark": "#CBAEC1"
     },
     "hasPreview": true,
-    "coverOf": "bd2056193806174be8ef3e1b41613e521456adb9e436a2005d3cceda91768507"
+    "coverOf": "bd2056193806174be8ef3e1b41613e521456adb9e436a2005d3cceda91768507",
+    "official": true,
+    "vipOnly": true
 }

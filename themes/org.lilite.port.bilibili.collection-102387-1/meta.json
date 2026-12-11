@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102387-1",
     "name": "小狗秘密文档",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小狗秘密文档、小狗秘密文档、小狗秘密文档、小狗秘密文档）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7c30d213b933011fd6fb713bc9916f6943df50e1f38775e18f6342ef4b785a6d",
@@ -18,5 +18,7 @@
         "dark": "#F4C385"
     },
     "hasPreview": true,
-    "coverOf": "7c30d213b933011fd6fb713bc9916f6943df50e1f38775e18f6342ef4b785a6d"
+    "coverOf": "7c30d213b933011fd6fb713bc9916f6943df50e1f38775e18f6342ef4b785a6d",
+    "official": true,
+    "vipOnly": true
 }

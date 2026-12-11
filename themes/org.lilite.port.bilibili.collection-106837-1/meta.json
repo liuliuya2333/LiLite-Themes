@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106837-1",
     "name": "卡娜赫拉的小动物",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡娜赫拉的小动物动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2e3b116a03fc9677414c41d19e1edc55487151fc362b87823151ff118569da5e",
@@ -18,5 +18,7 @@
         "dark": "#F2889B"
     },
     "hasPreview": true,
-    "coverOf": "2e3b116a03fc9677414c41d19e1edc55487151fc362b87823151ff118569da5e"
+    "coverOf": "2e3b116a03fc9677414c41d19e1edc55487151fc362b87823151ff118569da5e",
+    "official": true,
+    "vipOnly": true
 }

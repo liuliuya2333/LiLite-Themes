@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119634101",
     "name": "蛮神·绫濑光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小小光加载动画、进度条1、封面改、困意）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f88e1f3127f2309634f83b1f898dff1094764509060b4361a7e941e9782cb285",
@@ -18,5 +18,7 @@
         "dark": "#F8D2D2"
     },
     "hasPreview": true,
-    "coverOf": "f88e1f3127f2309634f83b1f898dff1094764509060b4361a7e941e9782cb285"
+    "coverOf": "f88e1f3127f2309634f83b1f898dff1094764509060b4361a7e941e9782cb285",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222056601",
     "name": "小荔枝温暖时光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小荔枝温暖时光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "444a5de45dd3851eeec386a6ad40165ed9997b538ce3bd871feb998ac5d43a58",
@@ -18,5 +18,7 @@
         "dark": "#E8B692"
     },
     "hasPreview": true,
-    "coverOf": "444a5de45dd3851eeec386a6ad40165ed9997b538ce3bd871feb998ac5d43a58"
+    "coverOf": "444a5de45dd3851eeec386a6ad40165ed9997b538ce3bd871feb998ac5d43a58",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134150901",
     "name": "霓虹像素",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（像素霓虹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "40900ee62868747b2eec37b984880da7995c6d2693d0b3d2b2a5ebf58e61855f",
@@ -18,5 +18,7 @@
         "dark": "#E8FDFD"
     },
     "hasPreview": true,
-    "coverOf": "40900ee62868747b2eec37b984880da7995c6d2693d0b3d2b2a5ebf58e61855f"
+    "coverOf": "40900ee62868747b2eec37b984880da7995c6d2693d0b3d2b2a5ebf58e61855f",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110063-1",
     "name": "起司獭·绯夜协奏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（起司獭·绯夜协奏、起司獭·绯夜协奏、起司獭·绯夜协奏、起司獭·绯夜协奏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "53a5be64d7fbedcd946c3712634a89c109c34b8c7cbb8bb987e870620b5a7d13",
@@ -18,5 +18,7 @@
         "dark": "#DF9A9B"
     },
     "hasPreview": true,
-    "coverOf": "53a5be64d7fbedcd946c3712634a89c109c34b8c7cbb8bb987e870620b5a7d13"
+    "coverOf": "53a5be64d7fbedcd946c3712634a89c109c34b8c7cbb8bb987e870620b5a7d13",
+    "official": true,
+    "vipOnly": true
 }

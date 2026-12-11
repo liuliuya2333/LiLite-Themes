@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-177-1",
     "name": "卡拉彼丘收藏集-嘉年华 · 嘉年华-主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡拉彼丘-嘉年华、卡拉彼丘-嘉年华、卡拉彼丘-嘉年华、卡拉彼丘-嘉年华）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3b65127efaecff92a4a2994fb0149958649650642a55d9dfe17952ed72f3c8dc",
@@ -18,5 +18,7 @@
         "dark": "#B485F4"
     },
     "hasPreview": true,
-    "coverOf": "3b65127efaecff92a4a2994fb0149958649650642a55d9dfe17952ed72f3c8dc"
+    "coverOf": "3b65127efaecff92a4a2994fb0149958649650642a55d9dfe17952ed72f3c8dc",
+    "official": true,
+    "vipOnly": true
 }

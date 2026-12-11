@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101918-1",
     "name": "池年收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（池年遥海聆音收藏集、池年遥海聆音收藏集、池年遥海聆音收藏集、池年遥海聆音收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0d8a8c80d632c218b00c12074a0230963491533b0605774ea3491d1b46da8150",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "0d8a8c80d632c218b00c12074a0230963491533b0605774ea3491d1b46da8150"
+    "coverOf": "0d8a8c80d632c218b00c12074a0230963491533b0605774ea3491d1b46da8150",
+    "official": true,
+    "vipOnly": true
 }

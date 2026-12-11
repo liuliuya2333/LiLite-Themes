@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-212146201",
     "name": "一只三脚咪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一只三脚咪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8a1da617d608ce68b2eea1dd04b9cb1e77aa637aca1292c044f1b0d2579388fd",
@@ -18,5 +18,7 @@
         "dark": "#FEEDED"
     },
     "hasPreview": true,
-    "coverOf": "8a1da617d608ce68b2eea1dd04b9cb1e77aa637aca1292c044f1b0d2579388fd"
+    "coverOf": "8a1da617d608ce68b2eea1dd04b9cb1e77aa637aca1292c044f1b0d2579388fd",
+    "official": true,
+    "vipOnly": true
 }

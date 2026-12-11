@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104558401",
     "name": "无语叽仔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（无语叽仔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d7cb05b5e470959a19598fe0e6d3cd1664c08151e94057f43439d79d9dfc0e06",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "d7cb05b5e470959a19598fe0e6d3cd1664c08151e94057f43439d79d9dfc0e06"
+    "coverOf": "d7cb05b5e470959a19598fe0e6d3cd1664c08151e94057f43439d79d9dfc0e06",
+    "official": true,
+    "vipOnly": true
 }

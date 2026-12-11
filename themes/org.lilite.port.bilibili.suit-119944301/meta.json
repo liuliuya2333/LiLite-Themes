@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119944301",
     "name": "烛不遥",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烛不遥装扮加载动画、烛不遥装扮进度条、烛不遥个性主题、烛不遥装扮动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "615fc815cabcf3eebedfb84e58561840fbf07003eecfe57edee5f7b0dac463c9",
@@ -18,5 +18,7 @@
         "dark": "#F6DF8C"
     },
     "hasPreview": true,
-    "coverOf": "615fc815cabcf3eebedfb84e58561840fbf07003eecfe57edee5f7b0dac463c9"
+    "coverOf": "615fc815cabcf3eebedfb84e58561840fbf07003eecfe57edee5f7b0dac463c9",
+    "official": true,
+    "vipOnly": true
 }

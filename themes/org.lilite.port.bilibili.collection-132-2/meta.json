@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-132-2",
     "name": "小只芋收藏集 · 动态点赞&加载动画&进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（芋芋日志、芋芋日志、芋芋日志）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "70ff13d87f390a8bb5ce8687ad8251ddcd503abdaa8385aa1d9cc9e5e7b83e35",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:28:41Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

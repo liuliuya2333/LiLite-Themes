@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3582",
     "name": "拾忆长安·明月几时有",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（拾忆长安·明月几时有、拾忆长安·明月几时有）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "66ba7a2d2b35b264e754c94862b4548bacb7cd2b270141e34a614826cd84629a",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "66ba7a2d2b35b264e754c94862b4548bacb7cd2b270141e34a614826cd84629a"
+    "coverOf": "66ba7a2d2b35b264e754c94862b4548bacb7cd2b270141e34a614826cd84629a",
+    "official": true,
+    "vipOnly": true
 }

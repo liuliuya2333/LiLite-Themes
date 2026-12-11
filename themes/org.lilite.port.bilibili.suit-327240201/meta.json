@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-327240201",
     "name": "雨天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雨天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f1c63ac3535227c3887fed87f52b8c5555b8548bd76e6d8f3f3b9a8a76f0baab",
@@ -18,5 +18,7 @@
         "dark": "#C1E2F7"
     },
     "hasPreview": true,
-    "coverOf": "f1c63ac3535227c3887fed87f52b8c5555b8548bd76e6d8f3f3b9a8a76f0baab"
+    "coverOf": "f1c63ac3535227c3887fed87f52b8c5555b8548bd76e6d8f3f3b9a8a76f0baab",
+    "official": true,
+    "vipOnly": true
 }

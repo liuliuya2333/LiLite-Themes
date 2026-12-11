@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126947901",
     "name": "钓鱼佬永不空军",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（钓鱼佬永不空军）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2e3c23e408400d7ba5981c2468aa9414b06e1e27178959bfc3191bf3040dcb92",
@@ -18,5 +18,7 @@
         "dark": "#F5E084"
     },
     "hasPreview": true,
-    "coverOf": "2e3c23e408400d7ba5981c2468aa9414b06e1e27178959bfc3191bf3040dcb92"
+    "coverOf": "2e3c23e408400d7ba5981c2468aa9414b06e1e27178959bfc3191bf3040dcb92",
+    "official": true,
+    "vipOnly": true
 }

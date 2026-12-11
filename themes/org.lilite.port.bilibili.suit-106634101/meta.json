@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106634101",
     "name": "幽乜Yume白色情人节装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幽乜Yume白色情人节个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bffa61c2ffa5e6d903d666d8783642680236d64a47e91bdfacb25fcc081101da",
@@ -18,5 +18,7 @@
         "dark": "#84A1F5"
     },
     "hasPreview": true,
-    "coverOf": "bffa61c2ffa5e6d903d666d8783642680236d64a47e91bdfacb25fcc081101da"
+    "coverOf": "bffa61c2ffa5e6d903d666d8783642680236d64a47e91bdfacb25fcc081101da",
+    "official": true,
+    "vipOnly": true
 }

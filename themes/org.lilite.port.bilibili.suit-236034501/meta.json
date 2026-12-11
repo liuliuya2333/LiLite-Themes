@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-236034501",
     "name": "小荔枝 冬日雪夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小荔枝 圣诞雪夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ff4b5ea12db6c992384f0ddbcf1bac2a97e3dbb9da7ba04a53579edcbe3e0549",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "ff4b5ea12db6c992384f0ddbcf1bac2a97e3dbb9da7ba04a53579edcbe3e0549"
+    "coverOf": "ff4b5ea12db6c992384f0ddbcf1bac2a97e3dbb9da7ba04a53579edcbe3e0549",
+    "official": true,
+    "vipOnly": true
 }

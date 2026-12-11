@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113043402",
     "name": "杜铂雷童话主题装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（杜铂雷童话装扮加载动画、杜铂雷童话装扮进度条、杜铂雷童话装扮个性主题、杜铂雷童话装扮动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7959e8ce850142afd763346383f420dd2ed3498fdb02391f81141256a6b0e7a5",
@@ -18,5 +18,7 @@
         "dark": "#BCEFFA"
     },
     "hasPreview": true,
-    "coverOf": "7959e8ce850142afd763346383f420dd2ed3498fdb02391f81141256a6b0e7a5"
+    "coverOf": "7959e8ce850142afd763346383f420dd2ed3498fdb02391f81141256a6b0e7a5",
+    "official": true,
+    "vipOnly": true
 }

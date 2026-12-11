@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101687-2",
     "name": "Liyuu收藏集 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（YuuRiri个性主题、Liyuu收藏集、Liyuu收藏集、Liyuu收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cbf9a9640d88856cd972f4d5a1fc611b7c25ba78fc4b76df944ab86d35feedb3",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "cbf9a9640d88856cd972f4d5a1fc611b7c25ba78fc4b76df944ab86d35feedb3"
+    "coverOf": "cbf9a9640d88856cd972f4d5a1fc611b7c25ba78fc4b76df944ab86d35feedb3",
+    "official": true,
+    "vipOnly": true
 }

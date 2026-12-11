@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-201-1",
     "name": "岱川Doris收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（岱川四季集个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7ce551f12d56293b4feddaacccc628f03f984266392f56b37033165dada1b2cd",
@@ -18,5 +18,7 @@
         "dark": "#EF8A98"
     },
     "hasPreview": true,
-    "coverOf": "7ce551f12d56293b4feddaacccc628f03f984266392f56b37033165dada1b2cd"
+    "coverOf": "7ce551f12d56293b4feddaacccc628f03f984266392f56b37033165dada1b2cd",
+    "official": true,
+    "vipOnly": true
 }

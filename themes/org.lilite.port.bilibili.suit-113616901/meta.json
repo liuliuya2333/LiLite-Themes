@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113616901",
     "name": "叁仟院可奈",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（叁仟院可奈）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "85195f437d307319ad24d3a44f48396ab16bad20ab52d754358a77a710b2318f",
@@ -18,5 +18,7 @@
         "dark": "#8784F5"
     },
     "hasPreview": true,
-    "coverOf": "85195f437d307319ad24d3a44f48396ab16bad20ab52d754358a77a710b2318f"
+    "coverOf": "85195f437d307319ad24d3a44f48396ab16bad20ab52d754358a77a710b2318f",
+    "official": true,
+    "vipOnly": true
 }

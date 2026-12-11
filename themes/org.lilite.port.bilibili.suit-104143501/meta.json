@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104143501",
     "name": "前兔无量",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（前兔无量）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cb9138ab86d8015bc48ead28e62a08eed97c506ae0cb717cb237dbdc2aae244c",
@@ -18,5 +18,7 @@
         "dark": "#F3AD86"
     },
     "hasPreview": true,
-    "coverOf": "cb9138ab86d8015bc48ead28e62a08eed97c506ae0cb717cb237dbdc2aae244c"
+    "coverOf": "cb9138ab86d8015bc48ead28e62a08eed97c506ae0cb717cb237dbdc2aae244c",
+    "official": true,
+    "vipOnly": true
 }

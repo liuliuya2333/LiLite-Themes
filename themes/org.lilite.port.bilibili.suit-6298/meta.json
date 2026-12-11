@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6298",
     "name": "小东人鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小东人鱼、小东人鱼、小东人鱼、小东人鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "784db249ba38accedf0496d404697de4e5d39683f486fa4584c024218a415b39",
@@ -18,5 +18,7 @@
         "dark": "#C5AFCB"
     },
     "hasPreview": true,
-    "coverOf": "784db249ba38accedf0496d404697de4e5d39683f486fa4584c024218a415b39"
+    "coverOf": "784db249ba38accedf0496d404697de4e5d39683f486fa4584c024218a415b39",
+    "official": true,
+    "vipOnly": true
 }

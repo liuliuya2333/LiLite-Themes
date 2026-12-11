@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-46381",
     "name": "兔崽一米八",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔崽大长腿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cacc3253a3e51f979a3d777dd2cab9ac67236e8df6db8b20080865df611fd3d4",
@@ -18,5 +18,7 @@
         "dark": "#90B0E9"
     },
     "hasPreview": true,
-    "coverOf": "cacc3253a3e51f979a3d777dd2cab9ac67236e8df6db8b20080865df611fd3d4"
+    "coverOf": "cacc3253a3e51f979a3d777dd2cab9ac67236e8df6db8b20080865df611fd3d4",
+    "official": true,
+    "vipOnly": true
 }

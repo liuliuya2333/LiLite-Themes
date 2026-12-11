@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109533-1",
     "name": "小望的梦色瑰迹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小望的梦色瑰迹主题、小望的梦色瑰迹点赞、小望的梦色瑰迹加载、小望的梦色瑰迹进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ee52ce142a60de368fdc4371efe90127f6a12774bd1b0b8c3461c0ea6578d0cc",
@@ -18,5 +18,7 @@
         "dark": "#F584B9"
     },
     "hasPreview": true,
-    "coverOf": "ee52ce142a60de368fdc4371efe90127f6a12774bd1b0b8c3461c0ea6578d0cc"
+    "coverOf": "ee52ce142a60de368fdc4371efe90127f6a12774bd1b0b8c3461c0ea6578d0cc",
+    "official": true,
+    "vipOnly": true
 }

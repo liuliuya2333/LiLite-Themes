@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105375-1",
     "name": "萌萌兔崽子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌萌兔崽子、萌萌兔崽子、萌萌兔崽子、萌萌兔崽子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "26ec475803dbb589203032eee439cc89a6326823f4d60b74cd1c72f907c16506",
@@ -18,5 +18,7 @@
         "dark": "#E396BE"
     },
     "hasPreview": true,
-    "coverOf": "26ec475803dbb589203032eee439cc89a6326823f4d60b74cd1c72f907c16506"
+    "coverOf": "26ec475803dbb589203032eee439cc89a6326823f4d60b74cd1c72f907c16506",
+    "official": true,
+    "vipOnly": true
 }

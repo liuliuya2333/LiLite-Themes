@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210740501",
     "name": "喽桑-故乡的撒库拉开了",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喽桑-故乡的撒库拉开了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "81714349baf21a975bb87e67171e9a868499d6826c44c77c128e6c1e1c293d40",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "81714349baf21a975bb87e67171e9a868499d6826c44c77c128e6c1e1c293d40"
+    "coverOf": "81714349baf21a975bb87e67171e9a868499d6826c44c77c128e6c1e1c293d40",
+    "official": true,
+    "vipOnly": true
 }

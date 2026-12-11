@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118856001",
     "name": "扑克王国物语·黑桃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（扑克王国物语·黑桃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "96dff020f636522b8c83b8dd0c7510108aa524b2279f8498cce488e7de31d660",
@@ -18,5 +18,7 @@
         "dark": "#C8DBFB"
     },
     "hasPreview": true,
-    "coverOf": "96dff020f636522b8c83b8dd0c7510108aa524b2279f8498cce488e7de31d660"
+    "coverOf": "96dff020f636522b8c83b8dd0c7510108aa524b2279f8498cce488e7de31d660",
+    "official": true,
+    "vipOnly": true
 }

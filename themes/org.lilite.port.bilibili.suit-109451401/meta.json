@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-109451401",
     "name": "鸭嘴兽男孩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸭嘴兽男孩、鸭嘴兽男孩、鸭嘴兽男孩、鸭嘴兽男孩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3af54a43677c57fb161def2591c9d23e0ad7f97863fd3c81da6e6173e6b1b9c6",
@@ -18,5 +18,7 @@
         "dark": "#FDF5EA"
     },
     "hasPreview": true,
-    "coverOf": "3af54a43677c57fb161def2591c9d23e0ad7f97863fd3c81da6e6173e6b1b9c6"
+    "coverOf": "3af54a43677c57fb161def2591c9d23e0ad7f97863fd3c81da6e6173e6b1b9c6",
+    "official": true,
+    "vipOnly": true
 }

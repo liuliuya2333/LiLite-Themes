@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-225768101",
     "name": "夜海星沙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夜海星沙、夜海星沙、夜海星沙、夜海星沙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f06f53231304d07de2804164ef15f8144217e7644402c919d749dff6e6984744",
@@ -18,5 +18,7 @@
         "dark": "#F584BB"
     },
     "hasPreview": true,
-    "coverOf": "f06f53231304d07de2804164ef15f8144217e7644402c919d749dff6e6984744"
+    "coverOf": "f06f53231304d07de2804164ef15f8144217e7644402c919d749dff6e6984744",
+    "official": true,
+    "vipOnly": true
 }

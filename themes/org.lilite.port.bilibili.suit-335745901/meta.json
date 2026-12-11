@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335745901",
     "name": "冬日小鼠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日小鼠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ef6a1e41ed61137cb6d1e478c3dd541049c5984988cc1b8bbbdf41da1f44737e",
@@ -18,5 +18,7 @@
         "dark": "#F6E68C"
     },
     "hasPreview": true,
-    "coverOf": "ef6a1e41ed61137cb6d1e478c3dd541049c5984988cc1b8bbbdf41da1f44737e"
+    "coverOf": "ef6a1e41ed61137cb6d1e478c3dd541049c5984988cc1b8bbbdf41da1f44737e",
+    "official": true,
+    "vipOnly": true
 }

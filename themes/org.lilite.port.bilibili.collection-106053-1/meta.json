@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106053-1",
     "name": "核燃黑猫・成XX东方收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（东方红与黑、东方红与黑、东方红与黑、东方红与黑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "93f5cd82079b35e9afba81a9365da7890d6ba780feaf0426ece00e18f9ee976f",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "93f5cd82079b35e9afba81a9365da7890d6ba780feaf0426ece00e18f9ee976f"
+    "coverOf": "93f5cd82079b35e9afba81a9365da7890d6ba780feaf0426ece00e18f9ee976f",
+    "official": true,
+    "vipOnly": true
 }

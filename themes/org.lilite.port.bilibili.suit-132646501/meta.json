@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-132646501",
     "name": "智慧猫头鹰",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫头鹰）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "42681707299a35265cf36cb0031ce95139305dc0707b979812ed1d06d5e33e62",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "42681707299a35265cf36cb0031ce95139305dc0707b979812ed1d06d5e33e62"
+    "coverOf": "42681707299a35265cf36cb0031ce95139305dc0707b979812ed1d06d5e33e62",
+    "official": true,
+    "vipOnly": true
 }

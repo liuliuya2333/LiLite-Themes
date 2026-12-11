@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-235249701",
     "name": "魔法少女安可",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（安可六周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "78d872468cb2801074cedc28154f4edef65eff12a7f61e8dd1d130f1dc26576c",
@@ -18,5 +18,7 @@
         "dark": "#DF9ADE"
     },
     "hasPreview": true,
-    "coverOf": "78d872468cb2801074cedc28154f4edef65eff12a7f61e8dd1d130f1dc26576c"
+    "coverOf": "78d872468cb2801074cedc28154f4edef65eff12a7f61e8dd1d130f1dc26576c",
+    "official": true,
+    "vipOnly": true
 }

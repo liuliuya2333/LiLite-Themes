@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104467-1",
     "name": "牧神记-牧神记·不息野望",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（牧神记第二弹主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "68429831a0f66d16b04a808a54875c025588c975c5fadbff79cd24c23c965c62",
@@ -18,5 +18,7 @@
         "dark": "#F5ECEC"
     },
     "hasPreview": true,
-    "coverOf": "68429831a0f66d16b04a808a54875c025588c975c5fadbff79cd24c23c965c62"
+    "coverOf": "68429831a0f66d16b04a808a54875c025588c975c5fadbff79cd24c23c965c62",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-117048301",
     "name": "双鱼座公主",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（双鱼座公主）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5aa0e24fa9948706bd405c9fa634e20f676ecf0cf71d34051b95f02b6583306d",
@@ -18,5 +18,7 @@
         "dark": "#AAEEF8"
     },
     "hasPreview": true,
-    "coverOf": "5aa0e24fa9948706bd405c9fa634e20f676ecf0cf71d34051b95f02b6583306d"
+    "coverOf": "5aa0e24fa9948706bd405c9fa634e20f676ecf0cf71d34051b95f02b6583306d",
+    "official": true,
+    "vipOnly": true
 }

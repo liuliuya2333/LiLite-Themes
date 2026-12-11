@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214454001",
     "name": "小黄豆的饭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小黄豆的饭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1746cc7ae0cbc52ea5dbe6a03a7c4e65074ea42ea962e8cb0da7f90cc641185a",
@@ -18,5 +18,7 @@
         "dark": "#F5D184"
     },
     "hasPreview": true,
-    "coverOf": "1746cc7ae0cbc52ea5dbe6a03a7c4e65074ea42ea962e8cb0da7f90cc641185a"
+    "coverOf": "1746cc7ae0cbc52ea5dbe6a03a7c4e65074ea42ea962e8cb0da7f90cc641185a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107429-1",
     "name": "李滇滇个人收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（李滇滇个性主题、李滇滇动态点赞、李滇滇加载动画、李滇滇进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7429b181f669a855662da537ebda4e3497198a59bd96db46a6f8eb182e6fe2cb",
@@ -18,5 +18,7 @@
         "dark": "#9DAEDD"
     },
     "hasPreview": true,
-    "coverOf": "7429b181f669a855662da537ebda4e3497198a59bd96db46a6f8eb182e6fe2cb"
+    "coverOf": "7429b181f669a855662da537ebda4e3497198a59bd96db46a6f8eb182e6fe2cb",
+    "official": true,
+    "vipOnly": true
 }

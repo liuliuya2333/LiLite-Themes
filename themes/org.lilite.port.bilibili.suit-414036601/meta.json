@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-414036601",
     "name": "卡皮巴拉 悠闲假日",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡皮巴拉 悠闲假日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7ffa01da4d03fe5a46b26297fea56a1333fa0018c1ad156bb8a2e8e33015408e",
@@ -18,5 +18,7 @@
         "dark": "#AFDF9A"
     },
     "hasPreview": true,
-    "coverOf": "7ffa01da4d03fe5a46b26297fea56a1333fa0018c1ad156bb8a2e8e33015408e"
+    "coverOf": "7ffa01da4d03fe5a46b26297fea56a1333fa0018c1ad156bb8a2e8e33015408e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432147001",
     "name": "甜品兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜品兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c85f23eaf517529d9a0ced1e0af0c36b2cc0b4b8a576cb37649600cf4e22b245",
@@ -18,5 +18,7 @@
         "dark": "#D1A8C0"
     },
     "hasPreview": true,
-    "coverOf": "c85f23eaf517529d9a0ced1e0af0c36b2cc0b4b8a576cb37649600cf4e22b245"
+    "coverOf": "c85f23eaf517529d9a0ced1e0af0c36b2cc0b4b8a576cb37649600cf4e22b245",
+    "official": true,
+    "vipOnly": true
 }

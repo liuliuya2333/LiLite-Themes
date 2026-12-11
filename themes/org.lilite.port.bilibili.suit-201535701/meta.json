@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201535701",
     "name": "钓鱼佬的日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（钓鱼佬日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "048577b1280c8e9b656d6d44adba858daa5d56f7e5796188fe47d7d833bf0a3e",
@@ -18,5 +18,7 @@
         "dark": "#84D2F5"
     },
     "hasPreview": true,
-    "coverOf": "048577b1280c8e9b656d6d44adba858daa5d56f7e5796188fe47d7d833bf0a3e"
+    "coverOf": "048577b1280c8e9b656d6d44adba858daa5d56f7e5796188fe47d7d833bf0a3e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-125831801",
     "name": "哈基米萨卡班",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萨卡班贴纸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0ea27e81bc4068ba5dd1cced6ba89ecbd54afe5c7ba5d3eb5c36552f7929cf01",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "0ea27e81bc4068ba5dd1cced6ba89ecbd54afe5c7ba5d3eb5c36552f7929cf01"
+    "coverOf": "0ea27e81bc4068ba5dd1cced6ba89ecbd54afe5c7ba5d3eb5c36552f7929cf01",
+    "official": true,
+    "vipOnly": true
 }

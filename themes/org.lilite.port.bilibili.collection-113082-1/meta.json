@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113082-1",
     "name": "LASER",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（laser主题、laser点赞、laser加载、laser进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "21ea7c3aa44e9d04dfa10df7ee4dba6ade05423e2403fd5153b75aa06b3a5252",
@@ -18,5 +18,7 @@
         "dark": "#8492F5"
     },
     "hasPreview": true,
-    "coverOf": "21ea7c3aa44e9d04dfa10df7ee4dba6ade05423e2403fd5153b75aa06b3a5252"
+    "coverOf": "21ea7c3aa44e9d04dfa10df7ee4dba6ade05423e2403fd5153b75aa06b3a5252",
+    "official": true,
+    "vipOnly": true
 }

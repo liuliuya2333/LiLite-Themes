@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203047101",
     "name": "斑和布布",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（斑和布布、斑和布布、斑和布布、斑和布布）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8a2d57606b9ed818fef451702d30e4ce3914d0dded47c89371b0565add1ef5b6",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "8a2d57606b9ed818fef451702d30e4ce3914d0dded47c89371b0565add1ef5b6"
+    "coverOf": "8a2d57606b9ed818fef451702d30e4ce3914d0dded47c89371b0565add1ef5b6",
+    "official": true,
+    "vipOnly": true
 }

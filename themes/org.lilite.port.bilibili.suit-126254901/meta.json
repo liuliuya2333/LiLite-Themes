@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-126254901",
     "name": "小蝙蝠呜呣呜呣_秋日午后",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小蝙蝠秋日午后主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "82436374c246f3b989929578e4d8fe1ca65bdb478f3fa6c59db61f61ccb6c123",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "82436374c246f3b989929578e4d8fe1ca65bdb478f3fa6c59db61f61ccb6c123"
+    "coverOf": "82436374c246f3b989929578e4d8fe1ca65bdb478f3fa6c59db61f61ccb6c123",
+    "official": true,
+    "vipOnly": true
 }

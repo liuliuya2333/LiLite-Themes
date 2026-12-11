@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-332467901",
     "name": "樱樱奶猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱樱奶猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a5467181c5db9639c3108552c44f09e328556920b1435f0f0cc03997e60f2710",
@@ -18,5 +18,7 @@
         "dark": "#E1BE98"
     },
     "hasPreview": true,
-    "coverOf": "a5467181c5db9639c3108552c44f09e328556920b1435f0f0cc03997e60f2710"
+    "coverOf": "a5467181c5db9639c3108552c44f09e328556920b1435f0f0cc03997e60f2710",
+    "official": true,
+    "vipOnly": true
 }

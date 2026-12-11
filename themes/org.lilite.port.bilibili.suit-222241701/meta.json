@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222241701",
     "name": "海绵宝宝 炫动节奏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海绵宝宝 炫动节奏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bbd79eedf3437d03297ae4fbabab4f91189e9edf53cd3119a017e9eaba150111",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "bbd79eedf3437d03297ae4fbabab4f91189e9edf53cd3119a017e9eaba150111"
+    "coverOf": "bbd79eedf3437d03297ae4fbabab4f91189e9edf53cd3119a017e9eaba150111",
+    "official": true,
+    "vipOnly": true
 }

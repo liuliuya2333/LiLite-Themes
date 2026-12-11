@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5235",
     "name": "BML2021",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BML2021、BML2021）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89847951d1280bc3f502d3cc2ad39e77e866551130a0014a08596e4e48653133",
@@ -18,5 +18,7 @@
         "dark": "#F7E697"
     },
     "hasPreview": true,
-    "coverOf": "89847951d1280bc3f502d3cc2ad39e77e866551130a0014a08596e4e48653133"
+    "coverOf": "89847951d1280bc3f502d3cc2ad39e77e866551130a0014a08596e4e48653133",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119712601",
     "name": "欧的白",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（欧的白、欧的白、Oldba1、欧的白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "783694c2e697f9d27a590bd3622d8cb2df4cd549e93f696ad119b0adfc731f9e",
@@ -18,5 +18,7 @@
         "dark": "#DCA69E"
     },
     "hasPreview": true,
-    "coverOf": "783694c2e697f9d27a590bd3622d8cb2df4cd549e93f696ad119b0adfc731f9e"
+    "coverOf": "783694c2e697f9d27a590bd3622d8cb2df4cd549e93f696ad119b0adfc731f9e",
+    "official": true,
+    "vipOnly": true
 }

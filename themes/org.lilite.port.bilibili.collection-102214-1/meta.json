@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102214-1",
     "name": "假面骑士555·20周年收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（假面骑士555、假面骑士555、假面骑士555、假面骑士555）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3139337497b00fabc1f88166a2dd84d565dfcb8d7e6bd8481e33d338813a6abc",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "3139337497b00fabc1f88166a2dd84d565dfcb8d7e6bd8481e33d338813a6abc"
+    "coverOf": "3139337497b00fabc1f88166a2dd84d565dfcb8d7e6bd8481e33d338813a6abc",
+    "official": true,
+    "vipOnly": true
 }

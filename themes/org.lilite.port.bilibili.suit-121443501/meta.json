@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-121443501",
     "name": "晚晚晚风",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晚风、晚风、晚风、晚风）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dd327136cbdc90238d284d2bebdd6acf772cb8577e66a5b639a3bd3465711436",
@@ -18,5 +18,7 @@
         "dark": "#F5C484"
     },
     "hasPreview": true,
-    "coverOf": "dd327136cbdc90238d284d2bebdd6acf772cb8577e66a5b639a3bd3465711436"
+    "coverOf": "dd327136cbdc90238d284d2bebdd6acf772cb8577e66a5b639a3bd3465711436",
+    "official": true,
+    "vipOnly": true
 }

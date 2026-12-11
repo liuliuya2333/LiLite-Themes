@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-308744801",
     "name": "墨雯生日宴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狼的盛宴重置版2、狼的盛宴重置版、狼的盛宴重置版2、狼的盛宴重置版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "48a11915d03882bd70176327ad2f9be7f6ef4d5e514ed1d6023de6cea74c554c",
@@ -18,5 +18,7 @@
         "dark": "#FEFEFE"
     },
     "hasPreview": true,
-    "coverOf": "48a11915d03882bd70176327ad2f9be7f6ef4d5e514ed1d6023de6cea74c554c"
+    "coverOf": "48a11915d03882bd70176327ad2f9be7f6ef4d5e514ed1d6023de6cea74c554c",
+    "official": true,
+    "vipOnly": true
 }

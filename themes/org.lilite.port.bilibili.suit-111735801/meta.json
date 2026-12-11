@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111735801",
     "name": "花末Luna周年纪念·初绽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花末主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "92b268fed8e5e3afea8ac651fab5783d04a338e8e9a5939fbf4608056b3b0fbb",
@@ -18,5 +18,7 @@
         "dark": "#F5CC84"
     },
     "hasPreview": true,
-    "coverOf": "92b268fed8e5e3afea8ac651fab5783d04a338e8e9a5939fbf4608056b3b0fbb"
+    "coverOf": "92b268fed8e5e3afea8ac651fab5783d04a338e8e9a5939fbf4608056b3b0fbb",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-236258801",
     "name": "盗墓笔记·星海拾光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（盗墓笔记星海拾光、盗墓笔记星海拾光、盗墓笔记星海拾光、盗墓笔记星海拾光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "23c570c861ac23101166e01d15cc2aa8f9c8c5ce6327b06dda4781375dc8772e",
@@ -18,5 +18,7 @@
         "dark": "#A2A3D8"
     },
     "hasPreview": true,
-    "coverOf": "23c570c861ac23101166e01d15cc2aa8f9c8c5ce6327b06dda4781375dc8772e"
+    "coverOf": "23c570c861ac23101166e01d15cc2aa8f9c8c5ce6327b06dda4781375dc8772e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-72938",
     "name": "公主连结五周年限定装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（公主连结五周年、公主连结五周年、公主连结五周年、公主连结五周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b89f3bcc73eaa12aebdbde5cdacfa92778a2bf210f3c71eb2e6599c430f8a85",
@@ -18,5 +18,7 @@
         "dark": "#B9CBAF"
     },
     "hasPreview": true,
-    "coverOf": "2b89f3bcc73eaa12aebdbde5cdacfa92778a2bf210f3c71eb2e6599c430f8a85"
+    "coverOf": "2b89f3bcc73eaa12aebdbde5cdacfa92778a2bf210f3c71eb2e6599c430f8a85",
+    "official": true,
+    "vipOnly": true
 }

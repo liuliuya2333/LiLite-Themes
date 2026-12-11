@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-331766201",
     "name": "喵美丽的上班日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喵美丽的上班日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f1d5e0e26914936e5dc81b3263e7a1c5289ed2ce700f6137d01ad845483dd5fa",
@@ -18,5 +18,7 @@
         "dark": "#F5C884"
     },
     "hasPreview": true,
-    "coverOf": "f1d5e0e26914936e5dc81b3263e7a1c5289ed2ce700f6137d01ad845483dd5fa"
+    "coverOf": "f1d5e0e26914936e5dc81b3263e7a1c5289ed2ce700f6137d01ad845483dd5fa",
+    "official": true,
+    "vipOnly": true
 }

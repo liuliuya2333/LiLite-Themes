@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111193-1",
     "name": "用俄语小声说真心话的艾莉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不时用俄语小声说真心话、俄语点赞、俄语加载、俄语进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1f20362033d7d7994cc59c005785202915fdff5005159ed311cad2a77e9e0d7d",
@@ -18,5 +18,7 @@
         "dark": "#F0BE89"
     },
     "hasPreview": true,
-    "coverOf": "1f20362033d7d7994cc59c005785202915fdff5005159ed311cad2a77e9e0d7d"
+    "coverOf": "1f20362033d7d7994cc59c005785202915fdff5005159ed311cad2a77e9e0d7d",
+    "official": true,
+    "vipOnly": true
 }

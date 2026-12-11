@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112948-1",
     "name": "药屋少女的呢喃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（药屋少女的呢喃、药屋少女的呢喃点赞、药屋少女的呢喃加载、药屋少女的呢喃进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5188cb0ef12742e990d44d5110604a934ddf44f70edd6f25fe1cf58e135f6a7a",
@@ -18,5 +18,7 @@
         "dark": "#84F1F5"
     },
     "hasPreview": true,
-    "coverOf": "5188cb0ef12742e990d44d5110604a934ddf44f70edd6f25fe1cf58e135f6a7a"
+    "coverOf": "5188cb0ef12742e990d44d5110604a934ddf44f70edd6f25fe1cf58e135f6a7a",
+    "official": true,
+    "vipOnly": true
 }

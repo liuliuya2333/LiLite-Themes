@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-35849",
     "name": "凡人修仙传",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（凡人修仙传、凡人修仙传、凡人修仙传、凡人修仙传）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e21246701cc0ad8a5580d70ae709966a7fea681030bace9c29cd7faaf1142408",
@@ -18,5 +18,7 @@
         "dark": "#F5E084"
     },
     "hasPreview": true,
-    "coverOf": "e21246701cc0ad8a5580d70ae709966a7fea681030bace9c29cd7faaf1142408"
+    "coverOf": "e21246701cc0ad8a5580d70ae709966a7fea681030bace9c29cd7faaf1142408",
+    "official": true,
+    "vipOnly": true
 }

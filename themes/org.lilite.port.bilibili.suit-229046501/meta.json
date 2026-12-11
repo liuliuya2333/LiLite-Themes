@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-229046501",
     "name": "万圣小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（万圣节小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f917e72f645c4ff065cc518ca658aa591df123f4669198a1f2d426e43973f490",
@@ -18,5 +18,7 @@
         "dark": "#84CBF5"
     },
     "hasPreview": true,
-    "coverOf": "f917e72f645c4ff065cc518ca658aa591df123f4669198a1f2d426e43973f490"
+    "coverOf": "f917e72f645c4ff065cc518ca658aa591df123f4669198a1f2d426e43973f490",
+    "official": true,
+    "vipOnly": true
 }

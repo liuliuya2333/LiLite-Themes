@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205934601",
     "name": "星座恋曲·传说",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星座恋曲·传说）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89f1e5a0f96301d5d350e8c71ab8c170aff4a09e97ca55eb0a54bd1d9a6ae4c8",
@@ -18,5 +18,7 @@
         "dark": "#DFD2B9"
     },
     "hasPreview": true,
-    "coverOf": "89f1e5a0f96301d5d350e8c71ab8c170aff4a09e97ca55eb0a54bd1d9a6ae4c8"
+    "coverOf": "89f1e5a0f96301d5d350e8c71ab8c170aff4a09e97ca55eb0a54bd1d9a6ae4c8",
+    "official": true,
+    "vipOnly": true
 }

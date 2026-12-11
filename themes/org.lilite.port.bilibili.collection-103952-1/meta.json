@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103952-1",
     "name": "可洛收藏集·可甜可洛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（可洛收藏集-可甜可洛、可甜可洛、可甜可洛、可甜可洛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c3692665df7fe65c180df61adace66e4b06a7f658410a94fa9054d1146c33487",
@@ -18,5 +18,7 @@
         "dark": "#9DA6DC"
     },
     "hasPreview": true,
-    "coverOf": "c3692665df7fe65c180df61adace66e4b06a7f658410a94fa9054d1146c33487"
+    "coverOf": "c3692665df7fe65c180df61adace66e4b06a7f658410a94fa9054d1146c33487",
+    "official": true,
+    "vipOnly": true
 }

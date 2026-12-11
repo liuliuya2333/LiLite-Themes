@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214853801",
     "name": "春日小獭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春日小獭主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "680c481d8ce8b4448b3bf07d9fadd153bcbfe1da5ba460b01dd9d269d838b3dd",
@@ -18,5 +18,7 @@
         "dark": "#CBB9AE"
     },
     "hasPreview": true,
-    "coverOf": "680c481d8ce8b4448b3bf07d9fadd153bcbfe1da5ba460b01dd9d269d838b3dd"
+    "coverOf": "680c481d8ce8b4448b3bf07d9fadd153bcbfe1da5ba460b01dd9d269d838b3dd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213542101",
     "name": "黑猫便利店",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑猫便利店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1a4457fddf9910ec0e3d4bc0961f4b3e765893a30bfe05ff8ad36d34dcf2924b",
@@ -18,5 +18,7 @@
         "dark": "#F5CC84"
     },
     "hasPreview": true,
-    "coverOf": "1a4457fddf9910ec0e3d4bc0961f4b3e765893a30bfe05ff8ad36d34dcf2924b"
+    "coverOf": "1a4457fddf9910ec0e3d4bc0961f4b3e765893a30bfe05ff8ad36d34dcf2924b",
+    "official": true,
+    "vipOnly": true
 }

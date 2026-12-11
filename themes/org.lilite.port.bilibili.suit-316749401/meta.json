@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-316749401",
     "name": "亚系兔叽茅茅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（亚系兔叽茅茅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eff461329c51fcbee86aa89e8c9f9de1e62985d85280090136771b8af8b4dc23",
@@ -18,5 +18,7 @@
         "dark": "#B6BCC4"
     },
     "hasPreview": true,
-    "coverOf": "eff461329c51fcbee86aa89e8c9f9de1e62985d85280090136771b8af8b4dc23"
+    "coverOf": "eff461329c51fcbee86aa89e8c9f9de1e62985d85280090136771b8af8b4dc23",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302448201",
     "name": "一口喵汤圆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一口喵汤圆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "847fccfe2038902f1989c9b6e907b39190bbb85b75e2ab92f7e2cfac59d291c3",
@@ -18,5 +18,7 @@
         "dark": "#EC8D93"
     },
     "hasPreview": true,
-    "coverOf": "847fccfe2038902f1989c9b6e907b39190bbb85b75e2ab92f7e2cfac59d291c3"
+    "coverOf": "847fccfe2038902f1989c9b6e907b39190bbb85b75e2ab92f7e2cfac59d291c3",
+    "official": true,
+    "vipOnly": true
 }

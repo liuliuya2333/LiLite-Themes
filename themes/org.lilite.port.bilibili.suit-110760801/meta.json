@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110760801",
     "name": "十二生肖·可爱牛牛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十二生肖·可爱牛牛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5a552f32df3736cfc4133bb9e59ef79803a5bd6accc9c3ed5ec29fd9571f784e",
@@ -18,5 +18,7 @@
         "dark": "#F5EC84"
     },
     "hasPreview": true,
-    "coverOf": "5a552f32df3736cfc4133bb9e59ef79803a5bd6accc9c3ed5ec29fd9571f784e"
+    "coverOf": "5a552f32df3736cfc4133bb9e59ef79803a5bd6accc9c3ed5ec29fd9571f784e",
+    "official": true,
+    "vipOnly": true
 }

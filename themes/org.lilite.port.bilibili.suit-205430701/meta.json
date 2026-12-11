@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205430701",
     "name": "天使少女祈愿",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天使少女祈愿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "47076ebdd4ca28d8d4a11bddde5c6a36dc870b3829bbf39c56a9b0e57e85ce0f",
@@ -18,5 +18,7 @@
         "dark": "#E990DC"
     },
     "hasPreview": true,
-    "coverOf": "47076ebdd4ca28d8d4a11bddde5c6a36dc870b3829bbf39c56a9b0e57e85ce0f"
+    "coverOf": "47076ebdd4ca28d8d4a11bddde5c6a36dc870b3829bbf39c56a9b0e57e85ce0f",
+    "official": true,
+    "vipOnly": true
 }

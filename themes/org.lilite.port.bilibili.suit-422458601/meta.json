@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-422458601",
     "name": "审美吉蛙入侵计划",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（审美吉蛙入侵计划）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "04013c78039f71eb973980e4a5c87496b42154293885a19fa5c0df8e52bb5280",
@@ -18,5 +18,7 @@
         "dark": "#B2F584"
     },
     "hasPreview": true,
-    "coverOf": "04013c78039f71eb973980e4a5c87496b42154293885a19fa5c0df8e52bb5280"
+    "coverOf": "04013c78039f71eb973980e4a5c87496b42154293885a19fa5c0df8e52bb5280",
+    "official": true,
+    "vipOnly": true
 }

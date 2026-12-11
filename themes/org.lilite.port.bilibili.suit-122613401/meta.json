@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-122613401",
     "name": "飞鸟穹·未来幻想",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（飞鸟穹·未来幻想、飞鸟穹·未来幻想、飞鸟穹·未来幻想、飞鸟穹·未来幻想）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "741d87eee5ab4ff856102d90667129e5d0e0aa634fca40aa9cec93ea8fab5009",
@@ -18,5 +18,7 @@
         "dark": "#84F5CD"
     },
     "hasPreview": true,
-    "coverOf": "741d87eee5ab4ff856102d90667129e5d0e0aa634fca40aa9cec93ea8fab5009"
+    "coverOf": "741d87eee5ab4ff856102d90667129e5d0e0aa634fca40aa9cec93ea8fab5009",
+    "official": true,
+    "vipOnly": true
 }

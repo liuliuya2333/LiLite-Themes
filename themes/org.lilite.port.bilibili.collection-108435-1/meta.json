@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108435-1",
     "name": "瑜瑜驯养手册",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（瑜瑜驯养手册、瑜瑜驯养手册·动态点赞、瑜瑜驯养手册·加载动画、瑜瑜驯养手册·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6486039c499b03d5e9769a12a3b9a02c563b209293bca51137cfe8d1a5b5a02d",
@@ -18,5 +18,7 @@
         "dark": "#F48598"
     },
     "hasPreview": true,
-    "coverOf": "6486039c499b03d5e9769a12a3b9a02c563b209293bca51137cfe8d1a5b5a02d"
+    "coverOf": "6486039c499b03d5e9769a12a3b9a02c563b209293bca51137cfe8d1a5b5a02d",
+    "official": true,
+    "vipOnly": true
 }

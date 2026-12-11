@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123066701",
     "name": "HANGFOOK水果小动物",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（HANGFOOK水果小动物）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e00f7a7af692a4f3b5a0ad28d8a5c2567b415723086836fcc9ab5c6ef4b5e8fe",
@@ -18,5 +18,7 @@
         "dark": "#96E3AC"
     },
     "hasPreview": true,
-    "coverOf": "e00f7a7af692a4f3b5a0ad28d8a5c2567b415723086836fcc9ab5c6ef4b5e8fe"
+    "coverOf": "e00f7a7af692a4f3b5a0ad28d8a5c2567b415723086836fcc9ab5c6ef4b5e8fe",
+    "official": true,
+    "vipOnly": true
 }

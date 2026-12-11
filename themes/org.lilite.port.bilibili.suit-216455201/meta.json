@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-216455201",
     "name": "地娘说",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（地娘说）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4abb0a9890bd7088b6461c3f714423b4f9fa64e129c5f79a35f6c105d8310117",
@@ -18,5 +18,7 @@
         "dark": "#84CEF5"
     },
     "hasPreview": true,
-    "coverOf": "4abb0a9890bd7088b6461c3f714423b4f9fa64e129c5f79a35f6c105d8310117"
+    "coverOf": "4abb0a9890bd7088b6461c3f714423b4f9fa64e129c5f79a35f6c105d8310117",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432047101",
     "name": "飞天小女警·毛毛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（飞天小女警·毛毛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5af1412927dc9c41e702d373a593100e3eddffd429dec57b3d2ad0618f19a4bb",
@@ -18,5 +18,7 @@
         "dark": "#93F584"
     },
     "hasPreview": true,
-    "coverOf": "5af1412927dc9c41e702d373a593100e3eddffd429dec57b3d2ad0618f19a4bb"
+    "coverOf": "5af1412927dc9c41e702d373a593100e3eddffd429dec57b3d2ad0618f19a4bb",
+    "official": true,
+    "vipOnly": true
 }

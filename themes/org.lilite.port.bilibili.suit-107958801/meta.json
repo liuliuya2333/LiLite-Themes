@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107958801",
     "name": "宅小久喵喵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（宅小久喵喵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c0245ccebd959ac69bc228194cb88da1774f34bd168ed08a2517853edb02f1b5",
@@ -18,5 +18,7 @@
         "dark": "#F6DF93"
     },
     "hasPreview": true,
-    "coverOf": "c0245ccebd959ac69bc228194cb88da1774f34bd168ed08a2517853edb02f1b5"
+    "coverOf": "c0245ccebd959ac69bc228194cb88da1774f34bd168ed08a2517853edb02f1b5",
+    "official": true,
+    "vipOnly": true
 }

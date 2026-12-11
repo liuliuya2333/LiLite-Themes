@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-431567401",
     "name": "呆萌花园鳗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呆萌花园鳗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "40846080837ee6cee647c47a12ac20802e42e15d4c1b9187c1438ae639de6e44",
@@ -18,5 +18,7 @@
         "dark": "#8AB6F0"
     },
     "hasPreview": true,
-    "coverOf": "40846080837ee6cee647c47a12ac20802e42e15d4c1b9187c1438ae639de6e44"
+    "coverOf": "40846080837ee6cee647c47a12ac20802e42e15d4c1b9187c1438ae639de6e44",
+    "official": true,
+    "vipOnly": true
 }

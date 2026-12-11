@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224139101",
     "name": "冬",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "78c949524a9a8e5a997b6366550f8e319ee1d0da57928e50c3d69a480f352dd6",
@@ -18,5 +18,7 @@
         "dark": "#D0D0D0"
     },
     "hasPreview": true,
-    "coverOf": "78c949524a9a8e5a997b6366550f8e319ee1d0da57928e50c3d69a480f352dd6"
+    "coverOf": "78c949524a9a8e5a997b6366550f8e319ee1d0da57928e50c3d69a480f352dd6",
+    "official": true,
+    "vipOnly": true
 }

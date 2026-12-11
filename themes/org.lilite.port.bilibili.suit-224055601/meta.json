@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224055601",
     "name": "凤小七seven",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（凤小七seven、凤小七seven、凤小七seven、凤小七seven）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "909ca4c5ac88747a534a47e0ee1d7e821ba3d1910a5c56c5639154bf631ad24b",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "909ca4c5ac88747a534a47e0ee1d7e821ba3d1910a5c56c5639154bf631ad24b"
+    "coverOf": "909ca4c5ac88747a534a47e0ee1d7e821ba3d1910a5c56c5639154bf631ad24b",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113177-1",
     "name": "话唠大仙快乐的生活",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（快乐的生活个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eeca49bb99489c9fe4f033d77cf46ebd7b1c0cc191d3e4a71791263441d6c79a",
@@ -18,5 +18,7 @@
         "dark": "#92BBE7"
     },
     "hasPreview": true,
-    "coverOf": "eeca49bb99489c9fe4f033d77cf46ebd7b1c0cc191d3e4a71791263441d6c79a"
+    "coverOf": "eeca49bb99489c9fe4f033d77cf46ebd7b1c0cc191d3e4a71791263441d6c79a",
+    "official": true,
+    "vipOnly": true
 }

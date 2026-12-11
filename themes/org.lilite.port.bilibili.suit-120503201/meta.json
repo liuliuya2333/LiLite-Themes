@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120503201",
     "name": "战双帕弥什-热夏纪影",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（战双帕弥什·热夏纪影、战双帕弥什·热夏纪影、战双帕弥什·热夏纪影、战双帕弥什·热夏纪影）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b87581f301020d1e6a6b50b659d77eb93fbe8862eda61583cd17a9990420897b",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "b87581f301020d1e6a6b50b659d77eb93fbe8862eda61583cd17a9990420897b"
+    "coverOf": "b87581f301020d1e6a6b50b659d77eb93fbe8862eda61583cd17a9990420897b",
+    "official": true,
+    "vipOnly": true
 }

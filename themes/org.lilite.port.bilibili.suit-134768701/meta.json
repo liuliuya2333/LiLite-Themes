@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134768701",
     "name": "青叶的装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（青叶的装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a9c14e90d2f30208bfb58cd5af45f541dedb871c8af07e7b0bde8c4a8de1b0ef",
@@ -18,5 +18,7 @@
         "dark": "#C6B7B4"
     },
     "hasPreview": true,
-    "coverOf": "a9c14e90d2f30208bfb58cd5af45f541dedb871c8af07e7b0bde8c4a8de1b0ef"
+    "coverOf": "a9c14e90d2f30208bfb58cd5af45f541dedb871c8af07e7b0bde8c4a8de1b0ef",
+    "official": true,
+    "vipOnly": true
 }

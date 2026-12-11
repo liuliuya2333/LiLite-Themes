@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-212753601",
     "name": "罗塞菈Rosella周年纪念个性装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（罗塞菈Rosella周年纪念加载动画、罗塞菈Rosella周年纪念进度条、罗塞菈Rosella周年纪念个性主题、罗塞菈Rosella周年纪念动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4f9f9ab0d3a2b184f605936fed3f02d10c43dc4b228f3ca6acd933106694fc77",
@@ -18,5 +18,7 @@
         "dark": "#C3B7B7"
     },
     "hasPreview": true,
-    "coverOf": "4f9f9ab0d3a2b184f605936fed3f02d10c43dc4b228f3ca6acd933106694fc77"
+    "coverOf": "4f9f9ab0d3a2b184f605936fed3f02d10c43dc4b228f3ca6acd933106694fc77",
+    "official": true,
+    "vipOnly": true
 }

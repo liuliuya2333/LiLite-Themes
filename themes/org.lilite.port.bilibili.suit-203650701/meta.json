@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203650701",
     "name": "小狗说新年旺旺",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小狗说新年旺旺）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "79400e23870eb206e6b525084959ffee5971db0d60e8be36fd0dcf68f96b3ce2",
@@ -18,5 +18,7 @@
         "dark": "#FCF1DA"
     },
     "hasPreview": true,
-    "coverOf": "79400e23870eb206e6b525084959ffee5971db0d60e8be36fd0dcf68f96b3ce2"
+    "coverOf": "79400e23870eb206e6b525084959ffee5971db0d60e8be36fd0dcf68f96b3ce2",
+    "official": true,
+    "vipOnly": true
 }

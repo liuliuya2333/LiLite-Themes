@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-403304801",
     "name": "神龙启梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（神龙启梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7580d98f453c6bef327d309d144c22359e693df85da78d29568fba49a79973bb",
@@ -18,5 +18,7 @@
         "dark": "#A1A4D9"
     },
     "hasPreview": true,
-    "coverOf": "7580d98f453c6bef327d309d144c22359e693df85da78d29568fba49a79973bb"
+    "coverOf": "7580d98f453c6bef327d309d144c22359e693df85da78d29568fba49a79973bb",
+    "official": true,
+    "vipOnly": true
 }

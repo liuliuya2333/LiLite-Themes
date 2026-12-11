@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108545001",
     "name": "2233赏樱时节",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2233赏樱时节）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "764e7e7e7b5fd29abad52734f7cddd5ef2af1d547a7e4814bffc9d897f4ffc0e",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "764e7e7e7b5fd29abad52734f7cddd5ef2af1d547a7e4814bffc9d897f4ffc0e"
+    "coverOf": "764e7e7e7b5fd29abad52734f7cddd5ef2af1d547a7e4814bffc9d897f4ffc0e",
+    "official": true,
+    "vipOnly": true
 }

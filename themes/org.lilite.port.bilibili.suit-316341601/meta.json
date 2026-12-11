@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-316341601",
     "name": "真正的音乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（真正的音乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d10549317cef34ca3b290273084441d221defe31bc3b8bc2c448005363d643fc",
@@ -18,5 +18,7 @@
         "dark": "#F484F5"
     },
     "hasPreview": true,
-    "coverOf": "d10549317cef34ca3b290273084441d221defe31bc3b8bc2c448005363d643fc"
+    "coverOf": "d10549317cef34ca3b290273084441d221defe31bc3b8bc2c448005363d643fc",
+    "official": true,
+    "vipOnly": true
 }

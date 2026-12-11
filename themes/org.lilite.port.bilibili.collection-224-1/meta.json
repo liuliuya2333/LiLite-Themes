@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-224-1",
     "name": "阿狸节气物语收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿狸节气物语、阿狸节气物语、阿狸节气物语、阿狸节气物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "50b3ad8a05fe23c78cd497b192e4ae629300d26561ae10d29d3ea87b899dbe77",
@@ -18,5 +18,7 @@
         "dark": "#F5E586"
     },
     "hasPreview": true,
-    "coverOf": "50b3ad8a05fe23c78cd497b192e4ae629300d26561ae10d29d3ea87b899dbe77"
+    "coverOf": "50b3ad8a05fe23c78cd497b192e4ae629300d26561ae10d29d3ea87b899dbe77",
+    "official": true,
+    "vipOnly": true
 }

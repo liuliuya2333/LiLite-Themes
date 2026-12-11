@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-45285",
     "name": "吾皇巴扎黑",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吾皇巴扎黑、吾皇巴扎黑、吾皇巴扎黑、吾皇巴扎黑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "357e055646716d6ec77a99e40171cbc7ce7a6cd874d042b308130a3a911f1f9b",
@@ -18,5 +18,7 @@
         "dark": "#F19F89"
     },
     "hasPreview": true,
-    "coverOf": "357e055646716d6ec77a99e40171cbc7ce7a6cd874d042b308130a3a911f1f9b"
+    "coverOf": "357e055646716d6ec77a99e40171cbc7ce7a6cd874d042b308130a3a911f1f9b",
+    "official": true,
+    "vipOnly": true
 }

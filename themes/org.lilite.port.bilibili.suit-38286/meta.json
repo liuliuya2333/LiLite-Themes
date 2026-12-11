@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-38286",
     "name": "线条小狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（线条小狗、线条小狗、线条小狗、线条小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ee98ff05ceb230d81bf298e6620b3ec9e19005d426cd2a52d1ef55df927097ad",
@@ -18,5 +18,7 @@
         "dark": "#F584A4"
     },
     "hasPreview": true,
-    "coverOf": "ee98ff05ceb230d81bf298e6620b3ec9e19005d426cd2a52d1ef55df927097ad"
+    "coverOf": "ee98ff05ceb230d81bf298e6620b3ec9e19005d426cd2a52d1ef55df927097ad",
+    "official": true,
+    "vipOnly": true
 }

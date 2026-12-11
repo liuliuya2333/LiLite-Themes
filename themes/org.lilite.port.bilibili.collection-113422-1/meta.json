@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113422-1",
     "name": "库卡kuki-时间线的光影",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（时间线的光影、时间线的光影、时间线的光影、时间线的光影）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f81f0884d2f1bace81ab4030e919625c78e7cc3e858c76f96b35976e8c69ea79",
@@ -18,5 +18,7 @@
         "dark": "#F5C384"
     },
     "hasPreview": true,
-    "coverOf": "f81f0884d2f1bace81ab4030e919625c78e7cc3e858c76f96b35976e8c69ea79"
+    "coverOf": "f81f0884d2f1bace81ab4030e919625c78e7cc3e858c76f96b35976e8c69ea79",
+    "official": true,
+    "vipOnly": true
 }

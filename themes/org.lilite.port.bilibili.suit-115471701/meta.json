@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115471701",
     "name": "魔法游戏探险记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔法游戏探险记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3de8cad922bf48c4a62bf916bd4d169404c3b83165222ad20b19e18b5a8d7025",
@@ -18,5 +18,7 @@
         "dark": "#CEC6FA"
     },
     "hasPreview": true,
-    "coverOf": "3de8cad922bf48c4a62bf916bd4d169404c3b83165222ad20b19e18b5a8d7025"
+    "coverOf": "3de8cad922bf48c4a62bf916bd4d169404c3b83165222ad20b19e18b5a8d7025",
+    "official": true,
+    "vipOnly": true
 }

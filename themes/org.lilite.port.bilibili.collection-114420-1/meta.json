@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114420-1",
     "name": "恶欲之花·甜夕sweet",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（恶欲之花、恶欲之花点赞、恶欲之花加载动画、恶欲之花进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7005efffb160aa35d303288297a9a4cfcecc5ab747de2bdaba1c70f66a49901a",
@@ -18,5 +18,7 @@
         "dark": "#E9A3F7"
     },
     "hasPreview": true,
-    "coverOf": "7005efffb160aa35d303288297a9a4cfcecc5ab747de2bdaba1c70f66a49901a"
+    "coverOf": "7005efffb160aa35d303288297a9a4cfcecc5ab747de2bdaba1c70f66a49901a",
+    "official": true,
+    "vipOnly": true
 }

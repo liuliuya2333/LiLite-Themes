@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130531401",
     "name": "坨坨小鼠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天竺鼠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1e5515a58f7bee238d738604eeaf83b77c1c78e35c5f20796fd87114f7e5cb5c",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "1e5515a58f7bee238d738604eeaf83b77c1c78e35c5f20796fd87114f7e5cb5c"
+    "coverOf": "1e5515a58f7bee238d738604eeaf83b77c1c78e35c5f20796fd87114f7e5cb5c",
+    "official": true,
+    "vipOnly": true
 }

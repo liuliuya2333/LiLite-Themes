@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-39706",
     "name": "瀬兎一也",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（瀬兎一也、瀬兎一也、瀬兎一也、瀬兎一也）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e008d3bf5213729cb365ec34be136b6a7b0b29d9b70006248cd5c3cecd6c6236",
@@ -18,5 +18,7 @@
         "dark": "#F584BE"
     },
     "hasPreview": true,
-    "coverOf": "e008d3bf5213729cb365ec34be136b6a7b0b29d9b70006248cd5c3cecd6c6236"
+    "coverOf": "e008d3bf5213729cb365ec34be136b6a7b0b29d9b70006248cd5c3cecd6c6236",
+    "official": true,
+    "vipOnly": true
 }

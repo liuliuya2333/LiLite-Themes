@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107947301",
     "name": "甜茶郁金香",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜茶郁金香）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8be76a65bb469d64e905c1dd819f11e7bd776386ff8e37e1e4a6bebfdd7cec6e",
@@ -18,5 +18,7 @@
         "dark": "#9EDADB"
     },
     "hasPreview": true,
-    "coverOf": "8be76a65bb469d64e905c1dd819f11e7bd776386ff8e37e1e4a6bebfdd7cec6e"
+    "coverOf": "8be76a65bb469d64e905c1dd819f11e7bd776386ff8e37e1e4a6bebfdd7cec6e",
+    "official": true,
+    "vipOnly": true
 }

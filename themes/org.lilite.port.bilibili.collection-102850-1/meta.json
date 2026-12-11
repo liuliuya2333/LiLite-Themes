@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102850-1",
     "name": "小铃久绘收藏集·绘梦时分",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小铃久绘收藏集·绘梦时分、小铃久绘收藏集·绘梦时分、小铃久绘收藏集·绘梦时分、小铃久绘收藏集·绘梦时分）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7438d12528dce6a1f9ff4815047fedb14071f5005c4d6d102e2e8ae53b8823f2",
@@ -18,5 +18,7 @@
         "dark": "#F5D784"
     },
     "hasPreview": true,
-    "coverOf": "7438d12528dce6a1f9ff4815047fedb14071f5005c4d6d102e2e8ae53b8823f2"
+    "coverOf": "7438d12528dce6a1f9ff4815047fedb14071f5005c4d6d102e2e8ae53b8823f2",
+    "official": true,
+    "vipOnly": true
 }

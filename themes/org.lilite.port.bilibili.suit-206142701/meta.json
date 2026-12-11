@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206142701",
     "name": "一直吃谷一直爽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一直吃谷一直爽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "13c5a4f6617b5c784646cb2761bd9cadc17825a9fad8d4e30fcbb8d13fed00a8",
@@ -18,5 +18,7 @@
         "dark": "#F79F9F"
     },
     "hasPreview": true,
-    "coverOf": "13c5a4f6617b5c784646cb2761bd9cadc17825a9fad8d4e30fcbb8d13fed00a8"
+    "coverOf": "13c5a4f6617b5c784646cb2761bd9cadc17825a9fad8d4e30fcbb8d13fed00a8",
+    "official": true,
+    "vipOnly": true
 }

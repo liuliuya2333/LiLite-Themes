@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-164-1",
     "name": "阿萨Aza收藏集-昼夜长梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿萨Aza-昼夜长梦、阿萨Aza-昼夜长梦、阿萨Aza-昼夜长梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bcce7298c3199dff525469ef49bbe3910cd1eafe1d0d7a0bf99202489c6979f0",
@@ -18,5 +18,7 @@
         "dark": "#9D9BDE"
     },
     "hasPreview": true,
-    "coverOf": "bcce7298c3199dff525469ef49bbe3910cd1eafe1d0d7a0bf99202489c6979f0"
+    "coverOf": "bcce7298c3199dff525469ef49bbe3910cd1eafe1d0d7a0bf99202489c6979f0",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-420150101",
     "name": "命运冠位指定十周年装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（FGO十周年、FGO十周年、FGO十周年、FGO十周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "18900c1bd40b9dcf8d7c9f24935fc8c1cbf330a4662eedef11ca02b3d40407e6",
@@ -18,5 +18,7 @@
         "dark": "#C8BAB1"
     },
     "hasPreview": true,
-    "coverOf": "18900c1bd40b9dcf8d7c9f24935fc8c1cbf330a4662eedef11ca02b3d40407e6"
+    "coverOf": "18900c1bd40b9dcf8d7c9f24935fc8c1cbf330a4662eedef11ca02b3d40407e6",
+    "official": true,
+    "vipOnly": true
 }

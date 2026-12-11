@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110198-1",
     "name": "薇拉Vera-梦色序曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纯白薇拉、兔女郎来咯、坐坐小娃娃、小天使）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8e68faa22d7026f0890249b8dd5fa23c40bfcdf31e5a7e579ff6426c78208af5",
@@ -18,5 +18,7 @@
         "dark": "#EF8BB0"
     },
     "hasPreview": true,
-    "coverOf": "8e68faa22d7026f0890249b8dd5fa23c40bfcdf31e5a7e579ff6426c78208af5"
+    "coverOf": "8e68faa22d7026f0890249b8dd5fa23c40bfcdf31e5a7e579ff6426c78208af5",
+    "official": true,
+    "vipOnly": true
 }

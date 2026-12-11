@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113154001",
     "name": "美食小狐狸",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（美食小狐狸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ebfafa2272d767fdb6fdecd954983e518938c1a89c79a088d60ae9c6d9eb0bb0",
@@ -18,5 +18,7 @@
         "dark": "#D7BCA3"
     },
     "hasPreview": true,
-    "coverOf": "ebfafa2272d767fdb6fdecd954983e518938c1a89c79a088d60ae9c6d9eb0bb0"
+    "coverOf": "ebfafa2272d767fdb6fdecd954983e518938c1a89c79a088d60ae9c6d9eb0bb0",
+    "official": true,
+    "vipOnly": true
 }

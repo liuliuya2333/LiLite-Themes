@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113738501",
     "name": "神秘星曲 天秤座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（神秘星曲 天秤座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "641568ef15a4356318a1672e18bcb0f5e8d6548ce342817cb226ef03ab03e8d6",
@@ -18,5 +18,7 @@
         "dark": "#FEFCF6"
     },
     "hasPreview": true,
-    "coverOf": "641568ef15a4356318a1672e18bcb0f5e8d6548ce342817cb226ef03ab03e8d6"
+    "coverOf": "641568ef15a4356318a1672e18bcb0f5e8d6548ce342817cb226ef03ab03e8d6",
+    "official": true,
+    "vipOnly": true
 }

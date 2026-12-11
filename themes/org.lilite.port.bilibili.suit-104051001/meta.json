@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104051001",
     "name": "郁金香星球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（郁金香星球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d00b80dcf1acfb8bc9b0b05a3a2e1fec6499629853247748182bfdf565733762",
@@ -18,5 +18,7 @@
         "dark": "#E496A2"
     },
     "hasPreview": true,
-    "coverOf": "d00b80dcf1acfb8bc9b0b05a3a2e1fec6499629853247748182bfdf565733762"
+    "coverOf": "d00b80dcf1acfb8bc9b0b05a3a2e1fec6499629853247748182bfdf565733762",
+    "official": true,
+    "vipOnly": true
 }

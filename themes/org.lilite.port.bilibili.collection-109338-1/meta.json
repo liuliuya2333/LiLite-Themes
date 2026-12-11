@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109338-1",
     "name": "弥绘貘貘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（弥绘个性主题、弥绘动态点赞、弥绘加载动画、弥绘进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7fb5d567ee02727319c7bdb449bb8c2a91647f2ad8f30e827ac4070d67fad792",
@@ -18,5 +18,7 @@
         "dark": "#C99CDD"
     },
     "hasPreview": true,
-    "coverOf": "7fb5d567ee02727319c7bdb449bb8c2a91647f2ad8f30e827ac4070d67fad792"
+    "coverOf": "7fb5d567ee02727319c7bdb449bb8c2a91647f2ad8f30e827ac4070d67fad792",
+    "official": true,
+    "vipOnly": true
 }

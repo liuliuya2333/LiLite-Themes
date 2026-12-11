@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112727-1",
     "name": "桃桃栀-桃夏之约收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（桃桃栀小护士、桃桃栀点赞、桃桃栀加载图、桃桃栀进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a52393881791c7db6fb434e7676497b7fb7c54d2deb5849f0775c982216e8d47",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "a52393881791c7db6fb434e7676497b7fb7c54d2deb5849f0775c982216e8d47"
+    "coverOf": "a52393881791c7db6fb434e7676497b7fb7c54d2deb5849f0775c982216e8d47",
+    "official": true,
+    "vipOnly": true
 }

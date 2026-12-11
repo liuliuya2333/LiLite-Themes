@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432933901",
     "name": "流星小黑猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（流星小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e9fd953bacb293a2c05ef99c0f9a8117a9627771e6c86f74b84fbcf17a8f911c",
@@ -18,5 +18,7 @@
         "dark": "#F9E6B4"
     },
     "hasPreview": true,
-    "coverOf": "e9fd953bacb293a2c05ef99c0f9a8117a9627771e6c86f74b84fbcf17a8f911c"
+    "coverOf": "e9fd953bacb293a2c05ef99c0f9a8117a9627771e6c86f74b84fbcf17a8f911c",
+    "official": true,
+    "vipOnly": true
 }

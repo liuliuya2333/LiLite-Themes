@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-229334901",
     "name": "秋日小可爱聚会",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋日小可爱聚会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89ff4f72f8bbfc270c6adfa635ead0ecfaf355a67094a8a344a35143d375f522",
@@ -18,5 +18,7 @@
         "dark": "#F5C384"
     },
     "hasPreview": true,
-    "coverOf": "89ff4f72f8bbfc270c6adfa635ead0ecfaf355a67094a8a344a35143d375f522"
+    "coverOf": "89ff4f72f8bbfc270c6adfa635ead0ecfaf355a67094a8a344a35143d375f522",
+    "official": true,
+    "vipOnly": true
 }

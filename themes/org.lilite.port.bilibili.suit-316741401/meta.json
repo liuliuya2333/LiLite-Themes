@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-316741401",
     "name": "星座指示.天蝎座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天蝎座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dba2469033fbb9905b4d6296052fdf028ffcc12a1258e0314f3345cc5295b97c",
@@ -18,5 +18,7 @@
         "dark": "#FEFBEE"
     },
     "hasPreview": true,
-    "coverOf": "dba2469033fbb9905b4d6296052fdf028ffcc12a1258e0314f3345cc5295b97c"
+    "coverOf": "dba2469033fbb9905b4d6296052fdf028ffcc12a1258e0314f3345cc5295b97c",
+    "official": true,
+    "vipOnly": true
 }

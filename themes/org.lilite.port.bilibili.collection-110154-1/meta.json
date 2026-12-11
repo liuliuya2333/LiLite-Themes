@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110154-1",
     "name": "文兮h",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（文兮日记主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b64c15cc269a4bd7d58c9e5f724bd247c6bb077c24ca33493f5676f32b1b4894",
@@ -18,5 +18,7 @@
         "dark": "#90A5EA"
     },
     "hasPreview": true,
-    "coverOf": "b64c15cc269a4bd7d58c9e5f724bd247c6bb077c24ca33493f5676f32b1b4894"
+    "coverOf": "b64c15cc269a4bd7d58c9e5f724bd247c6bb077c24ca33493f5676f32b1b4894",
+    "official": true,
+    "vipOnly": true
 }

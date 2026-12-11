@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108744601",
     "name": "白熊少女咖啡馆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（白熊少女咖啡馆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4c297e8247b3b5b6a2ac76f1f6944a4f6515587d945787f83d6c24c57e5699f0",
@@ -18,5 +18,7 @@
         "dark": "#A8C6D1"
     },
     "hasPreview": true,
-    "coverOf": "4c297e8247b3b5b6a2ac76f1f6944a4f6515587d945787f83d6c24c57e5699f0"
+    "coverOf": "4c297e8247b3b5b6a2ac76f1f6944a4f6515587d945787f83d6c24c57e5699f0",
+    "official": true,
+    "vipOnly": true
 }

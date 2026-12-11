@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413826501",
     "name": "兔两毛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔两毛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c965c603c899c2b72d4dd5616a67d881ac0e7e92e4918b09e54f860be460d4e5",
@@ -18,5 +18,7 @@
         "dark": "#9EF584"
     },
     "hasPreview": true,
-    "coverOf": "c965c603c899c2b72d4dd5616a67d881ac0e7e92e4918b09e54f860be460d4e5"
+    "coverOf": "c965c603c899c2b72d4dd5616a67d881ac0e7e92e4918b09e54f860be460d4e5",
+    "official": true,
+    "vipOnly": true
 }

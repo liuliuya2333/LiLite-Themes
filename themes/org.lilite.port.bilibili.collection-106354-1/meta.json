@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106354-1",
     "name": "李礼礼可欣",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（李礼礼可欣收藏集个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c9c91a434137a5ec5c4c556c6f04eb1785dde054dd92db654b53259e370a0c0e",
@@ -18,5 +18,7 @@
         "dark": "#F584B3"
     },
     "hasPreview": true,
-    "coverOf": "c9c91a434137a5ec5c4c556c6f04eb1785dde054dd92db654b53259e370a0c0e"
+    "coverOf": "c9c91a434137a5ec5c4c556c6f04eb1785dde054dd92db654b53259e370a0c0e",
+    "official": true,
+    "vipOnly": true
 }

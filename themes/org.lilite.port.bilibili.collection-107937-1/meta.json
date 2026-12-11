@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107937-1",
     "name": "家有阿宅女忍者-小龍画集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（家有阿宅女忍者、家有阿宅女忍者、家有阿宅女忍者、家有阿宅女忍者）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "743cf8c7e53a92cb6891958f5e556332d68180d77b34aca5609b7e5a01c646d7",
@@ -18,5 +18,7 @@
         "dark": "#F287B4"
     },
     "hasPreview": true,
-    "coverOf": "743cf8c7e53a92cb6891958f5e556332d68180d77b34aca5609b7e5a01c646d7"
+    "coverOf": "743cf8c7e53a92cb6891958f5e556332d68180d77b34aca5609b7e5a01c646d7",
+    "official": true,
+    "vipOnly": true
 }

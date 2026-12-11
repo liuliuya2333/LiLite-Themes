@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114418-1",
     "name": "炽焰天穹纪念收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（炽焰天穹纪念收藏集、炽焰天穹纪念收藏集、炽焰天穹纪念收藏集、炽焰天穹纪念收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "98270e2ec8abf58a975f56855ebacfe311d18973152d672ccb03e2de8889d7a7",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "98270e2ec8abf58a975f56855ebacfe311d18973152d672ccb03e2de8889d7a7"
+    "coverOf": "98270e2ec8abf58a975f56855ebacfe311d18973152d672ccb03e2de8889d7a7",
+    "official": true,
+    "vipOnly": true
 }

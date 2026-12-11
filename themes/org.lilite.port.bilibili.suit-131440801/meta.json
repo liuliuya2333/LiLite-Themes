@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131440801",
     "name": "鱿米milai",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鱿米装扮加载动画、鱿米装扮进度条、鱿米个性主题、鱿米动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e78e865dc29e4b6d210e0e053f2de4131b344be23c933c4882e146a07cb4295f",
@@ -18,5 +18,7 @@
         "dark": "#F592C0"
     },
     "hasPreview": true,
-    "coverOf": "e78e865dc29e4b6d210e0e053f2de4131b344be23c933c4882e146a07cb4295f"
+    "coverOf": "e78e865dc29e4b6d210e0e053f2de4131b344be23c933c4882e146a07cb4295f",
+    "official": true,
+    "vipOnly": true
 }

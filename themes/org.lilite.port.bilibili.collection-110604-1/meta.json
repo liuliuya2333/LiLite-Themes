@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110604-1",
     "name": "重生之道收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（重生之道、重生之道·点赞、重生之道·加载动画、重生之道·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "728467d767682b6d1231f6ea266d4d40086432f30c6e12b5b5edbfe0ac8c212c",
@@ -18,5 +18,7 @@
         "dark": "#F5EE84"
     },
     "hasPreview": true,
-    "coverOf": "728467d767682b6d1231f6ea266d4d40086432f30c6e12b5b5edbfe0ac8c212c"
+    "coverOf": "728467d767682b6d1231f6ea266d4d40086432f30c6e12b5b5edbfe0ac8c212c",
+    "official": true,
+    "vipOnly": true
 }

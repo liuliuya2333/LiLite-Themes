@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115314-1",
     "name": "蜘蛛侠崭新之日收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蜘蛛侠个性主题、蜘蛛侠点赞、蜘蛛侠加载动画、蜘蛛侠进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5547969a1371b4bd32e14e33c5de2b74761ccf09befd8bc21714d6d3dcc36e13",
@@ -18,5 +18,7 @@
         "dark": "#F4F584"
     },
     "hasPreview": true,
-    "coverOf": "5547969a1371b4bd32e14e33c5de2b74761ccf09befd8bc21714d6d3dcc36e13"
+    "coverOf": "5547969a1371b4bd32e14e33c5de2b74761ccf09befd8bc21714d6d3dcc36e13",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108434901",
     "name": "Lemon的柠味夏日",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Lemon的柠味夏日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e5aa9e606ef4f2c88d7f1d69a62edf484849f84c82ff4e02bdb3333746c904dc",
@@ -18,5 +18,7 @@
         "dark": "#E2D898"
     },
     "hasPreview": true,
-    "coverOf": "e5aa9e606ef4f2c88d7f1d69a62edf484849f84c82ff4e02bdb3333746c904dc"
+    "coverOf": "e5aa9e606ef4f2c88d7f1d69a62edf484849f84c82ff4e02bdb3333746c904dc",
+    "official": true,
+    "vipOnly": true
 }

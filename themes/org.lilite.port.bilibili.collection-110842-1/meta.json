@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110842-1",
     "name": "AKB48TeamSH收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（AKB48个性主题、AKB48动态点赞、AKB48加载、AKB48进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3a4506732219825906001a8367aff6f40a0fb0f22616205df62764e0183f3fcd",
@@ -18,5 +18,7 @@
         "dark": "#CACAFB"
     },
     "hasPreview": true,
-    "coverOf": "3a4506732219825906001a8367aff6f40a0fb0f22616205df62764e0183f3fcd"
+    "coverOf": "3a4506732219825906001a8367aff6f40a0fb0f22616205df62764e0183f3fcd",
+    "official": true,
+    "vipOnly": true
 }

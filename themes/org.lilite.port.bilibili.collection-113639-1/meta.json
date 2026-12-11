@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113639-1",
     "name": "元祖BanGDream第1弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（元祖主题、元祖点赞、元祖加载、元祖进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dc66fcae6a5297532b9e0b0acd125c47e5ff6520a49efd4805e81898728f3562",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "dc66fcae6a5297532b9e0b0acd125c47e5ff6520a49efd4805e81898728f3562"
+    "coverOf": "dc66fcae6a5297532b9e0b0acd125c47e5ff6520a49efd4805e81898728f3562",
+    "official": true,
+    "vipOnly": true
 }

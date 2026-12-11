@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104671-1",
     "name": "雪糕cheese收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪糕cheese·雪糕印记、雪糕cheese·雪糕印记、雪糕cheese·雪糕印记、雪糕cheese·雪糕印记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "51d9f9890501277a73c2c595e28f64c8ac7f43e58318648adf207a8a8a827db5",
@@ -18,5 +18,7 @@
         "dark": "#AACFBB"
     },
     "hasPreview": true,
-    "coverOf": "51d9f9890501277a73c2c595e28f64c8ac7f43e58318648adf207a8a8a827db5"
+    "coverOf": "51d9f9890501277a73c2c595e28f64c8ac7f43e58318648adf207a8a8a827db5",
+    "official": true,
+    "vipOnly": true
 }

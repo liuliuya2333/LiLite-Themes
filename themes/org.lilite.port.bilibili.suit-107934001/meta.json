@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107934001",
     "name": "奶绿小甜妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶绿小甜妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d5d885b5b887fc113697856d02381f4e221ad807306ce433972167a504f6509a",
@@ -18,5 +18,7 @@
         "dark": "#A6D3C5"
     },
     "hasPreview": true,
-    "coverOf": "d5d885b5b887fc113697856d02381f4e221ad807306ce433972167a504f6509a"
+    "coverOf": "d5d885b5b887fc113697856d02381f4e221ad807306ce433972167a504f6509a",
+    "official": true,
+    "vipOnly": true
 }

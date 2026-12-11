@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-36283",
     "name": "虚拟偶像男团MANTA",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（虚拟偶像MANTA、虚拟偶像MANTA、虚拟偶像MANTA、虚拟偶像男团MANTA）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3bff2ccd5478972fb0bf69a008f13257502cd519e85ebf36dfa99f6a7c413837",
@@ -18,5 +18,7 @@
         "dark": "#84F5EE"
     },
     "hasPreview": true,
-    "coverOf": "3bff2ccd5478972fb0bf69a008f13257502cd519e85ebf36dfa99f6a7c413837"
+    "coverOf": "3bff2ccd5478972fb0bf69a008f13257502cd519e85ebf36dfa99f6a7c413837",
+    "official": true,
+    "vipOnly": true
 }

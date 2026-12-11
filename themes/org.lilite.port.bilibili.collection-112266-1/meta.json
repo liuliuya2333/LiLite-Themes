@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112266-1",
     "name": "电影世界计划初音未来",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（世界计划、世界计划点赞、世界计划加载、世界计划进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7be224ee13071c8a8232e29131fd5e5302c5d9c4791750067581a4971e94ccb8",
@@ -18,5 +18,7 @@
         "dark": "#F59C84"
     },
     "hasPreview": true,
-    "coverOf": "7be224ee13071c8a8232e29131fd5e5302c5d9c4791750067581a4971e94ccb8"
+    "coverOf": "7be224ee13071c8a8232e29131fd5e5302c5d9c4791750067581a4971e94ccb8",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103800-1",
     "name": "泰蕾莎Channel夏日收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（泰蕾莎·清爽夏日莎莎、泰蕾莎动态点赞、泰蕾莎加载动画、泰蕾莎进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e6f9e2c281dfe6352fc7eaeaafcf7c2364387192e65f16f536367ff1f6a841be",
@@ -18,5 +18,7 @@
         "dark": "#F5848C"
     },
     "hasPreview": true,
-    "coverOf": "e6f9e2c281dfe6352fc7eaeaafcf7c2364387192e65f16f536367ff1f6a841be"
+    "coverOf": "e6f9e2c281dfe6352fc7eaeaafcf7c2364387192e65f16f536367ff1f6a841be",
+    "official": true,
+    "vipOnly": true
 }

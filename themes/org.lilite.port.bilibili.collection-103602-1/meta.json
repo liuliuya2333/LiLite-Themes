@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103602-1",
     "name": "卡缇娅也不知道鸭收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡缇娅个性主题、卡缇娅点赞、卡缇娅加载动画、卡缇娅进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bdee5377a1bd725b6343d7e16b77842d9b6c1ef3d3aeeb77a94db5681d10a0e2",
@@ -18,5 +18,7 @@
         "dark": "#E1D0FB"
     },
     "hasPreview": true,
-    "coverOf": "bdee5377a1bd725b6343d7e16b77842d9b6c1ef3d3aeeb77a94db5681d10a0e2"
+    "coverOf": "bdee5377a1bd725b6343d7e16b77842d9b6c1ef3d3aeeb77a94db5681d10a0e2",
+    "official": true,
+    "vipOnly": true
 }

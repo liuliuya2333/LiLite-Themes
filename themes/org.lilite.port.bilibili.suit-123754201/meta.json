@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123754201",
     "name": "小魔女的邀约",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小魔女的邀约）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "389e4a2ba9605ee55ee815d81409f2d3ea6a334460d4aae4c6e35deb1ed1bec1",
@@ -18,5 +18,7 @@
         "dark": "#FBF3C8"
     },
     "hasPreview": true,
-    "coverOf": "389e4a2ba9605ee55ee815d81409f2d3ea6a334460d4aae4c6e35deb1ed1bec1"
+    "coverOf": "389e4a2ba9605ee55ee815d81409f2d3ea6a334460d4aae4c6e35deb1ed1bec1",
+    "official": true,
+    "vipOnly": true
 }

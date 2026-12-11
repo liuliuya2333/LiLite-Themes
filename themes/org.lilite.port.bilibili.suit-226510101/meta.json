@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-226510101",
     "name": "樱酱八周年纪念装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱酱八周年纪念装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bb170f8d23e6ab9081513e1d5b344e3398455cd7ce1087f9facaf609a9f9c84b",
@@ -18,5 +18,7 @@
         "dark": "#8FEAC8"
     },
     "hasPreview": true,
-    "coverOf": "bb170f8d23e6ab9081513e1d5b344e3398455cd7ce1087f9facaf609a9f9c84b"
+    "coverOf": "bb170f8d23e6ab9081513e1d5b344e3398455cd7ce1087f9facaf609a9f9c84b",
+    "official": true,
+    "vipOnly": true
 }

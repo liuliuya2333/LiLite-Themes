@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113644-1",
     "name": "天使依存症",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天使小泪个性主题、天使小泪动态点赞、天使小泪加载动画、天使小泪进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "95f8f31d10a72dece90654cfb3c314973f291586e611e0abb3271ab1a2a09d38",
@@ -18,5 +18,7 @@
         "dark": "#B5ACCE"
     },
     "hasPreview": true,
-    "coverOf": "95f8f31d10a72dece90654cfb3c314973f291586e611e0abb3271ab1a2a09d38"
+    "coverOf": "95f8f31d10a72dece90654cfb3c314973f291586e611e0abb3271ab1a2a09d38",
+    "official": true,
+    "vipOnly": true
 }

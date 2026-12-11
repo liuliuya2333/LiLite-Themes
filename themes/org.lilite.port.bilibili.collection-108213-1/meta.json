@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108213-1",
     "name": "BanG Dream! RAISE A SUILEN",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（ras主题、RAISE A SUILEN点赞、RAISE A SUILEN加载动画、RAISE A SUILEN进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "340400f56d9f8ea55d6d44f76dce210287877011d269c3b48574796ed3a5f04c",
@@ -18,5 +18,7 @@
         "dark": "#84F1F5"
     },
     "hasPreview": true,
-    "coverOf": "340400f56d9f8ea55d6d44f76dce210287877011d269c3b48574796ed3a5f04c"
+    "coverOf": "340400f56d9f8ea55d6d44f76dce210287877011d269c3b48574796ed3a5f04c",
+    "official": true,
+    "vipOnly": true
 }

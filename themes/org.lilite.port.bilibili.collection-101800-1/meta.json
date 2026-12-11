@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101800-1",
     "name": "弥希Miki收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（弥希miki收藏集个性主题V2、弥希miki动态点赞、弥希miki收藏集加载动画、弥希miki收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1b0e445f69489490a6663130c343ab290bf9cae279c8b2a159decd44b0993266",
@@ -18,5 +18,7 @@
         "dark": "#B588F2"
     },
     "hasPreview": true,
-    "coverOf": "1b0e445f69489490a6663130c343ab290bf9cae279c8b2a159decd44b0993266"
+    "coverOf": "1b0e445f69489490a6663130c343ab290bf9cae279c8b2a159decd44b0993266",
+    "official": true,
+    "vipOnly": true
 }

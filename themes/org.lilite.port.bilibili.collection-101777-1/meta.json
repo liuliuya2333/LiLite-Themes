@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101777-1",
     "name": "神慶JINKEI收藏集-KARAT",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（神慶JINKEI收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6497a1bff54019a620ee03bf0d5e8ad99a765979efdbc246488e9cadd2cdd9c",
@@ -18,5 +18,7 @@
         "dark": "#FBF8F8"
     },
     "hasPreview": true,
-    "coverOf": "a6497a1bff54019a620ee03bf0d5e8ad99a765979efdbc246488e9cadd2cdd9c"
+    "coverOf": "a6497a1bff54019a620ee03bf0d5e8ad99a765979efdbc246488e9cadd2cdd9c",
+    "official": true,
+    "vipOnly": true
 }

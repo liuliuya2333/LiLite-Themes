@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-402657301",
     "name": "宇诺Yuno·少年的春日悸动",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（宇诺Yuno）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0aa73ada55bb92f15d38ba39cb94522e1ec354ca75998d5c97ef49a639e7f530",
@@ -18,5 +18,7 @@
         "dark": "#CBAEAE"
     },
     "hasPreview": true,
-    "coverOf": "0aa73ada55bb92f15d38ba39cb94522e1ec354ca75998d5c97ef49a639e7f530"
+    "coverOf": "0aa73ada55bb92f15d38ba39cb94522e1ec354ca75998d5c97ef49a639e7f530",
+    "official": true,
+    "vipOnly": true
 }

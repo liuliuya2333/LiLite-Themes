@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110959701",
     "name": "鲸鱼BoBo 快乐夏天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鲸鱼BoBo 快乐夏天、鲸鱼BoBo 快乐夏天、鲸鱼BoBo 快乐夏天、鲸鱼BoBo 快乐夏天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "55f1147114b626fe5900b7989ccf239b1435ce71872ac97ef83863a11010015c",
@@ -18,5 +18,7 @@
         "dark": "#F694A5"
     },
     "hasPreview": true,
-    "coverOf": "55f1147114b626fe5900b7989ccf239b1435ce71872ac97ef83863a11010015c"
+    "coverOf": "55f1147114b626fe5900b7989ccf239b1435ce71872ac97ef83863a11010015c",
+    "official": true,
+    "vipOnly": true
 }

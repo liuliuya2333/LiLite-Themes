@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111072-1",
     "name": "baka爱收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（岁末绮想曲动态主题、baka爱点赞、baka爱加载、baka爱进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dba980f282bf0c1828baf6bf53e2dd0dbc1d7efe3e5bfc0b891440ccc3562e0e",
@@ -18,5 +18,7 @@
         "dark": "#ADA1D8"
     },
     "hasPreview": true,
-    "coverOf": "dba980f282bf0c1828baf6bf53e2dd0dbc1d7efe3e5bfc0b891440ccc3562e0e"
+    "coverOf": "dba980f282bf0c1828baf6bf53e2dd0dbc1d7efe3e5bfc0b891440ccc3562e0e",
+    "official": true,
+    "vipOnly": true
 }

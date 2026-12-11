@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-304253801",
     "name": "大会员·星愿绮境生日装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2025大会员生日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "88a5e8ccf9b714eb3507926683a1ccb64de34cb7c4c1e2b95a4a8e56f234bc20",
@@ -18,5 +18,7 @@
         "dark": "#ED8DAD"
     },
     "hasPreview": true,
-    "coverOf": "88a5e8ccf9b714eb3507926683a1ccb64de34cb7c4c1e2b95a4a8e56f234bc20"
+    "coverOf": "88a5e8ccf9b714eb3507926683a1ccb64de34cb7c4c1e2b95a4a8e56f234bc20",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107824-4",
     "name": "栞栞Shiori·夏日海獭 · 动态个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（栞栞收藏集个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a8dd6fc8e421a2cab250c77c1c845e5a75cd83da6bdcd9fcbb4dd6f4217d0249",
@@ -18,5 +18,7 @@
         "dark": "#8A99F0"
     },
     "hasPreview": true,
-    "coverOf": "a8dd6fc8e421a2cab250c77c1c845e5a75cd83da6bdcd9fcbb4dd6f4217d0249"
+    "coverOf": "a8dd6fc8e421a2cab250c77c1c845e5a75cd83da6bdcd9fcbb4dd6f4217d0249",
+    "official": true,
+    "vipOnly": true
 }

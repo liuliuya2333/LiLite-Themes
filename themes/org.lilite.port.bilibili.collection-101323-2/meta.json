@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101323-2",
     "name": "黑原缚Kurohara收藏集 · 动态个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑原缚收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "10ae449318556037f1cf30c5faa758aca5be937efa73d1fabf6895d53bb92ec9",
@@ -18,5 +18,7 @@
         "dark": "#D8F584"
     },
     "hasPreview": true,
-    "coverOf": "10ae449318556037f1cf30c5faa758aca5be937efa73d1fabf6895d53bb92ec9"
+    "coverOf": "10ae449318556037f1cf30c5faa758aca5be937efa73d1fabf6895d53bb92ec9",
+    "official": true,
+    "vipOnly": true
 }

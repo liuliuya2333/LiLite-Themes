@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129847601",
     "name": "森么都布吉岛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（森么都布吉岛4）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "167baa0b178cf3ae1a8042972558fbb9dff01821c635162ba82ccd4b835c7044",
@@ -18,5 +18,7 @@
         "dark": "#C484F5"
     },
     "hasPreview": true,
-    "coverOf": "167baa0b178cf3ae1a8042972558fbb9dff01821c635162ba82ccd4b835c7044"
+    "coverOf": "167baa0b178cf3ae1a8042972558fbb9dff01821c635162ba82ccd4b835c7044",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111839-1",
     "name": "蔚蓝档案 山海同辉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（山海同辉个性主题、山海同辉动态点赞、山海同辉加载动画、山海同辉进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "47da1d60ac2fb1c76c443209e51cc538d5753f3ffacd2d7ae3fa88c0db2acc85",
@@ -18,5 +18,7 @@
         "dark": "#CBBAAE"
     },
     "hasPreview": true,
-    "coverOf": "47da1d60ac2fb1c76c443209e51cc538d5753f3ffacd2d7ae3fa88c0db2acc85"
+    "coverOf": "47da1d60ac2fb1c76c443209e51cc538d5753f3ffacd2d7ae3fa88c0db2acc85",
+    "official": true,
+    "vipOnly": true
 }

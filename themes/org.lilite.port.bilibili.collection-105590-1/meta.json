@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105590-1",
     "name": "童话小黑猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（童话小黑猫、童话小黑猫、童话小黑猫、童话小黑猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1fd0e59294b8094fe86443b2a1b5acc69c5f725c99c70725a084fae35afe2f53",
@@ -18,5 +18,7 @@
         "dark": "#F5CE85"
     },
     "hasPreview": true,
-    "coverOf": "1fd0e59294b8094fe86443b2a1b5acc69c5f725c99c70725a084fae35afe2f53"
+    "coverOf": "1fd0e59294b8094fe86443b2a1b5acc69c5f725c99c70725a084fae35afe2f53",
+    "official": true,
+    "vipOnly": true
 }

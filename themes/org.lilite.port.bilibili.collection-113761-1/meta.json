@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113761-1",
     "name": "雅尾墨沫mormya",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雅尾墨沫mormya、雅尾墨沫mormya、雅尾墨沫mormya、雅尾墨沫mormya）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "07375996dd9850d2954077429c935804542f350692afddd8fc4f13dee125973f",
@@ -18,5 +18,7 @@
         "dark": "#A9ADD0"
     },
     "hasPreview": true,
-    "coverOf": "07375996dd9850d2954077429c935804542f350692afddd8fc4f13dee125973f"
+    "coverOf": "07375996dd9850d2954077429c935804542f350692afddd8fc4f13dee125973f",
+    "official": true,
+    "vipOnly": true
 }

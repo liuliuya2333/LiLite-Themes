@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105783-6",
     "name": "东方Project收藏集2025 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（东方2025个性主题、东方Project收藏集2025、东方Project收藏集2025、东方Project收藏集2025）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c319cd4cdf2e64ffc8a35649caeb416533fdff1e3f57ef12ab7a73ca52a20d50",
@@ -18,5 +18,7 @@
         "dark": "#F58494"
     },
     "hasPreview": true,
-    "coverOf": "c319cd4cdf2e64ffc8a35649caeb416533fdff1e3f57ef12ab7a73ca52a20d50"
+    "coverOf": "c319cd4cdf2e64ffc8a35649caeb416533fdff1e3f57ef12ab7a73ca52a20d50",
+    "official": true,
+    "vipOnly": true
 }

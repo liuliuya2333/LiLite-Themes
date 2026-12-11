@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109845-1",
     "name": "少女乐队的呐喊第二弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（间奏时光个性主题、间奏时光动态点赞、间奏时光加载动画、间奏时光进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0b1f0d454b2da3a086861e611c4066130526c9e1f4fcc8446ced04402254f49f",
@@ -18,5 +18,7 @@
         "dark": "#84A4F5"
     },
     "hasPreview": true,
-    "coverOf": "0b1f0d454b2da3a086861e611c4066130526c9e1f4fcc8446ced04402254f49f"
+    "coverOf": "0b1f0d454b2da3a086861e611c4066130526c9e1f4fcc8446ced04402254f49f",
+    "official": true,
+    "vipOnly": true
 }

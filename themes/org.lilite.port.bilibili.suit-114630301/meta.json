@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114630301",
     "name": "海咩咩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海咩咩2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dd4e12b8b48f3b024802a318d9b014afec2c9cafb4744ac2df426fc503040078",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "dd4e12b8b48f3b024802a318d9b014afec2c9cafb4744ac2df426fc503040078"
+    "coverOf": "dd4e12b8b48f3b024802a318d9b014afec2c9cafb4744ac2df426fc503040078",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205246801",
     "name": "快乐小熊崽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（快乐小熊崽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b8857d75e8e8cef4855e26a2dacc844d9cd10577ee101295ef3e58962c924eaf",
@@ -18,5 +18,7 @@
         "dark": "#DEB99B"
     },
     "hasPreview": true,
-    "coverOf": "b8857d75e8e8cef4855e26a2dacc844d9cd10577ee101295ef3e58962c924eaf"
+    "coverOf": "b8857d75e8e8cef4855e26a2dacc844d9cd10577ee101295ef3e58962c924eaf",
+    "official": true,
+    "vipOnly": true
 }

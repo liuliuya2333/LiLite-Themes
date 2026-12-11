@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-200537501",
     "name": "凌琅_Ryo天琅纪行主题装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天琅纪行 加载动画、天琅纪行 进度条、天琅 纪行、天琅纪行 动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c56312fedd36818cbb10a2b62845f4b83877051ad401fa3294e4d62688f63133",
@@ -18,5 +18,7 @@
         "dark": "#DDD39D"
     },
     "hasPreview": true,
-    "coverOf": "c56312fedd36818cbb10a2b62845f4b83877051ad401fa3294e4d62688f63133"
+    "coverOf": "c56312fedd36818cbb10a2b62845f4b83877051ad401fa3294e4d62688f63133",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108491-1",
     "name": "小阿·盛放于星光下",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（录音姬个性主题、录音姬点赞、录音姬加载动画、录音姬进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "87be787cddfd9113dbd74408834560f14860d10b3a6f17a4a1b7d73e8efe6000",
@@ -18,5 +18,7 @@
         "dark": "#F5AA84"
     },
     "hasPreview": true,
-    "coverOf": "87be787cddfd9113dbd74408834560f14860d10b3a6f17a4a1b7d73e8efe6000"
+    "coverOf": "87be787cddfd9113dbd74408834560f14860d10b3a6f17a4a1b7d73e8efe6000",
+    "official": true,
+    "vipOnly": true
 }

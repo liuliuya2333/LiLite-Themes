@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-421254801",
     "name": "凉哈皮2026",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（凉哈皮2026）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4c60c1bf788115fb66f3d3810fe562ce17fb60af172a81646b5274d1bac388ac",
@@ -18,5 +18,7 @@
         "dark": "#F38686"
     },
     "hasPreview": true,
-    "coverOf": "4c60c1bf788115fb66f3d3810fe562ce17fb60af172a81646b5274d1bac388ac"
+    "coverOf": "4c60c1bf788115fb66f3d3810fe562ce17fb60af172a81646b5274d1bac388ac",
+    "official": true,
+    "vipOnly": true
 }

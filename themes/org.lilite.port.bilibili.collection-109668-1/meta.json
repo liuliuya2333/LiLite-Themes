@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109668-1",
     "name": "枕刀歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（枕刀歌个性主题封面图、何方知动态点赞、何方知吹头发、何方知进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1a0393fe20736a8068efc2bb4fc4ab33ab11a44efbea0e032ceb122ad75b22d4",
@@ -18,5 +18,7 @@
         "dark": "#F5A784"
     },
     "hasPreview": true,
-    "coverOf": "1a0393fe20736a8068efc2bb4fc4ab33ab11a44efbea0e032ceb122ad75b22d4"
+    "coverOf": "1a0393fe20736a8068efc2bb4fc4ab33ab11a44efbea0e032ceb122ad75b22d4",
+    "official": true,
+    "vipOnly": true
 }

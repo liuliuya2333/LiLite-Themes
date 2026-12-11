@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-306255801",
     "name": "VirtuaReal 2025 Music Mixup",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（VirtuaReal 2025 Music Mixup 加载、2025mixup 进度条、2025Mixup 主题、Mixup2025阿萨点赞v2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0fd4aa2c8544415ab18378ee708db34cdb87a1b5db86f6462eb5e1e186f69d03",
@@ -18,5 +18,7 @@
         "dark": "#F8F4A9"
     },
     "hasPreview": true,
-    "coverOf": "0fd4aa2c8544415ab18378ee708db34cdb87a1b5db86f6462eb5e1e186f69d03"
+    "coverOf": "0fd4aa2c8544415ab18378ee708db34cdb87a1b5db86f6462eb5e1e186f69d03",
+    "official": true,
+    "vipOnly": true
 }

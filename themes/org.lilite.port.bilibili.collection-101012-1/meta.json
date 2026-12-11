@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101012-1",
     "name": "《咸鱼哥》收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（咸鱼哥动态主题、咸鱼哥、咸鱼哥、咸鱼哥）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d886b61f47c784e80d78a87df01f7b23d57c1c84b1e09e7e49971bb6c033647f",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "d886b61f47c784e80d78a87df01f7b23d57c1c84b1e09e7e49971bb6c033647f"
+    "coverOf": "d886b61f47c784e80d78a87df01f7b23d57c1c84b1e09e7e49971bb6c033647f",
+    "official": true,
+    "vipOnly": true
 }

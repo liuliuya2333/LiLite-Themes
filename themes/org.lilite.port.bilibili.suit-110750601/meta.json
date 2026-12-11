@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110750601",
     "name": "风吟蝶春日恋人限定装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（风吟蝶 春日音乐会限定 封面）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ccacede75ab7a5accd527efef4102a2c457064a0f2f2a699a46610244563fca1",
@@ -18,5 +18,7 @@
         "dark": "#F584BB"
     },
     "hasPreview": true,
-    "coverOf": "ccacede75ab7a5accd527efef4102a2c457064a0f2f2a699a46610244563fca1"
+    "coverOf": "ccacede75ab7a5accd527efef4102a2c457064a0f2f2a699a46610244563fca1",
+    "official": true,
+    "vipOnly": true
 }

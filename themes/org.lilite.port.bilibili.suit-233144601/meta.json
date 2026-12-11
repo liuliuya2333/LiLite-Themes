@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233144601",
     "name": "卡皮巴拉没烦恼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡皮巴拉没烦恼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "626c514aadf5bccb473659cc31ddda11164165192064b480f9ed0e4a68048fbb",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "626c514aadf5bccb473659cc31ddda11164165192064b480f9ed0e4a68048fbb"
+    "coverOf": "626c514aadf5bccb473659cc31ddda11164165192064b480f9ed0e4a68048fbb",
+    "official": true,
+    "vipOnly": true
 }

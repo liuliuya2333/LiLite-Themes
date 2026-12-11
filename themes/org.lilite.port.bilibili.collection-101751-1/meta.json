@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101751-1",
     "name": "交错战线收藏集-庆典之夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（交错战线·庆典之夜、交错战线·庆典之夜、交错战线·庆典之夜、交错战线·庆典之夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9911aeda1c45ddb85b9140e6d22a37559ba68f3820628f162da568dba3ce7c66",
@@ -18,5 +18,7 @@
         "dark": "#F5B784"
     },
     "hasPreview": true,
-    "coverOf": "9911aeda1c45ddb85b9140e6d22a37559ba68f3820628f162da568dba3ce7c66"
+    "coverOf": "9911aeda1c45ddb85b9140e6d22a37559ba68f3820628f162da568dba3ce7c66",
+    "official": true,
+    "vipOnly": true
 }

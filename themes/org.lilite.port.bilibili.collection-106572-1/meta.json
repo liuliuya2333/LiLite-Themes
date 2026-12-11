@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106572-1",
     "name": "Afaer-展麟Finn收藏集-麟光万象",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（展麟麟光万象主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1366bf89702f043e3d7d5c73c9c4e6148230d1f79c5e7774e5a5288be936f60d",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "1366bf89702f043e3d7d5c73c9c4e6148230d1f79c5e7774e5a5288be936f60d"
+    "coverOf": "1366bf89702f043e3d7d5c73c9c4e6148230d1f79c5e7774e5a5288be936f60d",
+    "official": true,
+    "vipOnly": true
 }

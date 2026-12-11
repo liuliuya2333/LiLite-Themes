@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105334401",
     "name": "雨后晴空",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雨后晴空）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5a07c08c9afa1be4302a30c503f7ab186991f8b548c9e73eda511bd0ee5c33bf",
@@ -18,5 +18,7 @@
         "dark": "#84D7F5"
     },
     "hasPreview": true,
-    "coverOf": "5a07c08c9afa1be4302a30c503f7ab186991f8b548c9e73eda511bd0ee5c33bf"
+    "coverOf": "5a07c08c9afa1be4302a30c503f7ab186991f8b548c9e73eda511bd0ee5c33bf",
+    "official": true,
+    "vipOnly": true
 }

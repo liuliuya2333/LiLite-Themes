@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106126-1",
     "name": "百变小熊米莉娅收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绮梦乐园个性主题、绮梦乐园动态点赞、绮梦乐园加载动画、绮梦乐园进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fa085ced00684f538225f56ec55a4aaea290a79d23820b415ca9dc6ba33e0883",
@@ -18,5 +18,7 @@
         "dark": "#A196E3"
     },
     "hasPreview": true,
-    "coverOf": "fa085ced00684f538225f56ec55a4aaea290a79d23820b415ca9dc6ba33e0883"
+    "coverOf": "fa085ced00684f538225f56ec55a4aaea290a79d23820b415ca9dc6ba33e0883",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-306647801",
     "name": "猫猫出没",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（多巴胺猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9b7ce9e59e3b4a1a5d08cdad527509ad7df517bcf9ff70e4f7ad22e24ff99dfd",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9b7ce9e59e3b4a1a5d08cdad527509ad7df517bcf9ff70e4f7ad22e24ff99dfd"
+    "coverOf": "9b7ce9e59e3b4a1a5d08cdad527509ad7df517bcf9ff70e4f7ad22e24ff99dfd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214946501",
     "name": "柠檬小猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柠檬小猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8d2e7a036b38471c1afce61978e8c0e7669e4806a5b24b35c1a43cd7c649b235",
@@ -18,5 +18,7 @@
         "dark": "#F5E084"
     },
     "hasPreview": true,
-    "coverOf": "8d2e7a036b38471c1afce61978e8c0e7669e4806a5b24b35c1a43cd7c649b235"
+    "coverOf": "8d2e7a036b38471c1afce61978e8c0e7669e4806a5b24b35c1a43cd7c649b235",
+    "official": true,
+    "vipOnly": true
 }

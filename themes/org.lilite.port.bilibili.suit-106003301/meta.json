@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106003301",
     "name": "草莓猫Taffy",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（草莓猫Taffy、草莓猫Taffy、草莓猫Taffy、 草莓猫Taffy）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0321d778b3b90e80ec5d0f0f90537a3c663e364937f89c295ff07bbbaaa182be",
@@ -18,5 +18,7 @@
         "dark": "#E79292"
     },
     "hasPreview": true,
-    "coverOf": "0321d778b3b90e80ec5d0f0f90537a3c663e364937f89c295ff07bbbaaa182be"
+    "coverOf": "0321d778b3b90e80ec5d0f0f90537a3c663e364937f89c295ff07bbbaaa182be",
+    "official": true,
+    "vipOnly": true
 }

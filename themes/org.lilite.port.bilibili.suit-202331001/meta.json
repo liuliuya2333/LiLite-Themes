@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202331001",
     "name": "贪玩懒羊羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（贪玩懒羊羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ace9ac29700b0a60550e818caead4320719f439f7db1b1004db9a4d4edaec138",
@@ -18,5 +18,7 @@
         "dark": "#F7F7A2"
     },
     "hasPreview": true,
-    "coverOf": "ace9ac29700b0a60550e818caead4320719f439f7db1b1004db9a4d4edaec138"
+    "coverOf": "ace9ac29700b0a60550e818caead4320719f439f7db1b1004db9a4d4edaec138",
+    "official": true,
+    "vipOnly": true
 }

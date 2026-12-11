@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224148301",
     "name": "像素超市物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（像素超市物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1c8d547e260e266426605007c1e201fccd1bc071f274a7bc9cbb4c898b5a5a18",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "1c8d547e260e266426605007c1e201fccd1bc071f274a7bc9cbb4c898b5a5a18"
+    "coverOf": "1c8d547e260e266426605007c1e201fccd1bc071f274a7bc9cbb4c898b5a5a18",
+    "official": true,
+    "vipOnly": true
 }

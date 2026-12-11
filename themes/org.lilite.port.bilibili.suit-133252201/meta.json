@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-133252201",
     "name": "星座指示-狮子座",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星座指示-狮子座）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c47d1045f24d80a278d6320bfbee4291b4c5ea5247f0353bb84e4157625fc3ef",
@@ -18,5 +18,7 @@
         "dark": "#F5F384"
     },
     "hasPreview": true,
-    "coverOf": "c47d1045f24d80a278d6320bfbee4291b4c5ea5247f0353bb84e4157625fc3ef"
+    "coverOf": "c47d1045f24d80a278d6320bfbee4291b4c5ea5247f0353bb84e4157625fc3ef",
+    "official": true,
+    "vipOnly": true
 }

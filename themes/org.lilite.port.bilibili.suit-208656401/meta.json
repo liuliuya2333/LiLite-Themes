@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208656401",
     "name": "星之念念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星之念念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f7c0563e8bba4ab18cd7f3605c8b95316e56db99b1950230cb78c542cf97bfcb",
@@ -18,5 +18,7 @@
         "dark": "#C1ADE1"
     },
     "hasPreview": true,
-    "coverOf": "f7c0563e8bba4ab18cd7f3605c8b95316e56db99b1950230cb78c542cf97bfcb"
+    "coverOf": "f7c0563e8bba4ab18cd7f3605c8b95316e56db99b1950230cb78c542cf97bfcb",
+    "official": true,
+    "vipOnly": true
 }

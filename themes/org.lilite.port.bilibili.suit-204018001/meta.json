@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-204018001",
     "name": "伊吹小秋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（伊吹小秋、伊吹小秋、伊吹小秋、伊吹小秋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "990d4e4b85234bc9790c83a792b9a82e33bffcdb3572759c6ce5f271dce32809",
@@ -18,5 +18,7 @@
         "dark": "#EBC08E"
     },
     "hasPreview": true,
-    "coverOf": "990d4e4b85234bc9790c83a792b9a82e33bffcdb3572759c6ce5f271dce32809"
+    "coverOf": "990d4e4b85234bc9790c83a792b9a82e33bffcdb3572759c6ce5f271dce32809",
+    "official": true,
+    "vipOnly": true
 }

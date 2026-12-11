@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213747901",
     "name": "波乌咘·我在公司很想家",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（波乌咘·我在公司很想家）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "744c22c68b76b2b4ac73a5c42af62468cf6d02fe2183a67e2245ee2a1567b5a1",
@@ -18,5 +18,7 @@
         "dark": "#E694C4"
     },
     "hasPreview": true,
-    "coverOf": "744c22c68b76b2b4ac73a5c42af62468cf6d02fe2183a67e2245ee2a1567b5a1"
+    "coverOf": "744c22c68b76b2b4ac73a5c42af62468cf6d02fe2183a67e2245ee2a1567b5a1",
+    "official": true,
+    "vipOnly": true
 }

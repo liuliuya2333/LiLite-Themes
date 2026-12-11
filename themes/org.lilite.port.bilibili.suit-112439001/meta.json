@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112439001",
     "name": "聊斋画境 画壁",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（聊斋画境 画壁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "423df9ed8cc59144e8130b954f1bf8c57589391139503e03aec0dfcc9784e8e5",
@@ -18,5 +18,7 @@
         "dark": "#E19898"
     },
     "hasPreview": true,
-    "coverOf": "423df9ed8cc59144e8130b954f1bf8c57589391139503e03aec0dfcc9784e8e5"
+    "coverOf": "423df9ed8cc59144e8130b954f1bf8c57589391139503e03aec0dfcc9784e8e5",
+    "official": true,
+    "vipOnly": true
 }

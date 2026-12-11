@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124364201",
     "name": "QQ咩咩鹿茶子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（QQ咩咩鹿茶子、QQ咩咩鹿茶子、QQ咩咩鹿茶子、QQ咩咩鹿茶子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e82faccaac56ab24fc49f1af93b4bc9078f6ae653dd21adf30a11a5b3f0e907e",
@@ -18,5 +18,7 @@
         "dark": "#84EBF5"
     },
     "hasPreview": true,
-    "coverOf": "e82faccaac56ab24fc49f1af93b4bc9078f6ae653dd21adf30a11a5b3f0e907e"
+    "coverOf": "e82faccaac56ab24fc49f1af93b4bc9078f6ae653dd21adf30a11a5b3f0e907e",
+    "official": true,
+    "vipOnly": true
 }

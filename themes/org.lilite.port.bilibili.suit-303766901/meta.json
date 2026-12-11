@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-303766901",
     "name": "心动频率 永远酱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（心动频率 永远酱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "32e048aeea80a8a61a02fab52bda0f57018e80be62dc7b3ac18a5c1ffc909311",
@@ -18,5 +18,7 @@
         "dark": "#F59D84"
     },
     "hasPreview": true,
-    "coverOf": "32e048aeea80a8a61a02fab52bda0f57018e80be62dc7b3ac18a5c1ffc909311"
+    "coverOf": "32e048aeea80a8a61a02fab52bda0f57018e80be62dc7b3ac18a5c1ffc909311",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-221229001",
     "name": "小刘鸭周年纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小刘鸭周年庆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38c9c60b6959fc8a6d6eef575798e5af0b154351bbbe11df20ee4158d73e5c7c",
@@ -18,5 +18,7 @@
         "dark": "#84F5C6"
     },
     "hasPreview": true,
-    "coverOf": "38c9c60b6959fc8a6d6eef575798e5af0b154351bbbe11df20ee4158d73e5c7c"
+    "coverOf": "38c9c60b6959fc8a6d6eef575798e5af0b154351bbbe11df20ee4158d73e5c7c",
+    "official": true,
+    "vipOnly": true
 }

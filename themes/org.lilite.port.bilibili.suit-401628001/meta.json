@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-401628001",
     "name": "萌猫捏捏乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（萌猫捏捏乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0426adaa6c2546d1fb9e44a8fb601d4af97131c0f1dd2bcbc6b9237e321a7d0c",
@@ -18,5 +18,7 @@
         "dark": "#F8A4BF"
     },
     "hasPreview": true,
-    "coverOf": "0426adaa6c2546d1fb9e44a8fb601d4af97131c0f1dd2bcbc6b9237e321a7d0c"
+    "coverOf": "0426adaa6c2546d1fb9e44a8fb601d4af97131c0f1dd2bcbc6b9237e321a7d0c",
+    "official": true,
+    "vipOnly": true
 }

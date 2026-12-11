@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116452501",
     "name": "城市之光 这里是成都",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（城市之光 这里是成都）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3fb380b2da042458c9cf44ced981e4221c3930fec429a94204659c5fb1020dd8",
@@ -18,5 +18,7 @@
         "dark": "#B5D9A0"
     },
     "hasPreview": true,
-    "coverOf": "3fb380b2da042458c9cf44ced981e4221c3930fec429a94204659c5fb1020dd8"
+    "coverOf": "3fb380b2da042458c9cf44ced981e4221c3930fec429a94204659c5fb1020dd8",
+    "official": true,
+    "vipOnly": true
 }

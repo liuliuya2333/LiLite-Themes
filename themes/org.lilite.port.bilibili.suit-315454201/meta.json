@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-315454201",
     "name": "女高中生鼠鼠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（女高中生鼠鼠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2cf093e44c6e2adcd0436b386b20b6af4b0d889a5f77b2ee1165d672d1ffea71",
@@ -18,5 +18,7 @@
         "dark": "#8CA4EE"
     },
     "hasPreview": true,
-    "coverOf": "2cf093e44c6e2adcd0436b386b20b6af4b0d889a5f77b2ee1165d672d1ffea71"
+    "coverOf": "2cf093e44c6e2adcd0436b386b20b6af4b0d889a5f77b2ee1165d672d1ffea71",
+    "official": true,
+    "vipOnly": true
 }

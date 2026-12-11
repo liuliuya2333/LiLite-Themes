@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114074-1",
     "name": "怪诞世界黑兔小姐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑兔小姐专属装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9516df4a2cf874e1e92c006f31aa8312f4773453e48a6f19ac812afe8e94d8eb",
@@ -18,5 +18,7 @@
         "dark": "#F3B995"
     },
     "hasPreview": true,
-    "coverOf": "9516df4a2cf874e1e92c006f31aa8312f4773453e48a6f19ac812afe8e94d8eb"
+    "coverOf": "9516df4a2cf874e1e92c006f31aa8312f4773453e48a6f19ac812afe8e94d8eb",
+    "official": true,
+    "vipOnly": true
 }

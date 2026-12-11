@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-333355101",
     "name": "DD小汪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柠小汪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "807a50fc8076e31068fbf652b9de3abb66dad7cbc1c225558b07d9cb34e59d5c",
@@ -18,5 +18,7 @@
         "dark": "#D8B0A1"
     },
     "hasPreview": true,
-    "coverOf": "807a50fc8076e31068fbf652b9de3abb66dad7cbc1c225558b07d9cb34e59d5c"
+    "coverOf": "807a50fc8076e31068fbf652b9de3abb66dad7cbc1c225558b07d9cb34e59d5c",
+    "official": true,
+    "vipOnly": true
 }

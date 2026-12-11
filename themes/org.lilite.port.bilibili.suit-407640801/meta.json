@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-407640801",
     "name": "情侣款电子宠物亚粉猫猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（情侣款电子宠物亚粉猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3395e78347f83f10d9c414adcecb98135ab36f5a96a6bb71564c13ac6b8fbc22",
@@ -18,5 +18,7 @@
         "dark": "#F288BB"
     },
     "hasPreview": true,
-    "coverOf": "3395e78347f83f10d9c414adcecb98135ab36f5a96a6bb71564c13ac6b8fbc22"
+    "coverOf": "3395e78347f83f10d9c414adcecb98135ab36f5a96a6bb71564c13ac6b8fbc22",
+    "official": true,
+    "vipOnly": true
 }

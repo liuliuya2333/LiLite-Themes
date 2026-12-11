@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100721-1",
     "name": "赛尔号收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（赛尔号收藏集、赛尔号收藏集、赛尔号收藏集、赛尔号收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "55342c94287e50c7b5a42b5943383e2d8f2e4562e7aa1ef4ef87e00913741d8a",
@@ -18,5 +18,7 @@
         "dark": "#FAF6F6"
     },
     "hasPreview": true,
-    "coverOf": "55342c94287e50c7b5a42b5943383e2d8f2e4562e7aa1ef4ef87e00913741d8a"
+    "coverOf": "55342c94287e50c7b5a42b5943383e2d8f2e4562e7aa1ef4ef87e00913741d8a",
+    "official": true,
+    "vipOnly": true
 }

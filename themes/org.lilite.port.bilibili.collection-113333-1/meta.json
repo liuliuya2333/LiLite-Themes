@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113333-1",
     "name": "千郁郁sen",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（千郁郁sen郁色漂流个性主题、千郁郁动态点赞、千郁郁加载动画、千郁郁进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dd9a475c99e8c1b6fd96a2b6cef522f5d148e458c48eff13016e0dc54d183c29",
@@ -18,5 +18,7 @@
         "dark": "#B4E8BB"
     },
     "hasPreview": true,
-    "coverOf": "dd9a475c99e8c1b6fd96a2b6cef522f5d148e458c48eff13016e0dc54d183c29"
+    "coverOf": "dd9a475c99e8c1b6fd96a2b6cef522f5d148e458c48eff13016e0dc54d183c29",
+    "official": true,
+    "vipOnly": true
 }

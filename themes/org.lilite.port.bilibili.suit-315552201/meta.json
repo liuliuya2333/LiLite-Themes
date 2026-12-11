@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-315552201",
     "name": "Niko和Miya面包坊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Niko和Miya面包坊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a042399e5cc6c04214da95fa8174bc80354b1a547408bf52a11f9ae659187038",
@@ -18,5 +18,7 @@
         "dark": "#A2B9D7"
     },
     "hasPreview": true,
-    "coverOf": "a042399e5cc6c04214da95fa8174bc80354b1a547408bf52a11f9ae659187038"
+    "coverOf": "a042399e5cc6c04214da95fa8174bc80354b1a547408bf52a11f9ae659187038",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-218732601",
     "name": "夏日furry-荷塘金鱼姬",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日furry-荷塘金鱼姬）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9af303a317ef935c82c8261e0c691e9f19b2659f2e1eaef0c497d73a43098921",
@@ -18,5 +18,7 @@
         "dark": "#8EDCEB"
     },
     "hasPreview": true,
-    "coverOf": "9af303a317ef935c82c8261e0c691e9f19b2659f2e1eaef0c497d73a43098921"
+    "coverOf": "9af303a317ef935c82c8261e0c691e9f19b2659f2e1eaef0c497d73a43098921",
+    "official": true,
+    "vipOnly": true
 }

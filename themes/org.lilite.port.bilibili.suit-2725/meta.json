@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2725",
     "name": "七濑胡桃超甜装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（七濑胡桃、七濑胡桃、七濑胡桃、七濑胡桃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cf70d65d195b0ee0f62bdc915cae07ec59c71c3419fdfc0c64a9bd0f1da7db6a",
@@ -18,5 +18,7 @@
         "dark": "#E991BD"
     },
     "hasPreview": true,
-    "coverOf": "cf70d65d195b0ee0f62bdc915cae07ec59c71c3419fdfc0c64a9bd0f1da7db6a"
+    "coverOf": "cf70d65d195b0ee0f62bdc915cae07ec59c71c3419fdfc0c64a9bd0f1da7db6a",
+    "official": true,
+    "vipOnly": true
 }

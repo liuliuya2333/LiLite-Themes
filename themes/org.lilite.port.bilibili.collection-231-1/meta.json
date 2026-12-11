@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-231-1",
     "name": "王者拜仁",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（王者拜仁主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3fb217108d76065af39d222b06c0ed389467141a0f0bdce17f7da9e7deb92bc9",
@@ -18,5 +18,7 @@
         "dark": "#F5DD84"
     },
     "hasPreview": true,
-    "coverOf": "3fb217108d76065af39d222b06c0ed389467141a0f0bdce17f7da9e7deb92bc9"
+    "coverOf": "3fb217108d76065af39d222b06c0ed389467141a0f0bdce17f7da9e7deb92bc9",
+    "official": true,
+    "vipOnly": true
 }

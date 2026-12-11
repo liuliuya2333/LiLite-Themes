@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-209129901",
     "name": "深空之眼 · 远遥空庭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（深空之眼  远遥空庭、深空之眼 · 远遥空庭、深空之眼 · 远遥空庭、深空之眼 · 远遥空庭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c83a03f559ffc010edde8f8d9fb6eb52136f50f7e87e9b8ce138200319a9be2e",
@@ -18,5 +18,7 @@
         "dark": "#90CFF6"
     },
     "hasPreview": true,
-    "coverOf": "c83a03f559ffc010edde8f8d9fb6eb52136f50f7e87e9b8ce138200319a9be2e"
+    "coverOf": "c83a03f559ffc010edde8f8d9fb6eb52136f50f7e87e9b8ce138200319a9be2e",
+    "official": true,
+    "vipOnly": true
 }

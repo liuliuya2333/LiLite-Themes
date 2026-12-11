@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120531001",
     "name": "Luya 天空之镜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Luya 天空之境）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0e642c75a8c5784820dbf87de6a2a8576ad0a96b45cb1c1a5c7b7e125e57589a",
@@ -18,5 +18,7 @@
         "dark": "#DB9EA2"
     },
     "hasPreview": true,
-    "coverOf": "0e642c75a8c5784820dbf87de6a2a8576ad0a96b45cb1c1a5c7b7e125e57589a"
+    "coverOf": "0e642c75a8c5784820dbf87de6a2a8576ad0a96b45cb1c1a5c7b7e125e57589a",
+    "official": true,
+    "vipOnly": true
 }

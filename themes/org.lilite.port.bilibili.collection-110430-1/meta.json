@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110430-1",
     "name": "奶油熊收藏集-甜甜奶油熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜甜奶油熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6b43736c334d4ecdcedf155e635b23eee7011cdab16ae0346db9fd9cf91fd64e",
@@ -18,5 +18,7 @@
         "dark": "#F08AA0"
     },
     "hasPreview": true,
-    "coverOf": "6b43736c334d4ecdcedf155e635b23eee7011cdab16ae0346db9fd9cf91fd64e"
+    "coverOf": "6b43736c334d4ecdcedf155e635b23eee7011cdab16ae0346db9fd9cf91fd64e",
+    "official": true,
+    "vipOnly": true
 }

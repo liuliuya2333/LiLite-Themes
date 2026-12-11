@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102350-2",
     "name": "BML2024收藏集 · 动态个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（bml）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7c7bc6dec9298ecc7cd60a39e78c75cdf8de92eeadf7ba5c0ce46ba0020debab",
@@ -18,5 +18,7 @@
         "dark": "#86F584"
     },
     "hasPreview": true,
-    "coverOf": "7c7bc6dec9298ecc7cd60a39e78c75cdf8de92eeadf7ba5c0ce46ba0020debab"
+    "coverOf": "7c7bc6dec9298ecc7cd60a39e78c75cdf8de92eeadf7ba5c0ce46ba0020debab",
+    "official": true,
+    "vipOnly": true
 }

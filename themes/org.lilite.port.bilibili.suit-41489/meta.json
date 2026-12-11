@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-41489",
     "name": "装扮小姐姐·偶像舞台",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（装扮小姐姐·偶像舞台、装扮小姐姐·偶像舞台、装扮小姐姐·偶像舞台、装扮小姐姐·偶像舞台）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "21a761ca833cd1780d50c2665a9fcacec41559badf797ab8927d2fee2d443eac",
@@ -18,5 +18,7 @@
         "dark": "#84E4F5"
     },
     "hasPreview": true,
-    "coverOf": "21a761ca833cd1780d50c2665a9fcacec41559badf797ab8927d2fee2d443eac"
+    "coverOf": "21a761ca833cd1780d50c2665a9fcacec41559badf797ab8927d2fee2d443eac",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100535-1",
     "name": "江明月收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（江明月个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "04a386172acab9eb4907705c296fd3683344824b5ff14aeb5ccce633add1aafb",
@@ -18,5 +18,7 @@
         "dark": "#FCF7DC"
     },
     "hasPreview": true,
-    "coverOf": "04a386172acab9eb4907705c296fd3683344824b5ff14aeb5ccce633add1aafb"
+    "coverOf": "04a386172acab9eb4907705c296fd3683344824b5ff14aeb5ccce633add1aafb",
+    "official": true,
+    "vipOnly": true
 }

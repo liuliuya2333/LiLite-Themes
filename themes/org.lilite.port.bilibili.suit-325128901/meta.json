@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-325128901",
     "name": "甜品小熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜品小熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6256aeb44850b6afba39a7af9fa2e56b036140a69157831930739f2fd1d56130",
@@ -18,5 +18,7 @@
         "dark": "#CBB7AF"
     },
     "hasPreview": true,
-    "coverOf": "6256aeb44850b6afba39a7af9fa2e56b036140a69157831930739f2fd1d56130"
+    "coverOf": "6256aeb44850b6afba39a7af9fa2e56b036140a69157831930739f2fd1d56130",
+    "official": true,
+    "vipOnly": true
 }

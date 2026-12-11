@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112667-1",
     "name": "2233·MBTI-INFJ",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2233·INFJ、2233INFJ点赞、2233INFJ、2233INFJ进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "002f8dd71fbecb7dbebd523b7b43483d643a6c2a84d3f8d5cc583dd5930d0746",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "002f8dd71fbecb7dbebd523b7b43483d643a6c2a84d3f8d5cc583dd5930d0746"
+    "coverOf": "002f8dd71fbecb7dbebd523b7b43483d643a6c2a84d3f8d5cc583dd5930d0746",
+    "official": true,
+    "vipOnly": true
 }

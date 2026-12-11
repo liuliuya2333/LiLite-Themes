@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-38874",
     "name": "TES·2022LPL出征",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（TES·2022、TES·2022LPL出征）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b7565b8288a4175b575e497def56d14feb324e620b70f4615258a7a75a7573eb",
@@ -18,5 +18,7 @@
         "dark": "#F5D384"
     },
     "hasPreview": true,
-    "coverOf": "b7565b8288a4175b575e497def56d14feb324e620b70f4615258a7a75a7573eb"
+    "coverOf": "b7565b8288a4175b575e497def56d14feb324e620b70f4615258a7a75a7573eb",
+    "official": true,
+    "vipOnly": true
 }

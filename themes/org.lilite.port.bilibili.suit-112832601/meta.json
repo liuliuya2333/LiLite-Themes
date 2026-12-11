@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112832601",
     "name": "颜料小狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（颜料小狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b485e44c386c5c1f869f6d5506e089b83a7439dfffeeca84ef02998521b55d87",
@@ -18,5 +18,7 @@
         "dark": "#8DC8EC"
     },
     "hasPreview": true,
-    "coverOf": "b485e44c386c5c1f869f6d5506e089b83a7439dfffeeca84ef02998521b55d87"
+    "coverOf": "b485e44c386c5c1f869f6d5506e089b83a7439dfffeeca84ef02998521b55d87",
+    "official": true,
+    "vipOnly": true
 }

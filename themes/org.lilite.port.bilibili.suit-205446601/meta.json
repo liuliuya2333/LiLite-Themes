@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205446601",
     "name": "祁宝与春天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（祁宝与春天、祁宝与春天、祁宝与春天、祁宝与春天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6f29729ba8ee1ef297e515455f6f15bb3e0031b4098b35c46ed06479b3dc8054",
@@ -18,5 +18,7 @@
         "dark": "#EE8C9F"
     },
     "hasPreview": true,
-    "coverOf": "6f29729ba8ee1ef297e515455f6f15bb3e0031b4098b35c46ed06479b3dc8054"
+    "coverOf": "6f29729ba8ee1ef297e515455f6f15bb3e0031b4098b35c46ed06479b3dc8054",
+    "official": true,
+    "vipOnly": true
 }

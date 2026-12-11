@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113303-1",
     "name": "樱花，萌放。",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱花萌放个性主题、樱花萌放点赞、樱花萌放加载动画、樱花萌放进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bc795403e8132be0de481ae2da23aa3dcabb3d4e8598cf8cf8d5b18667d9dfbf",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "bc795403e8132be0de481ae2da23aa3dcabb3d4e8598cf8cf8d5b18667d9dfbf"
+    "coverOf": "bc795403e8132be0de481ae2da23aa3dcabb3d4e8598cf8cf8d5b18667d9dfbf",
+    "official": true,
+    "vipOnly": true
 }

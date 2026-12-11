@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-221248601",
     "name": "你偷感真重",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（偷感）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3313a4aa29550e46558b65a5360f36906a3c4454870008f43a64d251b06add31",
@@ -18,5 +18,7 @@
         "dark": "#AAD0B6"
     },
     "hasPreview": true,
-    "coverOf": "3313a4aa29550e46558b65a5360f36906a3c4454870008f43a64d251b06add31"
+    "coverOf": "3313a4aa29550e46558b65a5360f36906a3c4454870008f43a64d251b06add31",
+    "official": true,
+    "vipOnly": true
 }

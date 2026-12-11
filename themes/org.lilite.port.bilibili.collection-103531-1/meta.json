@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103531-1",
     "name": "绫濑光·与光同行收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（与光同行收藏集、绫濑光点赞、与光同行加载动画、绫濑光进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d572798d3c1a3f64f746cd61c60d354e3463d547101e4a989db33f85440df8bf",
@@ -18,5 +18,7 @@
         "dark": "#EBF584"
     },
     "hasPreview": true,
-    "coverOf": "d572798d3c1a3f64f746cd61c60d354e3463d547101e4a989db33f85440df8bf"
+    "coverOf": "d572798d3c1a3f64f746cd61c60d354e3463d547101e4a989db33f85440df8bf",
+    "official": true,
+    "vipOnly": true
 }

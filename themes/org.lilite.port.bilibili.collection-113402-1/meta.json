@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113402-1",
     "name": "中二病也要谈恋爱！",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中二病也要谈恋爱、中二病也要谈恋爱点赞、中二病也要谈恋爱加载、中二病也要谈恋爱进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3cd968bc23a546a3ad4300f2ce63669bbcde82534fcfa21922cccc9de6254536",
@@ -18,5 +18,7 @@
         "dark": "#E099CF"
     },
     "hasPreview": true,
-    "coverOf": "3cd968bc23a546a3ad4300f2ce63669bbcde82534fcfa21922cccc9de6254536"
+    "coverOf": "3cd968bc23a546a3ad4300f2ce63669bbcde82534fcfa21922cccc9de6254536",
+    "official": true,
+    "vipOnly": true
 }

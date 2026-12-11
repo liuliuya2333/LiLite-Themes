@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113155-1",
     "name": "BML-PLAY! 2026",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BML2026个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e3ad6fbb8feb49bef304e30ffdad496c325612c97a3881faad005fe3f464348f",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "e3ad6fbb8feb49bef304e30ffdad496c325612c97a3881faad005fe3f464348f"
+    "coverOf": "e3ad6fbb8feb49bef304e30ffdad496c325612c97a3881faad005fe3f464348f",
+    "official": true,
+    "vipOnly": true
 }

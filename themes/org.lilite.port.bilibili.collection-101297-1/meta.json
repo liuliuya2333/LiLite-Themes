@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101297-1",
     "name": "假面骑士收藏集-传奇骑士第二弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（假面骑士传奇骑士第二弹、假面骑士传奇骑士第二弹、假面骑士传奇骑士第二弹、假面骑士传奇骑士第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a73827250438b3dd6a64848ffaf9f75cf7fb221b1a3c846c13f895dce161467c",
@@ -18,5 +18,7 @@
         "dark": "#84F5EC"
     },
     "hasPreview": true,
-    "coverOf": "a73827250438b3dd6a64848ffaf9f75cf7fb221b1a3c846c13f895dce161467c"
+    "coverOf": "a73827250438b3dd6a64848ffaf9f75cf7fb221b1a3c846c13f895dce161467c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104825-1",
     "name": "巴萨125周年纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（巴萨125周年纪念装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a0d704ca7fdbc4a10c64edc3b3b451ba880b6e4627624b5090cf043071472e85",
@@ -18,5 +18,7 @@
         "dark": "#F0DA89"
     },
     "hasPreview": true,
-    "coverOf": "a0d704ca7fdbc4a10c64edc3b3b451ba880b6e4627624b5090cf043071472e85"
+    "coverOf": "a0d704ca7fdbc4a10c64edc3b3b451ba880b6e4627624b5090cf043071472e85",
+    "official": true,
+    "vipOnly": true
 }

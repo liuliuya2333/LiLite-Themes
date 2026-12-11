@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-431214301",
     "name": "衣笠雪绘兔书手记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（衣笠雪绘兔书手记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2978611e7dc10e6111b1cf8ea220986b4b65b185a667349fbd48e7dbefc0cae0",
@@ -18,5 +18,7 @@
         "dark": "#EF8ADC"
     },
     "hasPreview": true,
-    "coverOf": "2978611e7dc10e6111b1cf8ea220986b4b65b185a667349fbd48e7dbefc0cae0"
+    "coverOf": "2978611e7dc10e6111b1cf8ea220986b4b65b185a667349fbd48e7dbefc0cae0",
+    "official": true,
+    "vipOnly": true
 }

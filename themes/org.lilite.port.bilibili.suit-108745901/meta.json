@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108745901",
     "name": "水韵鹤礼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水韵鹤礼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4828ac03483267cbdb85a146d6060979d88bf8c70145b28fbf6f09e63597535e",
@@ -18,5 +18,7 @@
         "dark": "#ACCACE"
     },
     "hasPreview": true,
-    "coverOf": "4828ac03483267cbdb85a146d6060979d88bf8c70145b28fbf6f09e63597535e"
+    "coverOf": "4828ac03483267cbdb85a146d6060979d88bf8c70145b28fbf6f09e63597535e",
+    "official": true,
+    "vipOnly": true
 }

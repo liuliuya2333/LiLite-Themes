@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102352-1",
     "name": "“雨路同行”重返未来1999 · 雨路同行-大隐藏动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雨路同行大隐藏动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "70798b5bc033a4287d2a89a6284ba0ab6d0f51700e3d01288d8ba60e0722b867",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "70798b5bc033a4287d2a89a6284ba0ab6d0f51700e3d01288d8ba60e0722b867"
+    "coverOf": "70798b5bc033a4287d2a89a6284ba0ab6d0f51700e3d01288d8ba60e0722b867",
+    "official": true,
+    "vipOnly": true
 }

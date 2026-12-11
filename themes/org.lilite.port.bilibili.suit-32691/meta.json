@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-32691",
     "name": "阿巳与小铃铛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿巳与小铃铛、阿巳小铃铛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0e46813ea9372d7a6b9fcef43e7034ed5ce79f537e21a4afa33fbade1ce142fb",
@@ -18,5 +18,7 @@
         "dark": "#84F5EA"
     },
     "hasPreview": true,
-    "coverOf": "0e46813ea9372d7a6b9fcef43e7034ed5ce79f537e21a4afa33fbade1ce142fb"
+    "coverOf": "0e46813ea9372d7a6b9fcef43e7034ed5ce79f537e21a4afa33fbade1ce142fb",
+    "official": true,
+    "vipOnly": true
 }

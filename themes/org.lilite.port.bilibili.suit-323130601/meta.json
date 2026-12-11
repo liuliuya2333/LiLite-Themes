@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-323130601",
     "name": "绯色下午茶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绯色下午茶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1284995f6353638ae52119acf171cf3a6ce4ca7105ca1aa328a97567ac83932e",
@@ -18,5 +18,7 @@
         "dark": "#E49D95"
     },
     "hasPreview": true,
-    "coverOf": "1284995f6353638ae52119acf171cf3a6ce4ca7105ca1aa328a97567ac83932e"
+    "coverOf": "1284995f6353638ae52119acf171cf3a6ce4ca7105ca1aa328a97567ac83932e",
+    "official": true,
+    "vipOnly": true
 }

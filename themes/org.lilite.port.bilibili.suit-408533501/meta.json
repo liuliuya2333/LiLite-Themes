@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-408533501",
     "name": "大头鼠鼠",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大头鼠鼠）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6b5ed86a109a0194f274e412155c7d2896fc216d056a67add967162d20efb6b6",
@@ -18,5 +18,7 @@
         "dark": "#95D5E5"
     },
     "hasPreview": true,
-    "coverOf": "6b5ed86a109a0194f274e412155c7d2896fc216d056a67add967162d20efb6b6"
+    "coverOf": "6b5ed86a109a0194f274e412155c7d2896fc216d056a67add967162d20efb6b6",
+    "official": true,
+    "vipOnly": true
 }

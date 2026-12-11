@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134245301",
     "name": "秋蒂甜心天使奏曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋蒂甜心天使奏曲、秋蒂甜心天使奏曲、秋蒂甜心天使奏曲2、秋蒂甜心天使奏曲2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9dc255de6e4b95822cc549a2d9c5e77d932d795670b4384fdf4d2ffb2ebd2146",
@@ -18,5 +18,7 @@
         "dark": "#F3878C"
     },
     "hasPreview": true,
-    "coverOf": "9dc255de6e4b95822cc549a2d9c5e77d932d795670b4384fdf4d2ffb2ebd2146"
+    "coverOf": "9dc255de6e4b95822cc549a2d9c5e77d932d795670b4384fdf4d2ffb2ebd2146",
+    "official": true,
+    "vipOnly": true
 }

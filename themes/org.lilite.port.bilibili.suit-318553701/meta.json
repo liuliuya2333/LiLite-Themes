@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-318553701",
     "name": "文具小熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（文具小熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e757e570c8bc5f14ba7c54feb13db74e661f458f6db764747169056b3ef34bf2",
@@ -18,5 +18,7 @@
         "dark": "#9DD5DC"
     },
     "hasPreview": true,
-    "coverOf": "e757e570c8bc5f14ba7c54feb13db74e661f458f6db764747169056b3ef34bf2"
+    "coverOf": "e757e570c8bc5f14ba7c54feb13db74e661f458f6db764747169056b3ef34bf2",
+    "official": true,
+    "vipOnly": true
 }

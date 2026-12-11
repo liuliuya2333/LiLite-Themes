@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115736901",
     "name": "咲间妮娜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（咲间妮娜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "82ca9b6b9d4609749867a6d83808a55232072f5bdcd36ee77b72b69d11b9e589",
@@ -18,5 +18,7 @@
         "dark": "#E298A7"
     },
     "hasPreview": true,
-    "coverOf": "82ca9b6b9d4609749867a6d83808a55232072f5bdcd36ee77b72b69d11b9e589"
+    "coverOf": "82ca9b6b9d4609749867a6d83808a55232072f5bdcd36ee77b72b69d11b9e589",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114369101",
     "name": "抱歉做兔子就是很皮捏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔、可爱、疯狂小兔的童话生活、点个赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aac82190bc9f3a9fc65987cb5e9e3e33a69720422001e4e961cebb4d3a9ba822",
@@ -18,5 +18,7 @@
         "dark": "#F28787"
     },
     "hasPreview": true,
-    "coverOf": "aac82190bc9f3a9fc65987cb5e9e3e33a69720422001e4e961cebb4d3a9ba822"
+    "coverOf": "aac82190bc9f3a9fc65987cb5e9e3e33a69720422001e4e961cebb4d3a9ba822",
+    "official": true,
+    "vipOnly": true
 }

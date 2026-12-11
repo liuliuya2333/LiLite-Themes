@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102954-2",
     "name": "纸上的魔法使 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纸上的魔法使妃主题、纸上的魔法使月社妃动态点赞、纸上的魔法使夜子加载、纸上的魔法使进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5fe1e30037fccf67e8d6e2ac2298f117731ff760388959eb4dbfeff568c34c87",
@@ -18,5 +18,7 @@
         "dark": "#D9A1CE"
     },
     "hasPreview": true,
-    "coverOf": "5fe1e30037fccf67e8d6e2ac2298f117731ff760388959eb4dbfeff568c34c87"
+    "coverOf": "5fe1e30037fccf67e8d6e2ac2298f117731ff760388959eb4dbfeff568c34c87",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110554-1",
     "name": "库宝official",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（库宝收藏集、库宝收藏集、库宝收藏集、库宝收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6688fcd78ef6db804a3d9a140dc11859a0f353946bf2d01ce4159e20cb4aa410",
@@ -18,5 +18,7 @@
         "dark": "#FCFCFD"
     },
     "hasPreview": true,
-    "coverOf": "6688fcd78ef6db804a3d9a140dc11859a0f353946bf2d01ce4159e20cb4aa410"
+    "coverOf": "6688fcd78ef6db804a3d9a140dc11859a0f353946bf2d01ce4159e20cb4aa410",
+    "official": true,
+    "vipOnly": true
 }

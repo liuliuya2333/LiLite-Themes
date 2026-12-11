@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-219947801",
     "name": "娟桑的奇妙主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（抽象的娟布林）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5d8222996560e924cfd9662ae2468710f6f006306c33c7149bf12a1f0b61edc6",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "5d8222996560e924cfd9662ae2468710f6f006306c33c7149bf12a1f0b61edc6"
+    "coverOf": "5d8222996560e924cfd9662ae2468710f6f006306c33c7149bf12a1f0b61edc6",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-230252701",
     "name": "蕉蕉猴大冒险",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蕉蕉猴大冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "43596369afd29aa7e9b1177a1c45bfd3bbb866ba716d29ac1d538b24fe266619",
@@ -18,5 +18,7 @@
         "dark": "#D8AEA2"
     },
     "hasPreview": true,
-    "coverOf": "43596369afd29aa7e9b1177a1c45bfd3bbb866ba716d29ac1d538b24fe266619"
+    "coverOf": "43596369afd29aa7e9b1177a1c45bfd3bbb866ba716d29ac1d538b24fe266619",
+    "official": true,
+    "vipOnly": true
 }

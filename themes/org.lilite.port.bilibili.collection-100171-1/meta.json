@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100171-1",
     "name": "知薇入梦-绮丽幻梦 · 薇拉Vera-装扮组件套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（知薇入梦、知薇入梦、知薇入梦、知薇入梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aaf940af9ef9d09731a718b17ec4699aeecf5ce8107aa07f7fe496fd6f4e7150",
@@ -18,5 +18,7 @@
         "dark": "#93B0E6"
     },
     "hasPreview": true,
-    "coverOf": "aaf940af9ef9d09731a718b17ec4699aeecf5ce8107aa07f7fe496fd6f4e7150"
+    "coverOf": "aaf940af9ef9d09731a718b17ec4699aeecf5ce8107aa07f7fe496fd6f4e7150",
+    "official": true,
+    "vipOnly": true
 }

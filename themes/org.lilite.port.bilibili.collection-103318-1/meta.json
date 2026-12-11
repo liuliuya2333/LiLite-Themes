@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103318-1",
     "name": "小柔-倾夏柔光-百变职笺",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小柔·百变职笺_2版、小柔·百变职笺、小柔·百变职笺、小柔·百变职笺）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "53750e2be332647248a4883cedc2961b0d94e0f0467bc0a28ec239763bd0a746",
@@ -18,5 +18,7 @@
         "dark": "#84DBF5"
     },
     "hasPreview": true,
-    "coverOf": "53750e2be332647248a4883cedc2961b0d94e0f0467bc0a28ec239763bd0a746"
+    "coverOf": "53750e2be332647248a4883cedc2961b0d94e0f0467bc0a28ec239763bd0a746",
+    "official": true,
+    "vipOnly": true
 }

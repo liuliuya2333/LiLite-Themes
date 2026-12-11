@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107661601",
     "name": "妙影轻音",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（妙影轻音）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "befd8a52a87b316cc0fc1e15a2c97af8ec72552ad15e55cc9b8a5cf0f915b871",
@@ -18,5 +18,7 @@
         "dark": "#F7F79B"
     },
     "hasPreview": true,
-    "coverOf": "befd8a52a87b316cc0fc1e15a2c97af8ec72552ad15e55cc9b8a5cf0f915b871"
+    "coverOf": "befd8a52a87b316cc0fc1e15a2c97af8ec72552ad15e55cc9b8a5cf0f915b871",
+    "official": true,
+    "vipOnly": true
 }

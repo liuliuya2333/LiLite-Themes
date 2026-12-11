@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101609-1",
     "name": "最萌的磊收藏集 · “锦池栖迟\"动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（最萌的磊锦池栖迟动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e367182151897f3806e5e36ae127a4787d637d64381eccfe09a749ce9d83dd20",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "e367182151897f3806e5e36ae127a4787d637d64381eccfe09a749ce9d83dd20"
+    "coverOf": "e367182151897f3806e5e36ae127a4787d637d64381eccfe09a749ce9d83dd20",
+    "official": true,
+    "vipOnly": true
 }

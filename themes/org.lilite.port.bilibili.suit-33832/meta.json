@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-33832",
     "name": "张AiNi和老E",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（张AiNi和老E、张AiNi和老E、张AiNi和老E、张AiNi和老E）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6574800ef18fa2484e36badc5977e50c0fe696bb74e0faafcd3db946b1f32757",
@@ -18,5 +18,7 @@
         "dark": "#98DFE2"
     },
     "hasPreview": true,
-    "coverOf": "6574800ef18fa2484e36badc5977e50c0fe696bb74e0faafcd3db946b1f32757"
+    "coverOf": "6574800ef18fa2484e36badc5977e50c0fe696bb74e0faafcd3db946b1f32757",
+    "official": true,
+    "vipOnly": true
 }

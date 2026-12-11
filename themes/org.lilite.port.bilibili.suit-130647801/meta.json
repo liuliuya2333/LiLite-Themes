@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130647801",
     "name": "你的傲娇学妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（你的傲娇学妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "234d716fb0a8dbf1c9ba382027e488582f71dd5e94ab1b3c63737c75059cc97d",
@@ -18,5 +18,7 @@
         "dark": "#F5B784"
     },
     "hasPreview": true,
-    "coverOf": "234d716fb0a8dbf1c9ba382027e488582f71dd5e94ab1b3c63737c75059cc97d"
+    "coverOf": "234d716fb0a8dbf1c9ba382027e488582f71dd5e94ab1b3c63737c75059cc97d",
+    "official": true,
+    "vipOnly": true
 }

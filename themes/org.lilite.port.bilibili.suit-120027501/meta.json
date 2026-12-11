@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120027501",
     "name": "姑苏故里·苏州",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（姑苏故里·苏州）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f842776cb5b20fb54b1dafdc89f4de6200dbd49ee6ad454544f2e171a8b5aa4",
@@ -18,5 +18,7 @@
         "dark": "#84D3F5"
     },
     "hasPreview": true,
-    "coverOf": "8f842776cb5b20fb54b1dafdc89f4de6200dbd49ee6ad454544f2e171a8b5aa4"
+    "coverOf": "8f842776cb5b20fb54b1dafdc89f4de6200dbd49ee6ad454544f2e171a8b5aa4",
+    "official": true,
+    "vipOnly": true
 }

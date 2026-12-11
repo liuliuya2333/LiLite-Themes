@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-433941901",
     "name": "小圆企鹅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（小圆企鹅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9287c0ed1d4fcbd60cd0b110cc8a9f2c81f27db8d5f355a5da6845903d342805",
@@ -18,5 +18,7 @@
         "dark": "#84AAF5"
     },
     "hasPreview": true,
-    "coverOf": "9287c0ed1d4fcbd60cd0b110cc8a9f2c81f27db8d5f355a5da6845903d342805"
+    "coverOf": "9287c0ed1d4fcbd60cd0b110cc8a9f2c81f27db8d5f355a5da6845903d342805",
+    "official": true,
+    "vipOnly": true
 }

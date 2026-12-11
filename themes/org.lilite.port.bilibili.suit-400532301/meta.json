@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-400532301",
     "name": "奶油草莓熊熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶油草莓熊熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a7dffe6084e84dc8d6c3810739b11ba1af040df31277cb695a370e50d61d05cf",
@@ -18,5 +18,7 @@
         "dark": "#F58485"
     },
     "hasPreview": true,
-    "coverOf": "a7dffe6084e84dc8d6c3810739b11ba1af040df31277cb695a370e50d61d05cf"
+    "coverOf": "a7dffe6084e84dc8d6c3810739b11ba1af040df31277cb695a370e50d61d05cf",
+    "official": true,
+    "vipOnly": true
 }

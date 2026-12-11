@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201062901",
     "name": "平行世界的猫不吃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫不吃芒果、猫不吃芒果、猫不吃芒果、猫不吃芒果）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "347f8c6cbc1ad11c3c31839836b0047d62f3878aae639af5f0c9b7ab51158fe9",
@@ -18,5 +18,7 @@
         "dark": "#84DEF5"
     },
     "hasPreview": true,
-    "coverOf": "347f8c6cbc1ad11c3c31839836b0047d62f3878aae639af5f0c9b7ab51158fe9"
+    "coverOf": "347f8c6cbc1ad11c3c31839836b0047d62f3878aae639af5f0c9b7ab51158fe9",
+    "official": true,
+    "vipOnly": true
 }

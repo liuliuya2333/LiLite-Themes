@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-409350401",
     "name": "生日快乐3.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（生日快乐3.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1220b50bd547cb92bd3e42cf93e4e6d809e1045996fa76e516d59e7c2b7bfecc",
@@ -18,5 +18,7 @@
         "dark": "#9DC3DD"
     },
     "hasPreview": true,
-    "coverOf": "1220b50bd547cb92bd3e42cf93e4e6d809e1045996fa76e516d59e7c2b7bfecc"
+    "coverOf": "1220b50bd547cb92bd3e42cf93e4e6d809e1045996fa76e516d59e7c2b7bfecc",
+    "official": true,
+    "vipOnly": true
 }

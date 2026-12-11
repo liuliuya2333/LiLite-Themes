@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112633601",
     "name": "十二生肖·小青与小白",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（十二生肖·小青与小白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7964a8a6c2bdcf6452fbd6551a6aa6dae3c35be0c54f4b01e9e12f5ceb17898d",
@@ -18,5 +18,7 @@
         "dark": "#B3D7A2"
     },
     "hasPreview": true,
-    "coverOf": "7964a8a6c2bdcf6452fbd6551a6aa6dae3c35be0c54f4b01e9e12f5ceb17898d"
+    "coverOf": "7964a8a6c2bdcf6452fbd6551a6aa6dae3c35be0c54f4b01e9e12f5ceb17898d",
+    "official": true,
+    "vipOnly": true
 }

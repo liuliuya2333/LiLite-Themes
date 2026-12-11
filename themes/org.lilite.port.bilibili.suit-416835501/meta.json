@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416835501",
     "name": "苹狗要当小大人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（苹狗要当小大人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "814f159e3f17635720c1c1f769739ec56db9cc3a8b03b20a7eb615ba0291de65",
@@ -18,5 +18,7 @@
         "dark": "#DD9C9C"
     },
     "hasPreview": true,
-    "coverOf": "814f159e3f17635720c1c1f769739ec56db9cc3a8b03b20a7eb615ba0291de65"
+    "coverOf": "814f159e3f17635720c1c1f769739ec56db9cc3a8b03b20a7eb615ba0291de65",
+    "official": true,
+    "vipOnly": true
 }

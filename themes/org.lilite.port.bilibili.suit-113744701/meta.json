@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113744701",
     "name": "招财猫·你币发财",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（招财猫-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3f8f24e1f28aa6c7060ed1d1337037505dd3acf16070fa3ffd6ccf070ec53d6c",
@@ -18,5 +18,7 @@
         "dark": "#F79797"
     },
     "hasPreview": true,
-    "coverOf": "3f8f24e1f28aa6c7060ed1d1337037505dd3acf16070fa3ffd6ccf070ec53d6c"
+    "coverOf": "3f8f24e1f28aa6c7060ed1d1337037505dd3acf16070fa3ffd6ccf070ec53d6c",
+    "official": true,
+    "vipOnly": true
 }

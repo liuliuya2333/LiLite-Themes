@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103857-1",
     "name": "繁花·幻娜Hana收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻娜动态个性主题、幻娜动态点赞、幻娜加载动画、幻娜进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "06e1c83ef164995cd1d1d135c7f897ab01c950dad6e1a9f19b4d998ee0d64ff8",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "06e1c83ef164995cd1d1d135c7f897ab01c950dad6e1a9f19b4d998ee0d64ff8"
+    "coverOf": "06e1c83ef164995cd1d1d135c7f897ab01c950dad6e1a9f19b4d998ee0d64ff8",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109970-1",
     "name": "蔚蓝档案 秋星曜野",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋星曜野个性主题、秋星曜野动态点赞、秋星曜野加载动画、秋星曜野进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cce70eb892dba8c771b5e6da419019abee87cce69a99e1379fc56a68c57b5665",
@@ -18,5 +18,7 @@
         "dark": "#8DCAF4"
     },
     "hasPreview": true,
-    "coverOf": "cce70eb892dba8c771b5e6da419019abee87cce69a99e1379fc56a68c57b5665"
+    "coverOf": "cce70eb892dba8c771b5e6da419019abee87cce69a99e1379fc56a68c57b5665",
+    "official": true,
+    "vipOnly": true
 }

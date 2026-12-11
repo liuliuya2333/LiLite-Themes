@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124445601",
     "name": "凛花的返校日",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（凛花个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "76179119115962ba8a7aa24295a5d0496529b36ef3adcb6239e9bb3ae28af1cb",
@@ -18,5 +18,7 @@
         "dark": "#F1F0B0"
     },
     "hasPreview": true,
-    "coverOf": "76179119115962ba8a7aa24295a5d0496529b36ef3adcb6239e9bb3ae28af1cb"
+    "coverOf": "76179119115962ba8a7aa24295a5d0496529b36ef3adcb6239e9bb3ae28af1cb",
+    "official": true,
+    "vipOnly": true
 }

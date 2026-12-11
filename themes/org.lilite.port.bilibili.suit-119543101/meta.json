@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119543101",
     "name": "系统预警",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（系统预警）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6d1f89818db5831788cdc53368912477400f378c22c326c21250534696453bc3",
@@ -18,5 +18,7 @@
         "dark": "#84A9F5"
     },
     "hasPreview": true,
-    "coverOf": "6d1f89818db5831788cdc53368912477400f378c22c326c21250534696453bc3"
+    "coverOf": "6d1f89818db5831788cdc53368912477400f378c22c326c21250534696453bc3",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-37570",
     "name": "沈剑心第三季专属装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（沈剑心第三季专属装扮、沈剑心第三季专属装扮、沈剑心第三季专属装扮、沈剑心第三季专属装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cb061dcaa471ec866d7c86591bcd3dc6163df9f3062fa85d0ae0010fdd351855",
@@ -18,5 +18,7 @@
         "dark": "#F5D684"
     },
     "hasPreview": true,
-    "coverOf": "cb061dcaa471ec866d7c86591bcd3dc6163df9f3062fa85d0ae0010fdd351855"
+    "coverOf": "cb061dcaa471ec866d7c86591bcd3dc6163df9f3062fa85d0ae0010fdd351855",
+    "official": true,
+    "vipOnly": true
 }

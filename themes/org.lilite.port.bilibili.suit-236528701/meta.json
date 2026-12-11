@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-236528701",
     "name": "雪地小狐狸",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪地小狐狸）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "42fce9c3e1890b194e49ae3d92d6495436ecb289b9096f43c780833f36dc7a72",
@@ -18,5 +18,7 @@
         "dark": "#F1A388"
     },
     "hasPreview": true,
-    "coverOf": "42fce9c3e1890b194e49ae3d92d6495436ecb289b9096f43c780833f36dc7a72"
+    "coverOf": "42fce9c3e1890b194e49ae3d92d6495436ecb289b9096f43c780833f36dc7a72",
+    "official": true,
+    "vipOnly": true
 }

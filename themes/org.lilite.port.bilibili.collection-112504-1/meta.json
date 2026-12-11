@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112504-1",
     "name": "妮莉安Lily收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻梦圆舞曲个性主题、幻梦圆舞曲点赞、幻梦圆舞曲加载动画、幻梦圆舞曲进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2796159845029de1ebb81e5af91d30cd6c87656dcc32cdb003cac6c20626e284",
@@ -18,5 +18,7 @@
         "dark": "#F5D984"
     },
     "hasPreview": true,
-    "coverOf": "2796159845029de1ebb81e5af91d30cd6c87656dcc32cdb003cac6c20626e284"
+    "coverOf": "2796159845029de1ebb81e5af91d30cd6c87656dcc32cdb003cac6c20626e284",
+    "official": true,
+    "vipOnly": true
 }

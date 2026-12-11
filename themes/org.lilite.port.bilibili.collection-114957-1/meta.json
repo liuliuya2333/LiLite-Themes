@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114957-1",
     "name": "阿萨Aza",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿萨银幕叙章个性主题、阿萨银幕叙章动态点赞、阿萨银幕叙章加载动画、阿萨银幕叙章进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "96d9ec1aa803e562942831bb5995696a9fec6ad2fcdf7aa4d437f76cf4d487a6",
@@ -18,5 +18,7 @@
         "dark": "#92E6E8"
     },
     "hasPreview": true,
-    "coverOf": "96d9ec1aa803e562942831bb5995696a9fec6ad2fcdf7aa4d437f76cf4d487a6"
+    "coverOf": "96d9ec1aa803e562942831bb5995696a9fec6ad2fcdf7aa4d437f76cf4d487a6",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119145801",
     "name": "言和十周年生日特别纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（言和十周年生日特别纪念、言和十周年生日特别纪念、言和十周年生日特别纪念、言和十周年生日特别纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ac22501d73656a2fab5b586bfd5e69d2d859a7e5c42c5189aa7c87a694b2edc",
@@ -18,5 +18,7 @@
         "dark": "#84F5DF"
     },
     "hasPreview": true,
-    "coverOf": "3ac22501d73656a2fab5b586bfd5e69d2d859a7e5c42c5189aa7c87a694b2edc"
+    "coverOf": "3ac22501d73656a2fab5b586bfd5e69d2d859a7e5c42c5189aa7c87a694b2edc",
+    "official": true,
+    "vipOnly": true
 }

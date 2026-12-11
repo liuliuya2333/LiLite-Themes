@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-219-1",
     "name": "梅兰芳·万象承华",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梅兰芳个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2255794b0adb41149e285ee9cb7dce4f9d697d3a4e15ec03f2bc74acfbd17b43",
@@ -18,5 +18,7 @@
         "dark": "#F5A884"
     },
     "hasPreview": true,
-    "coverOf": "2255794b0adb41149e285ee9cb7dce4f9d697d3a4e15ec03f2bc74acfbd17b43"
+    "coverOf": "2255794b0adb41149e285ee9cb7dce4f9d697d3a4e15ec03f2bc74acfbd17b43",
+    "official": true,
+    "vipOnly": true
 }

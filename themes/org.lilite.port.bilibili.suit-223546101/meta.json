@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223546101",
     "name": "像素·萌宠派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（像素·萌宠派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "464b979418bb16ba5d121aa7024e225b21ff613749cdd5bcdd4b08ab699511f8",
@@ -18,5 +18,7 @@
         "dark": "#F584A0"
     },
     "hasPreview": true,
-    "coverOf": "464b979418bb16ba5d121aa7024e225b21ff613749cdd5bcdd4b08ab699511f8"
+    "coverOf": "464b979418bb16ba5d121aa7024e225b21ff613749cdd5bcdd4b08ab699511f8",
+    "official": true,
+    "vipOnly": true
 }

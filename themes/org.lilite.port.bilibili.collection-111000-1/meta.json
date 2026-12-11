@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111000-1",
     "name": "东方Project收藏集2026 · 东方2026金字塔进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（金字塔进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8b7a168c685d21eb293ca792276bbab6139deac6dbe2c4102a19494ba670e485",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T20:33:03Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

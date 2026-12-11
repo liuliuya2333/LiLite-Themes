@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128234301",
     "name": "乌拉的帝国",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（乌拉的帝国）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "20736708c4a3ecbc883b25cb697dfd9231401d01e3011a2599f9b24580fcf28b",
@@ -18,5 +18,7 @@
         "dark": "#D68DEC"
     },
     "hasPreview": true,
-    "coverOf": "20736708c4a3ecbc883b25cb697dfd9231401d01e3011a2599f9b24580fcf28b"
+    "coverOf": "20736708c4a3ecbc883b25cb697dfd9231401d01e3011a2599f9b24580fcf28b",
+    "official": true,
+    "vipOnly": true
 }

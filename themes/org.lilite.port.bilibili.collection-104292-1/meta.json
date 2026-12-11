@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104292-1",
     "name": "守护之战·木糖纯收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（木糖纯个性主题、木糖纯点赞、木糖纯加载动画、木糖纯进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3616bd838a7d92f4df172c110aceaf1d39f447b1bd2a57503917de74d15de3b7",
@@ -18,5 +18,7 @@
         "dark": "#F58488"
     },
     "hasPreview": true,
-    "coverOf": "3616bd838a7d92f4df172c110aceaf1d39f447b1bd2a57503917de74d15de3b7"
+    "coverOf": "3616bd838a7d92f4df172c110aceaf1d39f447b1bd2a57503917de74d15de3b7",
+    "official": true,
+    "vipOnly": true
 }

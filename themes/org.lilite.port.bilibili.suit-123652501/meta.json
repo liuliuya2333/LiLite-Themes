@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-123652501",
     "name": "塞拉菲娜·开学季",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（塞拉菲娜、塞拉菲娜、塞拉菲娜、塞拉菲娜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c7a7f2188bb330610c8a0480aeb27b1bc9222192caae21d5dc3f009f156da861",
@@ -18,5 +18,7 @@
         "dark": "#F5CE84"
     },
     "hasPreview": true,
-    "coverOf": "c7a7f2188bb330610c8a0480aeb27b1bc9222192caae21d5dc3f009f156da861"
+    "coverOf": "c7a7f2188bb330610c8a0480aeb27b1bc9222192caae21d5dc3f009f156da861",
+    "official": true,
+    "vipOnly": true
 }

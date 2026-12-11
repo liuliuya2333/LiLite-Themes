@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201049401",
     "name": "召唤师yami",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（yami-加载动画、yami-进度条、yami-个性主题、yami点赞动画2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "37ab606f986adf6312c8773fd1b97842eb1c62bc6acc12b4e427f2701781b5ab",
@@ -18,5 +18,7 @@
         "dark": "#BBB2C8"
     },
     "hasPreview": true,
-    "coverOf": "37ab606f986adf6312c8773fd1b97842eb1c62bc6acc12b4e427f2701781b5ab"
+    "coverOf": "37ab606f986adf6312c8773fd1b97842eb1c62bc6acc12b4e427f2701781b5ab",
+    "official": true,
+    "vipOnly": true
 }

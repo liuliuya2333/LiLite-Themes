@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-37483",
     "name": "陆鳐LuLu",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（陆鳐LuLu、陆鳐LuLu、陆鳐LuLu、陆鳐LuLu）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b78aa1109ae962732a7cb3e5323dd629be37c2e3f40f3715c468e23532bda60",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "2b78aa1109ae962732a7cb3e5323dd629be37c2e3f40f3715c468e23532bda60"
+    "coverOf": "2b78aa1109ae962732a7cb3e5323dd629be37c2e3f40f3715c468e23532bda60",
+    "official": true,
+    "vipOnly": true
 }

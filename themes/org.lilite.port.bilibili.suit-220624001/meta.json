@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-220624001",
     "name": "窒息深海",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（窒息深海）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6f1faf589b624cd1933678e129dfc9e9196e5193d1b3acd8cbb830ae46e1a243",
@@ -18,5 +18,7 @@
         "dark": "#D1E3FB"
     },
     "hasPreview": true,
-    "coverOf": "6f1faf589b624cd1933678e129dfc9e9196e5193d1b3acd8cbb830ae46e1a243"
+    "coverOf": "6f1faf589b624cd1933678e129dfc9e9196e5193d1b3acd8cbb830ae46e1a243",
+    "official": true,
+    "vipOnly": true
 }

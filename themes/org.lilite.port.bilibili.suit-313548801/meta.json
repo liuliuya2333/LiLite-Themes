@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-313548801",
     "name": "聪明修勾比格",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（聪明修勾比格）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2416253d36749012b47b3d733515ffb142d9736f456e74c48d730a14aed837f0",
@@ -18,5 +18,7 @@
         "dark": "#8EC6EC"
     },
     "hasPreview": true,
-    "coverOf": "2416253d36749012b47b3d733515ffb142d9736f456e74c48d730a14aed837f0"
+    "coverOf": "2416253d36749012b47b3d733515ffb142d9736f456e74c48d730a14aed837f0",
+    "official": true,
+    "vipOnly": true
 }

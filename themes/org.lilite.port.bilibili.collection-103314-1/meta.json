@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103314-1",
     "name": "瀬兎一也&天曰小雏收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（瀬兎一也天曰小雏收藏集、瀬兎一也天曰小雏收藏集、瀬兎一也天曰小雏收藏集、瀬兎一也天曰小雏收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1898ce55f3736b9dd0063b0b2c84b13deaecbabf9e5cb55474c3d360a59271d0",
@@ -18,5 +18,7 @@
         "dark": "#D3C3A6"
     },
     "hasPreview": true,
-    "coverOf": "1898ce55f3736b9dd0063b0b2c84b13deaecbabf9e5cb55474c3d360a59271d0"
+    "coverOf": "1898ce55f3736b9dd0063b0b2c84b13deaecbabf9e5cb55474c3d360a59271d0",
+    "official": true,
+    "vipOnly": true
 }

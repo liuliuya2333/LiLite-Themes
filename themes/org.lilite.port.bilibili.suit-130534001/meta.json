@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130534001",
     "name": "土豆巴拉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（土豆巴拉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dc757ac5fc1d54bb051448f3694c3596e31ae34913b586b0680a67a6fb4ced36",
@@ -18,5 +18,7 @@
         "dark": "#F5B784"
     },
     "hasPreview": true,
-    "coverOf": "dc757ac5fc1d54bb051448f3694c3596e31ae34913b586b0680a67a6fb4ced36"
+    "coverOf": "dc757ac5fc1d54bb051448f3694c3596e31ae34913b586b0680a67a6fb4ced36",
+    "official": true,
+    "vipOnly": true
 }

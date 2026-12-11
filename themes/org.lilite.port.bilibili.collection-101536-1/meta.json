@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101536-1",
     "name": "小刘鸭·博物馆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小刘鸭博物馆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "56e2c0e90d27be2a390f8bcad9a570bcd742a097311aefe683a01e0f6f1144e5",
@@ -18,5 +18,7 @@
         "dark": "#EAC590"
     },
     "hasPreview": true,
-    "coverOf": "56e2c0e90d27be2a390f8bcad9a570bcd742a097311aefe683a01e0f6f1144e5"
+    "coverOf": "56e2c0e90d27be2a390f8bcad9a570bcd742a097311aefe683a01e0f6f1144e5",
+    "official": true,
+    "vipOnly": true
 }

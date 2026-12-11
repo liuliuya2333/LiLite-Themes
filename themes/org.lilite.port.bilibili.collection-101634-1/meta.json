@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101634-1",
     "name": "2233·风华录-冬妄",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬妄动态主题、冬妄点赞、冬妄加载、冬妄进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1924987c3e792a525811797a882e6292bfd95c767e62da3ef8567ca9137b13ea",
@@ -18,5 +18,7 @@
         "dark": "#E69B93"
     },
     "hasPreview": true,
-    "coverOf": "1924987c3e792a525811797a882e6292bfd95c767e62da3ef8567ca9137b13ea"
+    "coverOf": "1924987c3e792a525811797a882e6292bfd95c767e62da3ef8567ca9137b13ea",
+    "official": true,
+    "vipOnly": true
 }

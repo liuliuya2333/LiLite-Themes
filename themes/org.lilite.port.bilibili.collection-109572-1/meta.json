@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109572-1",
     "name": "小花仙浓情可可系列收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（浓情可可系列、浓情可可系列、浓情可可系列、浓情可可系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4e7ae2693bf9c84d703b67ac4ebf3ce70729ac45b90bb20ad6f4782868b0165c",
@@ -18,5 +18,7 @@
         "dark": "#F6E6BC"
     },
     "hasPreview": true,
-    "coverOf": "4e7ae2693bf9c84d703b67ac4ebf3ce70729ac45b90bb20ad6f4782868b0165c"
+    "coverOf": "4e7ae2693bf9c84d703b67ac4ebf3ce70729ac45b90bb20ad6f4782868b0165c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109211-1",
     "name": "DOAXVV",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（DEAD OR ALIVE XVV、DEAD OR ALIVE XVV、DEAD OR ALIVE XVV、DEAD OR ALIVE XVV）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2ebc516a6dab7e8ddb743c236ac08a7035c53a8d6df8c77420c2956c209f1544",
@@ -18,5 +18,7 @@
         "dark": "#84D9F5"
     },
     "hasPreview": true,
-    "coverOf": "2ebc516a6dab7e8ddb743c236ac08a7035c53a8d6df8c77420c2956c209f1544"
+    "coverOf": "2ebc516a6dab7e8ddb743c236ac08a7035c53a8d6df8c77420c2956c209f1544",
+    "official": true,
+    "vipOnly": true
 }

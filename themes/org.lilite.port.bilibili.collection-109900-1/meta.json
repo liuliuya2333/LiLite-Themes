@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109900-1",
     "name": "艾什Ash Halibel",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾什_Ash_Halibel、艾什_Ash_Halibel、艾什_Ash_Halibel、艾什_Ash_Halibel）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2fdf21a65a8a7472473631c2b44689129a46cb7f31ce87c7ee08d6206e811da4",
@@ -18,5 +18,7 @@
         "dark": "#FBD3D3"
     },
     "hasPreview": true,
-    "coverOf": "2fdf21a65a8a7472473631c2b44689129a46cb7f31ce87c7ee08d6206e811da4"
+    "coverOf": "2fdf21a65a8a7472473631c2b44689129a46cb7f31ce87c7ee08d6206e811da4",
+    "official": true,
+    "vipOnly": true
 }

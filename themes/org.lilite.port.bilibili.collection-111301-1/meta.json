@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111301-1",
     "name": "貔小貅Xiu",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（貔小貅个性主题、貔小貅动态点赞、貔小貅加载动画、貔小貅进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "062c6fc6bb937ef0e990c274204af8333a8ca8512b27fe557f165a4f063826a8",
@@ -18,5 +18,7 @@
         "dark": "#F5EF84"
     },
     "hasPreview": true,
-    "coverOf": "062c6fc6bb937ef0e990c274204af8333a8ca8512b27fe557f165a4f063826a8"
+    "coverOf": "062c6fc6bb937ef0e990c274204af8333a8ca8512b27fe557f165a4f063826a8",
+    "official": true,
+    "vipOnly": true
 }

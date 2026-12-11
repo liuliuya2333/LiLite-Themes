@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103845-1",
     "name": "修修猫ww收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（修修猫ww）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "75d8864d2ab266df553b5cea720cf8cf8e2be1565390aaa5de334d70514aca01",
@@ -18,5 +18,7 @@
         "dark": "#D4B0F9"
     },
     "hasPreview": true,
-    "coverOf": "75d8864d2ab266df553b5cea720cf8cf8e2be1565390aaa5de334d70514aca01"
+    "coverOf": "75d8864d2ab266df553b5cea720cf8cf8e2be1565390aaa5de334d70514aca01",
+    "official": true,
+    "vipOnly": true
 }

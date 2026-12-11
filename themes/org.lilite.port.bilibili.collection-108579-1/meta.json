@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108579-1",
     "name": "尘白禁区收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（尘白禁区2周年、尘白、尘白、尘白禁区2周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3cfa163996d07a6c56141279e2be3c5c72925e5d168150cfadca11d9e937881e",
@@ -18,5 +18,7 @@
         "dark": "#EB8FC9"
     },
     "hasPreview": true,
-    "coverOf": "3cfa163996d07a6c56141279e2be3c5c72925e5d168150cfadca11d9e937881e"
+    "coverOf": "3cfa163996d07a6c56141279e2be3c5c72925e5d168150cfadca11d9e937881e",
+    "official": true,
+    "vipOnly": true
 }

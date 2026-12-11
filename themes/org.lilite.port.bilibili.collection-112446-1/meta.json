@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112446-1",
     "name": "深空之眼四周年收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（深空之眼四周年、深空之眼四周年、深空之眼四周年、深空之眼四周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1b88f4a5e0e700dbcb894529925c2b5844e12cee4a9b191e4f4988816df1651a",
@@ -18,5 +18,7 @@
         "dark": "#86BEF3"
     },
     "hasPreview": true,
-    "coverOf": "1b88f4a5e0e700dbcb894529925c2b5844e12cee4a9b191e4f4988816df1651a"
+    "coverOf": "1b88f4a5e0e700dbcb894529925c2b5844e12cee4a9b191e4f4988816df1651a",
+    "official": true,
+    "vipOnly": true
 }

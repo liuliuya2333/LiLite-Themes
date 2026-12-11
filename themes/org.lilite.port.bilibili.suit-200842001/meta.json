@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-200842001",
     "name": "小财神贺龙年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（五路小神龙财神）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89f07ec3bcff0ba47bad856a0414ef3d77399504b8e2ec6574ffaa8414bfdac6",
@@ -18,5 +18,7 @@
         "dark": "#ECA08D"
     },
     "hasPreview": true,
-    "coverOf": "89f07ec3bcff0ba47bad856a0414ef3d77399504b8e2ec6574ffaa8414bfdac6"
+    "coverOf": "89f07ec3bcff0ba47bad856a0414ef3d77399504b8e2ec6574ffaa8414bfdac6",
+    "official": true,
+    "vipOnly": true
 }

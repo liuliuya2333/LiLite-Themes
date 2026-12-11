@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129846901",
     "name": "TUGOU",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（TUGOU）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "af6499196c02c10a78e5b14b530ecd934e5a276bb39c6a5242a172d402c7cfa0",
@@ -18,5 +18,7 @@
         "dark": "#99E1B2"
     },
     "hasPreview": true,
-    "coverOf": "af6499196c02c10a78e5b14b530ecd934e5a276bb39c6a5242a172d402c7cfa0"
+    "coverOf": "af6499196c02c10a78e5b14b530ecd934e5a276bb39c6a5242a172d402c7cfa0",
+    "official": true,
+    "vipOnly": true
 }

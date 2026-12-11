@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-126-6",
     "name": "大D特D收藏集 · 清凉一夏·雪狐桑点赞动画",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（清凉一夏雪狐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "56f6ea9deab0a04f25eb7b7f3af0212bb84f0d29a2f91dff4aef2f5caa9b048d",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:28:40Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

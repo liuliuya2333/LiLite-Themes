@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-109768101",
     "name": "我们是冠军",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（李少开酒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "af27579f83e25c889c06470b6b7903f8af721e317dde0ece65018fe7810309ca",
@@ -18,5 +18,7 @@
         "dark": "#FCFCFF"
     },
     "hasPreview": true,
-    "coverOf": "af27579f83e25c889c06470b6b7903f8af721e317dde0ece65018fe7810309ca"
+    "coverOf": "af27579f83e25c889c06470b6b7903f8af721e317dde0ece65018fe7810309ca",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103964-1",
     "name": "树礼Suki收藏集·小狼游记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（树礼Suki收藏集-小狼游记、树礼Suki收藏集-小狼游记、树礼Suki收藏集-小狼游记、树礼Suki收藏集-小狼游记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "77ebef79fc0ecc220da30a22151a2bc919dcacc46e92e2f83ed18b16df153c1d",
@@ -18,5 +18,7 @@
         "dark": "#84F3F5"
     },
     "hasPreview": true,
-    "coverOf": "77ebef79fc0ecc220da30a22151a2bc919dcacc46e92e2f83ed18b16df153c1d"
+    "coverOf": "77ebef79fc0ecc220da30a22151a2bc919dcacc46e92e2f83ed18b16df153c1d",
+    "official": true,
+    "vipOnly": true
 }

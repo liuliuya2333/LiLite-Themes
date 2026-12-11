@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-404369001",
     "name": "麻衣花贝的吉他英雄",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吉他英雄的加载动画、吉他英雄的进度条、吉他英雄的个性主题、吉他英雄的动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6ec720749853f0d89beb40226c0760d232d59357e3ef9c11155b1ca5829aeb0a",
@@ -18,5 +18,7 @@
         "dark": "#EB8EA1"
     },
     "hasPreview": true,
-    "coverOf": "6ec720749853f0d89beb40226c0760d232d59357e3ef9c11155b1ca5829aeb0a"
+    "coverOf": "6ec720749853f0d89beb40226c0760d232d59357e3ef9c11155b1ca5829aeb0a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111186-1",
     "name": "夏川玥玥",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏川玥玥、夏川玥玥、夏川玥玥、夏川玥玥）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2bd6e1c26e9f510c158f004289ef25b55fa8b4378fdbb89b55c15a340741e9e3",
@@ -18,5 +18,7 @@
         "dark": "#A284F5"
     },
     "hasPreview": true,
-    "coverOf": "2bd6e1c26e9f510c158f004289ef25b55fa8b4378fdbb89b55c15a340741e9e3"
+    "coverOf": "2bd6e1c26e9f510c158f004289ef25b55fa8b4378fdbb89b55c15a340741e9e3",
+    "official": true,
+    "vipOnly": true
 }

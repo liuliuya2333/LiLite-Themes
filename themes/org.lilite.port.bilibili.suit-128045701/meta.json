@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128045701",
     "name": "诺拉·海蒂斯",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（诺拉·海蒂斯、诺拉·海蒂斯、诺拉·海蒂斯、诺拉·海蒂斯）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eb04594277aca9531681e5e5440e208d8bcb3ac6cd5e5814d3f2faed82dcfe85",
@@ -18,5 +18,7 @@
         "dark": "#84F3F5"
     },
     "hasPreview": true,
-    "coverOf": "eb04594277aca9531681e5e5440e208d8bcb3ac6cd5e5814d3f2faed82dcfe85"
+    "coverOf": "eb04594277aca9531681e5e5440e208d8bcb3ac6cd5e5814d3f2faed82dcfe85",
+    "official": true,
+    "vipOnly": true
 }

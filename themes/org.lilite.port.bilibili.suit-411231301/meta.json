@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-411231301",
     "name": "星午 生日ver.",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星午 生日ver.）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5421ad2677be064a1ffa51c26a3f858d34dd47a4799c27a7ea76d7b0c9b0f105",
@@ -18,5 +18,7 @@
         "dark": "#B1A9D1"
     },
     "hasPreview": true,
-    "coverOf": "5421ad2677be064a1ffa51c26a3f858d34dd47a4799c27a7ea76d7b0c9b0f105"
+    "coverOf": "5421ad2677be064a1ffa51c26a3f858d34dd47a4799c27a7ea76d7b0c9b0f105",
+    "official": true,
+    "vipOnly": true
 }

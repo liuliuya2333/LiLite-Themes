@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114539901",
     "name": "猫猫的奇幻之旅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫猫的奇幻之旅、猫猫的奇幻之旅、猫猫的奇幻之旅、猫猫的奇幻之旅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "52d8373078493f10ab2caaa3d3c74f0afed6b5557e406e760751a4ce642e0087",
@@ -18,5 +18,7 @@
         "dark": "#F5D984"
     },
     "hasPreview": true,
-    "coverOf": "52d8373078493f10ab2caaa3d3c74f0afed6b5557e406e760751a4ce642e0087"
+    "coverOf": "52d8373078493f10ab2caaa3d3c74f0afed6b5557e406e760751a4ce642e0087",
+    "official": true,
+    "vipOnly": true
 }

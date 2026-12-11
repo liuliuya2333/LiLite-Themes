@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-234248401",
     "name": "烦恼丢出去",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烦恼丢出去）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4fd7ca4b1435439c15ff77d2c4493259e3b46e97f2af3023057fb1cfd74f7ab3",
@@ -18,5 +18,7 @@
         "dark": "#9DC2DD"
     },
     "hasPreview": true,
-    "coverOf": "4fd7ca4b1435439c15ff77d2c4493259e3b46e97f2af3023057fb1cfd74f7ab3"
+    "coverOf": "4fd7ca4b1435439c15ff77d2c4493259e3b46e97f2af3023057fb1cfd74f7ab3",
+    "official": true,
+    "vipOnly": true
 }

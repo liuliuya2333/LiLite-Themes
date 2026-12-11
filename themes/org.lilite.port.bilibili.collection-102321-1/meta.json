@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102321-1",
     "name": "猫神十二宫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（早凉·个性主题、早凉·点赞动画、早凉·加载动画、早凉·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1903393e8e0816ed6befd029fbea00db286ce565abb0dccaffd11ff601efdf14",
@@ -18,5 +18,7 @@
         "dark": "#A784F5"
     },
     "hasPreview": true,
-    "coverOf": "1903393e8e0816ed6befd029fbea00db286ce565abb0dccaffd11ff601efdf14"
+    "coverOf": "1903393e8e0816ed6befd029fbea00db286ce565abb0dccaffd11ff601efdf14",
+    "official": true,
+    "vipOnly": true
 }

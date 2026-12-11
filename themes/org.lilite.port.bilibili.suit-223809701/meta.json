@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223809701",
     "name": "音速狼·EP1_我和你_Furry·兽人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（音速虫、音速狼_我和你、音速狼_我和你、音速狼_我和你）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "acf1803bc8237339f2dae705302e822718c0d6b04327d84ee5b4a05f0c16b7d0",
@@ -18,5 +18,7 @@
         "dark": "#FDF7EC"
     },
     "hasPreview": true,
-    "coverOf": "acf1803bc8237339f2dae705302e822718c0d6b04327d84ee5b4a05f0c16b7d0"
+    "coverOf": "acf1803bc8237339f2dae705302e822718c0d6b04327d84ee5b4a05f0c16b7d0",
+    "official": true,
+    "vipOnly": true
 }

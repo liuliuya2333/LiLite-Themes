@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110597-1",
     "name": "Phigros-穹顶孤舟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Phigros第二弹、Phigros第二弹、Phigros第二弹、Phigros第二弹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c83069b52808b48b83fd5da01b0d076adc4c535f989ecacd463ae8765fc53c68",
@@ -18,5 +18,7 @@
         "dark": "#B7BEF9"
     },
     "hasPreview": true,
-    "coverOf": "c83069b52808b48b83fd5da01b0d076adc4c535f989ecacd463ae8765fc53c68"
+    "coverOf": "c83069b52808b48b83fd5da01b0d076adc4c535f989ecacd463ae8765fc53c68",
+    "official": true,
+    "vipOnly": true
 }

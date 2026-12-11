@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104987-1",
     "name": "赫拉Kris指挥官收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（赫拉Kris指挥官收藏集、赫拉Kris指挥官收藏集、赫拉Kris指挥官收藏集、赫拉Kris指挥官收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "71c508ef02e189896a0c35eda7bcaee24ed7c04bedec7821aebba27697309562",
@@ -18,5 +18,7 @@
         "dark": "#F2DAB4"
     },
     "hasPreview": true,
-    "coverOf": "71c508ef02e189896a0c35eda7bcaee24ed7c04bedec7821aebba27697309562"
+    "coverOf": "71c508ef02e189896a0c35eda7bcaee24ed7c04bedec7821aebba27697309562",
+    "official": true,
+    "vipOnly": true
 }

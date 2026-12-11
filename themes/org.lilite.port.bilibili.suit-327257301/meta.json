@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-327257301",
     "name": "星光Kirarin装扮第一弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星光Kirarin装扮第一弹·加载动画、星光Kirarin装扮第一弹·进度条、星光Kirarin装扮第一弹·个性主题、星光Kirarin装扮第一弹·点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "17d33f66b31810901298f236c7daeba5872a8bda1852d2bacb19df9343ce1a8e",
@@ -18,5 +18,7 @@
         "dark": "#98A1E2"
     },
     "hasPreview": true,
-    "coverOf": "17d33f66b31810901298f236c7daeba5872a8bda1852d2bacb19df9343ce1a8e"
+    "coverOf": "17d33f66b31810901298f236c7daeba5872a8bda1852d2bacb19df9343ce1a8e",
+    "official": true,
+    "vipOnly": true
 }

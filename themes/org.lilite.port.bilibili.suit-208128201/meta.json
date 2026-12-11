@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208128201",
     "name": "星野琳奈",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奈包）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "885ddda4b6c9f4e8fd43171d0c3cd99bbc862edcf3e79dd3381b01fa79ac564c",
@@ -18,5 +18,7 @@
         "dark": "#E79292"
     },
     "hasPreview": true,
-    "coverOf": "885ddda4b6c9f4e8fd43171d0c3cd99bbc862edcf3e79dd3381b01fa79ac564c"
+    "coverOf": "885ddda4b6c9f4e8fd43171d0c3cd99bbc862edcf3e79dd3381b01fa79ac564c",
+    "official": true,
+    "vipOnly": true
 }

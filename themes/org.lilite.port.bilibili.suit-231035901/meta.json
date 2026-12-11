@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-231035901",
     "name": "冬日雪团团",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日雪团团）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "051b9d29a0fcdf875fa7bce0b18a5bf0a240d6fdb0f94f59a0e1d790f88278d1",
@@ -18,5 +18,7 @@
         "dark": "#9AB6DF"
     },
     "hasPreview": true,
-    "coverOf": "051b9d29a0fcdf875fa7bce0b18a5bf0a240d6fdb0f94f59a0e1d790f88278d1"
+    "coverOf": "051b9d29a0fcdf875fa7bce0b18a5bf0a240d6fdb0f94f59a0e1d790f88278d1",
+    "official": true,
+    "vipOnly": true
 }

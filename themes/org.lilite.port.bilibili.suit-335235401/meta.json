@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335235401",
     "name": "绵绵和咩咩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（绵绵和咩咩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fccc35736dfa923ae58482f04d3a0e14cc3b920d24cee4ab407edc5d70292bca",
@@ -18,5 +18,7 @@
         "dark": "#CBB7AF"
     },
     "hasPreview": true,
-    "coverOf": "fccc35736dfa923ae58482f04d3a0e14cc3b920d24cee4ab407edc5d70292bca"
+    "coverOf": "fccc35736dfa923ae58482f04d3a0e14cc3b920d24cee4ab407edc5d70292bca",
+    "official": true,
+    "vipOnly": true
 }

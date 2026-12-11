@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3407",
     "name": "最强蜗牛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（最强蜗牛、最强蜗牛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0431696ac93038338bee1cc014c850d30a4a45e80f46de4c8a0278614b068422",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "0431696ac93038338bee1cc014c850d30a4a45e80f46de4c8a0278614b068422"
+    "coverOf": "0431696ac93038338bee1cc014c850d30a4a45e80f46de4c8a0278614b068422",
+    "official": true,
+    "vipOnly": true
 }

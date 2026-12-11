@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-207842701",
     "name": "春日拟态 花园修狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春日拟态 花园修狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ad7f2fd1290b5fe3cf2c7ea37d70a5182c66a906d493d9830da24d83b8b6f56",
@@ -18,5 +18,7 @@
         "dark": "#F5848C"
     },
     "hasPreview": true,
-    "coverOf": "3ad7f2fd1290b5fe3cf2c7ea37d70a5182c66a906d493d9830da24d83b8b6f56"
+    "coverOf": "3ad7f2fd1290b5fe3cf2c7ea37d70a5182c66a906d493d9830da24d83b8b6f56",
+    "official": true,
+    "vipOnly": true
 }

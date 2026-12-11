@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107381-1",
     "name": "少女前线-相伴格里芬",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（相伴格里芬个性主题、相伴格里芬动态点赞、相伴格里芬加载动画、相伴格里芬进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "80b9a80fdde968c46ebb0ac447f69773926816841f075b65880db4e1cb262874",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "80b9a80fdde968c46ebb0ac447f69773926816841f075b65880db4e1cb262874"
+    "coverOf": "80b9a80fdde968c46ebb0ac447f69773926816841f075b65880db4e1cb262874",
+    "official": true,
+    "vipOnly": true
 }

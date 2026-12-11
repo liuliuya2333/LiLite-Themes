@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-33528",
     "name": "小缘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小缘、小缘、小缘、小缘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b6fe5e10a4350c1471261d3a6cefca3852fd9a58a76d5a11bff9e3bc786d48fa",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "b6fe5e10a4350c1471261d3a6cefca3852fd9a58a76d5a11bff9e3bc786d48fa"
+    "coverOf": "b6fe5e10a4350c1471261d3a6cefca3852fd9a58a76d5a11bff9e3bc786d48fa",
+    "official": true,
+    "vipOnly": true
 }

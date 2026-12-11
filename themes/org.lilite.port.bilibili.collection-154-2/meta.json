@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-154-2",
     "name": "某科学的超电磁炮T收藏集 · 动态点赞&加载动画&进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（某科学的超电磁炮T、某科学的超电磁炮T、某科学的超电磁炮T）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "523d824627f8b7880727733d37da58fdfa798157e41445394d49d74a3792b86d",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:17:48Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

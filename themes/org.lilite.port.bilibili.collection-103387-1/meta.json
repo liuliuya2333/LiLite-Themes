@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103387-1",
     "name": "阳阳不想熬夜收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阳阳·认识你很高兴、阳阳·动态点赞、阳阳·加载动画、阳阳·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dfb49f5fc954930a1f48e9920b3b4547fa48a1bc2836143268a8125f5e438a9c",
@@ -18,5 +18,7 @@
         "dark": "#C1B9B9"
     },
     "hasPreview": true,
-    "coverOf": "dfb49f5fc954930a1f48e9920b3b4547fa48a1bc2836143268a8125f5e438a9c"
+    "coverOf": "dfb49f5fc954930a1f48e9920b3b4547fa48a1bc2836143268a8125f5e438a9c",
+    "official": true,
+    "vipOnly": true
 }

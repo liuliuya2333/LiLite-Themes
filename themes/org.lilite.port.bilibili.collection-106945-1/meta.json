@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106945-1",
     "name": "岁己SUI·飞鸟羽集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（岁己收藏集个性主题、岁己收藏集动态点赞、岁己收藏集加载动画、岁己收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a296c06bc37bc026754d7cee3c63175bffa58936e37cb397e4f35f7638959f1b",
@@ -18,5 +18,7 @@
         "dark": "#F589B1"
     },
     "hasPreview": true,
-    "coverOf": "a296c06bc37bc026754d7cee3c63175bffa58936e37cb397e4f35f7638959f1b"
+    "coverOf": "a296c06bc37bc026754d7cee3c63175bffa58936e37cb397e4f35f7638959f1b",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110979-1",
     "name": "紫沐沐·万色猎",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（紫沐沐·万色猎、紫沐沐·万色猎、紫沐沐·万色猎、紫沐沐·万色猎）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "66a3fb4c2d3b03369d47bb40ef4b0f6a0f018477a3993603fb4ca36d03ef888e",
@@ -18,5 +18,7 @@
         "dark": "#FAECBB"
     },
     "hasPreview": true,
-    "coverOf": "66a3fb4c2d3b03369d47bb40ef4b0f6a0f018477a3993603fb4ca36d03ef888e"
+    "coverOf": "66a3fb4c2d3b03369d47bb40ef4b0f6a0f018477a3993603fb4ca36d03ef888e",
+    "official": true,
+    "vipOnly": true
 }

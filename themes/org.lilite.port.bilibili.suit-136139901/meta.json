@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136139901",
     "name": "龙龙敖呜过大年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（龙龙敖呜过大年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c0fa3e611ad7790705fe5e95a8be2498c7ba8f8352e06373115abc18446a6676",
@@ -18,5 +18,7 @@
         "dark": "#F5D484"
     },
     "hasPreview": true,
-    "coverOf": "c0fa3e611ad7790705fe5e95a8be2498c7ba8f8352e06373115abc18446a6676"
+    "coverOf": "c0fa3e611ad7790705fe5e95a8be2498c7ba8f8352e06373115abc18446a6676",
+    "official": true,
+    "vipOnly": true
 }

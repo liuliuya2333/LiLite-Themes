@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101315-1",
     "name": "薇拉Vera·恋爱囚徒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（囚服、囚服、抱尾巴、恋爱囚徒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0cf1734ee9b7058f5f8e9f8acfafaefd9e93a3b1936f0bab038fae72eb2d7fcd",
@@ -18,5 +18,7 @@
         "dark": "#BFA7F8"
     },
     "hasPreview": true,
-    "coverOf": "0cf1734ee9b7058f5f8e9f8acfafaefd9e93a3b1936f0bab038fae72eb2d7fcd"
+    "coverOf": "0cf1734ee9b7058f5f8e9f8acfafaefd9e93a3b1936f0bab038fae72eb2d7fcd",
+    "official": true,
+    "vipOnly": true
 }

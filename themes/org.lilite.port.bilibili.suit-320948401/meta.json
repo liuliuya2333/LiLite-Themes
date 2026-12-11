@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-320948401",
     "name": "小羊咩咩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小羊咩咩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "73d9ed3213c5a98fb1163f1c7cbf911cd932fe1b043d077cc7bca7acb9989271",
@@ -18,5 +18,7 @@
         "dark": "#F3AF86"
     },
     "hasPreview": true,
-    "coverOf": "73d9ed3213c5a98fb1163f1c7cbf911cd932fe1b043d077cc7bca7acb9989271"
+    "coverOf": "73d9ed3213c5a98fb1163f1c7cbf911cd932fe1b043d077cc7bca7acb9989271",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102999-1",
     "name": "俊达萌收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（俊达萌、骏达萌点赞、骏达萌加载动画、骏达萌进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3af1524904b4c278118bea50ae5b6ff68ec396d5de4dab61630b3999bc4f41ba",
@@ -18,5 +18,7 @@
         "dark": "#F59084"
     },
     "hasPreview": true,
-    "coverOf": "3af1524904b4c278118bea50ae5b6ff68ec396d5de4dab61630b3999bc4f41ba"
+    "coverOf": "3af1524904b4c278118bea50ae5b6ff68ec396d5de4dab61630b3999bc4f41ba",
+    "official": true,
+    "vipOnly": true
 }

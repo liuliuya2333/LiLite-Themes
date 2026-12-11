@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213050001",
     "name": "从前有一颗梗菜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（从前有颗梗菜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "70f7be5d9330e85fd564ed2d2d2738c3a145d710f23fc1dd774873b207c49078",
@@ -18,5 +18,7 @@
         "dark": "#D2EA8F"
     },
     "hasPreview": true,
-    "coverOf": "70f7be5d9330e85fd564ed2d2d2738c3a145d710f23fc1dd774873b207c49078"
+    "coverOf": "70f7be5d9330e85fd564ed2d2d2738c3a145d710f23fc1dd774873b207c49078",
+    "official": true,
+    "vipOnly": true
 }

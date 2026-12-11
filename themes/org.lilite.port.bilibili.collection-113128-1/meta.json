@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113128-1",
     "name": "万花知·鱿点心动",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鱿点心动·个性主题、万花知收藏集·点赞、万花知收藏集·加载动画、万花知收藏集·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fdc243e6f56833374f4be38d16a27ce07a18f9a0afcc023eaa987c9a9256ad89",
@@ -18,5 +18,7 @@
         "dark": "#F9B6D4"
     },
     "hasPreview": true,
-    "coverOf": "fdc243e6f56833374f4be38d16a27ce07a18f9a0afcc023eaa987c9a9256ad89"
+    "coverOf": "fdc243e6f56833374f4be38d16a27ce07a18f9a0afcc023eaa987c9a9256ad89",
+    "official": true,
+    "vipOnly": true
 }

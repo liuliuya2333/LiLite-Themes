@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416342801",
     "name": "蔬果小剧场",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蔬果小剧场）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4ff78033598a3bbd345042032a0ab36b7df2443ff4238c0febf19d708da803be",
@@ -18,5 +18,7 @@
         "dark": "#EFAE8B"
     },
     "hasPreview": true,
-    "coverOf": "4ff78033598a3bbd345042032a0ab36b7df2443ff4238c0febf19d708da803be"
+    "coverOf": "4ff78033598a3bbd345042032a0ab36b7df2443ff4238c0febf19d708da803be",
+    "official": true,
+    "vipOnly": true
 }

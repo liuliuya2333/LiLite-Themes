@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203836201",
     "name": "最炫科目三",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（火柴人科目三）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "84bf81b677cd4b3d1483b00972a2b121f84099008879cee8f9ef86d8b2ef359f",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "84bf81b677cd4b3d1483b00972a2b121f84099008879cee8f9ef86d8b2ef359f"
+    "coverOf": "84bf81b677cd4b3d1483b00972a2b121f84099008879cee8f9ef86d8b2ef359f",
+    "official": true,
+    "vipOnly": true
 }

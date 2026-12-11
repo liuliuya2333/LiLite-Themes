@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222752201",
     "name": "天使妹妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天使妹妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7fb1a62874e290af2a723b16ced55ad22ef65c7a00e707ea2a6ec564e8441f13",
@@ -18,5 +18,7 @@
         "dark": "#E891A0"
     },
     "hasPreview": true,
-    "coverOf": "7fb1a62874e290af2a723b16ced55ad22ef65c7a00e707ea2a6ec564e8441f13"
+    "coverOf": "7fb1a62874e290af2a723b16ced55ad22ef65c7a00e707ea2a6ec564e8441f13",
+    "official": true,
+    "vipOnly": true
 }

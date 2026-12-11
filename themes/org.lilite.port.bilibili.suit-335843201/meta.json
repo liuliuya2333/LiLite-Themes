@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335843201",
     "name": "来份乌鸦2.0雪夜陪伴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（来份乌鸦2.0雪夜陪伴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "10f93637d89da2b8c25ea3ad14fcc0cd1e2684ac5647d11665a6ce4ffb292daa",
@@ -18,5 +18,7 @@
         "dark": "#8DABEC"
     },
     "hasPreview": true,
-    "coverOf": "10f93637d89da2b8c25ea3ad14fcc0cd1e2684ac5647d11665a6ce4ffb292daa"
+    "coverOf": "10f93637d89da2b8c25ea3ad14fcc0cd1e2684ac5647d11665a6ce4ffb292daa",
+    "official": true,
+    "vipOnly": true
 }

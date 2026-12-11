@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432234001",
     "name": "飞天小女警·梦幻出击",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（飞天小女警·梦幻出击）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e337f6205e441c18ff986c8cf8774815d61fab9ea5e24f605a39d31159a13ef9",
@@ -18,5 +18,7 @@
         "dark": "#F587B2"
     },
     "hasPreview": true,
-    "coverOf": "e337f6205e441c18ff986c8cf8774815d61fab9ea5e24f605a39d31159a13ef9"
+    "coverOf": "e337f6205e441c18ff986c8cf8774815d61fab9ea5e24f605a39d31159a13ef9",
+    "official": true,
+    "vipOnly": true
 }

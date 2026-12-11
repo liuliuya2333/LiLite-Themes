@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114218-1",
     "name": "玻璃Bori",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（璃想世界主题、璃想世界点赞、璃想世界加载、璃想世界进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b4f250841aeae882f3cf20f590ef5d7163d9ef73a3cfb5a02c36571620cae4b0",
@@ -18,5 +18,7 @@
         "dark": "#8486F5"
     },
     "hasPreview": true,
-    "coverOf": "b4f250841aeae882f3cf20f590ef5d7163d9ef73a3cfb5a02c36571620cae4b0"
+    "coverOf": "b4f250841aeae882f3cf20f590ef5d7163d9ef73a3cfb5a02c36571620cae4b0",
+    "official": true,
+    "vipOnly": true
 }

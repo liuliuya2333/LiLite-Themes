@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104375-1",
     "name": "幽幽家族-出游",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（出游 主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "af9711a9e56bd4d18cf0ecdb7cec15b2092c5a0a664e81cf75b3652c2cf30553",
@@ -18,5 +18,7 @@
         "dark": "#84F5A4"
     },
     "hasPreview": true,
-    "coverOf": "af9711a9e56bd4d18cf0ecdb7cec15b2092c5a0a664e81cf75b3652c2cf30553"
+    "coverOf": "af9711a9e56bd4d18cf0ecdb7cec15b2092c5a0a664e81cf75b3652c2cf30553",
+    "official": true,
+    "vipOnly": true
 }

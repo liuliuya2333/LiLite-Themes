@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-324300701",
     "name": "古魔法猫猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（古魔法 猫咪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5fc9288ac42b631d3613f1bed2e81a849735c2d9fb4380e1ad9c425b83d4daa9",
@@ -18,5 +18,7 @@
         "dark": "#E8A592"
     },
     "hasPreview": true,
-    "coverOf": "5fc9288ac42b631d3613f1bed2e81a849735c2d9fb4380e1ad9c425b83d4daa9"
+    "coverOf": "5fc9288ac42b631d3613f1bed2e81a849735c2d9fb4380e1ad9c425b83d4daa9",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136254701",
     "name": "小熊面包房",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小熊面包房）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c9f67c0e51dba95db616c33def177f5042ad57de482d13d2ffc08e4f83235fe0",
@@ -18,5 +18,7 @@
         "dark": "#E2A297"
     },
     "hasPreview": true,
-    "coverOf": "c9f67c0e51dba95db616c33def177f5042ad57de482d13d2ffc08e4f83235fe0"
+    "coverOf": "c9f67c0e51dba95db616c33def177f5042ad57de482d13d2ffc08e4f83235fe0",
+    "official": true,
+    "vipOnly": true
 }

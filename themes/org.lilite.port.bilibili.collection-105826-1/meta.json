@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105826-1",
     "name": "萝眠相约迎新春",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日雪景、萝眠点赞、萝眠加载、萝眠进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d3fe38f72e65f16811b9f7ddf1e0c5d0f36ca8520aca4582a41184dc5d91013f",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "d3fe38f72e65f16811b9f7ddf1e0c5d0f36ca8520aca4582a41184dc5d91013f"
+    "coverOf": "d3fe38f72e65f16811b9f7ddf1e0c5d0f36ca8520aca4582a41184dc5d91013f",
+    "official": true,
+    "vipOnly": true
 }

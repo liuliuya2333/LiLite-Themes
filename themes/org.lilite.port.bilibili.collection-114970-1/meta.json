@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114970-1",
     "name": "VITALITYCS 2026蜂群集结 · VITALITY蜂群集结-进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（VITALITY CS 2026 蜂群集结进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2b0d1b83a474eb39a1653629363d2cb30ac9bdec6205ba11e8d28dccf8af497d",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T18:29:45Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

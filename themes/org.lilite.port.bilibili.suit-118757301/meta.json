@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118757301",
     "name": "一条水管猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水管猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f4037dff848d2408f92953e0a3253cefd43acac54860ebb6c41b7e8c47845527",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "f4037dff848d2408f92953e0a3253cefd43acac54860ebb6c41b7e8c47845527"
+    "coverOf": "f4037dff848d2408f92953e0a3253cefd43acac54860ebb6c41b7e8c47845527",
+    "official": true,
+    "vipOnly": true
 }

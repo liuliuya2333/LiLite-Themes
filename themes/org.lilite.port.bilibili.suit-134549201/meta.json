@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134549201",
     "name": "Hangfook小动物游园会",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Hangfook小动物游园会）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cd6c09d76d897a1b2d03ff92729c091b77daba3a4ef7be9be8d55e4df7e029ca",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "cd6c09d76d897a1b2d03ff92729c091b77daba3a4ef7be9be8d55e4df7e029ca"
+    "coverOf": "cd6c09d76d897a1b2d03ff92729c091b77daba3a4ef7be9be8d55e4df7e029ca",
+    "official": true,
+    "vipOnly": true
 }

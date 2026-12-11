@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102707-1",
     "name": "宇宙无敌美少女雫lulu",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（宇宙无敌美少女雫lulu、宇宙无敌美少女雫lulu、宇宙无敌美少女雫lulu、宇宙无敌美少女雫lulu）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "238cc8202daaec5536d1f9c75e0a6038d6943b9a9b4a8ad73144ba942d911aa6",
@@ -18,5 +18,7 @@
         "dark": "#F8AEBE"
     },
     "hasPreview": true,
-    "coverOf": "238cc8202daaec5536d1f9c75e0a6038d6943b9a9b4a8ad73144ba942d911aa6"
+    "coverOf": "238cc8202daaec5536d1f9c75e0a6038d6943b9a9b4a8ad73144ba942d911aa6",
+    "official": true,
+    "vipOnly": true
 }

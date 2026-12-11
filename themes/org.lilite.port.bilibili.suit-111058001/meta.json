@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111058001",
     "name": "狐画·水彩君奉天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狐画·君奉天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d8115179e4d2b38b4d86002c14db96a8187ef112c2996f1ded32b3069168357b",
@@ -18,5 +18,7 @@
         "dark": "#B3C5C7"
     },
     "hasPreview": true,
-    "coverOf": "d8115179e4d2b38b4d86002c14db96a8187ef112c2996f1ded32b3069168357b"
+    "coverOf": "d8115179e4d2b38b4d86002c14db96a8187ef112c2996f1ded32b3069168357b",
+    "official": true,
+    "vipOnly": true
 }

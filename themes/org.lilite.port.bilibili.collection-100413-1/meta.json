@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100413-1",
     "name": "第一序列收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（第一序列收藏集、第一序列收藏集、第一序列收藏集、第一序列收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ada80f68a66643ade72efe87185ffdb1d797309f05e1ac8b02a0141f6fcb04cb",
@@ -18,5 +18,7 @@
         "dark": "#84C4F5"
     },
     "hasPreview": true,
-    "coverOf": "ada80f68a66643ade72efe87185ffdb1d797309f05e1ac8b02a0141f6fcb04cb"
+    "coverOf": "ada80f68a66643ade72efe87185ffdb1d797309f05e1ac8b02a0141f6fcb04cb",
+    "official": true,
+    "vipOnly": true
 }

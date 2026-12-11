@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111360-1",
     "name": "心象之庭·纱依",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（心象之庭个性主题、心象之庭动态点赞、心象之庭加载动画、心象之庭进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "54ee25e0c11e0ad92755e7369db3e32f4ac9c021c7e429e45476100153e66678",
@@ -18,5 +18,7 @@
         "dark": "#84B1F5"
     },
     "hasPreview": true,
-    "coverOf": "54ee25e0c11e0ad92755e7369db3e32f4ac9c021c7e429e45476100153e66678"
+    "coverOf": "54ee25e0c11e0ad92755e7369db3e32f4ac9c021c7e429e45476100153e66678",
+    "official": true,
+    "vipOnly": true
 }

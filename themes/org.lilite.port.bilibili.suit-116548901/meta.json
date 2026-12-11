@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116548901",
     "name": "黛玉葬花",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黛玉葬花-个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d886857b10c86718d31b2579637fef3160ff0cd2cc4ec74bce85194e85e2597a",
@@ -18,5 +18,7 @@
         "dark": "#9CDEAC"
     },
     "hasPreview": true,
-    "coverOf": "d886857b10c86718d31b2579637fef3160ff0cd2cc4ec74bce85194e85e2597a"
+    "coverOf": "d886857b10c86718d31b2579637fef3160ff0cd2cc4ec74bce85194e85e2597a",
+    "official": true,
+    "vipOnly": true
 }

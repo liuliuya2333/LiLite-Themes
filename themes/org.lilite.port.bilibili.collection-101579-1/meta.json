@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101579-1",
     "name": "新世纪福音战士收藏集-校园系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（EVA校园系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5c7a756794960dfb2344246fe50e94e1111652e3be8657f164e2b2e28d737730",
@@ -18,5 +18,7 @@
         "dark": "#F58492"
     },
     "hasPreview": true,
-    "coverOf": "5c7a756794960dfb2344246fe50e94e1111652e3be8657f164e2b2e28d737730"
+    "coverOf": "5c7a756794960dfb2344246fe50e94e1111652e3be8657f164e2b2e28d737730",
+    "official": true,
+    "vipOnly": true
 }

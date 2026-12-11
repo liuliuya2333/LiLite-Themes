@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115005-1",
     "name": "一点小柿",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一点小柿 主题装扮、一点小柿 动态点赞、一点小柿 加载动画、一点小柿 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aec2df84860e948d7daaabf6d019b0442315fb28ebbc1263af2bfbfff42c7c23",
@@ -18,5 +18,7 @@
         "dark": "#E198DF"
     },
     "hasPreview": true,
-    "coverOf": "aec2df84860e948d7daaabf6d019b0442315fb28ebbc1263af2bfbfff42c7c23"
+    "coverOf": "aec2df84860e948d7daaabf6d019b0442315fb28ebbc1263af2bfbfff42c7c23",
+    "official": true,
+    "vipOnly": true
 }

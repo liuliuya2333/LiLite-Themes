@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115703301",
     "name": "鹿喵lumi-女仆小喵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（lumi女仆加载动画、lumi女仆进度条、鹿喵lumi女仆装、lumi女仆点赞动画蝴蝶结版）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dbedc64b1ebbf7cc8a89ebccae650558f7face95d24fd3c4db859771341033f7",
@@ -18,5 +18,7 @@
         "dark": "#D2A7AD"
     },
     "hasPreview": true,
-    "coverOf": "dbedc64b1ebbf7cc8a89ebccae650558f7face95d24fd3c4db859771341033f7"
+    "coverOf": "dbedc64b1ebbf7cc8a89ebccae650558f7face95d24fd3c4db859771341033f7",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-312744401",
     "name": "安吉莉卡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（安吉莉卡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "45768950d71fea97ce27f8c1ae0715de4428bcdec02b44b541677abc98eb5de1",
@@ -18,5 +18,7 @@
         "dark": "#BAADCC"
     },
     "hasPreview": true,
-    "coverOf": "45768950d71fea97ce27f8c1ae0715de4428bcdec02b44b541677abc98eb5de1"
+    "coverOf": "45768950d71fea97ce27f8c1ae0715de4428bcdec02b44b541677abc98eb5de1",
+    "official": true,
+    "vipOnly": true
 }

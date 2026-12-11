@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119369201",
     "name": "机智大灯灯",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（机智大灯灯加载动画、机智大灯灯进度条、机智大灯灯个性主题、机智大灯灯动态点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2c1e26f7b7a378c22dae7f38383fbd43def246921a3f7fab2bb25ed40c1929b6",
@@ -18,5 +18,7 @@
         "dark": "#E9919C"
     },
     "hasPreview": true,
-    "coverOf": "2c1e26f7b7a378c22dae7f38383fbd43def246921a3f7fab2bb25ed40c1929b6"
+    "coverOf": "2c1e26f7b7a378c22dae7f38383fbd43def246921a3f7fab2bb25ed40c1929b6",
+    "official": true,
+    "vipOnly": true
 }

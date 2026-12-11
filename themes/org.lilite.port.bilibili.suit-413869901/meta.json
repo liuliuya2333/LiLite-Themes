@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413869901",
     "name": "小狐做个好梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小狐做个好梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7c68bff76b5d03356861a3544396e6f53e4c8527d8cc34e5f29129b58dd05412",
@@ -18,5 +18,7 @@
         "dark": "#EBA9AA"
     },
     "hasPreview": true,
-    "coverOf": "7c68bff76b5d03356861a3544396e6f53e4c8527d8cc34e5f29129b58dd05412"
+    "coverOf": "7c68bff76b5d03356861a3544396e6f53e4c8527d8cc34e5f29129b58dd05412",
+    "official": true,
+    "vipOnly": true
 }

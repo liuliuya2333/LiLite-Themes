@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110947101",
     "name": "武林不二周刊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（武林不二周刊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3bc4bdd69c38de909408949d65226ff35dd4a72f9e78aa91e88e8ca39a77f80d",
@@ -18,5 +18,7 @@
         "dark": "#F48595"
     },
     "hasPreview": true,
-    "coverOf": "3bc4bdd69c38de909408949d65226ff35dd4a72f9e78aa91e88e8ca39a77f80d"
+    "coverOf": "3bc4bdd69c38de909408949d65226ff35dd4a72f9e78aa91e88e8ca39a77f80d",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-47755",
     "name": "pop子和pipi美",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（pop子和pipi美、pop子和pipi美）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ec14c79cad7cbadf2227d7d29306765b41a25e2dd9612434c1675a15efa84156",
@@ -18,5 +18,7 @@
         "dark": "#F59484"
     },
     "hasPreview": true,
-    "coverOf": "ec14c79cad7cbadf2227d7d29306765b41a25e2dd9612434c1675a15efa84156"
+    "coverOf": "ec14c79cad7cbadf2227d7d29306765b41a25e2dd9612434c1675a15efa84156",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222238201",
     "name": "Hangfook动物叠叠乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Hangfook动物叠叠乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "365ea5264a824fbb9658b45f155137af67dd3a5c61de992a84618b1e27417779",
@@ -18,5 +18,7 @@
         "dark": "#8BCFEF"
     },
     "hasPreview": true,
-    "coverOf": "365ea5264a824fbb9658b45f155137af67dd3a5c61de992a84618b1e27417779"
+    "coverOf": "365ea5264a824fbb9658b45f155137af67dd3a5c61de992a84618b1e27417779",
+    "official": true,
+    "vipOnly": true
 }

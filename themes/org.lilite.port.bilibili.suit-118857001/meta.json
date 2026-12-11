@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118857001",
     "name": "扑克王国物语·joker",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（扑克王国物语·joker）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "35e8bb16fa348866ee57728c8ae76627b572f7806ebc9a3a96190cc535404133",
@@ -18,5 +18,7 @@
         "dark": "#A8AED1"
     },
     "hasPreview": true,
-    "coverOf": "35e8bb16fa348866ee57728c8ae76627b572f7806ebc9a3a96190cc535404133"
+    "coverOf": "35e8bb16fa348866ee57728c8ae76627b572f7806ebc9a3a96190cc535404133",
+    "official": true,
+    "vipOnly": true
 }

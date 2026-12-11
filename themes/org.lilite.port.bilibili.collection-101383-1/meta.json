@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101383-1",
     "name": "不二却也OC收藏集 · 夜晚咖啡厅·动态主题皮肤",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不二却也OC·夜晚咖啡店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f9f99956a77ddd5731efc4f807c9eeda719eae2394927e0f83a668b1dac0c5f",
@@ -18,5 +18,7 @@
         "dark": "#DB9FB4"
     },
     "hasPreview": true,
-    "coverOf": "8f9f99956a77ddd5731efc4f807c9eeda719eae2394927e0f83a668b1dac0c5f"
+    "coverOf": "8f9f99956a77ddd5731efc4f807c9eeda719eae2394927e0f83a668b1dac0c5f",
+    "official": true,
+    "vipOnly": true
 }

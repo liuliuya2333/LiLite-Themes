@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135927901",
     "name": "哇 火蜥蜴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哇 火蜥蜴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9adae19f0332f76118fc2aa07063a087158f51e96fa5a1da317b06c7ee5e458",
@@ -18,5 +18,7 @@
         "dark": "#F3BD87"
     },
     "hasPreview": true,
-    "coverOf": "f9adae19f0332f76118fc2aa07063a087158f51e96fa5a1da317b06c7ee5e458"
+    "coverOf": "f9adae19f0332f76118fc2aa07063a087158f51e96fa5a1da317b06c7ee5e458",
+    "official": true,
+    "vipOnly": true
 }

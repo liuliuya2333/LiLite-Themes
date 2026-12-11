@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-212137601",
     "name": "水系猫耳萌妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水系猫耳萌妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "644db4c0c3ffcef35c7faab84fbb5325f11fa64222052df3976056ce2555f054",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "644db4c0c3ffcef35c7faab84fbb5325f11fa64222052df3976056ce2555f054"
+    "coverOf": "644db4c0c3ffcef35c7faab84fbb5325f11fa64222052df3976056ce2555f054",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-403645601",
     "name": "巴蜀优美文学合集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（巴蜀优美文学合集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a31dcfae5e1066717dddae21b8cbd237f2ba80e5671d3b1a30903f5b4b2824d0",
@@ -18,5 +18,7 @@
         "dark": "#E7939C"
     },
     "hasPreview": true,
-    "coverOf": "a31dcfae5e1066717dddae21b8cbd237f2ba80e5671d3b1a30903f5b4b2824d0"
+    "coverOf": "a31dcfae5e1066717dddae21b8cbd237f2ba80e5671d3b1a30903f5b4b2824d0",
+    "official": true,
+    "vipOnly": true
 }

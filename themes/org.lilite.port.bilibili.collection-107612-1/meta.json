@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107612-1",
     "name": "正经狼咖",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（正经狼咖收藏集、正经狼咖收藏集、正经狼咖收藏集、正经狼咖收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9eea5b4919efca15878b1c3682df886a94f6f9ec877eee53ee9cf4e3f548a93",
@@ -18,5 +18,7 @@
         "dark": "#F5CA84"
     },
     "hasPreview": true,
-    "coverOf": "f9eea5b4919efca15878b1c3682df886a94f6f9ec877eee53ee9cf4e3f548a93"
+    "coverOf": "f9eea5b4919efca15878b1c3682df886a94f6f9ec877eee53ee9cf4e3f548a93",
+    "official": true,
+    "vipOnly": true
 }

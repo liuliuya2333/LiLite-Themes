@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-429059501",
     "name": "咪咪猫娘.萌萌国度",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（咪咪猫娘.萌萌国度）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a47979eb78f2886123d77b1577fe1ef8bd3d7879f62e1834175fbc4937797cfa",
@@ -18,5 +18,7 @@
         "dark": "#86CBF3"
     },
     "hasPreview": true,
-    "coverOf": "a47979eb78f2886123d77b1577fe1ef8bd3d7879f62e1834175fbc4937797cfa"
+    "coverOf": "a47979eb78f2886123d77b1577fe1ef8bd3d7879f62e1834175fbc4937797cfa",
+    "official": true,
+    "vipOnly": true
 }

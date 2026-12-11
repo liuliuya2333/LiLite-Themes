@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109814-1",
     "name": "胜利女神夏日派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（胜利女神个性主题、胜利女神点赞动画、胜利女神加载动画、胜利女神进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "56bebef1cc7a01644e09f43b791fb9142913c57a6a9a8c9fdbd43140a7ba2525",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "56bebef1cc7a01644e09f43b791fb9142913c57a6a9a8c9fdbd43140a7ba2525"
+    "coverOf": "56bebef1cc7a01644e09f43b791fb9142913c57a6a9a8c9fdbd43140a7ba2525",
+    "official": true,
+    "vipOnly": true
 }

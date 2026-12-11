@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101588-1",
     "name": "犬夜叉收藏集-挚爱花语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（犬夜叉挚爱花语收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5f2c5db107dbee423dfe9338f2557950bea1d8d106b8a1b27b3fcf8645130013",
@@ -18,5 +18,7 @@
         "dark": "#F089AE"
     },
     "hasPreview": true,
-    "coverOf": "5f2c5db107dbee423dfe9338f2557950bea1d8d106b8a1b27b3fcf8645130013"
+    "coverOf": "5f2c5db107dbee423dfe9338f2557950bea1d8d106b8a1b27b3fcf8645130013",
+    "official": true,
+    "vipOnly": true
 }

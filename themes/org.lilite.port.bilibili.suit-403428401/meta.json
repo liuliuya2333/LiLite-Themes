@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-403428401",
     "name": "星耀新春",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星耀新春）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "783bae09f5d0849687bee787f8afc30c37b84ff96aee6335c03d0dbec7e7fe3c",
@@ -18,5 +18,7 @@
         "dark": "#F5CF84"
     },
     "hasPreview": true,
-    "coverOf": "783bae09f5d0849687bee787f8afc30c37b84ff96aee6335c03d0dbec7e7fe3c"
+    "coverOf": "783bae09f5d0849687bee787f8afc30c37b84ff96aee6335c03d0dbec7e7fe3c",
+    "official": true,
+    "vipOnly": true
 }

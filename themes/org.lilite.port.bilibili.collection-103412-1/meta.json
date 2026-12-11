@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103412-1",
     "name": "皮克斯大电影",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（皮克斯经典收藏集装扮、皮克斯系列主题装扮、皮克斯系列主题装扮、皮克斯经典收藏集装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1ca3b7f0d3da886e150eaa5d57d39bc828735bc9b26691224585b167880bf62e",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "1ca3b7f0d3da886e150eaa5d57d39bc828735bc9b26691224585b167880bf62e"
+    "coverOf": "1ca3b7f0d3da886e150eaa5d57d39bc828735bc9b26691224585b167880bf62e",
+    "official": true,
+    "vipOnly": true
 }

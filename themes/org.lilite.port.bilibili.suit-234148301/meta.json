@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-234148301",
     "name": "冬日青青蛇",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（青青蛇）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "95255fafb96203f01c8ccfacfa443c44e453669ef6d221f5b89e794b45eb42a1",
@@ -18,5 +18,7 @@
         "dark": "#9BDECB"
     },
     "hasPreview": true,
-    "coverOf": "95255fafb96203f01c8ccfacfa443c44e453669ef6d221f5b89e794b45eb42a1"
+    "coverOf": "95255fafb96203f01c8ccfacfa443c44e453669ef6d221f5b89e794b45eb42a1",
+    "official": true,
+    "vipOnly": true
 }

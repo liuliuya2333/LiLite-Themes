@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-66134",
     "name": "马德里竞技 勇气与真心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（马德里竞技、马德里竞技、马德里竞技、马德里竞技）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5142fc6fded11bcae86e89eefe6ad9c0a8c1464bc685fbafd8767f11da0a7a2a",
@@ -18,5 +18,7 @@
         "dark": "#95B7E5"
     },
     "hasPreview": true,
-    "coverOf": "5142fc6fded11bcae86e89eefe6ad9c0a8c1464bc685fbafd8767f11da0a7a2a"
+    "coverOf": "5142fc6fded11bcae86e89eefe6ad9c0a8c1464bc685fbafd8767f11da0a7a2a",
+    "official": true,
+    "vipOnly": true
 }

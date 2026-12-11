@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113540801",
     "name": "儿童节 夏日乐园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（儿童节 夏日乐园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3d2fcb0994f91a73522fe1c9156f17e4cf49dfdeac72f41197e28cdc1bcf48fe",
@@ -18,5 +18,7 @@
         "dark": "#E59497"
     },
     "hasPreview": true,
-    "coverOf": "3d2fcb0994f91a73522fe1c9156f17e4cf49dfdeac72f41197e28cdc1bcf48fe"
+    "coverOf": "3d2fcb0994f91a73522fe1c9156f17e4cf49dfdeac72f41197e28cdc1bcf48fe",
+    "official": true,
+    "vipOnly": true
 }

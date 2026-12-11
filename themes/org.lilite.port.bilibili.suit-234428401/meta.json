@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-234428401",
     "name": "给你一瓶魔法药水",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（给你一瓶魔法药水）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3b5c0978bc0756b4393f004a4ed73387cd4576e65a924acb3c827c03b66c137f",
@@ -18,5 +18,7 @@
         "dark": "#99BEF7"
     },
     "hasPreview": true,
-    "coverOf": "3b5c0978bc0756b4393f004a4ed73387cd4576e65a924acb3c827c03b66c137f"
+    "coverOf": "3b5c0978bc0756b4393f004a4ed73387cd4576e65a924acb3c827c03b66c137f",
+    "official": true,
+    "vipOnly": true
 }

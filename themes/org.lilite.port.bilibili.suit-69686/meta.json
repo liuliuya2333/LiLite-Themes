@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-69686",
     "name": "崩坏：星穹铁道-匹诺康尼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（崩坏星穹铁道匹诺康尼、崩坏星穹铁道匹诺康尼、崩坏星穹铁道匹诺康尼、崩坏：星穹铁道-匹诺康尼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "224736a6a533c3887d28e5eeaddfb8658ea6f514ceb5e9344bee54053c7af9b0",
@@ -18,5 +18,7 @@
         "dark": "#F5EF84"
     },
     "hasPreview": true,
-    "coverOf": "224736a6a533c3887d28e5eeaddfb8658ea6f514ceb5e9344bee54053c7af9b0"
+    "coverOf": "224736a6a533c3887d28e5eeaddfb8658ea6f514ceb5e9344bee54053c7af9b0",
+    "official": true,
+    "vipOnly": true
 }

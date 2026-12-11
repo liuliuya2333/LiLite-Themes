@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107197-1",
     "name": "衣娅·四季流转集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（衣娅四季动态、衣娅比心点赞动画、衣娅打哈欠加载动画、衣娅四季流转进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c8f015dccff8727327d85c6a6f9349bea8bd54b2e93a6a299714355c5b38757d",
@@ -18,5 +18,7 @@
         "dark": "#F386BB"
     },
     "hasPreview": true,
-    "coverOf": "c8f015dccff8727327d85c6a6f9349bea8bd54b2e93a6a299714355c5b38757d"
+    "coverOf": "c8f015dccff8727327d85c6a6f9349bea8bd54b2e93a6a299714355c5b38757d",
+    "official": true,
+    "vipOnly": true
 }

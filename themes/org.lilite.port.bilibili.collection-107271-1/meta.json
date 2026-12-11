@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107271-1",
     "name": "BanG Dream! Pastel＊Palettes",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Pastel Palettes 个性主题、Pastel Palettes动态点赞、Pastel Palettes 加载动画、Pastel Palettes 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f8b7195b3c404a0fc4218c5903b016817257ff1e78677c31557da3fa3b983f13",
@@ -18,5 +18,7 @@
         "dark": "#90D4E9"
     },
     "hasPreview": true,
-    "coverOf": "f8b7195b3c404a0fc4218c5903b016817257ff1e78677c31557da3fa3b983f13"
+    "coverOf": "f8b7195b3c404a0fc4218c5903b016817257ff1e78677c31557da3fa3b983f13",
+    "official": true,
+    "vipOnly": true
 }

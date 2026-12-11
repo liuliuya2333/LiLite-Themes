@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114229501",
     "name": "阿鲨爱洗澡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（阿鲨爱洗澡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3cf82d106c22bdf6fadbcf9c2d87d79b269cdf87e10d92adb6f3e6f4ad12162f",
@@ -18,5 +18,7 @@
         "dark": "#ED8CBF"
     },
     "hasPreview": true,
-    "coverOf": "3cf82d106c22bdf6fadbcf9c2d87d79b269cdf87e10d92adb6f3e6f4ad12162f"
+    "coverOf": "3cf82d106c22bdf6fadbcf9c2d87d79b269cdf87e10d92adb6f3e6f4ad12162f",
+    "official": true,
+    "vipOnly": true
 }

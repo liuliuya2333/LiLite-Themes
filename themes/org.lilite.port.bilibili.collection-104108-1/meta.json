@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104108-1",
     "name": "WBG·2024LPL出征收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（WBG2024出征个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d189492c71750b8ef7291d7dd434f3ceb2b37d6934e27baf9a2a9c601febcbeb",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "d189492c71750b8ef7291d7dd434f3ceb2b37d6934e27baf9a2a9c601febcbeb"
+    "coverOf": "d189492c71750b8ef7291d7dd434f3ceb2b37d6934e27baf9a2a9c601febcbeb",
+    "official": true,
+    "vipOnly": true
 }

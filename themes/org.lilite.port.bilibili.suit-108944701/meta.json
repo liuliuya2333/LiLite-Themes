@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108944701",
     "name": "花雨春绘·春日限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花雨春绘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0419a8c8d5e81d888d1e6e228eb5b8da9c57bcf5e46bc7dd5e218a66f0ae956f",
@@ -18,5 +18,7 @@
         "dark": "#E991B5"
     },
     "hasPreview": true,
-    "coverOf": "0419a8c8d5e81d888d1e6e228eb5b8da9c57bcf5e46bc7dd5e218a66f0ae956f"
+    "coverOf": "0419a8c8d5e81d888d1e6e228eb5b8da9c57bcf5e46bc7dd5e218a66f0ae956f",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109880-1",
     "name": "奇思妙想喜羊羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奇思妙想喜羊羊、喜羊羊与灰太狼收藏集2、喜羊羊与灰太狼收藏集2、喜羊羊与灰太狼收藏集2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "774ac620466ccd48001c701ae6807abbb4aad1cb4ce39e3a568ebe9e797d340e",
@@ -18,5 +18,7 @@
         "dark": "#F5C784"
     },
     "hasPreview": true,
-    "coverOf": "774ac620466ccd48001c701ae6807abbb4aad1cb4ce39e3a568ebe9e797d340e"
+    "coverOf": "774ac620466ccd48001c701ae6807abbb4aad1cb4ce39e3a568ebe9e797d340e",
+    "official": true,
+    "vipOnly": true
 }

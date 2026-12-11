@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-131141901",
     "name": "冬日小海獭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日小海獭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "36cb9ce83f3f3bc302b23ccf7e78c14c83ea6dff5a163a6d8c4f3bb68b5cd9ab",
@@ -18,5 +18,7 @@
         "dark": "#84BCF5"
     },
     "hasPreview": true,
-    "coverOf": "36cb9ce83f3f3bc302b23ccf7e78c14c83ea6dff5a163a6d8c4f3bb68b5cd9ab"
+    "coverOf": "36cb9ce83f3f3bc302b23ccf7e78c14c83ea6dff5a163a6d8c4f3bb68b5cd9ab",
+    "official": true,
+    "vipOnly": true
 }

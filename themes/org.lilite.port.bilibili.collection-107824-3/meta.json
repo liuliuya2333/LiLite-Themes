@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107824-3",
     "name": "栞栞Shiori·夏日海獭 · 夏日海獭·动态点赞",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（栞栞收藏集点赞动画）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "351820caf8bbe3e5e81caa9e1704a2f48588a57c453f2fcee9687f1edafb7b55",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T21:35:49Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40013",
     "name": "小鲨鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小鲨鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "feeb39037e30046c55274265b7730aaf59feaf9e4f2f27089267ef93c688e243",
@@ -18,5 +18,7 @@
         "dark": "#DA9FA0"
     },
     "hasPreview": true,
-    "coverOf": "feeb39037e30046c55274265b7730aaf59feaf9e4f2f27089267ef93c688e243"
+    "coverOf": "feeb39037e30046c55274265b7730aaf59feaf9e4f2f27089267ef93c688e243",
+    "official": true,
+    "vipOnly": true
 }

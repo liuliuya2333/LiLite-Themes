@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105606-1",
     "name": "蔚蓝档案2025收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蔚蓝档案动态、蔚蓝档案点赞、蔚蓝档案加载、蔚蓝档案进度）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "40384411f9d2ca30cfcbd8b8c98ad7795c2f30c8d884f3b90318bb3eecbe7db9",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "40384411f9d2ca30cfcbd8b8c98ad7795c2f30c8d884f3b90318bb3eecbe7db9"
+    "coverOf": "40384411f9d2ca30cfcbd8b8c98ad7795c2f30c8d884f3b90318bb3eecbe7db9",
+    "official": true,
+    "vipOnly": true
 }

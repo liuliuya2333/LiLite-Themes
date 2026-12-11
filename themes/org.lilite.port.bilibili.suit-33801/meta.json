@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-33801",
     "name": "月隐空夜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月隐空夜、月隐空夜、月隐空夜、月隐空夜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5f29c372c1c93376e3b10aef568927a340df0f6f5de7e468a4d84573eaa135c1",
@@ -18,5 +18,7 @@
         "dark": "#F5E184"
     },
     "hasPreview": true,
-    "coverOf": "5f29c372c1c93376e3b10aef568927a340df0f6f5de7e468a4d84573eaa135c1"
+    "coverOf": "5f29c372c1c93376e3b10aef568927a340df0f6f5de7e468a4d84573eaa135c1",
+    "official": true,
+    "vipOnly": true
 }

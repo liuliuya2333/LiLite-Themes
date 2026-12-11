@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115260-1",
     "name": "航海王收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（航海王个性主题、航海王动态点赞、航海王加载动画、航海王进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6024c6156479a92866e18e1efbd809ff293eb90b5a493f0bd6f2ac2768c036fc",
@@ -18,5 +18,7 @@
         "dark": "#8487F5"
     },
     "hasPreview": true,
-    "coverOf": "6024c6156479a92866e18e1efbd809ff293eb90b5a493f0bd6f2ac2768c036fc"
+    "coverOf": "6024c6156479a92866e18e1efbd809ff293eb90b5a493f0bd6f2ac2768c036fc",
+    "official": true,
+    "vipOnly": true
 }

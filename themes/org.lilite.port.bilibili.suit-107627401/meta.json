@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107627401",
     "name": "三剑士",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（三剑士）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a25d108960ec461a076da3fcda2a55da46ac0b1b7a6e7f50df1ce2e1ee6cd6dd",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "a25d108960ec461a076da3fcda2a55da46ac0b1b7a6e7f50df1ce2e1ee6cd6dd"
+    "coverOf": "a25d108960ec461a076da3fcda2a55da46ac0b1b7a6e7f50df1ce2e1ee6cd6dd",
+    "official": true,
+    "vipOnly": true
 }

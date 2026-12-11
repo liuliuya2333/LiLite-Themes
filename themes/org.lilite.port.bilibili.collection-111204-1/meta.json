@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111204-1",
     "name": "遥山药药",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（遥山药药 动态主题、遥山药药 动态点赞、遥山药药 加载动画、遥山药药 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fcee1c6af3440daa90a247275d2890ca712b1bf78027dafc5121537d680440ef",
@@ -18,5 +18,7 @@
         "dark": "#F5D784"
     },
     "hasPreview": true,
-    "coverOf": "fcee1c6af3440daa90a247275d2890ca712b1bf78027dafc5121537d680440ef"
+    "coverOf": "fcee1c6af3440daa90a247275d2890ca712b1bf78027dafc5121537d680440ef",
+    "official": true,
+    "vipOnly": true
 }

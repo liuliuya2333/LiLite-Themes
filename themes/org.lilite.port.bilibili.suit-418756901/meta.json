@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-418756901",
     "name": "云宫龙梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（仲月宫铃、仲月宫铃、仲月宫铃、仲月宫铃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5c562732674529e2372db00994ca9e678277ea4dde2429120e854daea2857662",
@@ -18,5 +18,7 @@
         "dark": "#A0C5D9"
     },
     "hasPreview": true,
-    "coverOf": "5c562732674529e2372db00994ca9e678277ea4dde2429120e854daea2857662"
+    "coverOf": "5c562732674529e2372db00994ca9e678277ea4dde2429120e854daea2857662",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302030501",
     "name": "海豹良小宝Friends围炉煮茶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海豹良小宝Friends围炉煮茶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a870cd747feb3eb5f350a1a7889a698472cb3ea0a676fb64d772c8001da4ee40",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "a870cd747feb3eb5f350a1a7889a698472cb3ea0a676fb64d772c8001da4ee40"
+    "coverOf": "a870cd747feb3eb5f350a1a7889a698472cb3ea0a676fb64d772c8001da4ee40",
+    "official": true,
+    "vipOnly": true
 }

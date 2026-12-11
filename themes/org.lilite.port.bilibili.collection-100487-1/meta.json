@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100487-1",
     "name": "纯白和弦收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纯白和弦、纯白和弦、纯白和弦、纯白和弦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5181a7d3ea4f90c69c03831b721c2a6c45fae7cabed1769d0a24fde130097bd4",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "5181a7d3ea4f90c69c03831b721c2a6c45fae7cabed1769d0a24fde130097bd4"
+    "coverOf": "5181a7d3ea4f90c69c03831b721c2a6c45fae7cabed1769d0a24fde130097bd4",
+    "official": true,
+    "vipOnly": true
 }

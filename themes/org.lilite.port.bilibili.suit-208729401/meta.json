@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208729401",
     "name": "小丑标牌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小丑标牌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "938da1a7a1ced715d6c018f665efc1b0bd8a2b84fa3ecf6505664afa78edb4bd",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "938da1a7a1ced715d6c018f665efc1b0bd8a2b84fa3ecf6505664afa78edb4bd"
+    "coverOf": "938da1a7a1ced715d6c018f665efc1b0bd8a2b84fa3ecf6505664afa78edb4bd",
+    "official": true,
+    "vipOnly": true
 }

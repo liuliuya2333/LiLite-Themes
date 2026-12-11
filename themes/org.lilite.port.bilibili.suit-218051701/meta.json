@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-218051701",
     "name": "兔兔包食物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔包食物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c543ffb28bf40d8e33c2c8eb71bf7a2ffb1bab6b10376ff47ec46afdac5a3a9f",
@@ -18,5 +18,7 @@
         "dark": "#F5BB84"
     },
     "hasPreview": true,
-    "coverOf": "c543ffb28bf40d8e33c2c8eb71bf7a2ffb1bab6b10376ff47ec46afdac5a3a9f"
+    "coverOf": "c543ffb28bf40d8e33c2c8eb71bf7a2ffb1bab6b10376ff47ec46afdac5a3a9f",
+    "official": true,
+    "vipOnly": true
 }

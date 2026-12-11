@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113570-1",
     "name": "争洛阳",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（争洛阳个性装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5cce5f28d59403e29cc794f77c6ccb8b08858fc438e56a4cf4d35c5fca6668da",
@@ -18,5 +18,7 @@
         "dark": "#F5EF84"
     },
     "hasPreview": true,
-    "coverOf": "5cce5f28d59403e29cc794f77c6ccb8b08858fc438e56a4cf4d35c5fca6668da"
+    "coverOf": "5cce5f28d59403e29cc794f77c6ccb8b08858fc438e56a4cf4d35c5fca6668da",
+    "official": true,
+    "vipOnly": true
 }

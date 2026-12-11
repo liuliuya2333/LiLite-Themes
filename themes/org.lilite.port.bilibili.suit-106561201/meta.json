@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106561201",
     "name": "妙蛙理子白色情人节限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（妙蛙理子个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "793a6d88caa3da29ab32955e1fe18961f5211ec4c23f59001f8ccba55047b5dc",
@@ -18,5 +18,7 @@
         "dark": "#F48585"
     },
     "hasPreview": true,
-    "coverOf": "793a6d88caa3da29ab32955e1fe18961f5211ec4c23f59001f8ccba55047b5dc"
+    "coverOf": "793a6d88caa3da29ab32955e1fe18961f5211ec4c23f59001f8ccba55047b5dc",
+    "official": true,
+    "vipOnly": true
 }

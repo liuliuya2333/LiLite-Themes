@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109896-1",
     "name": "罗塞菈Rosella·菈菈land",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（罗塞菈个性主题、罗塞菈点赞、罗塞菈加载、罗塞菈进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9169376baa02e51ecf73a847c960041bab119b097f9bcd81ce27aaeb0524c044",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "9169376baa02e51ecf73a847c960041bab119b097f9bcd81ce27aaeb0524c044"
+    "coverOf": "9169376baa02e51ecf73a847c960041bab119b097f9bcd81ce27aaeb0524c044",
+    "official": true,
+    "vipOnly": true
 }

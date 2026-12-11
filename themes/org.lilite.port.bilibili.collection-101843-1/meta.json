@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101843-1",
     "name": "雪柔个人收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柔情蜜意·个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9314ecde66c2415e27b61c39ae428bca9f9f3c37625760c94bd64f4caa9399c4",
@@ -18,5 +18,7 @@
         "dark": "#F584CF"
     },
     "hasPreview": true,
-    "coverOf": "9314ecde66c2415e27b61c39ae428bca9f9f3c37625760c94bd64f4caa9399c4"
+    "coverOf": "9314ecde66c2415e27b61c39ae428bca9f9f3c37625760c94bd64f4caa9399c4",
+    "official": true,
+    "vipOnly": true
 }

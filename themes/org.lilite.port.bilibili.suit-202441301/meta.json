@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202441301",
     "name": "就是要睡觉啊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（就是要睡觉啊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4b41ce91aea4d0f2bbc0efa551ccd483ad1b36d05a43aefddc9f250c13921e58",
@@ -18,5 +18,7 @@
         "dark": "#F4C485"
     },
     "hasPreview": true,
-    "coverOf": "4b41ce91aea4d0f2bbc0efa551ccd483ad1b36d05a43aefddc9f250c13921e58"
+    "coverOf": "4b41ce91aea4d0f2bbc0efa551ccd483ad1b36d05a43aefddc9f250c13921e58",
+    "official": true,
+    "vipOnly": true
 }

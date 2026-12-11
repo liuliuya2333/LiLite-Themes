@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-331150701",
     "name": "喵桑 审美积累",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喵桑 审美积累）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9b79b153750ab1d8c5683dd69dada0670370c80c2fce974d94e9f2c1ee5023ea",
@@ -18,5 +18,7 @@
         "dark": "#FDE5E5"
     },
     "hasPreview": true,
-    "coverOf": "9b79b153750ab1d8c5683dd69dada0670370c80c2fce974d94e9f2c1ee5023ea"
+    "coverOf": "9b79b153750ab1d8c5683dd69dada0670370c80c2fce974d94e9f2c1ee5023ea",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-409353201",
     "name": "油亮小海豹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（油亮小海豹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9cc0395ca04ddf220a3b6aaba3790f4766870f87783624d053644895712b83fe",
@@ -18,5 +18,7 @@
         "dark": "#86DAF4"
     },
     "hasPreview": true,
-    "coverOf": "9cc0395ca04ddf220a3b6aaba3790f4766870f87783624d053644895712b83fe"
+    "coverOf": "9cc0395ca04ddf220a3b6aaba3790f4766870f87783624d053644895712b83fe",
+    "official": true,
+    "vipOnly": true
 }

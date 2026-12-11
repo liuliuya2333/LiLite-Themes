@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211741201",
     "name": "你是哪种Bee",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（你是哪种Bee）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f68062689f664b8dafb7cce5162341de4d6c63e8510f08d021cd119e7487b912",
@@ -18,5 +18,7 @@
         "dark": "#F5B984"
     },
     "hasPreview": true,
-    "coverOf": "f68062689f664b8dafb7cce5162341de4d6c63e8510f08d021cd119e7487b912"
+    "coverOf": "f68062689f664b8dafb7cce5162341de4d6c63e8510f08d021cd119e7487b912",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301735501",
     "name": "爱意冻结",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱意冻结）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7dd60ec1c1ee1bd0a0d69b1a6b6b7147a812a39e7fff2afb7da04c9f0bf55b6b",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "7dd60ec1c1ee1bd0a0d69b1a6b6b7147a812a39e7fff2afb7da04c9f0bf55b6b"
+    "coverOf": "7dd60ec1c1ee1bd0a0d69b1a6b6b7147a812a39e7fff2afb7da04c9f0bf55b6b",
+    "official": true,
+    "vipOnly": true
 }

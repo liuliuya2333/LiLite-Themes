@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106213-1",
     "name": "星瞳·灿如繁星收藏集-倾“星”纪元",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（倾星纪元、倾星纪元、倾星纪元、倾星纪元）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4685e98ea10e8ea3cbea141b1f5ec6f1ce758703737f51eb54e0db46f2df8a4c",
@@ -18,5 +18,7 @@
         "dark": "#A984F5"
     },
     "hasPreview": true,
-    "coverOf": "4685e98ea10e8ea3cbea141b1f5ec6f1ce758703737f51eb54e0db46f2df8a4c"
+    "coverOf": "4685e98ea10e8ea3cbea141b1f5ec6f1ce758703737f51eb54e0db46f2df8a4c",
+    "official": true,
+    "vipOnly": true
 }

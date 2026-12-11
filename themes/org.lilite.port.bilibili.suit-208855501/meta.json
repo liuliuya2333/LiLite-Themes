@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208855501",
     "name": "6699愚人节古风限定",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（6699愚人节古风限定）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "706d29ada158627a9722809b4c02a4b7a5051cc739aca1067bfe06badda9e108",
@@ -18,5 +18,7 @@
         "dark": "#84F5B7"
     },
     "hasPreview": true,
-    "coverOf": "706d29ada158627a9722809b4c02a4b7a5051cc739aca1067bfe06badda9e108"
+    "coverOf": "706d29ada158627a9722809b4c02a4b7a5051cc739aca1067bfe06badda9e108",
+    "official": true,
+    "vipOnly": true
 }

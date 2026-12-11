@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108095-1",
     "name": "40原·黄豆粉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（40原·黄豆粉 个性主题、40原·黄豆粉点赞、40原·黄豆粉加载、40原·黄豆粉进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e75114d40e977761f1fc2a55ad98512daf0ad6d32d462da5a643ba3490c54181",
@@ -18,5 +18,7 @@
         "dark": "#8684F5"
     },
     "hasPreview": true,
-    "coverOf": "e75114d40e977761f1fc2a55ad98512daf0ad6d32d462da5a643ba3490c54181"
+    "coverOf": "e75114d40e977761f1fc2a55ad98512daf0ad6d32d462da5a643ba3490c54181",
+    "official": true,
+    "vipOnly": true
 }

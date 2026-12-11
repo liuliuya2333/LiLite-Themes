@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102721-1",
     "name": "衣娅收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（衣娅星座收藏集-动态个性装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bb2a0153798b6ec6c74d8418bd2bc12ca8db3e795e68cefe8748e707fceee7e8",
@@ -18,5 +18,7 @@
         "dark": "#DC9DBD"
     },
     "hasPreview": true,
-    "coverOf": "bb2a0153798b6ec6c74d8418bd2bc12ca8db3e795e68cefe8748e707fceee7e8"
+    "coverOf": "bb2a0153798b6ec6c74d8418bd2bc12ca8db3e795e68cefe8748e707fceee7e8",
+    "official": true,
+    "vipOnly": true
 }

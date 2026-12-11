@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114375-1",
     "name": "穗月拾光",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（穗月拾光、穗月拾光、穗月拾光、穗月拾光）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "549f5c049a166576b7bc81bcef0f0b87e90b349f993e3f761fe4df9043b0774c",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "549f5c049a166576b7bc81bcef0f0b87e90b349f993e3f761fe4df9043b0774c"
+    "coverOf": "549f5c049a166576b7bc81bcef0f0b87e90b349f993e3f761fe4df9043b0774c",
+    "official": true,
+    "vipOnly": true
 }

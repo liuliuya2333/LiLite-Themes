@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-279-1",
     "name": "2024拜年纪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2024拜年纪、2024拜年纪、2024拜年纪、2024拜年纪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f590fa752d3404354de2b4f14c10e57042f62eebfd08bbff81d177cb595cae98",
@@ -18,5 +18,7 @@
         "dark": "#D6F588"
     },
     "hasPreview": true,
-    "coverOf": "f590fa752d3404354de2b4f14c10e57042f62eebfd08bbff81d177cb595cae98"
+    "coverOf": "f590fa752d3404354de2b4f14c10e57042f62eebfd08bbff81d177cb595cae98",
+    "official": true,
+    "vipOnly": true
 }

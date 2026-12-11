@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-419045501",
     "name": "汐玥酱的登月漫想",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月球小猫、月球进度条、九课宇航员、包子点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a072c5e36c3a3bdda4f66df28d6cdc87f3548a9f39396a8753320cae876fecc4",
@@ -18,5 +18,7 @@
         "dark": "#F5DB84"
     },
     "hasPreview": true,
-    "coverOf": "a072c5e36c3a3bdda4f66df28d6cdc87f3548a9f39396a8753320cae876fecc4"
+    "coverOf": "a072c5e36c3a3bdda4f66df28d6cdc87f3548a9f39396a8753320cae876fecc4",
+    "official": true,
+    "vipOnly": true
 }

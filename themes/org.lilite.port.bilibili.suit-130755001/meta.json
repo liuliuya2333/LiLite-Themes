@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130755001",
     "name": "厚米吗喽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吗喽俱乐部）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d2dae4d67bde1cd09f8339c31f9a1074951c75f1d65e6c9224515fa551ba54a2",
@@ -18,5 +18,7 @@
         "dark": "#F189B6"
     },
     "hasPreview": true,
-    "coverOf": "d2dae4d67bde1cd09f8339c31f9a1074951c75f1d65e6c9224515fa551ba54a2"
+    "coverOf": "d2dae4d67bde1cd09f8339c31f9a1074951c75f1d65e6c9224515fa551ba54a2",
+    "official": true,
+    "vipOnly": true
 }

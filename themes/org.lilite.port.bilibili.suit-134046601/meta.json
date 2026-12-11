@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-134046601",
     "name": "卖崽蛙蛙萌萌哒",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卖崽蛙蛙萌萌哒）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f5af9356233da004c9fd2a3e2afffcf68db49c729102d00315cb2de56c5f9f9a",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "f5af9356233da004c9fd2a3e2afffcf68db49c729102d00315cb2de56c5f9f9a"
+    "coverOf": "f5af9356233da004c9fd2a3e2afffcf68db49c729102d00315cb2de56c5f9f9a",
+    "official": true,
+    "vipOnly": true
 }

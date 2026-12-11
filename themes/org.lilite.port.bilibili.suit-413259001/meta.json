@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413259001",
     "name": "美代M1yo",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（美代加载中、美代加载、美代日常、美代点赞中）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f510289f629abc6792bfdde32ea6fe2d9a1da051808bb9461180469a2484ae9b",
@@ -18,5 +18,7 @@
         "dark": "#A8BAD2"
     },
     "hasPreview": true,
-    "coverOf": "f510289f629abc6792bfdde32ea6fe2d9a1da051808bb9461180469a2484ae9b"
+    "coverOf": "f510289f629abc6792bfdde32ea6fe2d9a1da051808bb9461180469a2484ae9b",
+    "official": true,
+    "vipOnly": true
 }

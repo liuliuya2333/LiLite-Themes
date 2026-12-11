@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-226447601",
     "name": "上菜版猫meme",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（上菜版猫meme）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ec47e1982c08e569b4ed2d141b83f69d9d7fdea7de4b0d57991deb4311c87a31",
@@ -18,5 +18,7 @@
         "dark": "#ED8CA7"
     },
     "hasPreview": true,
-    "coverOf": "ec47e1982c08e569b4ed2d141b83f69d9d7fdea7de4b0d57991deb4311c87a31"
+    "coverOf": "ec47e1982c08e569b4ed2d141b83f69d9d7fdea7de4b0d57991deb4311c87a31",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106000-1",
     "name": "菊花花收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（菊花花·专属个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ee93aed7f24fa5a93705f77655849956c3f64d08d363f03d0b860ba9efcb3b93",
@@ -18,5 +18,7 @@
         "dark": "#AFAACF"
     },
     "hasPreview": true,
-    "coverOf": "ee93aed7f24fa5a93705f77655849956c3f64d08d363f03d0b860ba9efcb3b93"
+    "coverOf": "ee93aed7f24fa5a93705f77655849956c3f64d08d363f03d0b860ba9efcb3b93",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113617-1",
     "name": "爪子drumdoll-BML2026",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（波光拾音个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "049821c198eb06f1342997b8a36d5170f8a7ca7635a5d75443e3b7043e9d7c0d",
@@ -18,5 +18,7 @@
         "dark": "#E198A4"
     },
     "hasPreview": true,
-    "coverOf": "049821c198eb06f1342997b8a36d5170f8a7ca7635a5d75443e3b7043e9d7c0d"
+    "coverOf": "049821c198eb06f1342997b8a36d5170f8a7ca7635a5d75443e3b7043e9d7c0d",
+    "official": true,
+    "vipOnly": true
 }

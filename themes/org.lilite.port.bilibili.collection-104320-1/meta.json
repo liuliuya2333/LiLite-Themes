@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104320-1",
     "name": "别当欧尼酱了！收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（别当欧尼酱了主题、别当欧尼酱了点赞动画、别当欧尼酱了加载动画、别当欧尼酱了进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "582fd509ead97c979fc8de79da7c9adf0ad2c0863fc2b3513e2df6248e956060",
@@ -18,5 +18,7 @@
         "dark": "#E297C0"
     },
     "hasPreview": true,
-    "coverOf": "582fd509ead97c979fc8de79da7c9adf0ad2c0863fc2b3513e2df6248e956060"
+    "coverOf": "582fd509ead97c979fc8de79da7c9adf0ad2c0863fc2b3513e2df6248e956060",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-218049901",
     "name": "小熊猫UU",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小熊猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c36e2020e1f8c1b7a8ad5388591f429007c696582aa8c49fc2866ea32125ee76",
@@ -18,5 +18,7 @@
         "dark": "#D0AAAA"
     },
     "hasPreview": true,
-    "coverOf": "c36e2020e1f8c1b7a8ad5388591f429007c696582aa8c49fc2866ea32125ee76"
+    "coverOf": "c36e2020e1f8c1b7a8ad5388591f429007c696582aa8c49fc2866ea32125ee76",
+    "official": true,
+    "vipOnly": true
 }

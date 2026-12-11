@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103796-1",
     "name": "《间谍过家家 代号：白》",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（电影间谍过家家、电影间谍过家家、电影间谍过家家、电影间谍过家家）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "09421b58159d3668fc4954d46514eb25f7ad09d854eb09354b2e393f6405cf16",
@@ -18,5 +18,7 @@
         "dark": "#F3F796"
     },
     "hasPreview": true,
-    "coverOf": "09421b58159d3668fc4954d46514eb25f7ad09d854eb09354b2e393f6405cf16"
+    "coverOf": "09421b58159d3668fc4954d46514eb25f7ad09d854eb09354b2e393f6405cf16",
+    "official": true,
+    "vipOnly": true
 }

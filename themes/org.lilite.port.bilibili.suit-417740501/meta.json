@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417740501",
     "name": "猫狗快乐派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫狗快乐派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e21532870bbb349bfd1da033bf0540f44a5a48b76fe6a97edcdb8fcbd0dc8972",
@@ -18,5 +18,7 @@
         "dark": "#84CDF5"
     },
     "hasPreview": true,
-    "coverOf": "e21532870bbb349bfd1da033bf0540f44a5a48b76fe6a97edcdb8fcbd0dc8972"
+    "coverOf": "e21532870bbb349bfd1da033bf0540f44a5a48b76fe6a97edcdb8fcbd0dc8972",
+    "official": true,
+    "vipOnly": true
 }

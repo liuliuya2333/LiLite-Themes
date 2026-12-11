@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-234045601",
     "name": "漫天飞雪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（漫天飞雪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c49ab0c793ef2d67ccd9c3733b696db8acca57d6fdb42884c1e82f57bc1e9738",
@@ -18,5 +18,7 @@
         "dark": "#89C1F1"
     },
     "hasPreview": true,
-    "coverOf": "c49ab0c793ef2d67ccd9c3733b696db8acca57d6fdb42884c1e82f57bc1e9738"
+    "coverOf": "c49ab0c793ef2d67ccd9c3733b696db8acca57d6fdb42884c1e82f57bc1e9738",
+    "official": true,
+    "vipOnly": true
 }

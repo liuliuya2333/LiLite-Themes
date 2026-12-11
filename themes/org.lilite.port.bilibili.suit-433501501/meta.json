@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-433501501",
     "name": "蓝虎皮鹦鹉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（蓝虎皮鹦鹉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8cda2725eadda8916fe4fba6ad2985a717d020179de2d1eb8ab3fa2e3cc6f0dd",
@@ -18,5 +18,7 @@
         "dark": "#F2FEFE"
     },
     "hasPreview": true,
-    "coverOf": "8cda2725eadda8916fe4fba6ad2985a717d020179de2d1eb8ab3fa2e3cc6f0dd"
+    "coverOf": "8cda2725eadda8916fe4fba6ad2985a717d020179de2d1eb8ab3fa2e3cc6f0dd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-205135201",
     "name": "小粉龙冲锋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小粉龙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8e4716dac483f236192fdd4da0c0a386a6e3c360aa1d820fd63599f16e7ba3dd",
@@ -18,5 +18,7 @@
         "dark": "#F584D5"
     },
     "hasPreview": true,
-    "coverOf": "8e4716dac483f236192fdd4da0c0a386a6e3c360aa1d820fd63599f16e7ba3dd"
+    "coverOf": "8e4716dac483f236192fdd4da0c0a386a6e3c360aa1d820fd63599f16e7ba3dd",
+    "official": true,
+    "vipOnly": true
 }

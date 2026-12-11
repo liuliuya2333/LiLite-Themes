@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100790-1",
     "name": "心斋桥OCUTO收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Ocuto·元气日记、心斋桥Ocuto·元气日记、心斋桥Ocuto·元气日记、心斋桥Ocuto·元气日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4164b29e0a26fa04af32fa848dbd547e6de037b561ee9d095c35980ccea02292",
@@ -18,5 +18,7 @@
         "dark": "#8EF584"
     },
     "hasPreview": true,
-    "coverOf": "4164b29e0a26fa04af32fa848dbd547e6de037b561ee9d095c35980ccea02292"
+    "coverOf": "4164b29e0a26fa04af32fa848dbd547e6de037b561ee9d095c35980ccea02292",
+    "official": true,
+    "vipOnly": true
 }

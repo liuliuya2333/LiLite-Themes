@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-227727801",
     "name": "小念熙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（念熙阿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0d017f374ebacf153c66d85db2f63f07949a42b72968f61b238fa67d9a5402a3",
@@ -18,5 +18,7 @@
         "dark": "#B58CED"
     },
     "hasPreview": true,
-    "coverOf": "0d017f374ebacf153c66d85db2f63f07949a42b72968f61b238fa67d9a5402a3"
+    "coverOf": "0d017f374ebacf153c66d85db2f63f07949a42b72968f61b238fa67d9a5402a3",
+    "official": true,
+    "vipOnly": true
 }

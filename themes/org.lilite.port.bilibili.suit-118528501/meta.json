@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118528501",
     "name": "水水水獭仔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水水水獭仔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "83a03493397810b4df81eb02ae7311b991142404ec4a2f8c2b5c9a47258ac2ac",
@@ -18,5 +18,7 @@
         "dark": "#E1F584"
     },
     "hasPreview": true,
-    "coverOf": "83a03493397810b4df81eb02ae7311b991142404ec4a2f8c2b5c9a47258ac2ac"
+    "coverOf": "83a03493397810b4df81eb02ae7311b991142404ec4a2f8c2b5c9a47258ac2ac",
+    "official": true,
+    "vipOnly": true
 }

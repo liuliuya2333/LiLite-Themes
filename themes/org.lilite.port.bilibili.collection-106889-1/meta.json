@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106889-1",
     "name": "桔桔塔罗牌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（桔桔塔罗牌、桔桔塔罗牌、桔桔塔罗牌、桔桔塔罗牌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "63b4827c394d3e1170cc51b708cd025d8fe103138c6dee7a8f5073048a9f06c0",
@@ -18,5 +18,7 @@
         "dark": "#F5A084"
     },
     "hasPreview": true,
-    "coverOf": "63b4827c394d3e1170cc51b708cd025d8fe103138c6dee7a8f5073048a9f06c0"
+    "coverOf": "63b4827c394d3e1170cc51b708cd025d8fe103138c6dee7a8f5073048a9f06c0",
+    "official": true,
+    "vipOnly": true
 }

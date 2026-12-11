@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415234901",
     "name": "贩剑小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（贩剑小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f204f19e8e6070baf952a45c4a0f403a1d739c963925aba06a7dc7799e29588f",
@@ -18,5 +18,7 @@
         "dark": "#E8B491"
     },
     "hasPreview": true,
-    "coverOf": "f204f19e8e6070baf952a45c4a0f403a1d739c963925aba06a7dc7799e29588f"
+    "coverOf": "f204f19e8e6070baf952a45c4a0f403a1d739c963925aba06a7dc7799e29588f",
+    "official": true,
+    "vipOnly": true
 }

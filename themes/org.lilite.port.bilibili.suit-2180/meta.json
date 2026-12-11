@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2180",
     "name": "言和7th生日纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（言和7th生日纪念、言和7th生日纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c7dc9b0baed5485274d91f3c0e942702467e3a95e9a303a4b16efa54f1ce616a",
@@ -18,5 +18,7 @@
         "dark": "#9ADFD9"
     },
     "hasPreview": true,
-    "coverOf": "c7dc9b0baed5485274d91f3c0e942702467e3a95e9a303a4b16efa54f1ce616a"
+    "coverOf": "c7dc9b0baed5485274d91f3c0e942702467e3a95e9a303a4b16efa54f1ce616a",
+    "official": true,
+    "vipOnly": true
 }

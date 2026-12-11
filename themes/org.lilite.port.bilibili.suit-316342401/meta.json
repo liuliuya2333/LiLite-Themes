@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-316342401",
     "name": "小狗柑柑·星星的梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小狗柑柑·星星的梦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0eb33bd52f3e19ddb0cc083367936c7b66a000fe16d3871ecda476e4e93baed4",
@@ -18,5 +18,7 @@
         "dark": "#D8B7A2"
     },
     "hasPreview": true,
-    "coverOf": "0eb33bd52f3e19ddb0cc083367936c7b66a000fe16d3871ecda476e4e93baed4"
+    "coverOf": "0eb33bd52f3e19ddb0cc083367936c7b66a000fe16d3871ecda476e4e93baed4",
+    "official": true,
+    "vipOnly": true
 }

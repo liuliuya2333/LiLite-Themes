@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113527-1",
     "name": "Riko呆呆·夏日蜜语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日蜜语个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "564d66ed7a4aa721e372a0db8a0036ff6051625c2d1fddba60d00642865781cf",
@@ -18,5 +18,7 @@
         "dark": "#CB84F5"
     },
     "hasPreview": true,
-    "coverOf": "564d66ed7a4aa721e372a0db8a0036ff6051625c2d1fddba60d00642865781cf"
+    "coverOf": "564d66ed7a4aa721e372a0db8a0036ff6051625c2d1fddba60d00642865781cf",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-404234601",
     "name": "鸽们儿来了",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鸽们儿来了）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5735b7ca7648cf83b381cf16e56a63c4b743c9c28848c0964d3577ecf59b5033",
@@ -18,5 +18,7 @@
         "dark": "#AFCACA"
     },
     "hasPreview": true,
-    "coverOf": "5735b7ca7648cf83b381cf16e56a63c4b743c9c28848c0964d3577ecf59b5033"
+    "coverOf": "5735b7ca7648cf83b381cf16e56a63c4b743c9c28848c0964d3577ecf59b5033",
+    "official": true,
+    "vipOnly": true
 }

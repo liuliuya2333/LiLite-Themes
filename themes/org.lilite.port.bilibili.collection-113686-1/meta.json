@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113686-1",
     "name": "二阶堂真红",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（二阶堂真红个性主题、二阶堂真红动态点赞、二阶堂真红加载动画、二阶堂真红进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c68ca045691cdee4af54942c5438f27876a7b584ddeeeb8b876fdb10b8576605",
@@ -18,5 +18,7 @@
         "dark": "#8FBAEB"
     },
     "hasPreview": true,
-    "coverOf": "c68ca045691cdee4af54942c5438f27876a7b584ddeeeb8b876fdb10b8576605"
+    "coverOf": "c68ca045691cdee4af54942c5438f27876a7b584ddeeeb8b876fdb10b8576605",
+    "official": true,
+    "vipOnly": true
 }

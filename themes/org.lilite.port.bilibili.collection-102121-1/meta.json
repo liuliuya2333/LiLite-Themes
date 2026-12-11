@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102121-1",
     "name": "米哦收藏集-12星座祝福-米哦·12星座回响",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（米哦12星座回响、米哦12星座回响、米哦12星座回响、米哦12星座回响）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8d060561daf40541c0ea3966088f591ebe595019c519e147a437c096ecb7c65b",
@@ -18,5 +18,7 @@
         "dark": "#F5EC84"
     },
     "hasPreview": true,
-    "coverOf": "8d060561daf40541c0ea3966088f591ebe595019c519e147a437c096ecb7c65b"
+    "coverOf": "8d060561daf40541c0ea3966088f591ebe595019c519e147a437c096ecb7c65b",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115727501",
     "name": "粉豚豚初夏之浪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（粉粉豚）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a7b8f8a89b6ffce6ec878af93c628d09b70806ede25467dd5323a522e4117641",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "a7b8f8a89b6ffce6ec878af93c628d09b70806ede25467dd5323a522e4117641"
+    "coverOf": "a7b8f8a89b6ffce6ec878af93c628d09b70806ede25467dd5323a522e4117641",
+    "official": true,
+    "vipOnly": true
 }

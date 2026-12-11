@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-430248101",
     "name": "兔有所操",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔有所操）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1595d584bada7d8276a759eeeb99563e12ef70f9b316df269826f73a5a8ce66",
@@ -18,5 +18,7 @@
         "dark": "#F5F5F5"
     },
     "hasPreview": true,
-    "coverOf": "d1595d584bada7d8276a759eeeb99563e12ef70f9b316df269826f73a5a8ce66"
+    "coverOf": "d1595d584bada7d8276a759eeeb99563e12ef70f9b316df269826f73a5a8ce66",
+    "official": true,
+    "vipOnly": true
 }

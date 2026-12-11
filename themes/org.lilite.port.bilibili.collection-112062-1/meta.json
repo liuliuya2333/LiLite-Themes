@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112062-1",
     "name": "紗耶_sayako·纱海寻心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（紗耶·sayako、紗耶·sayako、紗耶·sayako、紗耶·sayako）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8a9df7e19be7ae079a45c7c9a440af01ff9a15807d51f7348924c4055202a4a6",
@@ -18,5 +18,7 @@
         "dark": "#84F5F4"
     },
     "hasPreview": true,
-    "coverOf": "8a9df7e19be7ae079a45c7c9a440af01ff9a15807d51f7348924c4055202a4a6"
+    "coverOf": "8a9df7e19be7ae079a45c7c9a440af01ff9a15807d51f7348924c4055202a4a6",
+    "official": true,
+    "vipOnly": true
 }

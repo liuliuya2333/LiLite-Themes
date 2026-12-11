@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-301442901",
     "name": "啃一口面包基",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（啃一口面包基）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "24d88d4b9a6442e6d4fa86d2230ee12fe541b294d67cc6a656d6d5cb4dd39420",
@@ -18,5 +18,7 @@
         "dark": "#EFBE8B"
     },
     "hasPreview": true,
-    "coverOf": "24d88d4b9a6442e6d4fa86d2230ee12fe541b294d67cc6a656d6d5cb4dd39420"
+    "coverOf": "24d88d4b9a6442e6d4fa86d2230ee12fe541b294d67cc6a656d6d5cb4dd39420",
+    "official": true,
+    "vipOnly": true
 }

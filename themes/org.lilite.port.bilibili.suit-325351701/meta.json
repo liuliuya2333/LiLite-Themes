@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-325351701",
     "name": "好多鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（好多鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "62bd7f08843be0518de4373834e9c8ea34b69dc37b09c6cb249b87b0c7f2507a",
@@ -18,5 +18,7 @@
         "dark": "#A9BAD1"
     },
     "hasPreview": true,
-    "coverOf": "62bd7f08843be0518de4373834e9c8ea34b69dc37b09c6cb249b87b0c7f2507a"
+    "coverOf": "62bd7f08843be0518de4373834e9c8ea34b69dc37b09c6cb249b87b0c7f2507a",
+    "official": true,
+    "vipOnly": true
 }

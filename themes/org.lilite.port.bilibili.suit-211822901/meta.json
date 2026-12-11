@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211822901",
     "name": "铃当Reito · 二周年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（铃当Reito · 二周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ebe3606d4102ebd4eb21825b7456b0379ab6ed6ee59f6ca5b5af72c3cbbf28e",
@@ -18,5 +18,7 @@
         "dark": "#F5CA84"
     },
     "hasPreview": true,
-    "coverOf": "3ebe3606d4102ebd4eb21825b7456b0379ab6ed6ee59f6ca5b5af72c3cbbf28e"
+    "coverOf": "3ebe3606d4102ebd4eb21825b7456b0379ab6ed6ee59f6ca5b5af72c3cbbf28e",
+    "official": true,
+    "vipOnly": true
 }

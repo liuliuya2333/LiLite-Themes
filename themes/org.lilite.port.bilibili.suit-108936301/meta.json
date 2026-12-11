@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108936301",
     "name": "猫耳攻势",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫耳攻势）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "851e5fba5d4f115f131008c6274b09acd563474b6c47f963f52f2a9d9e342e61",
@@ -18,5 +18,7 @@
         "dark": "#DB9EBA"
     },
     "hasPreview": true,
-    "coverOf": "851e5fba5d4f115f131008c6274b09acd563474b6c47f963f52f2a9d9e342e61"
+    "coverOf": "851e5fba5d4f115f131008c6274b09acd563474b6c47f963f52f2a9d9e342e61",
+    "official": true,
+    "vipOnly": true
 }

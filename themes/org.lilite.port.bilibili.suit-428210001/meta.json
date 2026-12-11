@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-428210001",
     "name": "秋一焰·共赏山色",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋一焰·共赏山色）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "370b7cc6b557c165e20992f4393924605c63ccd8a248c4c1c02b5f23d31475fc",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "370b7cc6b557c165e20992f4393924605c63ccd8a248c4c1c02b5f23d31475fc"
+    "coverOf": "370b7cc6b557c165e20992f4393924605c63ccd8a248c4c1c02b5f23d31475fc",
+    "official": true,
+    "vipOnly": true
 }

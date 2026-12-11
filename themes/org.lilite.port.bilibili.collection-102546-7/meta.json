@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102546-7",
     "name": "兔眠可可收藏集 · 夏色恋忆动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏色恋忆动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c2a4bb3720ec28674bd92df008eec0ba2b3d6a0e76a68fbb17b85074bb4fb432",
@@ -18,5 +18,7 @@
         "dark": "#99C3E1"
     },
     "hasPreview": true,
-    "coverOf": "c2a4bb3720ec28674bd92df008eec0ba2b3d6a0e76a68fbb17b85074bb4fb432"
+    "coverOf": "c2a4bb3720ec28674bd92df008eec0ba2b3d6a0e76a68fbb17b85074bb4fb432",
+    "official": true,
+    "vipOnly": true
 }

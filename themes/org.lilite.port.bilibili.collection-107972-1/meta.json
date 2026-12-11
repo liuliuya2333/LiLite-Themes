@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107972-1",
     "name": "BanG Dream! Afterglow",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Afterglow、Afterglow、Afterglow、Afterglow）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1314b4d6a06c61e8151ffb08606831775a51ccc2c451fb2890e8eb6b5e4828e6",
@@ -18,5 +18,7 @@
         "dark": "#F5B984"
     },
     "hasPreview": true,
-    "coverOf": "1314b4d6a06c61e8151ffb08606831775a51ccc2c451fb2890e8eb6b5e4828e6"
+    "coverOf": "1314b4d6a06c61e8151ffb08606831775a51ccc2c451fb2890e8eb6b5e4828e6",
+    "official": true,
+    "vipOnly": true
 }

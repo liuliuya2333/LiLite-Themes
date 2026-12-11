@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113652601",
     "name": "木偶歌剧院",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（木偶歌剧院）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "61c2b89a157b966d9f704b5cbb60b7ca5bd2b80ee1849808f76611511de2ce34",
@@ -18,5 +18,7 @@
         "dark": "#F6CF8F"
     },
     "hasPreview": true,
-    "coverOf": "61c2b89a157b966d9f704b5cbb60b7ca5bd2b80ee1849808f76611511de2ce34"
+    "coverOf": "61c2b89a157b966d9f704b5cbb60b7ca5bd2b80ee1849808f76611511de2ce34",
+    "official": true,
+    "vipOnly": true
 }

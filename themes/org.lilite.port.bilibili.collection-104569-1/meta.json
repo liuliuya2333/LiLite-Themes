@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104569-1",
     "name": "名乃_NAN0·电子宠物",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（电子宠物收藏集主题、电子宠物_点赞、电子宠物_加载、电子宠物_进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "235db7ac951ec9a92185dc9574c7140271c8ff99ed239dee48d6e352673f7d2e",
@@ -18,5 +18,7 @@
         "dark": "#F7DBA0"
     },
     "hasPreview": true,
-    "coverOf": "235db7ac951ec9a92185dc9574c7140271c8ff99ed239dee48d6e352673f7d2e"
+    "coverOf": "235db7ac951ec9a92185dc9574c7140271c8ff99ed239dee48d6e352673f7d2e",
+    "official": true,
+    "vipOnly": true
 }

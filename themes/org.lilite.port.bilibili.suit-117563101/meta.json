@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-117563101",
     "name": "中式早餐店",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中式早餐店）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "06a8435f8e934b31e9da0015717aa12d46a86b1932dc9f513005e936f63d9bbb",
@@ -18,5 +18,7 @@
         "dark": "#F6D295"
     },
     "hasPreview": true,
-    "coverOf": "06a8435f8e934b31e9da0015717aa12d46a86b1932dc9f513005e936f63d9bbb"
+    "coverOf": "06a8435f8e934b31e9da0015717aa12d46a86b1932dc9f513005e936f63d9bbb",
+    "official": true,
+    "vipOnly": true
 }

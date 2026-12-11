@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211660301",
     "name": "冬日魔女·九色鹿",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日恋歌、冬日魔女·九色鹿、九色鹿、冬日恋歌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f45fb6680d778c3661cf0923097feb2e8611c03cec5334108976380fd3c0302e",
@@ -18,5 +18,7 @@
         "dark": "#9EC2DC"
     },
     "hasPreview": true,
-    "coverOf": "f45fb6680d778c3661cf0923097feb2e8611c03cec5334108976380fd3c0302e"
+    "coverOf": "f45fb6680d778c3661cf0923097feb2e8611c03cec5334108976380fd3c0302e",
+    "official": true,
+    "vipOnly": true
 }

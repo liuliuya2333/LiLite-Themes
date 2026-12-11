@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-35906",
     "name": "向晚个性装扮2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（向晚个性装扮2.0、向晚个性装扮2.0、向晚个性装扮 2.0、向晚个性装扮2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "484621b2163c362bf7724bc2be927928dbbea793319c2dfbd59d73fce0413b4d",
@@ -18,5 +18,7 @@
         "dark": "#F59184"
     },
     "hasPreview": true,
-    "coverOf": "484621b2163c362bf7724bc2be927928dbbea793319c2dfbd59d73fce0413b4d"
+    "coverOf": "484621b2163c362bf7724bc2be927928dbbea793319c2dfbd59d73fce0413b4d",
+    "official": true,
+    "vipOnly": true
 }

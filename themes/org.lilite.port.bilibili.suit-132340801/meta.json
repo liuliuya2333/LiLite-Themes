@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-132340801",
     "name": "小fa朵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（fa）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cd4b903b57ffca10b5e13e014626a794791fe6de94c3ec8dbe43d738ba35d72c",
@@ -18,5 +18,7 @@
         "dark": "#B0CBAF"
     },
     "hasPreview": true,
-    "coverOf": "cd4b903b57ffca10b5e13e014626a794791fe6de94c3ec8dbe43d738ba35d72c"
+    "coverOf": "cd4b903b57ffca10b5e13e014626a794791fe6de94c3ec8dbe43d738ba35d72c",
+    "official": true,
+    "vipOnly": true
 }

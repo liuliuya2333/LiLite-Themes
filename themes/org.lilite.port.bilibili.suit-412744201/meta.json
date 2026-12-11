@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-412744201",
     "name": "猫猫樱花漂流记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫猫樱花漂流记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1324b7eb8ddd12e001fb1d814a313c7b10fa73c8667e14a2e7e3ca406dfe77b0",
@@ -18,5 +18,7 @@
         "dark": "#EA8FBD"
     },
     "hasPreview": true,
-    "coverOf": "1324b7eb8ddd12e001fb1d814a313c7b10fa73c8667e14a2e7e3ca406dfe77b0"
+    "coverOf": "1324b7eb8ddd12e001fb1d814a313c7b10fa73c8667e14a2e7e3ca406dfe77b0",
+    "official": true,
+    "vipOnly": true
 }

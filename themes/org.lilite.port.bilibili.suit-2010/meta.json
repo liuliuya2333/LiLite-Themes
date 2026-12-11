@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-2010",
     "name": "明日方舟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（明日方舟、明日方舟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b6335d3a9446b2671abb9985c7a1da9573931ad316f7f93608e3894215e6711a",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "b6335d3a9446b2671abb9985c7a1da9573931ad316f7f93608e3894215e6711a"
+    "coverOf": "b6335d3a9446b2671abb9985c7a1da9573931ad316f7f93608e3894215e6711a",
+    "official": true,
+    "vipOnly": true
 }

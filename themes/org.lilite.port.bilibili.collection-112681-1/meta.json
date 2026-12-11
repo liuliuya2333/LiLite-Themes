@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112681-1",
     "name": "砂纸大魔王",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（砂纸大魔王待夹小猫、砂纸大魔王动态点赞、砂纸大魔王加载动画、砂纸大魔王进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "971aabb4283cdacbdd3026ea838447d65d8609e06cfd4d4014697d205dee7ddb",
@@ -18,5 +18,7 @@
         "dark": "#D0A9A9"
     },
     "hasPreview": true,
-    "coverOf": "971aabb4283cdacbdd3026ea838447d65d8609e06cfd4d4014697d205dee7ddb"
+    "coverOf": "971aabb4283cdacbdd3026ea838447d65d8609e06cfd4d4014697d205dee7ddb",
+    "official": true,
+    "vipOnly": true
 }

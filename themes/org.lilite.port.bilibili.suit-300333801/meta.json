@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-300333801",
     "name": "卡皮巴拉下雪啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡皮巴拉下雪啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fa0d55f1b3c49db2301d7f5a7fb72b46d5d1cec424e6c73894e1fd8394de5b2e",
@@ -18,5 +18,7 @@
         "dark": "#97CEE3"
     },
     "hasPreview": true,
-    "coverOf": "fa0d55f1b3c49db2301d7f5a7fb72b46d5d1cec424e6c73894e1fd8394de5b2e"
+    "coverOf": "fa0d55f1b3c49db2301d7f5a7fb72b46d5d1cec424e6c73894e1fd8394de5b2e",
+    "official": true,
+    "vipOnly": true
 }

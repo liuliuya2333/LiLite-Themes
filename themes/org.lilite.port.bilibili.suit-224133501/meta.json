@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224133501",
     "name": "专属执事小黄豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（专属执事小黄豆）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5bd0e10dedbb1bdd78eb9559622768766b9b71801871d60c802d84d5c144d6c2",
@@ -18,5 +18,7 @@
         "dark": "#F68AAD"
     },
     "hasPreview": true,
-    "coverOf": "5bd0e10dedbb1bdd78eb9559622768766b9b71801871d60c802d84d5c144d6c2"
+    "coverOf": "5bd0e10dedbb1bdd78eb9559622768766b9b71801871d60c802d84d5c144d6c2",
+    "official": true,
+    "vipOnly": true
 }

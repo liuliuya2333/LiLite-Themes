@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102733-2",
     "name": "一点荧惑收藏集 · 一点荧惑-动态主题等套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一点荧惑收藏集荧荧之光主题、狐狐摸头杀、狐萝卜、狐狐之火可以燎原）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4df1cb7bdfd8f3ebeb7a10c4ea16d2283959c4f2b38f62f33c1486bcd34dc081",
@@ -18,5 +18,7 @@
         "dark": "#D7A2B0"
     },
     "hasPreview": true,
-    "coverOf": "4df1cb7bdfd8f3ebeb7a10c4ea16d2283959c4f2b38f62f33c1486bcd34dc081"
+    "coverOf": "4df1cb7bdfd8f3ebeb7a10c4ea16d2283959c4f2b38f62f33c1486bcd34dc081",
+    "official": true,
+    "vipOnly": true
 }

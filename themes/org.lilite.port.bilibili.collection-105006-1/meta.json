@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105006-1",
     "name": "村村宇宙·小猫女仆降临-有猫日常故事画集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（有猫日常·出行主题、小猫女仆点赞、小猫女仆加载、小猫女仆进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "524b50b18990420555b347216b172cd92d5552dd992f2012e67b89babf171ea2",
@@ -18,5 +18,7 @@
         "dark": "#BCBDBD"
     },
     "hasPreview": true,
-    "coverOf": "524b50b18990420555b347216b172cd92d5552dd992f2012e67b89babf171ea2"
+    "coverOf": "524b50b18990420555b347216b172cd92d5552dd992f2012e67b89babf171ea2",
+    "official": true,
+    "vipOnly": true
 }

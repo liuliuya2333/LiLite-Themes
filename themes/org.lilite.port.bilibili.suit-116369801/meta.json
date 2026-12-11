@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116369801",
     "name": "开心鸭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（开心鸭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "398bac9ef8cedd722aca9f44cbc82d3d77fc587819d523f55e80da7fa1526183",
@@ -18,5 +18,7 @@
         "dark": "#ABD1A9"
     },
     "hasPreview": true,
-    "coverOf": "398bac9ef8cedd722aca9f44cbc82d3d77fc587819d523f55e80da7fa1526183"
+    "coverOf": "398bac9ef8cedd722aca9f44cbc82d3d77fc587819d523f55e80da7fa1526183",
+    "official": true,
+    "vipOnly": true
 }

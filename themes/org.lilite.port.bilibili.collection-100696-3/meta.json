@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100696-3",
     "name": "奇点时代收藏集-恋爱周年 · 动态点赞·白鸥",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奇点时代·白鸥）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ea95273ea1352b0b9d1e1cdcc27805ca94b77defcfcb613a1edc69012f29215c",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:21:19Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

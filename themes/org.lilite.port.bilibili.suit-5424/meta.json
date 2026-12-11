@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5424",
     "name": "BW2021",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BW2021、BW2021）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6e162321d6751a70212c60f2e4ce70d80ecd6ef325cdd761aab6f0ed49fa3694",
@@ -18,5 +18,7 @@
         "dark": "#EBF584"
     },
     "hasPreview": true,
-    "coverOf": "6e162321d6751a70212c60f2e4ce70d80ecd6ef325cdd761aab6f0ed49fa3694"
+    "coverOf": "6e162321d6751a70212c60f2e4ce70d80ecd6ef325cdd761aab6f0ed49fa3694",
+    "official": true,
+    "vipOnly": true
 }

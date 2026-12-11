@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100595-1",
     "name": "大橙橙橙子收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大橙子主题、大橙子点赞、大橙子加载动画、大橙子进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "538ba96ac20ea8e23b2eaa175a1401b26201c197e888931199b5db5dd61c5c7a",
@@ -18,5 +18,7 @@
         "dark": "#D9B5A0"
     },
     "hasPreview": true,
-    "coverOf": "538ba96ac20ea8e23b2eaa175a1401b26201c197e888931199b5db5dd61c5c7a"
+    "coverOf": "538ba96ac20ea8e23b2eaa175a1401b26201c197e888931199b5db5dd61c5c7a",
+    "official": true,
+    "vipOnly": true
 }

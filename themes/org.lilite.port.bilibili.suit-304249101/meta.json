@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-304249101",
     "name": "猫猫列车",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫猫列车）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "555de6ea0eac22a18f95560a6786e05d721e3ec193f0334f9f844654a85e5bd1",
@@ -18,5 +18,7 @@
         "dark": "#D4B2A5"
     },
     "hasPreview": true,
-    "coverOf": "555de6ea0eac22a18f95560a6786e05d721e3ec193f0334f9f844654a85e5bd1"
+    "coverOf": "555de6ea0eac22a18f95560a6786e05d721e3ec193f0334f9f844654a85e5bd1",
+    "official": true,
+    "vipOnly": true
 }

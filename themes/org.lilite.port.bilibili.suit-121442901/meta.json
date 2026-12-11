@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-121442901",
     "name": "番茄tomato",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（番茄tomato）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f922b9b428461c163a20dac90661130399ab886e02daade5404e822a09a9ed5d",
@@ -18,5 +18,7 @@
         "dark": "#E8B891"
     },
     "hasPreview": true,
-    "coverOf": "f922b9b428461c163a20dac90661130399ab886e02daade5404e822a09a9ed5d"
+    "coverOf": "f922b9b428461c163a20dac90661130399ab886e02daade5404e822a09a9ed5d",
+    "official": true,
+    "vipOnly": true
 }

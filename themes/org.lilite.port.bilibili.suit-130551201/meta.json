@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130551201",
     "name": "您的余额不足啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（救济箱1）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7414caa364142b9ebd141a9bab23077888b091292c5861870050e0ebe03d2d78",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "7414caa364142b9ebd141a9bab23077888b091292c5861870050e0ebe03d2d78"
+    "coverOf": "7414caa364142b9ebd141a9bab23077888b091292c5861870050e0ebe03d2d78",
+    "official": true,
+    "vipOnly": true
 }

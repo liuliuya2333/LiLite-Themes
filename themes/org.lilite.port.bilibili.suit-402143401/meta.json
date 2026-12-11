@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-402143401",
     "name": "涟洢Lianyi",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（涟洢Lianyi、涟洢Lianyi、涟洢Lianyi、涟洢Lianyi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "58718e0882eaa113db054ca190acab56cdb3c79d6ee2b3d50c2dbe6e73d0297c",
@@ -18,5 +18,7 @@
         "dark": "#A3BDD6"
     },
     "hasPreview": true,
-    "coverOf": "58718e0882eaa113db054ca190acab56cdb3c79d6ee2b3d50c2dbe6e73d0297c"
+    "coverOf": "58718e0882eaa113db054ca190acab56cdb3c79d6ee2b3d50c2dbe6e73d0297c",
+    "official": true,
+    "vipOnly": true
 }

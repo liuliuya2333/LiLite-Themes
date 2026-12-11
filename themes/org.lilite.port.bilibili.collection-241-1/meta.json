@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-241-1",
     "name": "美月もも收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（美月个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "06bdc835c25c25fcb64f54b0e5121b698197c3404742862751d3dd73d1f01364",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "06bdc835c25c25fcb64f54b0e5121b698197c3404742862751d3dd73d1f01364"
+    "coverOf": "06bdc835c25c25fcb64f54b0e5121b698197c3404742862751d3dd73d1f01364",
+    "official": true,
+    "vipOnly": true
 }

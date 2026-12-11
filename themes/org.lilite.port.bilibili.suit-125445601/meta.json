@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-125445601",
     "name": "吃汤圆鸭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吃汤圆鸭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d7e95d72a17325ea260a3e87bf720106e88b36d11727d63c24a3799312f4ca58",
@@ -18,5 +18,7 @@
         "dark": "#F5C784"
     },
     "hasPreview": true,
-    "coverOf": "d7e95d72a17325ea260a3e87bf720106e88b36d11727d63c24a3799312f4ca58"
+    "coverOf": "d7e95d72a17325ea260a3e87bf720106e88b36d11727d63c24a3799312f4ca58",
+    "official": true,
+    "vipOnly": true
 }

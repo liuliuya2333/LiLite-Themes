@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106097-1",
     "name": "花园Serena收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Serena猫色橘华、Serena猫色橘华、Serena猫色橘华、Serena猫色橘华）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8b731a186e83f27a06e24a5e98922ffcc081f14592de03087e36d22d3119b09c",
@@ -18,5 +18,7 @@
         "dark": "#FDF4EA"
     },
     "hasPreview": true,
-    "coverOf": "8b731a186e83f27a06e24a5e98922ffcc081f14592de03087e36d22d3119b09c"
+    "coverOf": "8b731a186e83f27a06e24a5e98922ffcc081f14592de03087e36d22d3119b09c",
+    "official": true,
+    "vipOnly": true
 }

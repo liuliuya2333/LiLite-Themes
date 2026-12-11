@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106240-1",
     "name": "猫耳FM",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（猫耳大头喵主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d61518d9b6670c816a98081eaabc8bef3b7108867a01a87767f2ef2942f196f2",
@@ -18,5 +18,7 @@
         "dark": "#84D2F5"
     },
     "hasPreview": true,
-    "coverOf": "d61518d9b6670c816a98081eaabc8bef3b7108867a01a87767f2ef2942f196f2"
+    "coverOf": "d61518d9b6670c816a98081eaabc8bef3b7108867a01a87767f2ef2942f196f2",
+    "official": true,
+    "vipOnly": true
 }

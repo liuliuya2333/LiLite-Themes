@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-319655501",
     "name": "甜甜卡皮巴拉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜甜卡皮巴拉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "637334c858866be47130b9f5a5312fa627805112c7e0b0fd8a4c9ea73b9081bf",
@@ -18,5 +18,7 @@
         "dark": "#DDC89D"
     },
     "hasPreview": true,
-    "coverOf": "637334c858866be47130b9f5a5312fa627805112c7e0b0fd8a4c9ea73b9081bf"
+    "coverOf": "637334c858866be47130b9f5a5312fa627805112c7e0b0fd8a4c9ea73b9081bf",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-302104401",
     "name": "卡皮巴拉新年快乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卡皮巴拉新年快乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0c9be8d6c6f0068b36dc7f16c2441fd09582cd7d60fbe9502b8c8c7719e1ca7a",
@@ -18,5 +18,7 @@
         "dark": "#F6ED8C"
     },
     "hasPreview": true,
-    "coverOf": "0c9be8d6c6f0068b36dc7f16c2441fd09582cd7d60fbe9502b8c8c7719e1ca7a"
+    "coverOf": "0c9be8d6c6f0068b36dc7f16c2441fd09582cd7d60fbe9502b8c8c7719e1ca7a",
+    "official": true,
+    "vipOnly": true
 }

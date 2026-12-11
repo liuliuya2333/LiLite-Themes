@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111586-1",
     "name": "-小鱼饼owo-",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小鱼饼主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "24b0386f00e8ba97b06d5eee570d3d5583807a52d6fbf1c90ae39f16a447e097",
@@ -18,5 +18,7 @@
         "dark": "#D3D1D6"
     },
     "hasPreview": true,
-    "coverOf": "24b0386f00e8ba97b06d5eee570d3d5583807a52d6fbf1c90ae39f16a447e097"
+    "coverOf": "24b0386f00e8ba97b06d5eee570d3d5583807a52d6fbf1c90ae39f16a447e097",
+    "official": true,
+    "vipOnly": true
 }

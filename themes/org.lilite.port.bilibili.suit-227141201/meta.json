@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-227141201",
     "name": "秋冬懒羊羊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋冬懒羊羊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "028fd988463b082648858a18652d395f0ce001f32bb77bc06ec53eb600415a47",
@@ -18,5 +18,7 @@
         "dark": "#F5C784"
     },
     "hasPreview": true,
-    "coverOf": "028fd988463b082648858a18652d395f0ce001f32bb77bc06ec53eb600415a47"
+    "coverOf": "028fd988463b082648858a18652d395f0ce001f32bb77bc06ec53eb600415a47",
+    "official": true,
+    "vipOnly": true
 }

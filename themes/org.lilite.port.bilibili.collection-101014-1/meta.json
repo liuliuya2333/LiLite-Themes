@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101014-1",
     "name": "卢塔斐雅Lutafia收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卢塔斐雅Lutafia收藏集、卢塔斐雅Lutafia收藏集、卢塔斐雅Lutafia收藏集、卢塔斐雅Lutafia收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ad7a1a9132f3375609e1f3b8868a7784355f4f23bcd12a081023f84a2c6abc08",
@@ -18,5 +18,7 @@
         "dark": "#97CEE3"
     },
     "hasPreview": true,
-    "coverOf": "ad7a1a9132f3375609e1f3b8868a7784355f4f23bcd12a081023f84a2c6abc08"
+    "coverOf": "ad7a1a9132f3375609e1f3b8868a7784355f4f23bcd12a081023f84a2c6abc08",
+    "official": true,
+    "vipOnly": true
 }

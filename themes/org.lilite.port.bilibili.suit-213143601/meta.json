@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213143601",
     "name": "Hangfook探险记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Hangfook探险记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a2b4cac6773b57dd131f6d7ffe2a847d810ddfcfbebdd1f6e35b2c2d839a2a3b",
@@ -18,5 +18,7 @@
         "dark": "#B9E2F9"
     },
     "hasPreview": true,
-    "coverOf": "a2b4cac6773b57dd131f6d7ffe2a847d810ddfcfbebdd1f6e35b2c2d839a2a3b"
+    "coverOf": "a2b4cac6773b57dd131f6d7ffe2a847d810ddfcfbebdd1f6e35b2c2d839a2a3b",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-119131201",
     "name": "秦国小卖部",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秦国小卖部、秦国小卖部、秦国小卖部-2、秦国小卖部）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d3433a7dba8e33fa3c944b7fdc84d82e30404e429a57e7d95947d0e790837160",
@@ -18,5 +18,7 @@
         "dark": "#E892A2"
     },
     "hasPreview": true,
-    "coverOf": "d3433a7dba8e33fa3c944b7fdc84d82e30404e429a57e7d95947d0e790837160"
+    "coverOf": "d3433a7dba8e33fa3c944b7fdc84d82e30404e429a57e7d95947d0e790837160",
+    "official": true,
+    "vipOnly": true
 }

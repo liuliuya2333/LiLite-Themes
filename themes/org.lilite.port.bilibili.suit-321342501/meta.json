@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-321342501",
     "name": "Hangfook超蓝色幸运",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Hangfook超蓝色幸运）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "507454ee7fff4ea2dae55e9f18ece071734782381944d6076d92207ba2825bd9",
@@ -18,5 +18,7 @@
         "dark": "#F7E99D"
     },
     "hasPreview": true,
-    "coverOf": "507454ee7fff4ea2dae55e9f18ece071734782381944d6076d92207ba2825bd9"
+    "coverOf": "507454ee7fff4ea2dae55e9f18ece071734782381944d6076d92207ba2825bd9",
+    "official": true,
+    "vipOnly": true
 }

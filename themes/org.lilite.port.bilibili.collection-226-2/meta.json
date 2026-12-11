@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-226-2",
     "name": "小林家的龙女仆S收藏集-不可思议的龙 · 小林家的龙女仆S个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小林家的龙女仆S）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8cd0a092cb25b4801ed3e5737eb47fbd74d5dbf67d53d9a23da6233e78a11df2",
@@ -18,5 +18,7 @@
         "dark": "#F584BC"
     },
     "hasPreview": true,
-    "coverOf": "8cd0a092cb25b4801ed3e5737eb47fbd74d5dbf67d53d9a23da6233e78a11df2"
+    "coverOf": "8cd0a092cb25b4801ed3e5737eb47fbd74d5dbf67d53d9a23da6233e78a11df2",
+    "official": true,
+    "vipOnly": true
 }

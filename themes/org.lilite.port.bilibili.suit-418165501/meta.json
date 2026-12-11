@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-418165501",
     "name": "沢沛sawapei首套装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（沢沛sawapei加载动画、沢沛sawapei、沢沛装扮ui、沢沛sawapei）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6ba8fca32d42d6ef74a2a3464065839bc449b755c1d5a6f1300a01ef4b0953b2",
@@ -18,5 +18,7 @@
         "dark": "#C7B3BC"
     },
     "hasPreview": true,
-    "coverOf": "6ba8fca32d42d6ef74a2a3464065839bc449b755c1d5a6f1300a01ef4b0953b2"
+    "coverOf": "6ba8fca32d42d6ef74a2a3464065839bc449b755c1d5a6f1300a01ef4b0953b2",
+    "official": true,
+    "vipOnly": true
 }

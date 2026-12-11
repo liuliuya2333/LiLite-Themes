@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114338-1",
     "name": "机动战士高达 闪光的哈萨维",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（机动战士高达 闪光的哈萨维、闪光的哈萨维动态点赞、闪光的哈萨维加载动画、HATHAWAY进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e7c97d7b6e0403f2d56158f4787b602ddd1d9f79a63736630931ff5be67ab869",
@@ -18,5 +18,7 @@
         "dark": "#888FF1"
     },
     "hasPreview": true,
-    "coverOf": "e7c97d7b6e0403f2d56158f4787b602ddd1d9f79a63736630931ff5be67ab869"
+    "coverOf": "e7c97d7b6e0403f2d56158f4787b602ddd1d9f79a63736630931ff5be67ab869",
+    "official": true,
+    "vipOnly": true
 }

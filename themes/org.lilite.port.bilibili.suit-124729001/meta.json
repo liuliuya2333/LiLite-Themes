@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124729001",
     "name": "网红卖崽蛙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卖崽网红蛙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5695a31ce2c7b69f8f74d3f063420848f54e1c8b034e1d05592180c062e859bf",
@@ -18,5 +18,7 @@
         "dark": "#93E7CB"
     },
     "hasPreview": true,
-    "coverOf": "5695a31ce2c7b69f8f74d3f063420848f54e1c8b034e1d05592180c062e859bf"
+    "coverOf": "5695a31ce2c7b69f8f74d3f063420848f54e1c8b034e1d05592180c062e859bf",
+    "official": true,
+    "vipOnly": true
 }

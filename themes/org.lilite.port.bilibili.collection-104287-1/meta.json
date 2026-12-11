@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104287-1",
     "name": "ParadoxLive THEANIMATION · Paradox Live个性主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Paradox Live）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2121a7df4c0f10f4742a91ba15213de77e00e94caedc342a8d3a30697548fe97",
@@ -18,5 +18,7 @@
         "dark": "#F1F584"
     },
     "hasPreview": true,
-    "coverOf": "2121a7df4c0f10f4742a91ba15213de77e00e94caedc342a8d3a30697548fe97"
+    "coverOf": "2121a7df4c0f10f4742a91ba15213de77e00e94caedc342a8d3a30697548fe97",
+    "official": true,
+    "vipOnly": true
 }

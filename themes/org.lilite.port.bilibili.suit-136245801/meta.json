@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136245801",
     "name": "雪兔日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪兔日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9d9b880d6b4a4edd03de353b4be4e1d51506453187fc9f71eb179e155a54239d",
@@ -18,5 +18,7 @@
         "dark": "#90BBE9"
     },
     "hasPreview": true,
-    "coverOf": "9d9b880d6b4a4edd03de353b4be4e1d51506453187fc9f71eb179e155a54239d"
+    "coverOf": "9d9b880d6b4a4edd03de353b4be4e1d51506453187fc9f71eb179e155a54239d",
+    "official": true,
+    "vipOnly": true
 }

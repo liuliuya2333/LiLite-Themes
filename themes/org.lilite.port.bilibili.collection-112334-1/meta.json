@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112334-1",
     "name": "佐娜Sanya-异种族日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（异种族日常个性主题、异种族日常点赞、异种族日常加载、异种族日常进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cef87eaaba7a0560876e2429de209e4a1d8e006d439f75fddda03b3d272a77bc",
@@ -18,5 +18,7 @@
         "dark": "#C39CDE"
     },
     "hasPreview": true,
-    "coverOf": "cef87eaaba7a0560876e2429de209e4a1d8e006d439f75fddda03b3d272a77bc"
+    "coverOf": "cef87eaaba7a0560876e2429de209e4a1d8e006d439f75fddda03b3d272a77bc",
+    "official": true,
+    "vipOnly": true
 }

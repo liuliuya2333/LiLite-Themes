@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-428528401",
     "name": "软萌小熊猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（软萌小熊猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f8e7a928f1a343c06527c4e1542f74785c56840b8717176f06f2a6354321f314",
@@ -18,5 +18,7 @@
         "dark": "#EA9090"
     },
     "hasPreview": true,
-    "coverOf": "f8e7a928f1a343c06527c4e1542f74785c56840b8717176f06f2a6354321f314"
+    "coverOf": "f8e7a928f1a343c06527c4e1542f74785c56840b8717176f06f2a6354321f314",
+    "official": true,
+    "vipOnly": true
 }

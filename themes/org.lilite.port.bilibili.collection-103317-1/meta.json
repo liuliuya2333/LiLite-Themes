@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103317-1",
     "name": "虞莫MOMO收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（虞莫MOMO收藏集、虞莫MOMO收藏集、虞莫MOMO收藏集、虞莫MOMO收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6e600c36141f91da5fe3a8d2b1a70f29223539e7afb8635f1eb7d2d2627dd921",
@@ -18,5 +18,7 @@
         "dark": "#F68CE3"
     },
     "hasPreview": true,
-    "coverOf": "6e600c36141f91da5fe3a8d2b1a70f29223539e7afb8635f1eb7d2d2627dd921"
+    "coverOf": "6e600c36141f91da5fe3a8d2b1a70f29223539e7afb8635f1eb7d2d2627dd921",
+    "official": true,
+    "vipOnly": true
 }

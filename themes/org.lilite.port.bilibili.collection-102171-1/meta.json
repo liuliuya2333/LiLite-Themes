@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102171-1",
     "name": "《烟火》收藏集 · 林警官探案进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（烟火进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fac75e4571860bf6189e56e88bcc4d8ad8f5015f5b1954e8981a2f822172f4ef",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:21:25Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

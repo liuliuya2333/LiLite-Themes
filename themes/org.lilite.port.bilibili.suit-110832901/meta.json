@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110832901",
     "name": "清凉豹豹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（清凉豹豹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0c2a488faad27de96157bedfaf7c193d0a3cd48a30835b00911d8555d9f72de2",
@@ -18,5 +18,7 @@
         "dark": "#97BAE3"
     },
     "hasPreview": true,
-    "coverOf": "0c2a488faad27de96157bedfaf7c193d0a3cd48a30835b00911d8555d9f72de2"
+    "coverOf": "0c2a488faad27de96157bedfaf7c193d0a3cd48a30835b00911d8555d9f72de2",
+    "official": true,
+    "vipOnly": true
 }

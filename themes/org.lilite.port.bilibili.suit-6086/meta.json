@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6086",
     "name": "萌宠橘猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（橘猫、萌宠橘猫、萌宠橘猫、橘猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "73f98c0c096bbed1b0e1b259826fbb76fb09e0a4b9cfa95ee267d58118c692ed",
@@ -18,5 +18,7 @@
         "dark": "#F5AC84"
     },
     "hasPreview": true,
-    "coverOf": "73f98c0c096bbed1b0e1b259826fbb76fb09e0a4b9cfa95ee267d58118c692ed"
+    "coverOf": "73f98c0c096bbed1b0e1b259826fbb76fb09e0a4b9cfa95ee267d58118c692ed",
+    "official": true,
+    "vipOnly": true
 }

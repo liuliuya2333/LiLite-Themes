@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113361001",
     "name": "魔法狐狐·颜文大师",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔法狐狐·颜文大师）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "77e8f286e2ca601250ab7fb61d2f163bd86b7b9ad20b8825139e0ecdd39164d6",
@@ -18,5 +18,7 @@
         "dark": "#F5F484"
     },
     "hasPreview": true,
-    "coverOf": "77e8f286e2ca601250ab7fb61d2f163bd86b7b9ad20b8825139e0ecdd39164d6"
+    "coverOf": "77e8f286e2ca601250ab7fb61d2f163bd86b7b9ad20b8825139e0ecdd39164d6",
+    "official": true,
+    "vipOnly": true
 }

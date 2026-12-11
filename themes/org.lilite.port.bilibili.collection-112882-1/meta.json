@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112882-1",
     "name": "菲莉丝_Phyllis·宸菲绮罗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（宸菲绮罗、菲莉丝·宸菲绮罗、菲莉丝·宸菲绮罗、菲莉丝·宸菲绮罗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7d19411b74c0d9f5e2c55bba265fcb32733da4d49cacbd2a23c69248746a04d1",
@@ -18,5 +18,7 @@
         "dark": "#E495B5"
     },
     "hasPreview": true,
-    "coverOf": "7d19411b74c0d9f5e2c55bba265fcb32733da4d49cacbd2a23c69248746a04d1"
+    "coverOf": "7d19411b74c0d9f5e2c55bba265fcb32733da4d49cacbd2a23c69248746a04d1",
+    "official": true,
+    "vipOnly": true
 }

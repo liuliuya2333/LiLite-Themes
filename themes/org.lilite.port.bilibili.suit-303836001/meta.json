@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-303836001",
     "name": "奶油苹果猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶油苹果猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cff15d976928e2f61ccfb5c8dad5266802bc75ecd97ddd5dc27fd7bc3298970b",
@@ -18,5 +18,7 @@
         "dark": "#D9A1B9"
     },
     "hasPreview": true,
-    "coverOf": "cff15d976928e2f61ccfb5c8dad5266802bc75ecd97ddd5dc27fd7bc3298970b"
+    "coverOf": "cff15d976928e2f61ccfb5c8dad5266802bc75ecd97ddd5dc27fd7bc3298970b",
+    "official": true,
+    "vipOnly": true
 }

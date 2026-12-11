@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101238-1",
     "name": "《摇曳露营2》收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（摇曳露营2收藏集个性主题、摇曳露营2收藏集动态点赞、摇曳露营2收藏集加载动画、摇曳露营收藏集进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b16b1a6af5b9c0dfa4d8fecd344741637fcd19ccb9dfe8b1f0b7f9165fd96315",
@@ -18,5 +18,7 @@
         "dark": "#F2F584"
     },
     "hasPreview": true,
-    "coverOf": "b16b1a6af5b9c0dfa4d8fecd344741637fcd19ccb9dfe8b1f0b7f9165fd96315"
+    "coverOf": "b16b1a6af5b9c0dfa4d8fecd344741637fcd19ccb9dfe8b1f0b7f9165fd96315",
+    "official": true,
+    "vipOnly": true
 }

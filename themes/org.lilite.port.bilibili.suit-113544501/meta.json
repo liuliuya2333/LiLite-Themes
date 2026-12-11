@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113544501",
     "name": "热刺信仰 敢做敢为",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（热刺信仰 敢做敢为）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "99187922ce51bc84f3a9edafa0f4d95b63e431c5ec8f71ab98e5c2c0a8dca1c1",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "99187922ce51bc84f3a9edafa0f4d95b63e431c5ec8f71ab98e5c2c0a8dca1c1"
+    "coverOf": "99187922ce51bc84f3a9edafa0f4d95b63e431c5ec8f71ab98e5c2c0a8dca1c1",
+    "official": true,
+    "vipOnly": true
 }

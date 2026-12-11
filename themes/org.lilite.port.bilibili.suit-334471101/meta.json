@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-334471101",
     "name": "卷卷猫圣诞快乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卷卷猫圣诞快乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2815d820af02077f7b61d69059728aea1ef1a7525afd4f1ddb11d869f93bc4ee",
@@ -18,5 +18,7 @@
         "dark": "#F7EC99"
     },
     "hasPreview": true,
-    "coverOf": "2815d820af02077f7b61d69059728aea1ef1a7525afd4f1ddb11d869f93bc4ee"
+    "coverOf": "2815d820af02077f7b61d69059728aea1ef1a7525afd4f1ddb11d869f93bc4ee",
+    "official": true,
+    "vipOnly": true
 }

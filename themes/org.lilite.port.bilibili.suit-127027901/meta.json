@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-127027901",
     "name": "涂鸦小少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（涂鸦少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9b0247c7b01ac722d71b855c75a649e666978229c69c26d64eb5eacc0b8cf72",
@@ -18,5 +18,7 @@
         "dark": "#D8F287"
     },
     "hasPreview": true,
-    "coverOf": "f9b0247c7b01ac722d71b855c75a649e666978229c69c26d64eb5eacc0b8cf72"
+    "coverOf": "f9b0247c7b01ac722d71b855c75a649e666978229c69c26d64eb5eacc0b8cf72",
+    "official": true,
+    "vipOnly": true
 }

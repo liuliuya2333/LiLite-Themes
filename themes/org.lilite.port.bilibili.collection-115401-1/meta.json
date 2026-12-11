@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115401-1",
     "name": "月光·月与梦的彼方",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（月光收藏集·个性主题、月光·点赞、月光·加载动画、月光收藏集·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f62f5805b4dc1e5e959b9f1779c2b44d567d6b945b42a2f1af73ddbdb014717a",
@@ -18,5 +18,7 @@
         "dark": "#B0ABCF"
     },
     "hasPreview": true,
-    "coverOf": "f62f5805b4dc1e5e959b9f1779c2b44d567d6b945b42a2f1af73ddbdb014717a"
+    "coverOf": "f62f5805b4dc1e5e959b9f1779c2b44d567d6b945b42a2f1af73ddbdb014717a",
+    "official": true,
+    "vipOnly": true
 }

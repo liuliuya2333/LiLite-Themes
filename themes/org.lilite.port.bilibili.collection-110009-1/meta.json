@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110009-1",
     "name": "春山响hibiki",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（春山响hibiki、春山响hibiki、春山响hibiki、春山响hibiki）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "41dfe5a8af5c2d0aa76b1dab6bcca1b74c66c772e6d4ac29dec22a20196a2117",
@@ -18,5 +18,7 @@
         "dark": "#E8CB91"
     },
     "hasPreview": true,
-    "coverOf": "41dfe5a8af5c2d0aa76b1dab6bcca1b74c66c772e6d4ac29dec22a20196a2117"
+    "coverOf": "41dfe5a8af5c2d0aa76b1dab6bcca1b74c66c772e6d4ac29dec22a20196a2117",
+    "official": true,
+    "vipOnly": true
 }

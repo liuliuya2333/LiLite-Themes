@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110858301",
     "name": "24节气·谷雨",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（24节气·谷雨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0321651935389f5fe4f404d6d1381d095ba3b1cb5daece0dd0498818df13e2e1",
@@ -18,5 +18,7 @@
         "dark": "#F5F584"
     },
     "hasPreview": true,
-    "coverOf": "0321651935389f5fe4f404d6d1381d095ba3b1cb5daece0dd0498818df13e2e1"
+    "coverOf": "0321651935389f5fe4f404d6d1381d095ba3b1cb5daece0dd0498818df13e2e1",
+    "official": true,
+    "vipOnly": true
 }

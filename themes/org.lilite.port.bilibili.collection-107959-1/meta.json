@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107959-1",
     "name": "文宝Eleven·星轨交映",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（文宝主题、文宝点赞、文宝加载、文宝进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c009f4c2a561c562c793c03d52f1e3b2165e21eb5f4a8a2aa00be5b4f7461b37",
@@ -18,5 +18,7 @@
         "dark": "#F18888"
     },
     "hasPreview": true,
-    "coverOf": "c009f4c2a561c562c793c03d52f1e3b2165e21eb5f4a8a2aa00be5b4f7461b37"
+    "coverOf": "c009f4c2a561c562c793c03d52f1e3b2165e21eb5f4a8a2aa00be5b4f7461b37",
+    "official": true,
+    "vipOnly": true
 }

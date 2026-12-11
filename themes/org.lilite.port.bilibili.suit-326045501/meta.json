@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-326045501",
     "name": "兔兔超人玫瑰与爱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔超人玫瑰与爱主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f66162b5b39373d48d399dcf75eb0bb57d696fd2ab07d12dfac3c7850bd832d6",
@@ -18,5 +18,7 @@
         "dark": "#F48686"
     },
     "hasPreview": true,
-    "coverOf": "f66162b5b39373d48d399dcf75eb0bb57d696fd2ab07d12dfac3c7850bd832d6"
+    "coverOf": "f66162b5b39373d48d399dcf75eb0bb57d696fd2ab07d12dfac3c7850bd832d6",
+    "official": true,
+    "vipOnly": true
 }

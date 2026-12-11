@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113179-1",
     "name": "路人超能100",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（路人超能100、路人超能100点赞、路人超能100加载动画、路人超能100进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "553b75eae44c9b7b20bbfa4cc7de95804e3349d9afea5ae8b39e88810439db1a",
@@ -18,5 +18,7 @@
         "dark": "#F584E7"
     },
     "hasPreview": true,
-    "coverOf": "553b75eae44c9b7b20bbfa4cc7de95804e3349d9afea5ae8b39e88810439db1a"
+    "coverOf": "553b75eae44c9b7b20bbfa4cc7de95804e3349d9afea5ae8b39e88810439db1a",
+    "official": true,
+    "vipOnly": true
 }

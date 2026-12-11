@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415755701",
     "name": "雪野时雨",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪野时雨、雪野时雨、雪野时雨、雪野时雨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1fafd7cf0029378b31981e2ef207a27aca5a6fac805c26bd54129307ad25b056",
@@ -18,5 +18,7 @@
         "dark": "#ADB8CC"
     },
     "hasPreview": true,
-    "coverOf": "1fafd7cf0029378b31981e2ef207a27aca5a6fac805c26bd54129307ad25b056"
+    "coverOf": "1fafd7cf0029378b31981e2ef207a27aca5a6fac805c26bd54129307ad25b056",
+    "official": true,
+    "vipOnly": true
 }

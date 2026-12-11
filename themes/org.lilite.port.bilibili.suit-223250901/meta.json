@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223250901",
     "name": "网络电子包浆对线",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（网络包浆对线）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c416e6a36103829c38d27b27a1546dd999f7bd4dafc2fdaa5ec822ac1635d152",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "c416e6a36103829c38d27b27a1546dd999f7bd4dafc2fdaa5ec822ac1635d152"
+    "coverOf": "c416e6a36103829c38d27b27a1546dd999f7bd4dafc2fdaa5ec822ac1635d152",
+    "official": true,
+    "vipOnly": true
 }

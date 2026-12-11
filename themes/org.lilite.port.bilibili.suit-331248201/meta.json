@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-331248201",
     "name": "冬日也要冰激凌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冬日也要冰激凌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "71a6862217b129652a20a71e391ef970008d7f3b6cfc31a81d183fd6ede2767c",
@@ -18,5 +18,7 @@
         "dark": "#F0B289"
     },
     "hasPreview": true,
-    "coverOf": "71a6862217b129652a20a71e391ef970008d7f3b6cfc31a81d183fd6ede2767c"
+    "coverOf": "71a6862217b129652a20a71e391ef970008d7f3b6cfc31a81d183fd6ede2767c",
+    "official": true,
+    "vipOnly": true
 }

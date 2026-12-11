@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222726401",
     "name": "波呜咘的日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（波呜咘的日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f8d871488e81b6b1f26a9ca57edd8a3ad0966fdde1567d76970a73bc9cc97bb8",
@@ -18,5 +18,7 @@
         "dark": "#84B4F5"
     },
     "hasPreview": true,
-    "coverOf": "f8d871488e81b6b1f26a9ca57edd8a3ad0966fdde1567d76970a73bc9cc97bb8"
+    "coverOf": "f8d871488e81b6b1f26a9ca57edd8a3ad0966fdde1567d76970a73bc9cc97bb8",
+    "official": true,
+    "vipOnly": true
 }

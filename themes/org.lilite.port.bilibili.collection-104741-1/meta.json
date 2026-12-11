@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104741-1",
     "name": "万有引力·伊万收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（伊万个性主题、伊万点赞、伊万加载动画、伊万进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d58f3ae0bda57c95c08823df6f9f61e8d087fd158cf4a63e864adbb17f9e5745",
@@ -18,5 +18,7 @@
         "dark": "#F584AC"
     },
     "hasPreview": true,
-    "coverOf": "d58f3ae0bda57c95c08823df6f9f61e8d087fd158cf4a63e864adbb17f9e5745"
+    "coverOf": "d58f3ae0bda57c95c08823df6f9f61e8d087fd158cf4a63e864adbb17f9e5745",
+    "official": true,
+    "vipOnly": true
 }

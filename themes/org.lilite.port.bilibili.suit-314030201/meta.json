@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-314030201",
     "name": "霜泽_淋雪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（霜泽淋雪、霜泽淋雪、霜泽淋雪、霜泽淋雪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fdb24f13c06d4eb9b1b584e06e5296586001cbf577ed4a1daa2a6a11467971f5",
@@ -18,5 +18,7 @@
         "dark": "#B897E2"
     },
     "hasPreview": true,
-    "coverOf": "fdb24f13c06d4eb9b1b584e06e5296586001cbf577ed4a1daa2a6a11467971f5"
+    "coverOf": "fdb24f13c06d4eb9b1b584e06e5296586001cbf577ed4a1daa2a6a11467971f5",
+    "official": true,
+    "vipOnly": true
 }

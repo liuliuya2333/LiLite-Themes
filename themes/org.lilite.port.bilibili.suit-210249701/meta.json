@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210249701",
     "name": "柴桑-故乡的樱花开啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（柴桑 故乡的樱花开啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5fc352b14f2619af88c124ad30ead87e1f9d6fc1b0af647fb3cbf26920d03e47",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "5fc352b14f2619af88c124ad30ead87e1f9d6fc1b0af647fb3cbf26920d03e47"
+    "coverOf": "5fc352b14f2619af88c124ad30ead87e1f9d6fc1b0af647fb3cbf26920d03e47",
+    "official": true,
+    "vipOnly": true
 }

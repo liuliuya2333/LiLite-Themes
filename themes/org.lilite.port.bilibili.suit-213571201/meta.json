@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213571201",
     "name": "旅行日记-幽幽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（旅行日记-幽幽、旅行日记-幽幽、旅行日记-幽幽、旅行日记-幽幽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f2c8a6dcb6c1a1ab1d9b1d9bb6a76b80a04bcd5df1b48a1394db0c9886272f04",
@@ -18,5 +18,7 @@
         "dark": "#F5EF84"
     },
     "hasPreview": true,
-    "coverOf": "f2c8a6dcb6c1a1ab1d9b1d9bb6a76b80a04bcd5df1b48a1394db0c9886272f04"
+    "coverOf": "f2c8a6dcb6c1a1ab1d9b1d9bb6a76b80a04bcd5df1b48a1394db0c9886272f04",
+    "official": true,
+    "vipOnly": true
 }

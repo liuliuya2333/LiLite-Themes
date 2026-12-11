@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-40357",
     "name": "乃琳个性装扮2.0",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（乃琳个性装扮2.0、乃琳个性装扮2.0、乃琳个性装扮2.0、乃琳个性装扮2.0）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a4b786195cd815e02991a1d9bd11a36aa5891a06189c0e5aa84b0d663aa9ea8a",
@@ -18,5 +18,7 @@
         "dark": "#84E1F5"
     },
     "hasPreview": true,
-    "coverOf": "a4b786195cd815e02991a1d9bd11a36aa5891a06189c0e5aa84b0d663aa9ea8a"
+    "coverOf": "a4b786195cd815e02991a1d9bd11a36aa5891a06189c0e5aa84b0d663aa9ea8a",
+    "official": true,
+    "vipOnly": true
 }

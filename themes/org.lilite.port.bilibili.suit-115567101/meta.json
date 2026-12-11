@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115567101",
     "name": "钉宫妮妮Ninico",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶猫妮妮加载动画、奶猫妮妮进度条、奶猫妮妮主题、奶猫妮妮点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "035e15002f10fe1abe4c91f58a246f24944c680c2a86d4fdcd9ce381d03bfa5b",
@@ -18,5 +18,7 @@
         "dark": "#FAC4D8"
     },
     "hasPreview": true,
-    "coverOf": "035e15002f10fe1abe4c91f58a246f24944c680c2a86d4fdcd9ce381d03bfa5b"
+    "coverOf": "035e15002f10fe1abe4c91f58a246f24944c680c2a86d4fdcd9ce381d03bfa5b",
+    "official": true,
+    "vipOnly": true
 }

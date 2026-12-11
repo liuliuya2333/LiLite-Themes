@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3055",
     "name": "说唱新世代",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（说唱新世代、说唱新世代）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "dc55d7cfb10f07e30d919ac2491e2e27081fa63ac5334e582bf30c31ac6e1545",
@@ -18,5 +18,7 @@
         "dark": "#92E8DB"
     },
     "hasPreview": true,
-    "coverOf": "dc55d7cfb10f07e30d919ac2491e2e27081fa63ac5334e582bf30c31ac6e1545"
+    "coverOf": "dc55d7cfb10f07e30d919ac2491e2e27081fa63ac5334e582bf30c31ac6e1545",
+    "official": true,
+    "vipOnly": true
 }

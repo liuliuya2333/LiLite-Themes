@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-42199",
     "name": "早稻叽潮妹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（早稻叽潮妹、早稻叽潮妹、早稻叽潮妹、早稻叽潮妹）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d57158305e4b4054a663b6dbb1a6a38cae897377dcd25d08f65e3f369e1b3719",
@@ -18,5 +18,7 @@
         "dark": "#F58497"
     },
     "hasPreview": true,
-    "coverOf": "d57158305e4b4054a663b6dbb1a6a38cae897377dcd25d08f65e3f369e1b3719"
+    "coverOf": "d57158305e4b4054a663b6dbb1a6a38cae897377dcd25d08f65e3f369e1b3719",
+    "official": true,
+    "vipOnly": true
 }

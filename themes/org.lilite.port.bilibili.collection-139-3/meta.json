@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-139-3",
     "name": "艾恺特AKT收藏集 · 艾恺特AKT进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾恺特收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "09e781c0b7726b648e27985d1ed749157d9287e2efcd2a47d6f54150c1d8b494",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:27:53Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

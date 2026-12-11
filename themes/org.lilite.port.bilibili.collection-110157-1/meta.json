@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110157-1",
     "name": "鹿乃十周年收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鹿乃十周年、鹿乃十周年、鹿乃十周年、鹿乃十周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "80122146678942bed35cd5feb2b5939d04d299e9855bb9b55e78c20eafb6264e",
@@ -18,5 +18,7 @@
         "dark": "#D9E9FC"
     },
     "hasPreview": true,
-    "coverOf": "80122146678942bed35cd5feb2b5939d04d299e9855bb9b55e78c20eafb6264e"
+    "coverOf": "80122146678942bed35cd5feb2b5939d04d299e9855bb9b55e78c20eafb6264e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112870-1",
     "name": "伊藤润二狂热",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（伊藤润二狂热动态个性主题、伊藤润二狂热动态点赞、伊藤润二狂热加载动画、伊藤润二狂热进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "abcb0d60b62e32333c13953706d15efdd4d93d6c5c134c2bbfddb7c07f84da5b",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "abcb0d60b62e32333c13953706d15efdd4d93d6c5c134c2bbfddb7c07f84da5b"
+    "coverOf": "abcb0d60b62e32333c13953706d15efdd4d93d6c5c134c2bbfddb7c07f84da5b",
+    "official": true,
+    "vipOnly": true
 }

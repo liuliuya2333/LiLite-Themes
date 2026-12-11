@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208248601",
     "name": "海盐猫猫少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海盐猫猫少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "278305a3496d4dbff8fe4dd52c0a568b562722a3a035bafe337164f06a58298f",
@@ -18,5 +18,7 @@
         "dark": "#84CFF5"
     },
     "hasPreview": true,
-    "coverOf": "278305a3496d4dbff8fe4dd52c0a568b562722a3a035bafe337164f06a58298f"
+    "coverOf": "278305a3496d4dbff8fe4dd52c0a568b562722a3a035bafe337164f06a58298f",
+    "official": true,
+    "vipOnly": true
 }

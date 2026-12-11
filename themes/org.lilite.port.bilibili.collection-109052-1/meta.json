@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109052-1",
     "name": "猫什么也没干",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小猫女仆驾到、小猫女仆驾到、小猫女仆驾到、小猫女仆驾到）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cb5e98d27e4862b81612bd4fb70fdd769cd1ec0a24551d4be433b129a4c740ae",
@@ -18,5 +18,7 @@
         "dark": "#FBCCEB"
     },
     "hasPreview": true,
-    "coverOf": "cb5e98d27e4862b81612bd4fb70fdd769cd1ec0a24551d4be433b129a4c740ae"
+    "coverOf": "cb5e98d27e4862b81612bd4fb70fdd769cd1ec0a24551d4be433b129a4c740ae",
+    "official": true,
+    "vipOnly": true
 }

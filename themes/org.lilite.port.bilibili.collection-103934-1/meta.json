@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103934-1",
     "name": "夜晚的水母不会游泳收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夜晚的水母不会游泳、夜晚的水母不会游泳、夜晚的水母不会游泳、夜晚的水母不会游泳）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "72963bcf760521af4ea18b8b6c801739b437980b5fc03af1107fe89e6906b606",
@@ -18,5 +18,7 @@
         "dark": "#F8EFA4"
     },
     "hasPreview": true,
-    "coverOf": "72963bcf760521af4ea18b8b6c801739b437980b5fc03af1107fe89e6906b606"
+    "coverOf": "72963bcf760521af4ea18b8b6c801739b437980b5fc03af1107fe89e6906b606",
+    "official": true,
+    "vipOnly": true
 }

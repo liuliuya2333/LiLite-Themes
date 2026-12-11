@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105952101",
     "name": "墩墩猪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（墩墩猪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8d8d01279cba9b8c0d5c301bc8846f3fa2db8911776c8a78cec4633427d735f3",
@@ -18,5 +18,7 @@
         "dark": "#E89898"
     },
     "hasPreview": true,
-    "coverOf": "8d8d01279cba9b8c0d5c301bc8846f3fa2db8911776c8a78cec4633427d735f3"
+    "coverOf": "8d8d01279cba9b8c0d5c301bc8846f3fa2db8911776c8a78cec4633427d735f3",
+    "official": true,
+    "vipOnly": true
 }

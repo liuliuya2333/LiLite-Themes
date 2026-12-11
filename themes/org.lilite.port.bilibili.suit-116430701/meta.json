@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116430701",
     "name": "复古少女漫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（复古少女漫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c1eb17cf51843c3227ecb28159b2692422f6321d7c6e346486974d495e45b0ff",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "c1eb17cf51843c3227ecb28159b2692422f6321d7c6e346486974d495e45b0ff"
+    "coverOf": "c1eb17cf51843c3227ecb28159b2692422f6321d7c6e346486974d495e45b0ff",
+    "official": true,
+    "vipOnly": true
 }

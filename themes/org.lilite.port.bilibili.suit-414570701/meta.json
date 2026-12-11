@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-414570701",
     "name": "夏日小熊猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日小熊猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "64ffa6d6bd4ce6e0e15a4e692497cc6eee82125440ef02e92f701d7f0ce42ec5",
@@ -18,5 +18,7 @@
         "dark": "#B4E693"
     },
     "hasPreview": true,
-    "coverOf": "64ffa6d6bd4ce6e0e15a4e692497cc6eee82125440ef02e92f701d7f0ce42ec5"
+    "coverOf": "64ffa6d6bd4ce6e0e15a4e692497cc6eee82125440ef02e92f701d7f0ce42ec5",
+    "official": true,
+    "vipOnly": true
 }

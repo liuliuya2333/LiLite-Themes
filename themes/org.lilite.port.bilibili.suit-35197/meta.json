@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-35197",
     "name": "狼队第五人格",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狼队第五人格、狼队第五人格、狼队第五人格、狼队第五人格）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "61f8d54d317af4bb4f3a49d3f581d2f43ae1e3a6ab325c6b92c474d9426a8a6c",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "61f8d54d317af4bb4f3a49d3f581d2f43ae1e3a6ab325c6b92c474d9426a8a6c"
+    "coverOf": "61f8d54d317af4bb4f3a49d3f581d2f43ae1e3a6ab325c6b92c474d9426a8a6c",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113100-1",
     "name": "封茗囧菌·不同的你 · 封茗囧菌·不同的你进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（封茗囧菌收藏集·不同的你）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5ac998ffca4f49362e32d7fd53b7ffe9f0dc15ee9004b38940d978f05019dab7",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T19:32:45Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

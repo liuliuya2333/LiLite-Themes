@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111439-1",
     "name": "少年狂想曲·最萌的磊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（最萌的磊少年狂想曲主题、最萌的磊少年狂想曲、最萌的磊少年狂想曲、最萌的磊少年游）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3ad5ee2aae4ad1381609906d1b196c88cedb2aaadd9783ddf7f7918f9abbe8fa",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "3ad5ee2aae4ad1381609906d1b196c88cedb2aaadd9783ddf7f7918f9abbe8fa"
+    "coverOf": "3ad5ee2aae4ad1381609906d1b196c88cedb2aaadd9783ddf7f7918f9abbe8fa",
+    "official": true,
+    "vipOnly": true
 }

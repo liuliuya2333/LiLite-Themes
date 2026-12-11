@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5359",
     "name": "明日方舟·音律联觉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（明日方舟音律系列、明日方舟音律系列、明日方舟音律系列、明日方舟音律系列）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e4bc00bf2806d23daef3a8a052372fb7efc34e70f06f57da01cd372e2541ec87",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "e4bc00bf2806d23daef3a8a052372fb7efc34e70f06f57da01cd372e2541ec87"
+    "coverOf": "e4bc00bf2806d23daef3a8a052372fb7efc34e70f06f57da01cd372e2541ec87",
+    "official": true,
+    "vipOnly": true
 }

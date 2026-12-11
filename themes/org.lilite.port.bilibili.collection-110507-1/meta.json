@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110507-1",
     "name": "わか",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（waka动态主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9a9dcfe69be0ba344d161b83c4dcf6f2470aebfa9a750271b88de8bb9b5b56ee",
@@ -18,5 +18,7 @@
         "dark": "#F8C6D4"
     },
     "hasPreview": true,
-    "coverOf": "9a9dcfe69be0ba344d161b83c4dcf6f2470aebfa9a750271b88de8bb9b5b56ee"
+    "coverOf": "9a9dcfe69be0ba344d161b83c4dcf6f2470aebfa9a750271b88de8bb9b5b56ee",
+    "official": true,
+    "vipOnly": true
 }

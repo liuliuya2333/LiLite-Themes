@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202950501",
     "name": "一二龙年大吉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一二龙年大吉）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cad434eaca16f2d7e852c98a2adf70b42ddf2e22c190770474b22511d241b5f5",
@@ -18,5 +18,7 @@
         "dark": "#F5F084"
     },
     "hasPreview": true,
-    "coverOf": "cad434eaca16f2d7e852c98a2adf70b42ddf2e22c190770474b22511d241b5f5"
+    "coverOf": "cad434eaca16f2d7e852c98a2adf70b42ddf2e22c190770474b22511d241b5f5",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118641301",
     "name": "诺比小兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（nobi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5c298387577efcbd77dfa9ee2aebfae39c55feb293b6e7a4bd4a35927f8283cd",
@@ -18,5 +18,7 @@
         "dark": "#EE958B"
     },
     "hasPreview": true,
-    "coverOf": "5c298387577efcbd77dfa9ee2aebfae39c55feb293b6e7a4bd4a35927f8283cd"
+    "coverOf": "5c298387577efcbd77dfa9ee2aebfae39c55feb293b6e7a4bd4a35927f8283cd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-300504101",
     "name": "澜",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（澜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c446ca87192f02ae01915488d4118fc9afd527b119c1cd8d215a468f5d380255",
@@ -18,5 +18,7 @@
         "dark": "#D1E9FB"
     },
     "hasPreview": true,
-    "coverOf": "c446ca87192f02ae01915488d4118fc9afd527b119c1cd8d215a468f5d380255"
+    "coverOf": "c446ca87192f02ae01915488d4118fc9afd527b119c1cd8d215a468f5d380255",
+    "official": true,
+    "vipOnly": true
 }

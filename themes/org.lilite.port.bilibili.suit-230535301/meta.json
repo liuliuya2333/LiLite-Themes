@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-230535301",
     "name": "吃谷猫猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（吃谷猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c0beb2d9f8e3a64472eb07d4e3a1f411ce721fd12a28d720d419d9090026700f",
@@ -18,5 +18,7 @@
         "dark": "#B98CED"
     },
     "hasPreview": true,
-    "coverOf": "c0beb2d9f8e3a64472eb07d4e3a1f411ce721fd12a28d720d419d9090026700f"
+    "coverOf": "c0beb2d9f8e3a64472eb07d4e3a1f411ce721fd12a28d720d419d9090026700f",
+    "official": true,
+    "vipOnly": true
 }

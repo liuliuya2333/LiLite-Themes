@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417962901",
     "name": "畔·望",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（畔·望）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8f1c3939c48e88bb0a9f2601bdfa5154f1e72474ce69a59b145a11a5a3fc6bfd",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "8f1c3939c48e88bb0a9f2601bdfa5154f1e72474ce69a59b145a11a5a3fc6bfd"
+    "coverOf": "8f1c3939c48e88bb0a9f2601bdfa5154f1e72474ce69a59b145a11a5a3fc6bfd",
+    "official": true,
+    "vipOnly": true
 }

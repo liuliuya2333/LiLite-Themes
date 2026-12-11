@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114763-1",
     "name": "I’M VIPER",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（VIPER生日集、VIPER生日收藏集、VIPER生日集、VIPER生日集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2fccaacd576e93e9f45189ddfd2af2045e18734458be072c4cb8d55f7575c506",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "2fccaacd576e93e9f45189ddfd2af2045e18734458be072c4cb8d55f7575c506"
+    "coverOf": "2fccaacd576e93e9f45189ddfd2af2045e18734458be072c4cb8d55f7575c506",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206552401",
     "name": "兔兔猫猫天下第一好",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔兔猫猫相亲相爱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6cff2c0c0baa18e9d32f6f94f670433ef1c64dbba23ac8adfc94d45126f12208",
@@ -18,5 +18,7 @@
         "dark": "#E297B0"
     },
     "hasPreview": true,
-    "coverOf": "6cff2c0c0baa18e9d32f6f94f670433ef1c64dbba23ac8adfc94d45126f12208"
+    "coverOf": "6cff2c0c0baa18e9d32f6f94f670433ef1c64dbba23ac8adfc94d45126f12208",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103244-1",
     "name": "2233·少女日记-十五岁生日",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2233十五岁生日、2233十五岁生日、2233十五岁生日、2233十五岁生日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cf2f8513a7323d652d325995cec21f0e2ca95982348aae1026b58056ae3ad061",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "cf2f8513a7323d652d325995cec21f0e2ca95982348aae1026b58056ae3ad061"
+    "coverOf": "cf2f8513a7323d652d325995cec21f0e2ca95982348aae1026b58056ae3ad061",
+    "official": true,
+    "vipOnly": true
 }

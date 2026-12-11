@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206554301",
     "name": "蝶太·四季恋歌",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蝶太·四季恋歌、蝶太·四季恋歌、蝶太·四季恋歌、蝶太·四季恋歌）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b3c8d091294ac510c14d67c01f20b025dc75f03e96cd9c60f5f4d2446f23fde6",
@@ -18,5 +18,7 @@
         "dark": "#86DDF4"
     },
     "hasPreview": true,
-    "coverOf": "b3c8d091294ac510c14d67c01f20b025dc75f03e96cd9c60f5f4d2446f23fde6"
+    "coverOf": "b3c8d091294ac510c14d67c01f20b025dc75f03e96cd9c60f5f4d2446f23fde6",
+    "official": true,
+    "vipOnly": true
 }

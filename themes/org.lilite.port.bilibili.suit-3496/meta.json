@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3496",
     "name": "偶像梦幻祭2-第一弹",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（偶像梦幻祭2-第一弹、偶像梦幻祭2-第一弹、偶像梦幻祭2、偶像梦幻祭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "894f230b6082042f601ff33072d39e5c7fbf36595aa620c395f4d607203ee275",
@@ -18,5 +18,7 @@
         "dark": "#84A7F5"
     },
     "hasPreview": true,
-    "coverOf": "894f230b6082042f601ff33072d39e5c7fbf36595aa620c395f4d607203ee275"
+    "coverOf": "894f230b6082042f601ff33072d39e5c7fbf36595aa620c395f4d607203ee275",
+    "official": true,
+    "vipOnly": true
 }

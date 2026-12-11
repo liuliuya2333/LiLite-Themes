@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124445901",
     "name": "极简涂鸦·阴阳小人",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（极简涂鸦·阴阳小人）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e5bf08b8a88be36cd0f5961c3330c997ee862da9a81dda6a1075532905bf935f",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "e5bf08b8a88be36cd0f5961c3330c997ee862da9a81dda6a1075532905bf935f"
+    "coverOf": "e5bf08b8a88be36cd0f5961c3330c997ee862da9a81dda6a1075532905bf935f",
+    "official": true,
+    "vipOnly": true
 }

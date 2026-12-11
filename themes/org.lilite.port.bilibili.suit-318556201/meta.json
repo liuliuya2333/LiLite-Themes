@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-318556201",
     "name": "中华小厨娘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（中华小厨娘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "732ff630c2c3633c7536e20398809a5f64d00412978538c0e6cab671e44b355e",
@@ -18,5 +18,7 @@
         "dark": "#F5C584"
     },
     "hasPreview": true,
-    "coverOf": "732ff630c2c3633c7536e20398809a5f64d00412978538c0e6cab671e44b355e"
+    "coverOf": "732ff630c2c3633c7536e20398809a5f64d00412978538c0e6cab671e44b355e",
+    "official": true,
+    "vipOnly": true
 }

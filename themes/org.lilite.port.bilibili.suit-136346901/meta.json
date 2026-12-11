@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-136346901",
     "name": "皇家马德里-荣耀纯白",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（加载输出、皇马进度条、皇马个性主题、点赞输出）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "949072de82f8a3f036de2f81dbdfe2bc4ba24459a904ad10feed9b641b42c9c2",
@@ -18,5 +18,7 @@
         "dark": "#F5D784"
     },
     "hasPreview": true,
-    "coverOf": "949072de82f8a3f036de2f81dbdfe2bc4ba24459a904ad10feed9b641b42c9c2"
+    "coverOf": "949072de82f8a3f036de2f81dbdfe2bc4ba24459a904ad10feed9b641b42c9c2",
+    "official": true,
+    "vipOnly": true
 }

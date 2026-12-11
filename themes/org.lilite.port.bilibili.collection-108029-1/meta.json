@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108029-1",
     "name": "话梅糖-玻璃纸季节",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（话梅糖主题、话梅糖点赞、话梅糖、话梅糖进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e515f02fe7a7c6c2e4a22a3d5cd065e3c369f6caad947d702bfe4a0870d41656",
@@ -18,5 +18,7 @@
         "dark": "#F584BF"
     },
     "hasPreview": true,
-    "coverOf": "e515f02fe7a7c6c2e4a22a3d5cd065e3c369f6caad947d702bfe4a0870d41656"
+    "coverOf": "e515f02fe7a7c6c2e4a22a3d5cd065e3c369f6caad947d702bfe4a0870d41656",
+    "official": true,
+    "vipOnly": true
 }

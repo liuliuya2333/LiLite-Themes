@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108739-1",
     "name": "夫人她风韵犹存",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夫人她风韵犹存_个性主题、夫人她风韵犹存_动态点赞、夫人她风韵犹存_加载动画、夫人她风韵犹存_进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "21bf859558cfe018a801eecef8a0866d1119889aa68147038009bb602672c547",
@@ -18,5 +18,7 @@
         "dark": "#FDE3F0"
     },
     "hasPreview": true,
-    "coverOf": "21bf859558cfe018a801eecef8a0866d1119889aa68147038009bb602672c547"
+    "coverOf": "21bf859558cfe018a801eecef8a0866d1119889aa68147038009bb602672c547",
+    "official": true,
+    "vipOnly": true
 }

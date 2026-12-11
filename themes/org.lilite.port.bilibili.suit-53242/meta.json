@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-53242",
     "name": "长剑风云",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（长剑风云）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a4b281f0b1e2980e9aee46bcef0d12610b635c2c25bee1b910794487b090ccdf",
@@ -18,5 +18,7 @@
         "dark": "#BFE7F9"
     },
     "hasPreview": true,
-    "coverOf": "a4b281f0b1e2980e9aee46bcef0d12610b635c2c25bee1b910794487b090ccdf"
+    "coverOf": "a4b281f0b1e2980e9aee46bcef0d12610b635c2c25bee1b910794487b090ccdf",
+    "official": true,
+    "vipOnly": true
 }

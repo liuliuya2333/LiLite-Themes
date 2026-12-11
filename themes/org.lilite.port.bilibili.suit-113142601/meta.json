@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113142601",
     "name": "狗狗贴贴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狗狗贴贴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "858bf51439cb5f70eeaeaf53ceac59c820b038af8fe0de00b8379d5ecb8a4beb",
@@ -18,5 +18,7 @@
         "dark": "#DE9BAF"
     },
     "hasPreview": true,
-    "coverOf": "858bf51439cb5f70eeaeaf53ceac59c820b038af8fe0de00b8379d5ecb8a4beb"
+    "coverOf": "858bf51439cb5f70eeaeaf53ceac59c820b038af8fe0de00b8379d5ecb8a4beb",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114782-1",
     "name": "奶油Kuriimu",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶油k主题、奶油Kuriimu点赞、奶油Kuriimu加载、奶油Kuriimu进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9e91900f9854972a8bd9ff26d0a1f23bcc4bc5f42815357d4df0f74280082f23",
@@ -18,5 +18,7 @@
         "dark": "#D4B8A6"
     },
     "hasPreview": true,
-    "coverOf": "9e91900f9854972a8bd9ff26d0a1f23bcc4bc5f42815357d4df0f74280082f23"
+    "coverOf": "9e91900f9854972a8bd9ff26d0a1f23bcc4bc5f42815357d4df0f74280082f23",
+    "official": true,
+    "vipOnly": true
 }

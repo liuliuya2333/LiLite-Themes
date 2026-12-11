@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113773-1",
     "name": "野比小融·水母浮游日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（水母浮游日记、水母浮游日记、水母浮游日记、水母浮游日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e5bfc0ceb67ef1b623eccbe12fd68925f2c5045d53b522442f5deaf56b2d6f70",
@@ -18,5 +18,7 @@
         "dark": "#849DF5"
     },
     "hasPreview": true,
-    "coverOf": "e5bfc0ceb67ef1b623eccbe12fd68925f2c5045d53b522442f5deaf56b2d6f70"
+    "coverOf": "e5bfc0ceb67ef1b623eccbe12fd68925f2c5045d53b522442f5deaf56b2d6f70",
+    "official": true,
+    "vipOnly": true
 }

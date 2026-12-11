@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-224128701",
     "name": "夏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2a8b32dad1e15dfc20622be7a1932dba63115e7c960b912b4a8efde0ff23d529",
@@ -18,5 +18,7 @@
         "dark": "#BCCFF4"
     },
     "hasPreview": true,
-    "coverOf": "2a8b32dad1e15dfc20622be7a1932dba63115e7c960b912b4a8efde0ff23d529"
+    "coverOf": "2a8b32dad1e15dfc20622be7a1932dba63115e7c960b912b4a8efde0ff23d529",
+    "official": true,
+    "vipOnly": true
 }

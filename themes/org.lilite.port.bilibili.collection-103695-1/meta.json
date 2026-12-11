@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103695-1",
     "name": "ryota情热甜心收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（ryota情热甜心、ryota情热甜心、ryota情热甜心、ryota情热甜心）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b6b5fe3a82da83afd642104f2bf6c5a4c580ecdc6effe66457039aebd5b38348",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "b6b5fe3a82da83afd642104f2bf6c5a4c580ecdc6effe66457039aebd5b38348"
+    "coverOf": "b6b5fe3a82da83afd642104f2bf6c5a4c580ecdc6effe66457039aebd5b38348",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-312841301",
     "name": "邪恶比格",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（邪恶比格）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fdc606d1903efd9d527e71ef7361b6d11d1415ca08b42b7fb76025be57e39a44",
@@ -18,5 +18,7 @@
         "dark": "#F5CA84"
     },
     "hasPreview": true,
-    "coverOf": "fdc606d1903efd9d527e71ef7361b6d11d1415ca08b42b7fb76025be57e39a44"
+    "coverOf": "fdc606d1903efd9d527e71ef7361b6d11d1415ca08b42b7fb76025be57e39a44",
+    "official": true,
+    "vipOnly": true
 }

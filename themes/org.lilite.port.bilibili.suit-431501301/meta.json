@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-431501301",
     "name": "古早布丁",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（古早布丁）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "387b4f52e3cbc1742a5be77d243ea575363d830ef853a95a7b6ae0a457d123fd",
@@ -18,5 +18,7 @@
         "dark": "#C1BCB9"
     },
     "hasPreview": true,
-    "coverOf": "387b4f52e3cbc1742a5be77d243ea575363d830ef853a95a7b6ae0a457d123fd"
+    "coverOf": "387b4f52e3cbc1742a5be77d243ea575363d830ef853a95a7b6ae0a457d123fd",
+    "official": true,
+    "vipOnly": true
 }

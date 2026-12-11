@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233251101",
     "name": "小猫干坏事",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（好猫坏猫都是猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6f41f9b4df3c9a1a97928dae446d435fcddaf769fc60939cf7f7f9187393bf2e",
@@ -18,5 +18,7 @@
         "dark": "#D7A3B4"
     },
     "hasPreview": true,
-    "coverOf": "6f41f9b4df3c9a1a97928dae446d435fcddaf769fc60939cf7f7f9187393bf2e"
+    "coverOf": "6f41f9b4df3c9a1a97928dae446d435fcddaf769fc60939cf7f7f9187393bf2e",
+    "official": true,
+    "vipOnly": true
 }

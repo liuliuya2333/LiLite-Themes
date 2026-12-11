@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108750-1",
     "name": "赛尔号巅峰之战系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（巅峰之战系列主题、巅峰之战系列点赞、巅峰之战系列加载动画、巅峰之战系列进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7dba82cd91c6c2b8de00e8fcaf3581093b7321b97f945a4c72b0640206716fc9",
@@ -18,5 +18,7 @@
         "dark": "#F9F4F4"
     },
     "hasPreview": true,
-    "coverOf": "7dba82cd91c6c2b8de00e8fcaf3581093b7321b97f945a4c72b0640206716fc9"
+    "coverOf": "7dba82cd91c6c2b8de00e8fcaf3581093b7321b97f945a4c72b0640206716fc9",
+    "official": true,
+    "vipOnly": true
 }

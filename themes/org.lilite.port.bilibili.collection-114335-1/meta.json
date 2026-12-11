@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114335-1",
     "name": "蜡笔小新超萌拼豆",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蜡笔小新拼豆个性主题、蜡笔小新拼豆点赞、肥嘟嘟左卫门加载动画、蜡笔小新拼豆进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7959209ee4e896372bd0ad196fc8a6a0dc1b102fb7d4be356dbe8d5b991661ba",
@@ -18,5 +18,7 @@
         "dark": "#84BCF5"
     },
     "hasPreview": true,
-    "coverOf": "7959209ee4e896372bd0ad196fc8a6a0dc1b102fb7d4be356dbe8d5b991661ba"
+    "coverOf": "7959209ee4e896372bd0ad196fc8a6a0dc1b102fb7d4be356dbe8d5b991661ba",
+    "official": true,
+    "vipOnly": true
 }

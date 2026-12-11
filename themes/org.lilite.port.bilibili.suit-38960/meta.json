@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-38960",
     "name": "PSG.LGD",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（PSG.LGD、PSG.LGD、PSG.LGD、PSG.LGD）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "987e8a7557c94f7e26d6a90c3d14eb810cf1119fc229d22b97861f462790464f",
@@ -18,5 +18,7 @@
         "dark": "#84B5F5"
     },
     "hasPreview": true,
-    "coverOf": "987e8a7557c94f7e26d6a90c3d14eb810cf1119fc229d22b97861f462790464f"
+    "coverOf": "987e8a7557c94f7e26d6a90c3d14eb810cf1119fc229d22b97861f462790464f",
+    "official": true,
+    "vipOnly": true
 }

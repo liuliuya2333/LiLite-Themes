@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-324133201",
     "name": "西红柿小女孩",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（西红柿小女孩）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b5f4710c1de7443b5c37f7c1c83b0867d9f6d2f2a08b79ee5bb9c8a181559233",
@@ -18,5 +18,7 @@
         "dark": "#E1F584"
     },
     "hasPreview": true,
-    "coverOf": "b5f4710c1de7443b5c37f7c1c83b0867d9f6d2f2a08b79ee5bb9c8a181559233"
+    "coverOf": "b5f4710c1de7443b5c37f7c1c83b0867d9f6d2f2a08b79ee5bb9c8a181559233",
+    "official": true,
+    "vipOnly": true
 }

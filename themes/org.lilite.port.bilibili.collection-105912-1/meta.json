@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105912-1",
     "name": "战舰少女R收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（战舰少女R）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "85076d72b798472bbf66e692f6965ce5fc58b1c6eeb4ac5718595a34751e3dd2",
@@ -18,5 +18,7 @@
         "dark": "#E9E9E9"
     },
     "hasPreview": true,
-    "coverOf": "85076d72b798472bbf66e692f6965ce5fc58b1c6eeb4ac5718595a34751e3dd2"
+    "coverOf": "85076d72b798472bbf66e692f6965ce5fc58b1c6eeb4ac5718595a34751e3dd2",
+    "official": true,
+    "vipOnly": true
 }

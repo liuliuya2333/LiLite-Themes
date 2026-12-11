@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-233027301",
     "name": "确诊为人机",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（确诊为人机）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "355787724112a5c882a1a38fe7282b14d3bf78fea187e2c031fe955c709f3b8e",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "355787724112a5c882a1a38fe7282b14d3bf78fea187e2c031fe955c709f3b8e"
+    "coverOf": "355787724112a5c882a1a38fe7282b14d3bf78fea187e2c031fe955c709f3b8e",
+    "official": true,
+    "vipOnly": true
 }

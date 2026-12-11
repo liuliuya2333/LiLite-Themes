@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-322653301",
     "name": "一点小快乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一点小快乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d9f7fafd4233d7727e4ae05603a8e6c587135bb384f40e4a9c881784819eb650",
@@ -18,5 +18,7 @@
         "dark": "#A9D0C0"
     },
     "hasPreview": true,
-    "coverOf": "d9f7fafd4233d7727e4ae05603a8e6c587135bb384f40e4a9c881784819eb650"
+    "coverOf": "d9f7fafd4233d7727e4ae05603a8e6c587135bb384f40e4a9c881784819eb650",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-41577",
     "name": "元气O崽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（元气O崽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6515f272b48db064fb7cdc102c0d8ccf2b47b559f4f704a1b8b223262ba71df7",
@@ -18,5 +18,7 @@
         "dark": "#F8A7CD"
     },
     "hasPreview": true,
-    "coverOf": "6515f272b48db064fb7cdc102c0d8ccf2b47b559f4f704a1b8b223262ba71df7"
+    "coverOf": "6515f272b48db064fb7cdc102c0d8ccf2b47b559f4f704a1b8b223262ba71df7",
+    "official": true,
+    "vipOnly": true
 }

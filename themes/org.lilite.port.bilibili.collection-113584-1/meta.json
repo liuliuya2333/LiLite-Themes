@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113584-1",
     "name": "周梓琦-BML2026",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（周梓琦个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b660c52401da7cd8db2fbc9546a01885650681aee983c40f57188acbe042a555",
@@ -18,5 +18,7 @@
         "dark": "#F38787"
     },
     "hasPreview": true,
-    "coverOf": "b660c52401da7cd8db2fbc9546a01885650681aee983c40f57188acbe042a555"
+    "coverOf": "b660c52401da7cd8db2fbc9546a01885650681aee983c40f57188acbe042a555",
+    "official": true,
+    "vipOnly": true
 }

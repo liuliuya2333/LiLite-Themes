@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109819-1",
     "name": "Icomochi 少女的午后茶会",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Icomochi、Icomochi、Icomochi、Icomochi）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c83e298d1aef54b00b81116e6c10fca2e2b69bad1418ead828c83e72ce47963c",
@@ -18,5 +18,7 @@
         "dark": "#F584E4"
     },
     "hasPreview": true,
-    "coverOf": "c83e298d1aef54b00b81116e6c10fca2e2b69bad1418ead828c83e72ce47963c"
+    "coverOf": "c83e298d1aef54b00b81116e6c10fca2e2b69bad1418ead828c83e72ce47963c",
+    "official": true,
+    "vipOnly": true
 }

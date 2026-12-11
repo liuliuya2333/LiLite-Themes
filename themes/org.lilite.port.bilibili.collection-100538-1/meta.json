@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100538-1",
     "name": "星河Sagi收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（sagi冒险记个性主题、sagi冒险记动态点赞、sagi冒险记加载动画、sagi冒险记进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "82b42369515da53ae5a38ce7d1e61701179ea7539966719176b4309ff26cd1f7",
@@ -18,5 +18,7 @@
         "dark": "#D794E6"
     },
     "hasPreview": true,
-    "coverOf": "82b42369515da53ae5a38ce7d1e61701179ea7539966719176b4309ff26cd1f7"
+    "coverOf": "82b42369515da53ae5a38ce7d1e61701179ea7539966719176b4309ff26cd1f7",
+    "official": true,
+    "vipOnly": true
 }

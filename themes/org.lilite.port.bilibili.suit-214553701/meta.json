@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214553701",
     "name": "漫画魔物娘",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（漫画魔物娘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b83c13051daf7339417fa1c4f2c50d6660126fd003a1aba2917ff04863f2187d",
@@ -18,5 +18,7 @@
         "dark": "#F59084"
     },
     "hasPreview": true,
-    "coverOf": "b83c13051daf7339417fa1c4f2c50d6660126fd003a1aba2917ff04863f2187d"
+    "coverOf": "b83c13051daf7339417fa1c4f2c50d6660126fd003a1aba2917ff04863f2187d",
+    "official": true,
+    "vipOnly": true
 }

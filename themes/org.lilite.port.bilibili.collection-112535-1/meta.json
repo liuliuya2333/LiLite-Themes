@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112535-1",
     "name": "薇Steria",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（薇Steria个性主题、薇Steria动态点赞、薇Steria加载动画、薇Steria进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "34e2d04e687258ff09da08c76d693cb5abacad7b4bef875d5119420b10c8877c",
@@ -18,5 +18,7 @@
         "dark": "#F584B0"
     },
     "hasPreview": true,
-    "coverOf": "34e2d04e687258ff09da08c76d693cb5abacad7b4bef875d5119420b10c8877c"
+    "coverOf": "34e2d04e687258ff09da08c76d693cb5abacad7b4bef875d5119420b10c8877c",
+    "official": true,
+    "vipOnly": true
 }

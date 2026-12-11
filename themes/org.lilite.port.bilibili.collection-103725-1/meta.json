@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103725-1",
     "name": "劉俊朗-炎炎爆击",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（刘俊朗-炎炎爆击-动态主题、刘俊朗-炎炎爆击-动态点赞、刘俊朗-炎炎爆击、刘俊朗-炎炎爆击）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f9a58f0bd32d52360b051d529ec565cff033feebc5228d7ddb5577154c604bc2",
@@ -18,5 +18,7 @@
         "dark": "#F5C184"
     },
     "hasPreview": true,
-    "coverOf": "f9a58f0bd32d52360b051d529ec565cff033feebc5228d7ddb5577154c604bc2"
+    "coverOf": "f9a58f0bd32d52360b051d529ec565cff033feebc5228d7ddb5577154c604bc2",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-413170201",
     "name": "黑白狗柴斯chase",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑白狗柴斯chase260513）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b6dc3d815bfe4ccd78af474b2952f01cf170e7883188bc41c375e33bef31e78d",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "b6dc3d815bfe4ccd78af474b2952f01cf170e7883188bc41c375e33bef31e78d"
+    "coverOf": "b6dc3d815bfe4ccd78af474b2952f01cf170e7883188bc41c375e33bef31e78d",
+    "official": true,
+    "vipOnly": true
 }

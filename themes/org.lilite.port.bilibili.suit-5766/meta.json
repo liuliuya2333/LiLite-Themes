@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-5766",
     "name": "洛天依9th生日纪念",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（洛天依9th生日纪念、洛天依9th生日纪念、洛天依9th生日纪念、洛天依9th生日纪念）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a585118695d3dc680a2eddf6e782ae907dddd05c58a9f3bb732d43fd48ec9d8e",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "a585118695d3dc680a2eddf6e782ae907dddd05c58a9f3bb732d43fd48ec9d8e"
+    "coverOf": "a585118695d3dc680a2eddf6e782ae907dddd05c58a9f3bb732d43fd48ec9d8e",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203751501",
     "name": "爱丽丝仙境小熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爱丽丝小熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "badc48d3268c70fe5fe3197ef570e51d8900ea95186238accc9a0ade27b562e0",
@@ -18,5 +18,7 @@
         "dark": "#E198A3"
     },
     "hasPreview": true,
-    "coverOf": "badc48d3268c70fe5fe3197ef570e51d8900ea95186238accc9a0ade27b562e0"
+    "coverOf": "badc48d3268c70fe5fe3197ef570e51d8900ea95186238accc9a0ade27b562e0",
+    "official": true,
+    "vipOnly": true
 }

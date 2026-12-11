@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103121-1",
     "name": "秋蒂夏日无际收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（秋蒂夏日无际收藏集、秋蒂夏日无际收藏集、秋蒂夏日无际收藏集、秋蒂夏日无际收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2dd6b4eb7ad79c4bbe127629e6b193147019c5cadaa9749ddbf99fc7c3dfeeb1",
@@ -18,5 +18,7 @@
         "dark": "#8DDDEC"
     },
     "hasPreview": true,
-    "coverOf": "2dd6b4eb7ad79c4bbe127629e6b193147019c5cadaa9749ddbf99fc7c3dfeeb1"
+    "coverOf": "2dd6b4eb7ad79c4bbe127629e6b193147019c5cadaa9749ddbf99fc7c3dfeeb1",
+    "official": true,
+    "vipOnly": true
 }

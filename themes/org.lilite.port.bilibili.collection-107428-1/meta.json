@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107428-1",
     "name": "夕时神约",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夕时神约、夕时神约 动态点赞、夕时神约 加载动画、夕时神约 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0f93d7f7e5415097c5c003c0b75ec567e054e81457b498bb23b1d4f4496355cb",
@@ -18,5 +18,7 @@
         "dark": "#F5CD84"
     },
     "hasPreview": true,
-    "coverOf": "0f93d7f7e5415097c5c003c0b75ec567e054e81457b498bb23b1d4f4496355cb"
+    "coverOf": "0f93d7f7e5415097c5c003c0b75ec567e054e81457b498bb23b1d4f4496355cb",
+    "official": true,
+    "vipOnly": true
 }

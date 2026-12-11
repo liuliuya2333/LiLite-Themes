@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102733-1",
     "name": "一点荧惑收藏集 · 一点荧惑誓约时刻动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一点荧惑誓约时刻）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ac681a1f0c5216e1e7168ffb14c34ececeddf63f3afc229486033383f1a8eaeb",
@@ -18,5 +18,7 @@
         "dark": "#E4A9D7"
     },
     "hasPreview": true,
-    "coverOf": "ac681a1f0c5216e1e7168ffb14c34ececeddf63f3afc229486033383f1a8eaeb"
+    "coverOf": "ac681a1f0c5216e1e7168ffb14c34ececeddf63f3afc229486033383f1a8eaeb",
+    "official": true,
+    "vipOnly": true
 }

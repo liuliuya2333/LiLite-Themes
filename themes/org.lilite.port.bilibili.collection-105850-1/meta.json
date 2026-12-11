@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105850-1",
     "name": "呆毛魔王蔓蔓收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（呆毛魔王蔓蔓个性主题、呆毛魔王蔓蔓动态点赞、呆毛魔王蔓蔓加载动画、呆毛魔王蔓蔓进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c31e3447766bad8cb68df3d6539a6c6ec3f1a04c727ad05ade7b9e5e22f7fd6b",
@@ -18,5 +18,7 @@
         "dark": "#F5EB84"
     },
     "hasPreview": true,
-    "coverOf": "c31e3447766bad8cb68df3d6539a6c6ec3f1a04c727ad05ade7b9e5e22f7fd6b"
+    "coverOf": "c31e3447766bad8cb68df3d6539a6c6ec3f1a04c727ad05ade7b9e5e22f7fd6b",
+    "official": true,
+    "vipOnly": true
 }

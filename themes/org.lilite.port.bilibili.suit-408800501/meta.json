@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-408800501",
     "name": "大尾巴狼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大尾巴狼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3e96a2f86fb9c3d98948281f49a4e499e6991c5fee2b1d6f2bd676b13252372c",
@@ -18,5 +18,7 @@
         "dark": "#84D7F5"
     },
     "hasPreview": true,
-    "coverOf": "3e96a2f86fb9c3d98948281f49a4e499e6991c5fee2b1d6f2bd676b13252372c"
+    "coverOf": "3e96a2f86fb9c3d98948281f49a4e499e6991c5fee2b1d6f2bd676b13252372c",
+    "official": true,
+    "vipOnly": true
 }

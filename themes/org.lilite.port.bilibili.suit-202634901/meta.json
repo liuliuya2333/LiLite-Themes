@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202634901",
     "name": "许愿烟花蜡烛",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（许愿烟花蜡烛）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7979f0f73173f1a7720aba890e573497cdf7c97c32e6fffa8cb6a600a45343aa",
@@ -18,5 +18,7 @@
         "dark": "#A4C1D6"
     },
     "hasPreview": true,
-    "coverOf": "7979f0f73173f1a7720aba890e573497cdf7c97c32e6fffa8cb6a600a45343aa"
+    "coverOf": "7979f0f73173f1a7720aba890e573497cdf7c97c32e6fffa8cb6a600a45343aa",
+    "official": true,
+    "vipOnly": true
 }

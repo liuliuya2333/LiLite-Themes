@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-203651101",
     "name": "鹤仙子新春装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（鹤仙子装扮）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6e134a74f36290c5c5ffd110a2477c7fbdafa18feda3654f75c4ef91a8945a5",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "a6e134a74f36290c5c5ffd110a2477c7fbdafa18feda3654f75c4ef91a8945a5"
+    "coverOf": "a6e134a74f36290c5c5ffd110a2477c7fbdafa18feda3654f75c4ef91a8945a5",
+    "official": true,
+    "vipOnly": true
 }

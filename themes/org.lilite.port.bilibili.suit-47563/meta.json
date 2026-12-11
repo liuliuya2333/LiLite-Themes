@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-47563",
     "name": "要来点米米子么",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（要来点米米子么、要来点米米子么、要来点米米子么、要来点米米子么）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "55555a08b9d8ec8e0ec5c97002f3bf44473ae99bc3c0e4164518f6f0d1e6a395",
@@ -18,5 +18,7 @@
         "dark": "#EA8FC6"
     },
     "hasPreview": true,
-    "coverOf": "55555a08b9d8ec8e0ec5c97002f3bf44473ae99bc3c0e4164518f6f0d1e6a395"
+    "coverOf": "55555a08b9d8ec8e0ec5c97002f3bf44473ae99bc3c0e4164518f6f0d1e6a395",
+    "official": true,
+    "vipOnly": true
 }

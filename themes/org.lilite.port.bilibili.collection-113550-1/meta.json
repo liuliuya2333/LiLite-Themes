@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113550-1",
     "name": "2026明日方舟音律联觉",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（2026明日方舟音律联觉昔时我见、2026明日方舟音律联觉昔时我见、2026明日方舟音律联觉昔时我见、2026明日方舟音律联觉昔时我见）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "88e84766886013ba7359bbd103cd7f2dc882d71a03c102cc7d34b9bbd876c01a",
@@ -18,5 +18,7 @@
         "dark": "#84D7F5"
     },
     "hasPreview": true,
-    "coverOf": "88e84766886013ba7359bbd103cd7f2dc882d71a03c102cc7d34b9bbd876c01a"
+    "coverOf": "88e84766886013ba7359bbd103cd7f2dc882d71a03c102cc7d34b9bbd876c01a",
+    "official": true,
+    "vipOnly": true
 }

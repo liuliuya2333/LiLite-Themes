@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-46653",
     "name": "哈娜hanna",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（哈娜、哈娜hanna、哈娜、哈娜）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "331fdd1d3a58015a5ae1023dc6a73b9da33e030096413bbdde052130d4a29f32",
@@ -18,5 +18,7 @@
         "dark": "#E099C3"
     },
     "hasPreview": true,
-    "coverOf": "331fdd1d3a58015a5ae1023dc6a73b9da33e030096413bbdde052130d4a29f32"
+    "coverOf": "331fdd1d3a58015a5ae1023dc6a73b9da33e030096413bbdde052130d4a29f32",
+    "official": true,
+    "vipOnly": true
 }

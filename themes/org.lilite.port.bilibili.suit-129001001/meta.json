@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129001001",
     "name": "压刹-不给糖就捣蛋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（压刹-不给糖就捣蛋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "aa07e9f7ad15778eac56e92608c0ea0eb4a24a85e9e7c6bf6b1fb543a7f36dd1",
@@ -18,5 +18,7 @@
         "dark": "#C4BCB5"
     },
     "hasPreview": true,
-    "coverOf": "aa07e9f7ad15778eac56e92608c0ea0eb4a24a85e9e7c6bf6b1fb543a7f36dd1"
+    "coverOf": "aa07e9f7ad15778eac56e92608c0ea0eb4a24a85e9e7c6bf6b1fb543a7f36dd1",
+    "official": true,
+    "vipOnly": true
 }

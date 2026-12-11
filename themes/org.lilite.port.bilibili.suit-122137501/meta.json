@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-122137501",
     "name": "家人们就离谱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（家人们就离谱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b2a54cd756dbc4225516ff43e53867c69a035d2078c79ff23007ef2ceb284dda",
@@ -18,5 +18,7 @@
         "dark": "#F5C784"
     },
     "hasPreview": true,
-    "coverOf": "b2a54cd756dbc4225516ff43e53867c69a035d2078c79ff23007ef2ceb284dda"
+    "coverOf": "b2a54cd756dbc4225516ff43e53867c69a035d2078c79ff23007ef2ceb284dda",
+    "official": true,
+    "vipOnly": true
 }

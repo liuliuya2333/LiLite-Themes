@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-211945701",
     "name": "冉尘瑶",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（冉尘瑶、冉尘瑶、冉尘瑶2、冉尘瑶）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38339f3edc4fff770981815f04632972579e53960be1b343e2106aed750d0332",
@@ -18,5 +18,7 @@
         "dark": "#EA9090"
     },
     "hasPreview": true,
-    "coverOf": "38339f3edc4fff770981815f04632972579e53960be1b343e2106aed750d0332"
+    "coverOf": "38339f3edc4fff770981815f04632972579e53960be1b343e2106aed750d0332",
+    "official": true,
+    "vipOnly": true
 }

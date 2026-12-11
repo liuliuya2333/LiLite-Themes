@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110125-1",
     "name": "小小酥jewel-同学录",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（同学录、同学录、同学录、同学录）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a6affd0fe3feb8dc0eedc30a83fc021c127ad189485feba8bcc113cdf232128e",
@@ -18,5 +18,7 @@
         "dark": "#848CF5"
     },
     "hasPreview": true,
-    "coverOf": "a6affd0fe3feb8dc0eedc30a83fc021c127ad189485feba8bcc113cdf232128e"
+    "coverOf": "a6affd0fe3feb8dc0eedc30a83fc021c127ad189485feba8bcc113cdf232128e",
+    "official": true,
+    "vipOnly": true
 }

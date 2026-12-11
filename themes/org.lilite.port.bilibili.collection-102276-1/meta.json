@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102276-1",
     "name": "酸柚粥sayo《小猫星》收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（酸柚粥sayo、酸柚粥sayo、酸柚粥sayo、酸柚粥sayo）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "165eb81f20f1318d31d8f5c46b20b7885bdb7048c4aa52ddb70e4d447bc3edcb",
@@ -18,5 +18,7 @@
         "dark": "#F79DD6"
     },
     "hasPreview": true,
-    "coverOf": "165eb81f20f1318d31d8f5c46b20b7885bdb7048c4aa52ddb70e4d447bc3edcb"
+    "coverOf": "165eb81f20f1318d31d8f5c46b20b7885bdb7048c4aa52ddb70e4d447bc3edcb",
+    "official": true,
+    "vipOnly": true
 }

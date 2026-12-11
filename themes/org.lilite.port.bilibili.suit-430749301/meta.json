@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-430749301",
     "name": "圣帷归途",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（莱妮娅主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89ba3ea6ca5e5d152de65ae6335906b221aca24209a870130720b0dcb028041a",
@@ -18,5 +18,7 @@
         "dark": "#B89DDD"
     },
     "hasPreview": true,
-    "coverOf": "89ba3ea6ca5e5d152de65ae6335906b221aca24209a870130720b0dcb028041a"
+    "coverOf": "89ba3ea6ca5e5d152de65ae6335906b221aca24209a870130720b0dcb028041a",
+    "official": true,
+    "vipOnly": true
 }

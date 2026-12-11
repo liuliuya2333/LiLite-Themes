@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-223245701",
     "name": "川岛雾纱_kiri",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（川岛雾纱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "52f3043977510233ae68367e81b797ba717f3dc9fe9a418bfbadd043b78150f4",
@@ -18,5 +18,7 @@
         "dark": "#9896E3"
     },
     "hasPreview": true,
-    "coverOf": "52f3043977510233ae68367e81b797ba717f3dc9fe9a418bfbadd043b78150f4"
+    "coverOf": "52f3043977510233ae68367e81b797ba717f3dc9fe9a418bfbadd043b78150f4",
+    "official": true,
+    "vipOnly": true
 }

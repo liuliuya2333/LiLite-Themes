@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-214245001",
     "name": "墙头马上",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（墙头马上）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b9366209d7811f7558d563d6327f1774d3962eee05979c2f10482315b4c21b22",
@@ -18,5 +18,7 @@
         "dark": "#F5D184"
     },
     "hasPreview": true,
-    "coverOf": "b9366209d7811f7558d563d6327f1774d3962eee05979c2f10482315b4c21b22"
+    "coverOf": "b9366209d7811f7558d563d6327f1774d3962eee05979c2f10482315b4c21b22",
+    "official": true,
+    "vipOnly": true
 }

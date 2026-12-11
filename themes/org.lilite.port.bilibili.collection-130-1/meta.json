@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-130-1",
     "name": "暹罗厘普收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（暹罗厘普收藏集专属）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e15a5e6d9c30511030647c4645510f0d3e2e141560da4f5a6fc3cc99faddade0",
@@ -18,5 +18,7 @@
         "dark": "#84F5C6"
     },
     "hasPreview": true,
-    "coverOf": "e15a5e6d9c30511030647c4645510f0d3e2e141560da4f5a6fc3cc99faddade0"
+    "coverOf": "e15a5e6d9c30511030647c4645510f0d3e2e141560da4f5a6fc3cc99faddade0",
+    "official": true,
+    "vipOnly": true
 }

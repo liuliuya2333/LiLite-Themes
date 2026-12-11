@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213845901",
     "name": "BLG·2024MSI纪念装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（BLG·2024MSI、BLG·2024MSI、BLG·2024MSI纪念、BLG·2024MSI）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "827c81c869dad551a80543af3c6251360028e36fe2638b237a9532ddb2e22bc6",
@@ -18,5 +18,7 @@
         "dark": "#F189A2"
     },
     "hasPreview": true,
-    "coverOf": "827c81c869dad551a80543af3c6251360028e36fe2638b237a9532ddb2e22bc6"
+    "coverOf": "827c81c869dad551a80543af3c6251360028e36fe2638b237a9532ddb2e22bc6",
+    "official": true,
+    "vipOnly": true
 }

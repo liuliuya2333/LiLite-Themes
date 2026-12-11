@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-210049901",
     "name": "精神小草",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小草）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "665f37742fdbceccba749e3c78de00e5cbf33645db7a7b3fa5b6a13b141d3fad",
@@ -18,5 +18,7 @@
         "dark": "#ABCEB2"
     },
     "hasPreview": true,
-    "coverOf": "665f37742fdbceccba749e3c78de00e5cbf33645db7a7b3fa5b6a13b141d3fad"
+    "coverOf": "665f37742fdbceccba749e3c78de00e5cbf33645db7a7b3fa5b6a13b141d3fad",
+    "official": true,
+    "vipOnly": true
 }

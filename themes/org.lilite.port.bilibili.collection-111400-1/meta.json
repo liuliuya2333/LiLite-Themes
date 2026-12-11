@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111400-1",
     "name": "衣娅·心动之约收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（衣娅·马年新春主题装扮、衣娅·新春大吉点赞动画、衣娅·辞旧迎新加载动画、衣娅·心动之约进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8b02f0727f52b6b1bc92547787fdebfbd8bfc250d6769d76e0ee1982157588bd",
@@ -18,5 +18,7 @@
         "dark": "#9784F5"
     },
     "hasPreview": true,
-    "coverOf": "8b02f0727f52b6b1bc92547787fdebfbd8bfc250d6769d76e0ee1982157588bd"
+    "coverOf": "8b02f0727f52b6b1bc92547787fdebfbd8bfc250d6769d76e0ee1982157588bd",
+    "official": true,
+    "vipOnly": true
 }

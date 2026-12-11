@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-122655201",
     "name": "Akie秋绘七周年·星忻夏呓",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Akie秋绘七周年、Akie秋绘七周年、Akie秋绘七周年、Akie秋绘七周年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bcfd15ae807d329dd36cc6cdca52303eaffd4b0d755edeee114fed16658a1fb2",
@@ -18,5 +18,7 @@
         "dark": "#E49595"
     },
     "hasPreview": true,
-    "coverOf": "bcfd15ae807d329dd36cc6cdca52303eaffd4b0d755edeee114fed16658a1fb2"
+    "coverOf": "bcfd15ae807d329dd36cc6cdca52303eaffd4b0d755edeee114fed16658a1fb2",
+    "official": true,
+    "vipOnly": true
 }

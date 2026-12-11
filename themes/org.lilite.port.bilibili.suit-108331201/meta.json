@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108331201",
     "name": "甜亚天使兔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（甜亚天使兔）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8165ee67e32dd16ffa574cd3c1b3cf35a99a3cf6f6bcf79653ee16f73a6a668b",
@@ -18,5 +18,7 @@
         "dark": "#D9A0B4"
     },
     "hasPreview": true,
-    "coverOf": "8165ee67e32dd16ffa574cd3c1b3cf35a99a3cf6f6bcf79653ee16f73a6a668b"
+    "coverOf": "8165ee67e32dd16ffa574cd3c1b3cf35a99a3cf6f6bcf79653ee16f73a6a668b",
+    "official": true,
+    "vipOnly": true
 }

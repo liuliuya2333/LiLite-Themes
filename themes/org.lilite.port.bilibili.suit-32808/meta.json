@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-32808",
     "name": "爸妈来自二次元",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爸妈来自二次元、爸妈来自二次元）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e0414d83f9cb8b09e5ee181e693b2c2a1f5e740cb7564e35e6bde8c599bb9312",
@@ -18,5 +18,7 @@
         "dark": "#CFAABA"
     },
     "hasPreview": true,
-    "coverOf": "e0414d83f9cb8b09e5ee181e693b2c2a1f5e740cb7564e35e6bde8c599bb9312"
+    "coverOf": "e0414d83f9cb8b09e5ee181e693b2c2a1f5e740cb7564e35e6bde8c599bb9312",
+    "official": true,
+    "vipOnly": true
 }

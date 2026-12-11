@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115024-1",
     "name": "樱兰高校男公关部",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱兰高校男公关部、樱兰高校动态点赞、樱兰高校加载动画、樱兰高校进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1405feb3aef962c339f1d0cbd2035c60c5e145fa05f33276ea461e501cc5d2e8",
@@ -18,5 +18,7 @@
         "dark": "#89F0B2"
     },
     "hasPreview": true,
-    "coverOf": "1405feb3aef962c339f1d0cbd2035c60c5e145fa05f33276ea461e501cc5d2e8"
+    "coverOf": "1405feb3aef962c339f1d0cbd2035c60c5e145fa05f33276ea461e501cc5d2e8",
+    "official": true,
+    "vipOnly": true
 }

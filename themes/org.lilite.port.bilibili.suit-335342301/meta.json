@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335342301",
     "name": "下雪天",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（下雪天）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2abc3e1a255ec05b092fcf85a6cafd77b28b0a32594a4f6ba0f08bd7fdf88f2f",
@@ -18,5 +18,7 @@
         "dark": "#A6C7D3"
     },
     "hasPreview": true,
-    "coverOf": "2abc3e1a255ec05b092fcf85a6cafd77b28b0a32594a4f6ba0f08bd7fdf88f2f"
+    "coverOf": "2abc3e1a255ec05b092fcf85a6cafd77b28b0a32594a4f6ba0f08bd7fdf88f2f",
+    "official": true,
+    "vipOnly": true
 }

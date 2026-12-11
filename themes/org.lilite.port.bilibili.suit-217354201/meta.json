@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217354201",
     "name": "蝴蝶病娇少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蝴蝶病娇少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9555dc77f2e9c48bbbf8147743eee63c28df3bc79e1c619023fdd57e5d53196b",
@@ -18,5 +18,7 @@
         "dark": "#DDA1B0"
     },
     "hasPreview": true,
-    "coverOf": "9555dc77f2e9c48bbbf8147743eee63c28df3bc79e1c619023fdd57e5d53196b"
+    "coverOf": "9555dc77f2e9c48bbbf8147743eee63c28df3bc79e1c619023fdd57e5d53196b",
+    "official": true,
+    "vipOnly": true
 }

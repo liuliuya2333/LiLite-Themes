@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118530301",
     "name": "24节气·小暑",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（24节气·小暑）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "46b9ef455ee2d69bdf418e9d69e2a76b93bada3ba0f6c749350a88974dbdcb3a",
@@ -18,5 +18,7 @@
         "dark": "#F59684"
     },
     "hasPreview": true,
-    "coverOf": "46b9ef455ee2d69bdf418e9d69e2a76b93bada3ba0f6c749350a88974dbdcb3a"
+    "coverOf": "46b9ef455ee2d69bdf418e9d69e2a76b93bada3ba0f6c749350a88974dbdcb3a",
+    "official": true,
+    "vipOnly": true
 }

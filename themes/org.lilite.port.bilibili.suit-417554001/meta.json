@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417554001",
     "name": "艾鸽泰尔德·家有爱鸽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（艾鸽·以爱之鸽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "49fbf405ae2938cca0a045a84270bd2525dbab2ba51528812b8c56f995c7ca8c",
@@ -18,5 +18,7 @@
         "dark": "#D6A5A3"
     },
     "hasPreview": true,
-    "coverOf": "49fbf405ae2938cca0a045a84270bd2525dbab2ba51528812b8c56f995c7ca8c"
+    "coverOf": "49fbf405ae2938cca0a045a84270bd2525dbab2ba51528812b8c56f995c7ca8c",
+    "official": true,
+    "vipOnly": true
 }

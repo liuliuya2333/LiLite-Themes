@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106414-1",
     "name": "星星掉兜里了",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（灿若繁星）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4e1a7302d9a928cf7617e2841cfcd09891ef54c89ed9d8aaed2768d6c50cd931",
@@ -18,5 +18,7 @@
         "dark": "#F5EC84"
     },
     "hasPreview": true,
-    "coverOf": "4e1a7302d9a928cf7617e2841cfcd09891ef54c89ed9d8aaed2768d6c50cd931"
+    "coverOf": "4e1a7302d9a928cf7617e2841cfcd09891ef54c89ed9d8aaed2768d6c50cd931",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-35705",
     "name": "天官赐福·花怜生日快乐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（天官赐福花怜生日快乐、天官赐福花怜生日快乐、天官赐福花怜生日快乐、天官赐福花怜生日快乐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1c5004a9b43032b34dac175a180c72e9ec04666958e758451257643cf2f1d2ed",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "1c5004a9b43032b34dac175a180c72e9ec04666958e758451257643cf2f1d2ed"
+    "coverOf": "1c5004a9b43032b34dac175a180c72e9ec04666958e758451257643cf2f1d2ed",
+    "official": true,
+    "vipOnly": true
 }

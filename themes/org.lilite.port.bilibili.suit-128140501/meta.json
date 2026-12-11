@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-128140501",
     "name": "予妮Yunii·铃儿响叮当",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（予妮Yunii、予妮Yunii、予妮 Yunii、予妮Yunii）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bae0360541ae20f5bc8355553cd5733fcffecf3e2d27231eeb5f185d4a88b79c",
@@ -18,5 +18,7 @@
         "dark": "#F9F8E4"
     },
     "hasPreview": true,
-    "coverOf": "bae0360541ae20f5bc8355553cd5733fcffecf3e2d27231eeb5f185d4a88b79c"
+    "coverOf": "bae0360541ae20f5bc8355553cd5733fcffecf3e2d27231eeb5f185d4a88b79c",
+    "official": true,
+    "vipOnly": true
 }

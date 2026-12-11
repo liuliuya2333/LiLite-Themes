@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106765801",
     "name": "山月流樱",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（山月流樱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5f607be8d9238c7912dc8b74641b83690b2d82a22329405cc19787449a6cbebc",
@@ -18,5 +18,7 @@
         "dark": "#FABFBF"
     },
     "hasPreview": true,
-    "coverOf": "5f607be8d9238c7912dc8b74641b83690b2d82a22329405cc19787449a6cbebc"
+    "coverOf": "5f607be8d9238c7912dc8b74641b83690b2d82a22329405cc19787449a6cbebc",
+    "official": true,
+    "vipOnly": true
 }

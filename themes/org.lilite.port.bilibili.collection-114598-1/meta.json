@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114598-1",
     "name": "拓麻歌子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（拓麻歌子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "045050e81dc528c4a0e643685f1771643cda8760d213f86ac5db412afbd92a6b",
@@ -18,5 +18,7 @@
         "dark": "#E891B1"
     },
     "hasPreview": true,
-    "coverOf": "045050e81dc528c4a0e643685f1771643cda8760d213f86ac5db412afbd92a6b"
+    "coverOf": "045050e81dc528c4a0e643685f1771643cda8760d213f86ac5db412afbd92a6b",
+    "official": true,
+    "vipOnly": true
 }

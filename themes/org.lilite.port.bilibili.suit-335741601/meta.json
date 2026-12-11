@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-335741601",
     "name": "神行少女真白专辑",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（个性主题真白）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c468189f267d9718dd0a7ce811af7973f468147421f339ab66813d5f5e3ca1e9",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "c468189f267d9718dd0a7ce811af7973f468147421f339ab66813d5f5e3ca1e9"
+    "coverOf": "c468189f267d9718dd0a7ce811af7973f468147421f339ab66813d5f5e3ca1e9",
+    "official": true,
+    "vipOnly": true
 }

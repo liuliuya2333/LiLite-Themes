@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-205-1",
     "name": "FIVEver收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（fivever进度条、fivever加载、fivever点赞、fivever个性主）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0d84feae6e1d89e5efc25a5f5460e2764f8675db8686e613e43930761958b168",
@@ -18,5 +18,7 @@
         "dark": "#F5E484"
     },
     "hasPreview": true,
-    "coverOf": "0d84feae6e1d89e5efc25a5f5460e2764f8675db8686e613e43930761958b168"
+    "coverOf": "0d84feae6e1d89e5efc25a5f5460e2764f8675db8686e613e43930761958b168",
+    "official": true,
+    "vipOnly": true
 }

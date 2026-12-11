@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-217127301",
     "name": "夏日泳装派对",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日泳装派对）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "cf5995c3d14cff77d55af9d2e0a98268e5ee32a44f7c89d878dbec54d9ecc5d1",
@@ -18,5 +18,7 @@
         "dark": "#84D3F5"
     },
     "hasPreview": true,
-    "coverOf": "cf5995c3d14cff77d55af9d2e0a98268e5ee32a44f7c89d878dbec54d9ecc5d1"
+    "coverOf": "cf5995c3d14cff77d55af9d2e0a98268e5ee32a44f7c89d878dbec54d9ecc5d1",
+    "official": true,
+    "vipOnly": true
 }

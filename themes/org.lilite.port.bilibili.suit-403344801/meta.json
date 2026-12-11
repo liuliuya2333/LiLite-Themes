@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-403344801",
     "name": "母鸡母鸡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（母鸡母鸡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1603a86073db0959fe579e80b8623ae5993517241f3efef78045e0b3c92d56a",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "d1603a86073db0959fe579e80b8623ae5993517241f3efef78045e0b3c92d56a"
+    "coverOf": "d1603a86073db0959fe579e80b8623ae5993517241f3efef78045e0b3c92d56a",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111697-1",
     "name": "小林家的龙女仆电影",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小林家的龙女仆电影、小林家的龙女仆点赞、小林家的龙女仆加载、小林家的龙女仆进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c8cbb99043a834814001a9d7337a574d5414fde519e49cdace99dbc0f0402158",
@@ -18,5 +18,7 @@
         "dark": "#CC84F5"
     },
     "hasPreview": true,
-    "coverOf": "c8cbb99043a834814001a9d7337a574d5414fde519e49cdace99dbc0f0402158"
+    "coverOf": "c8cbb99043a834814001a9d7337a574d5414fde519e49cdace99dbc0f0402158",
+    "official": true,
+    "vipOnly": true
 }

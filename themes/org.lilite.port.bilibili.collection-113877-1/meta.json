@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113877-1",
     "name": "六二二同学w",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（六二二主题、六二二点赞、六二二加载、六二二进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "12c88f2c38f654925667cba039d5711acefbe1bc4aeba554ed477b4d1f084cea",
@@ -18,5 +18,7 @@
         "dark": "#8A84F5"
     },
     "hasPreview": true,
-    "coverOf": "12c88f2c38f654925667cba039d5711acefbe1bc4aeba554ed477b4d1f084cea"
+    "coverOf": "12c88f2c38f654925667cba039d5711acefbe1bc4aeba554ed477b4d1f084cea",
+    "official": true,
+    "vipOnly": true
 }

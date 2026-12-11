@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101245-1",
     "name": "岚西啊喵收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（岚西兔女郎个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5900b3ec60703e260bd09fe5e573a23885baafc93466ce016627e09f7ed36f08",
@@ -18,5 +18,7 @@
         "dark": "#F8E5E5"
     },
     "hasPreview": true,
-    "coverOf": "5900b3ec60703e260bd09fe5e573a23885baafc93466ce016627e09f7ed36f08"
+    "coverOf": "5900b3ec60703e260bd09fe5e573a23885baafc93466ce016627e09f7ed36f08",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108948801",
     "name": "心动少女复古恋",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（心动少女复古恋）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8e9bc3a5338c44c49057928a617dc1c4cfb97faf72cd5bedc930b70b02afe7cc",
@@ -18,5 +18,7 @@
         "dark": "#DF9AA4"
     },
     "hasPreview": true,
-    "coverOf": "8e9bc3a5338c44c49057928a617dc1c4cfb97faf72cd5bedc930b70b02afe7cc"
+    "coverOf": "8e9bc3a5338c44c49057928a617dc1c4cfb97faf72cd5bedc930b70b02afe7cc",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-309950501",
     "name": "塔娅娅三万粉纪念装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（塔娅娅个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a5e42118c5d4c623639bcd29f9b274c45da7844f650baac28aeca4d0b6c7973e",
@@ -18,5 +18,7 @@
         "dark": "#F7A1A1"
     },
     "hasPreview": true,
-    "coverOf": "a5e42118c5d4c623639bcd29f9b274c45da7844f650baac28aeca4d0b6c7973e"
+    "coverOf": "a5e42118c5d4c623639bcd29f9b274c45da7844f650baac28aeca4d0b6c7973e",
+    "official": true,
+    "vipOnly": true
 }

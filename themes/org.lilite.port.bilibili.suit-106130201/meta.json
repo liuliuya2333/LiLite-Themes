@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106130201",
     "name": "追光少年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（追光少年）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "eed11958d30db13be9387873fe2470f1b17b9e4fae3b0527e26331a38da2b346",
@@ -18,5 +18,7 @@
         "dark": "#84D8F5"
     },
     "hasPreview": true,
-    "coverOf": "eed11958d30db13be9387873fe2470f1b17b9e4fae3b0527e26331a38da2b346"
+    "coverOf": "eed11958d30db13be9387873fe2470f1b17b9e4fae3b0527e26331a38da2b346",
+    "official": true,
+    "vipOnly": true
 }

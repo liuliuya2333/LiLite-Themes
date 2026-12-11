@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135529101",
     "name": "蛙崽在线卖艺",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蛙崽在线卖艺）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "917f070312b6318e0920a56a67f45492d8126d049061e8b978a99da0fb64c0ff",
@@ -18,5 +18,7 @@
         "dark": "#D9C6A1"
     },
     "hasPreview": true,
-    "coverOf": "917f070312b6318e0920a56a67f45492d8126d049061e8b978a99da0fb64c0ff"
+    "coverOf": "917f070312b6318e0920a56a67f45492d8126d049061e8b978a99da0fb64c0ff",
+    "official": true,
+    "vipOnly": true
 }

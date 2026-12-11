@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-213527501",
     "name": "晚安大小姐",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晚安大小姐）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c4a34a5632bcefe34d609e6b8d0292523ebcccece10e49f4e21233132daac792",
@@ -18,5 +18,7 @@
         "dark": "#F2FABD"
     },
     "hasPreview": true,
-    "coverOf": "c4a34a5632bcefe34d609e6b8d0292523ebcccece10e49f4e21233132daac792"
+    "coverOf": "c4a34a5632bcefe34d609e6b8d0292523ebcccece10e49f4e21233132daac792",
+    "official": true,
+    "vipOnly": true
 }

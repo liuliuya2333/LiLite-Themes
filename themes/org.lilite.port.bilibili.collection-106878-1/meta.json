@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106878-1",
     "name": "赛尔号圣甲再临系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣甲再临系列个性主题、圣甲再临系列点赞动画、圣甲再临系列加载动画、圣甲再临系列进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ed0a1d926534a28691d8a4fec1e0dbc861824028870372199e5bfd67a465439c",
@@ -18,5 +18,7 @@
         "dark": "#F9F4F4"
     },
     "hasPreview": true,
-    "coverOf": "ed0a1d926534a28691d8a4fec1e0dbc861824028870372199e5bfd67a465439c"
+    "coverOf": "ed0a1d926534a28691d8a4fec1e0dbc861824028870372199e5bfd67a465439c",
+    "official": true,
+    "vipOnly": true
 }

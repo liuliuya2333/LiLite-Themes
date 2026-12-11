@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-228632701",
     "name": "卜卜猫沙滩日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卜卜猫沙滩日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a69e064aff5b44dcba0210860347c46ad9fff20e5478e4e60c6e061b8d23ad9c",
@@ -18,5 +18,7 @@
         "dark": "#84CAF5"
     },
     "hasPreview": true,
-    "coverOf": "a69e064aff5b44dcba0210860347c46ad9fff20e5478e4e60c6e061b8d23ad9c"
+    "coverOf": "a69e064aff5b44dcba0210860347c46ad9fff20e5478e4e60c6e061b8d23ad9c",
+    "official": true,
+    "vipOnly": true
 }

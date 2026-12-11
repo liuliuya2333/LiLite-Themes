@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113669001",
     "name": "蟹蟹今天吃什么",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蟹蟹今天吃什么）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d20f9819e146fe7ddc321e0d9e6a2baf843f51c397e891f1a9053fffb2b15c41",
@@ -18,5 +18,7 @@
         "dark": "#F5BF84"
     },
     "hasPreview": true,
-    "coverOf": "d20f9819e146fe7ddc321e0d9e6a2baf843f51c397e891f1a9053fffb2b15c41"
+    "coverOf": "d20f9819e146fe7ddc321e0d9e6a2baf843f51c397e891f1a9053fffb2b15c41",
+    "official": true,
+    "vipOnly": true
 }

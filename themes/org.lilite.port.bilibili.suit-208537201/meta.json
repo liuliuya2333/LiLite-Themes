@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-208537201",
     "name": "愚人节捣蛋猫猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（愚人节捣蛋猫猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "57a250561bc587730f1b2db612e1075d1def3d9ccdcf8131df818127ff882312",
@@ -18,5 +18,7 @@
         "dark": "#E396AE"
     },
     "hasPreview": true,
-    "coverOf": "57a250561bc587730f1b2db612e1075d1def3d9ccdcf8131df818127ff882312"
+    "coverOf": "57a250561bc587730f1b2db612e1075d1def3d9ccdcf8131df818127ff882312",
+    "official": true,
+    "vipOnly": true
 }

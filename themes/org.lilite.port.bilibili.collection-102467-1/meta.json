@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102467-1",
     "name": "《怪兽8号》动画收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（怪兽8号收藏集、怪兽8号收藏集、怪兽8号收藏集、怪兽8号收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c8071a853c5d0a22530aeac2ef802c5ad0acece97724cae84d7fe2b53bf08fb8",
@@ -18,5 +18,7 @@
         "dark": "#89EFF5"
     },
     "hasPreview": true,
-    "coverOf": "c8071a853c5d0a22530aeac2ef802c5ad0acece97724cae84d7fe2b53bf08fb8"
+    "coverOf": "c8071a853c5d0a22530aeac2ef802c5ad0acece97724cae84d7fe2b53bf08fb8",
+    "official": true,
+    "vipOnly": true
 }

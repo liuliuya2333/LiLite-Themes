@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114206801",
     "name": "星舰维斯卡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星舰机娘维斯卡、星舰机娘维斯卡、星舰机娘维斯卡、星舰机娘维斯卡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a747d9fcc661d79725951c13abd9607187760b570756dec1471eb4ee4b9eb245",
@@ -18,5 +18,7 @@
         "dark": "#9DABDD"
     },
     "hasPreview": true,
-    "coverOf": "a747d9fcc661d79725951c13abd9607187760b570756dec1471eb4ee4b9eb245"
+    "coverOf": "a747d9fcc661d79725951c13abd9607187760b570756dec1471eb4ee4b9eb245",
+    "official": true,
+    "vipOnly": true
 }

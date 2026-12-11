@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202030001",
     "name": "你最可爱啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（你最可爱啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "596dbc32f43ee52b723cebd8ce669ba2ee129cd675ba22eae47ecf21d97aafc4",
@@ -18,5 +18,7 @@
         "dark": "#DB9EBF"
     },
     "hasPreview": true,
-    "coverOf": "596dbc32f43ee52b723cebd8ce669ba2ee129cd675ba22eae47ecf21d97aafc4"
+    "coverOf": "596dbc32f43ee52b723cebd8ce669ba2ee129cd675ba22eae47ecf21d97aafc4",
+    "official": true,
+    "vipOnly": true
 }

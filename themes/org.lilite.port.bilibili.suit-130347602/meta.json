@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130347602",
     "name": "星座恋曲·天秤秤",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星座恋曲·天秤秤）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7736d3d4a0763fa454924bdbd27e64638d43f72b4b0d32d780974875f7c6ea81",
@@ -18,5 +18,7 @@
         "dark": "#F9F9B4"
     },
     "hasPreview": true,
-    "coverOf": "7736d3d4a0763fa454924bdbd27e64638d43f72b4b0d32d780974875f7c6ea81"
+    "coverOf": "7736d3d4a0763fa454924bdbd27e64638d43f72b4b0d32d780974875f7c6ea81",
+    "official": true,
+    "vipOnly": true
 }

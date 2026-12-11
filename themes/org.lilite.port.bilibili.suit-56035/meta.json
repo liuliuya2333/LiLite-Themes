@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-56035",
     "name": "装扮小姐姐·仲夏日记",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（装扮小姐姐·仲夏日记）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1d0f40eef2e2e127adb4d96554ec7d595f0cd5ea4d7212c83b54eb86da431103",
@@ -18,5 +18,7 @@
         "dark": "#F58C84"
     },
     "hasPreview": true,
-    "coverOf": "1d0f40eef2e2e127adb4d96554ec7d595f0cd5ea4d7212c83b54eb86da431103"
+    "coverOf": "1d0f40eef2e2e127adb4d96554ec7d595f0cd5ea4d7212c83b54eb86da431103",
+    "official": true,
+    "vipOnly": true
 }

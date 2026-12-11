@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-6146",
     "name": "早稻叽",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（早稻叽、早稻叽、早稻叽、早稻叽）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c23b2251adea96c88eb52b6887f105bfee6ad16dcc35febd7439049ff35c5aa9",
@@ -18,5 +18,7 @@
         "dark": "#F5849F"
     },
     "hasPreview": true,
-    "coverOf": "c23b2251adea96c88eb52b6887f105bfee6ad16dcc35febd7439049ff35c5aa9"
+    "coverOf": "c23b2251adea96c88eb52b6887f105bfee6ad16dcc35febd7439049ff35c5aa9",
+    "official": true,
+    "vipOnly": true
 }

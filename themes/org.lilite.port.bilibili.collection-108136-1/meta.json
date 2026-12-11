@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-108136-1",
     "name": "果糖含量·多元宇宙",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（果糖含量·多元宇宙、果糖含量·多元宇宙、果糖含量·多元宇宙、果糖含量·多元宇宙）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "38a5d226149704f43266c94117dfcb2c19c49800d4b0a22b7a21d0e617f33a21",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "38a5d226149704f43266c94117dfcb2c19c49800d4b0a22b7a21d0e617f33a21"
+    "coverOf": "38a5d226149704f43266c94117dfcb2c19c49800d4b0a22b7a21d0e617f33a21",
+    "official": true,
+    "vipOnly": true
 }

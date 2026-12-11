@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113927601",
     "name": "休憩时刻",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（休憩时刻）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fd505beb26375ab3b80494da2515985f11e5a9a4b7d39879bbbda864eee67ad9",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "fd505beb26375ab3b80494da2515985f11e5a9a4b7d39879bbbda864eee67ad9"
+    "coverOf": "fd505beb26375ab3b80494da2515985f11e5a9a4b7d39879bbbda864eee67ad9",
+    "official": true,
+    "vipOnly": true
 }

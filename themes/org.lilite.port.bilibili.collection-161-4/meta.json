@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-161-4",
     "name": "VirtuaReal耀月集 · 岁末欢聚小可进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（岁末欢聚小可进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "637a3354ee4c9379d536dbbf1414a9ec2d138a953f6a1fc658c9e26f91ea5e23",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:27:54Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

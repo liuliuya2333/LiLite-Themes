@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-111707-1",
     "name": "拾春雫礼 • 暖意相逢",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小春雫主题图封面、小春雫点赞、小春雫加载动画、小春雫进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "26ea84e61aa13edc7d3439c76f182182193cddf77fbba7217185893cfc5f8e7c",
@@ -18,5 +18,7 @@
         "dark": "#F5E48A"
     },
     "hasPreview": true,
-    "coverOf": "26ea84e61aa13edc7d3439c76f182182193cddf77fbba7217185893cfc5f8e7c"
+    "coverOf": "26ea84e61aa13edc7d3439c76f182182193cddf77fbba7217185893cfc5f8e7c",
+    "official": true,
+    "vipOnly": true
 }

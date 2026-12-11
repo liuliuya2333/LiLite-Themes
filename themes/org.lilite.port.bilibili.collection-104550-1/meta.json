@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104550-1",
     "name": "我叫MT收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（我叫MT收藏集 个性主题、我叫MT收藏集 动态点赞2、我叫MT收藏集 加载动画、我叫MT收藏集 进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3f54844cb94cab8436e02dda09b746f2fa9a04ba551a11800c110ec941129502",
@@ -18,5 +18,7 @@
         "dark": "#B7F4F9"
     },
     "hasPreview": true,
-    "coverOf": "3f54844cb94cab8436e02dda09b746f2fa9a04ba551a11800c110ec941129502"
+    "coverOf": "3f54844cb94cab8436e02dda09b746f2fa9a04ba551a11800c110ec941129502",
+    "official": true,
+    "vipOnly": true
 }

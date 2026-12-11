@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-201842101",
     "name": "世界是火锅",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（世界是火锅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e4296f64c58cac5c2d1050969141967d6b2ce56a8c1a4e049a0899629bb16d65",
@@ -18,5 +18,7 @@
         "dark": "#D6C3A4"
     },
     "hasPreview": true,
-    "coverOf": "e4296f64c58cac5c2d1050969141967d6b2ce56a8c1a4e049a0899629bb16d65"
+    "coverOf": "e4296f64c58cac5c2d1050969141967d6b2ce56a8c1a4e049a0899629bb16d65",
+    "official": true,
+    "vipOnly": true
 }

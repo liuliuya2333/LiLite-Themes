@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104905-1",
     "name": "七禾收藏集【天作之禾】",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（七禾个性主题、七禾点赞、七禾加载、七禾进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1ea946cb7689a4718523ad32ecb4658f768dcfcf0cf8439bc32219be37a5148a",
@@ -18,5 +18,7 @@
         "dark": "#84BCF5"
     },
     "hasPreview": true,
-    "coverOf": "1ea946cb7689a4718523ad32ecb4658f768dcfcf0cf8439bc32219be37a5148a"
+    "coverOf": "1ea946cb7689a4718523ad32ecb4658f768dcfcf0cf8439bc32219be37a5148a",
+    "official": true,
+    "vipOnly": true
 }

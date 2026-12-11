@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118918701",
     "name": "桃井最中Monaka",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（桃井最中monaka）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2fb5176e15695685e54a12b94dbeea16ad62e164c0fe0b03dd497017aee14098",
@@ -18,5 +18,7 @@
         "dark": "#F584BF"
     },
     "hasPreview": true,
-    "coverOf": "2fb5176e15695685e54a12b94dbeea16ad62e164c0fe0b03dd497017aee14098"
+    "coverOf": "2fb5176e15695685e54a12b94dbeea16ad62e164c0fe0b03dd497017aee14098",
+    "official": true,
+    "vipOnly": true
 }

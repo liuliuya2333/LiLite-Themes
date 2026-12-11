@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114603-1",
     "name": "魔法少女小圆15周年",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（魔法少女小圆15周年、魔圆15周年动态点赞、魔圆15周年加载动画、魔圆15周年进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6b3b5de37fedb6d5c5325a083a9bf6fb24e5d2d50f26409f4f3d5f389866c3ac",
@@ -18,5 +18,7 @@
         "dark": "#F5EC84"
     },
     "hasPreview": true,
-    "coverOf": "6b3b5de37fedb6d5c5325a083a9bf6fb24e5d2d50f26409f4f3d5f389866c3ac"
+    "coverOf": "6b3b5de37fedb6d5c5325a083a9bf6fb24e5d2d50f26409f4f3d5f389866c3ac",
+    "official": true,
+    "vipOnly": true
 }

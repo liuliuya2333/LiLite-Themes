@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-108862501",
     "name": "望月希咏",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（望月希咏）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f36c0a894b20582d7622dc384cd5db83c783aa28cdfcaaa2b0b128feb94ad05f",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "f36c0a894b20582d7622dc384cd5db83c783aa28cdfcaaa2b0b128feb94ad05f"
+    "coverOf": "f36c0a894b20582d7622dc384cd5db83c783aa28cdfcaaa2b0b128feb94ad05f",
+    "official": true,
+    "vipOnly": true
 }

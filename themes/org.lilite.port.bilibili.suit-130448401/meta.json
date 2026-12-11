@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-130448401",
     "name": "嘎嘎柯尔鸭",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（嘎嘎柯尔鸭）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7497f6bfb8b9d46226e6f64b88b9b0aee7e7b9be82d23bfd376faf3718489f7c",
@@ -18,5 +18,7 @@
         "dark": "#F5B984"
     },
     "hasPreview": true,
-    "coverOf": "7497f6bfb8b9d46226e6f64b88b9b0aee7e7b9be82d23bfd376faf3718489f7c"
+    "coverOf": "7497f6bfb8b9d46226e6f64b88b9b0aee7e7b9be82d23bfd376faf3718489f7c",
+    "official": true,
+    "vipOnly": true
 }

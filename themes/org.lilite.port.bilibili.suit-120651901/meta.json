@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-120651901",
     "name": "晴天娃娃",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（晴天娃娃）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c380129a14035640fa59102936330d110d2dc5a4d9b373a5005bc8ea75d955ce",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "c380129a14035640fa59102936330d110d2dc5a4d9b373a5005bc8ea75d955ce"
+    "coverOf": "c380129a14035640fa59102936330d110d2dc5a4d9b373a5005bc8ea75d955ce",
+    "official": true,
+    "vipOnly": true
 }

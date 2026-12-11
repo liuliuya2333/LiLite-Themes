@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-109540-1",
     "name": "慕儿Ya",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（慕儿Ya都市御姐收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "66f9724f766e6e23ea66febe2ee4cbbad158456d6aa84af9a80b713349591886",
@@ -18,5 +18,7 @@
         "dark": "#F5EEEE"
     },
     "hasPreview": true,
-    "coverOf": "66f9724f766e6e23ea66febe2ee4cbbad158456d6aa84af9a80b713349591886"
+    "coverOf": "66f9724f766e6e23ea66febe2ee4cbbad158456d6aa84af9a80b713349591886",
+    "official": true,
+    "vipOnly": true
 }

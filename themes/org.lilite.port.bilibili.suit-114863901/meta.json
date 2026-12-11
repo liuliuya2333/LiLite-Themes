@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-114863901",
     "name": "菜菜天团",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（菜菜天团）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "03ac06ea3d59043774c3fcc7d6c7a44ec21345d34ca305d86751f4c40954bd76",
@@ -18,5 +18,7 @@
         "dark": "#E09E9A"
     },
     "hasPreview": true,
-    "coverOf": "03ac06ea3d59043774c3fcc7d6c7a44ec21345d34ca305d86751f4c40954bd76"
+    "coverOf": "03ac06ea3d59043774c3fcc7d6c7a44ec21345d34ca305d86751f4c40954bd76",
+    "official": true,
+    "vipOnly": true
 }

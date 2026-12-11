@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-415652401",
     "name": "喵桑 咪梦点点",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喵桑 咪梦点点）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3a51c8d0002403292c63ff96de24b6f2408124960247751246b13b65d45dec3a",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "3a51c8d0002403292c63ff96de24b6f2408124960247751246b13b65d45dec3a"
+    "coverOf": "3a51c8d0002403292c63ff96de24b6f2408124960247751246b13b65d45dec3a",
+    "official": true,
+    "vipOnly": true
 }

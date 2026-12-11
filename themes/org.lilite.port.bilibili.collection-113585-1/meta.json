@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-113585-1",
     "name": "Chevy-BML2026",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（chevy个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e9ee09426aaa9f6298b7da599d2bcb386c3d3f692ddc7b079bf83597569e8e2b",
@@ -18,5 +18,7 @@
         "dark": "#EBAA8F"
     },
     "hasPreview": true,
-    "coverOf": "e9ee09426aaa9f6298b7da599d2bcb386c3d3f692ddc7b079bf83597569e8e2b"
+    "coverOf": "e9ee09426aaa9f6298b7da599d2bcb386c3d3f692ddc7b079bf83597569e8e2b",
+    "official": true,
+    "vipOnly": true
 }

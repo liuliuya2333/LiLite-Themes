@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-122948801",
     "name": "峨眉山的猴",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（峨眉山的猴）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "ac82f2c1bcdd2619337f97b4a82990cd0163209a00d3d72256e97b488a9859d9",
@@ -18,5 +18,7 @@
         "dark": "#E1C799"
     },
     "hasPreview": true,
-    "coverOf": "ac82f2c1bcdd2619337f97b4a82990cd0163209a00d3d72256e97b488a9859d9"
+    "coverOf": "ac82f2c1bcdd2619337f97b4a82990cd0163209a00d3d72256e97b488a9859d9",
+    "official": true,
+    "vipOnly": true
 }

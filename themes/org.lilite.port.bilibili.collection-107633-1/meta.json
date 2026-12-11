@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-107633-1",
     "name": "VITALITY冠军庆典 · VIT冠军庆典主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（VITALITY冠军庆典）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "64a0679d55120ffe6a97dad497d282b186f9ad4e23d53975e9bf4d409c55f506",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "64a0679d55120ffe6a97dad497d282b186f9ad4e23d53975e9bf4d409c55f506"
+    "coverOf": "64a0679d55120ffe6a97dad497d282b186f9ad4e23d53975e9bf4d409c55f506",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206537101",
     "name": "工坊主·您的订单已送达",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（沙石镇加载2、进度条沙石镇、沙石镇个性主题、妮雅点赞）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "164b6259bf965d2ff818f40b749ce9df400701c73dc3d9ae792e4940e6d385b8",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "164b6259bf965d2ff818f40b749ce9df400701c73dc3d9ae792e4940e6d385b8"
+    "coverOf": "164b6259bf965d2ff818f40b749ce9df400701c73dc3d9ae792e4940e6d385b8",
+    "official": true,
+    "vipOnly": true
 }

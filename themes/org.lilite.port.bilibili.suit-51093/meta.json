@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-51093",
     "name": "爆笑虫子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（爆笑虫子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6979d4cec25f5a5fb0e3ce9e905e3080ef69c24ed298a4e86a788dd6994ee82d",
@@ -18,5 +18,7 @@
         "dark": "#F58E84"
     },
     "hasPreview": true,
-    "coverOf": "6979d4cec25f5a5fb0e3ce9e905e3080ef69c24ed298a4e86a788dd6994ee82d"
+    "coverOf": "6979d4cec25f5a5fb0e3ce9e905e3080ef69c24ed298a4e86a788dd6994ee82d",
+    "official": true,
+    "vipOnly": true
 }

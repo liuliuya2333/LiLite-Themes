@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106165701",
     "name": "江壹纯·白色情人节",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（江壹纯·动画缩略图、江壹纯·白情进度条、江壹纯·白情主题、江壹纯·白情）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "83e0fde37fdcb950764727ad0ea8fdb0f4e85d43612ac61e66cb18e414b4cc70",
@@ -18,5 +18,7 @@
         "dark": "#A9B2D1"
     },
     "hasPreview": true,
-    "coverOf": "83e0fde37fdcb950764727ad0ea8fdb0f4e85d43612ac61e66cb18e414b4cc70"
+    "coverOf": "83e0fde37fdcb950764727ad0ea8fdb0f4e85d43612ac61e66cb18e414b4cc70",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100376-1",
     "name": "保卫萝卜·阿波的大冒险",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（保卫萝卜·阿波的大冒险）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "abf3c651051385fe7e88d6171b6a305aa94bbae47d5b8856c95d106e6e10aa00",
@@ -18,5 +18,7 @@
         "dark": "#D784F5"
     },
     "hasPreview": true,
-    "coverOf": "abf3c651051385fe7e88d6171b6a305aa94bbae47d5b8856c95d106e6e10aa00"
+    "coverOf": "abf3c651051385fe7e88d6171b6a305aa94bbae47d5b8856c95d106e6e10aa00",
+    "official": true,
+    "vipOnly": true
 }

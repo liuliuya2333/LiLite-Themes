@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-206031701",
     "name": "海兔幼稚园",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（海兔幼稚园）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6c526f78098983dbe14b25b49d12aaee59d9b467167ef2a1da8c8a896ca0e709",
@@ -18,5 +18,7 @@
         "dark": "#D38CED"
     },
     "hasPreview": true,
-    "coverOf": "6c526f78098983dbe14b25b49d12aaee59d9b467167ef2a1da8c8a896ca0e709"
+    "coverOf": "6c526f78098983dbe14b25b49d12aaee59d9b467167ef2a1da8c8a896ca0e709",
+    "official": true,
+    "vipOnly": true
 }

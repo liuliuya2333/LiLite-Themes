@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416341001",
     "name": "夏日萨卡班甲鱼",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（夏日萨卡班甲鱼）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2ddd55853a5a87dde9e4da98f95a5ea12c9c57428eaca4ea057282760c2292b0",
@@ -18,5 +18,7 @@
         "dark": "#99B0E0"
     },
     "hasPreview": true,
-    "coverOf": "2ddd55853a5a87dde9e4da98f95a5ea12c9c57428eaca4ea057282760c2292b0"
+    "coverOf": "2ddd55853a5a87dde9e4da98f95a5ea12c9c57428eaca4ea057282760c2292b0",
+    "official": true,
+    "vipOnly": true
 }

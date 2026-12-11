@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-430350601",
     "name": "韩风波点猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（韩风波点猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9dd2fbdee1434dc30f6fd3a2e4651ec0e27a4d42cb6993189a7c3ee0eadedae5",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "9dd2fbdee1434dc30f6fd3a2e4651ec0e27a4d42cb6993189a7c3ee0eadedae5"
+    "coverOf": "9dd2fbdee1434dc30f6fd3a2e4651ec0e27a4d42cb6993189a7c3ee0eadedae5",
+    "official": true,
+    "vipOnly": true
 }

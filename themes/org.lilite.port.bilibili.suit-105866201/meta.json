@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105866201",
     "name": "喵喵漫游",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（喵喵漫游）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "25fc7e036eaadb68481e219212812ecd6ffb0650869b61de5164e0b29e3c325d",
@@ -18,5 +18,7 @@
         "dark": "#F39886"
     },
     "hasPreview": true,
-    "coverOf": "25fc7e036eaadb68481e219212812ecd6ffb0650869b61de5164e0b29e3c325d"
+    "coverOf": "25fc7e036eaadb68481e219212812ecd6ffb0650869b61de5164e0b29e3c325d",
+    "official": true,
+    "vipOnly": true
 }

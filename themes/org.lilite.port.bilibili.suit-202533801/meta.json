@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-202533801",
     "name": "蔚蓝档案",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蔚蓝档案、蔚蓝档案、蔚蓝档案主题、蔚蓝档案）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "fff048876cd1ff311ecf070a89af5b063bac7dc0f5ad0fd9c176ae46ff0c4c9e",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "fff048876cd1ff311ecf070a89af5b063bac7dc0f5ad0fd9c176ae46ff0c4c9e"
+    "coverOf": "fff048876cd1ff311ecf070a89af5b063bac7dc0f5ad0fd9c176ae46ff0c4c9e",
+    "official": true,
+    "vipOnly": true
 }

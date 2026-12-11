@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-39670",
     "name": "肥肥鲨",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（肥肥鲨、肥肥鲨）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6a5e6e722afcd0736583ddcd14fb60be9ff9c9f739f7518c1cf19592de101812",
@@ -18,5 +18,7 @@
         "dark": "#E298A3"
     },
     "hasPreview": true,
-    "coverOf": "6a5e6e722afcd0736583ddcd14fb60be9ff9c9f739f7518c1cf19592de101812"
+    "coverOf": "6a5e6e722afcd0736583ddcd14fb60be9ff9c9f739f7518c1cf19592de101812",
+    "official": true,
+    "vipOnly": true
 }

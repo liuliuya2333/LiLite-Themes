@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-103133-1",
     "name": "梅塔露丝：香甜祝颂",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（梅塔露丝、梅塔露丝、梅塔露丝、梅塔露丝）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d1e4c4981df9a0469c0d7fcdbbb320d36b02c9fed7a5533cadc8c493387c5247",
@@ -18,5 +18,7 @@
         "dark": "#F58499"
     },
     "hasPreview": true,
-    "coverOf": "d1e4c4981df9a0469c0d7fcdbbb320d36b02c9fed7a5533cadc8c493387c5247"
+    "coverOf": "d1e4c4981df9a0469c0d7fcdbbb320d36b02c9fed7a5533cadc8c493387c5247",
+    "official": true,
+    "vipOnly": true
 }

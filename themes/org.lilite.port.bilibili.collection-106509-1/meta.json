@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-106509-1",
     "name": "花与心事",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（花与心事）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "86d34a6d1f592b8ad551391ab1c26bb061e848468f4752eb66809dbbfaa594d7",
@@ -18,5 +18,7 @@
         "dark": "#F584AD"
     },
     "hasPreview": true,
-    "coverOf": "86d34a6d1f592b8ad551391ab1c26bb061e848468f4752eb66809dbbfaa594d7"
+    "coverOf": "86d34a6d1f592b8ad551391ab1c26bb061e848468f4752eb66809dbbfaa594d7",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-417350401",
     "name": "鸭荔",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（茉荔吃不饱）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "47ffd9468b1b3d72e3d978c2e21f8c7b58be37be44dc55e48d9009db90de3d0a",
@@ -18,5 +18,7 @@
         "dark": "#96CCE4"
     },
     "hasPreview": true,
-    "coverOf": "47ffd9468b1b3d72e3d978c2e21f8c7b58be37be44dc55e48d9009db90de3d0a"
+    "coverOf": "47ffd9468b1b3d72e3d978c2e21f8c7b58be37be44dc55e48d9009db90de3d0a",
+    "official": true,
+    "vipOnly": true
 }

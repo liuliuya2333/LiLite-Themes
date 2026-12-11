@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-104049001",
     "name": "缺德猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（缺德猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "f2fc96c3b1d20376a00905df1515f97f23471f3935db2e9462363c919d22e2a3",
@@ -18,5 +18,7 @@
         "dark": "#F1C889"
     },
     "hasPreview": true,
-    "coverOf": "f2fc96c3b1d20376a00905df1515f97f23471f3935db2e9462363c919d22e2a3"
+    "coverOf": "f2fc96c3b1d20376a00905df1515f97f23471f3935db2e9462363c919d22e2a3",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-226060101",
     "name": "元气少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（元气少女）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "216b3f44e794cab231fd61a51805a4fd1314414b862c833ea186f7a0875a64db",
@@ -18,5 +18,7 @@
         "dark": "#BDBDBD"
     },
     "hasPreview": true,
-    "coverOf": "216b3f44e794cab231fd61a51805a4fd1314414b862c833ea186f7a0875a64db"
+    "coverOf": "216b3f44e794cab231fd61a51805a4fd1314414b862c833ea186f7a0875a64db",
+    "official": true,
+    "vipOnly": true
 }

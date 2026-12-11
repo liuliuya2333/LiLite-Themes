@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-107806201",
     "name": "沐晓空装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（拿气球加载动画、龟龟进度条、泳装套装 个性主题2、给点赞吧）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d14e3ae2547cc343712719d34af0634840e8aeeb485e887d46b640b0ced1e084",
@@ -18,5 +18,7 @@
         "dark": "#F5879F"
     },
     "hasPreview": true,
-    "coverOf": "d14e3ae2547cc343712719d34af0634840e8aeeb485e887d46b640b0ced1e084"
+    "coverOf": "d14e3ae2547cc343712719d34af0634840e8aeeb485e887d46b640b0ced1e084",
+    "official": true,
+    "vipOnly": true
 }

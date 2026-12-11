@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-115451801",
     "name": "机械之心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（机械之心）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "58b5adc728259db82053dd01c68b4957d300777c729dc10aa903d1e2015fab00",
@@ -18,5 +18,7 @@
         "dark": "#E1D899"
     },
     "hasPreview": true,
-    "coverOf": "58b5adc728259db82053dd01c68b4957d300777c729dc10aa903d1e2015fab00"
+    "coverOf": "58b5adc728259db82053dd01c68b4957d300777c729dc10aa903d1e2015fab00",
+    "official": true,
+    "vipOnly": true
 }

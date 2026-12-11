@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101353-2",
     "name": "兔眠可可白情收藏集 · 动态主题套装",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（兔眠可可白情收藏集、兔眠可可白情收藏集、兔眠可可白情收藏集、兔眠可可白情收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "89a582998665f427dcf73877d2955095710256744ad6c2892053d2450b0db61e",
@@ -18,5 +18,7 @@
         "dark": "#DE9CAB"
     },
     "hasPreview": true,
-    "coverOf": "89a582998665f427dcf73877d2955095710256744ad6c2892053d2450b0db61e"
+    "coverOf": "89a582998665f427dcf73877d2955095710256744ad6c2892053d2450b0db61e",
+    "official": true,
+    "vipOnly": true
 }

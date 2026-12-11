@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-115398-1",
     "name": "小芙ProMax·芙里狐途",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小芙ProMax个性主题、小芙点赞、小芙加载、小芙进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "22eb94a6ee0feedb102aa3fa89eb5a23836dca137f7522a5a6df329c8334c742",
@@ -18,5 +18,7 @@
         "dark": "#D2A7B1"
     },
     "hasPreview": true,
-    "coverOf": "22eb94a6ee0feedb102aa3fa89eb5a23836dca137f7522a5a6df329c8334c742"
+    "coverOf": "22eb94a6ee0feedb102aa3fa89eb5a23836dca137f7522a5a6df329c8334c742",
+    "official": true,
+    "vipOnly": true
 }

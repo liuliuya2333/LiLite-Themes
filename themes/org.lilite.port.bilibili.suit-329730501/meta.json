@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-329730501",
     "name": "我滴个万圣龟",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（我滴个万圣龟）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "21c6d4437d671f3a28ff598905898d4cc00c7a00db19992d4b3f5381b1c38fd7",
@@ -18,5 +18,7 @@
         "dark": "#F5B084"
     },
     "hasPreview": true,
-    "coverOf": "21c6d4437d671f3a28ff598905898d4cc00c7a00db19992d4b3f5381b1c38fd7"
+    "coverOf": "21c6d4437d671f3a28ff598905898d4cc00c7a00db19992d4b3f5381b1c38fd7",
+    "official": true,
+    "vipOnly": true
 }

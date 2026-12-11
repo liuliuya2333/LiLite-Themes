@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-322501301",
     "name": "奶鱿不丁·不不大王纪念装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奶鱿不丁装扮集、奶鱿不丁装扮集、奶鱿不丁、奶鱿不丁装扮集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "43af0e0b4ce1e27f56b5a36345cafdffb587b314ed96c25cf7a98351477e8fad",
@@ -18,5 +18,7 @@
         "dark": "#9AD1F7"
     },
     "hasPreview": true,
-    "coverOf": "43af0e0b4ce1e27f56b5a36345cafdffb587b314ed96c25cf7a98351477e8fad"
+    "coverOf": "43af0e0b4ce1e27f56b5a36345cafdffb587b314ed96c25cf7a98351477e8fad",
+    "official": true,
+    "vipOnly": true
 }

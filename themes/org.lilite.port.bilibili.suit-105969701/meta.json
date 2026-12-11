@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-105969701",
     "name": "樱花相簿",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（樱花相簿）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3c433418a2806086d3f6cd550129758d3c9716f7382ed16d916f61aa997e62a0",
@@ -18,5 +18,7 @@
         "dark": "#F3869A"
     },
     "hasPreview": true,
-    "coverOf": "3c433418a2806086d3f6cd550129758d3c9716f7382ed16d916f61aa997e62a0"
+    "coverOf": "3c433418a2806086d3f6cd550129758d3c9716f7382ed16d916f61aa997e62a0",
+    "official": true,
+    "vipOnly": true
 }

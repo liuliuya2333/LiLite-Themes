@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-325463401",
     "name": "大猫咪miratsu",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（大猫咪miratsu）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "3796d36800fac23f7f5ed43fe0f4e71dbfb9615ec54afa7b3512388cdeee24ea",
@@ -18,5 +18,7 @@
         "dark": "#F8F8AC"
     },
     "hasPreview": true,
-    "coverOf": "3796d36800fac23f7f5ed43fe0f4e71dbfb9615ec54afa7b3512388cdeee24ea"
+    "coverOf": "3796d36800fac23f7f5ed43fe0f4e71dbfb9615ec54afa7b3512388cdeee24ea",
+    "official": true,
+    "vipOnly": true
 }

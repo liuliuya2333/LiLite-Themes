@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-110333614",
     "name": "CATZZ 星际幻想",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（CATZZ 星际幻想）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d092aa8019b64ec0a1726a7723d9c99bb17e1f90557bca3be16e524737253ee0",
@@ -18,5 +18,7 @@
         "dark": "#A6C9F8"
     },
     "hasPreview": true,
-    "coverOf": "d092aa8019b64ec0a1726a7723d9c99bb17e1f90557bca3be16e524737253ee0"
+    "coverOf": "d092aa8019b64ec0a1726a7723d9c99bb17e1f90557bca3be16e524737253ee0",
+    "official": true,
+    "vipOnly": true
 }

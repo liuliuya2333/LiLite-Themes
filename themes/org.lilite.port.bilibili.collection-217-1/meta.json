@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-217-1",
     "name": "雪域收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（雪域收藏集、雪域收藏集、雪域收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b0c751c25d34688ea32f56904a19d5f891754218e220cf64fb532cb4bc14bb3c",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:28:45Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

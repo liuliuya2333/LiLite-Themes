@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-222045401",
     "name": "一窝菜鸡",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（一窝菜鸡）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "64d953999341d5d234f8a407fd4c620a37ff39ff73fe1fd17718e6f378be0968",
@@ -18,5 +18,7 @@
         "dark": "#FDFEF6"
     },
     "hasPreview": true,
-    "coverOf": "64d953999341d5d234f8a407fd4c620a37ff39ff73fe1fd17718e6f378be0968"
+    "coverOf": "64d953999341d5d234f8a407fd4c620a37ff39ff73fe1fd17718e6f378be0968",
+    "official": true,
+    "vipOnly": true
 }

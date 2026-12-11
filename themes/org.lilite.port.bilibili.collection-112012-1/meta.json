@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-112012-1",
     "name": "炬ﾖﾂｷﾞ艺术集·幻境少女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻境少女个性主题、幻境少女动态点赞、幻境少女加载动画、幻境少女进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b12e95fa62c4e0899e5981f780f5226567af107c5a88f6875a0f37f9fd39b3dd",
@@ -18,5 +18,7 @@
         "dark": "#E4EBFD"
     },
     "hasPreview": true,
-    "coverOf": "b12e95fa62c4e0899e5981f780f5226567af107c5a88f6875a0f37f9fd39b3dd"
+    "coverOf": "b12e95fa62c4e0899e5981f780f5226567af107c5a88f6875a0f37f9fd39b3dd",
+    "official": true,
+    "vipOnly": true
 }

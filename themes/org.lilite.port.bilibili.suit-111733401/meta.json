@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111733401",
     "name": "panda的快乐假期",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（panda的快乐假期）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c9404f555f96ac0cf0044a830fe8e77b5b02a8ab8469c2c286a8840f674cce22",
@@ -18,5 +18,7 @@
         "dark": "#BDCAB0"
     },
     "hasPreview": true,
-    "coverOf": "c9404f555f96ac0cf0044a830fe8e77b5b02a8ab8469c2c286a8840f674cce22"
+    "coverOf": "c9404f555f96ac0cf0044a830fe8e77b5b02a8ab8469c2c286a8840f674cce22",
+    "official": true,
+    "vipOnly": true
 }

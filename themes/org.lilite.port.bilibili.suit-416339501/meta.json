@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-416339501",
     "name": "薄荷绿小熊",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（薄荷绿小熊）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d068a8377ca28de23a68d64f5de4d457f5fbd1ebfc2dc5b51a1717334c75f688",
@@ -18,5 +18,7 @@
         "dark": "#9BC4DE"
     },
     "hasPreview": true,
-    "coverOf": "d068a8377ca28de23a68d64f5de4d457f5fbd1ebfc2dc5b51a1717334c75f688"
+    "coverOf": "d068a8377ca28de23a68d64f5de4d457f5fbd1ebfc2dc5b51a1717334c75f688",
+    "official": true,
+    "vipOnly": true
 }

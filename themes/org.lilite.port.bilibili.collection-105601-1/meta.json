@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-105601-1",
     "name": "弈仙牌·收藏集 · 林小月进度条",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（弈仙牌进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "710958b328984510ddf3150641b98c93dba8aedc865099d0c943dd84f21cbe5f",
@@ -10,5 +10,7 @@
     "updated": "2026-12-10T23:16:48Z",
     "uploader": null,
     "hidden": false,
-    "hasPreview": false
+    "hasPreview": false,
+    "official": true,
+    "vipOnly": true
 }

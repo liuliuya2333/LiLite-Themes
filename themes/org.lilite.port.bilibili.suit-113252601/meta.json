@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113252601",
     "name": "Happy苹果猫",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（苹果猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "4faf1cb57b66e8399e4e0e93a404fc7f59c61806222e7b332242a2f136ee868e",
@@ -18,5 +18,7 @@
         "dark": "#D4A5A5"
     },
     "hasPreview": true,
-    "coverOf": "4faf1cb57b66e8399e4e0e93a404fc7f59c61806222e7b332242a2f136ee868e"
+    "coverOf": "4faf1cb57b66e8399e4e0e93a404fc7f59c61806222e7b332242a2f136ee868e",
+    "official": true,
+    "vipOnly": true
 }

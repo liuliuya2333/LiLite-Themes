@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-121643301",
     "name": "不思量·紫月绮梦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不思量2）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "06d7c7ee4a7d72ed97efcd2ef404cbfb3dc24df6add3f7dc2c253a55c50b62fd",
@@ -18,5 +18,7 @@
         "dark": "#AB87F3"
     },
     "hasPreview": true,
-    "coverOf": "06d7c7ee4a7d72ed97efcd2ef404cbfb3dc24df6add3f7dc2c253a55c50b62fd"
+    "coverOf": "06d7c7ee4a7d72ed97efcd2ef404cbfb3dc24df6add3f7dc2c253a55c50b62fd",
+    "official": true,
+    "vipOnly": true
 }

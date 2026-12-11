@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-230961201",
     "name": "狗狗小镇下雪啦",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（狗狗小镇下雪啦）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "98518bd6b88a8dd4709a228bb81f40a0a48c0660c361eb142864a9afe0dcfd3d",
@@ -18,5 +18,7 @@
         "dark": "#98BCE1"
     },
     "hasPreview": true,
-    "coverOf": "98518bd6b88a8dd4709a228bb81f40a0a48c0660c361eb142864a9afe0dcfd3d"
+    "coverOf": "98518bd6b88a8dd4709a228bb81f40a0a48c0660c361eb142864a9afe0dcfd3d",
+    "official": true,
+    "vipOnly": true
 }

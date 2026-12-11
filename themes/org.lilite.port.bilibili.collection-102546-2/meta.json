@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-102546-2",
     "name": "兔眠可可收藏集 · 虹色蜜露动态主题",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（虹色蜜露主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5a54c8882ccd73a73e32041564bfa27122bd7870bb0bf651ac9075482632718d",
@@ -18,5 +18,7 @@
         "dark": "#E49696"
     },
     "hasPreview": true,
-    "coverOf": "5a54c8882ccd73a73e32041564bfa27122bd7870bb0bf651ac9075482632718d"
+    "coverOf": "5a54c8882ccd73a73e32041564bfa27122bd7870bb0bf651ac9075482632718d",
+    "official": true,
+    "vipOnly": true
 }

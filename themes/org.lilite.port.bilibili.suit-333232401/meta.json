@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-333232401",
     "name": "深渊小黑咪·喵步芭蕾",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（深渊小黑咪·喵步芭蕾）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "6d73acc6696ce21c9b6472ba24f0a2fef43eb458f1ef181c9d9baffb3901d9df",
@@ -18,5 +18,7 @@
         "dark": "#CDACB6"
     },
     "hasPreview": true,
-    "coverOf": "6d73acc6696ce21c9b6472ba24f0a2fef43eb458f1ef181c9d9baffb3901d9df"
+    "coverOf": "6d73acc6696ce21c9b6472ba24f0a2fef43eb458f1ef181c9d9baffb3901d9df",
+    "official": true,
+    "vipOnly": true
 }

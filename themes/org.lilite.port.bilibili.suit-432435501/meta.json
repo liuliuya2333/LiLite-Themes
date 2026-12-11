@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-432435501",
     "name": "BLG夺冠纪念装扮",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.1",
     "description": "移植自哔哩哔哩官方装扮（BLG夺冠纪念个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "96d52d25a23d3aefc62e08c40b53a8bbad4c94aeba5fc8c5ebd81005924d45b3",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "96d52d25a23d3aefc62e08c40b53a8bbad4c94aeba5fc8c5ebd81005924d45b3"
+    "coverOf": "96d52d25a23d3aefc62e08c40b53a8bbad4c94aeba5fc8c5ebd81005924d45b3",
+    "official": true,
+    "vipOnly": true
 }

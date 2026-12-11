@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-326838201",
     "name": "风花雪月冬坠春",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（风花雪月冬坠春）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1da208d2cda4b5c1f7cdae6c4cfecf4a518a782eb91faa310a62379027952406",
@@ -18,5 +18,7 @@
         "dark": "#96B7E3"
     },
     "hasPreview": true,
-    "coverOf": "1da208d2cda4b5c1f7cdae6c4cfecf4a518a782eb91faa310a62379027952406"
+    "coverOf": "1da208d2cda4b5c1f7cdae6c4cfecf4a518a782eb91faa310a62379027952406",
+    "official": true,
+    "vipOnly": true
 }

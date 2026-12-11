@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-327233401",
     "name": "软萌兔美梦甜心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（软萌兔个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b351b9c84626dbe9a66ba104ee479b2bf5a29c26b6fe4ae311b1b5fab1cc9083",
@@ -18,5 +18,7 @@
         "dark": "#F8ACD4"
     },
     "hasPreview": true,
-    "coverOf": "b351b9c84626dbe9a66ba104ee479b2bf5a29c26b6fe4ae311b1b5fab1cc9083"
+    "coverOf": "b351b9c84626dbe9a66ba104ee479b2bf5a29c26b6fe4ae311b1b5fab1cc9083",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-116553201",
     "name": "小比逃离地球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（小比逃离地球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e7a89e58194dca41e93183eae9ba2ab7e9306c4ea0b1eab3803a28ba229c4496",
@@ -18,5 +18,7 @@
         "dark": "#8F9FEB"
     },
     "hasPreview": true,
-    "coverOf": "e7a89e58194dca41e93183eae9ba2ab7e9306c4ea0b1eab3803a28ba229c4496"
+    "coverOf": "e7a89e58194dca41e93183eae9ba2ab7e9306c4ea0b1eab3803a28ba229c4496",
+    "official": true,
+    "vipOnly": true
 }

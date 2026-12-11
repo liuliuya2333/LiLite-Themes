@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-101820-1",
     "name": "奈奈莉娅伶俐集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（奈奈莉娅伶俐集-个性主题、奈奈莉娅伶俐集-动态点赞、奈奈莉娅伶俐集-加载动画、奈奈莉娅伶俐集-进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "2f0cb5967f52b1e97ba7fa0aaea9228168e3a0159c54837a0549986ebd84b235",
@@ -18,5 +18,7 @@
         "dark": "#99A5E0"
     },
     "hasPreview": true,
-    "coverOf": "2f0cb5967f52b1e97ba7fa0aaea9228168e3a0159c54837a0549986ebd84b235"
+    "coverOf": "2f0cb5967f52b1e97ba7fa0aaea9228168e3a0159c54837a0549986ebd84b235",
+    "official": true,
+    "vipOnly": true
 }

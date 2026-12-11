@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-111566701",
     "name": "纯爱物语",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（纯爱物语）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "9f72cd4bb507f0f2be25636bfb1482c235f96f8ba707dd9fdadeae768bb1653b",
@@ -18,5 +18,7 @@
         "dark": "#FCF1D9"
     },
     "hasPreview": true,
-    "coverOf": "9f72cd4bb507f0f2be25636bfb1482c235f96f8ba707dd9fdadeae768bb1653b"
+    "coverOf": "9f72cd4bb507f0f2be25636bfb1482c235f96f8ba707dd9fdadeae768bb1653b",
+    "official": true,
+    "vipOnly": true
 }

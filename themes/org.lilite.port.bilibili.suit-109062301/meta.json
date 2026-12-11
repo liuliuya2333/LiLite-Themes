@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-109062301",
     "name": "敲萌少女心",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（敲萌少女心）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5e5a46ac7644dc4b3a3180e3806b06f9c1b126ae542823c8b84c85386fb986ee",
@@ -18,5 +18,7 @@
         "dark": "#D2A7AA"
     },
     "hasPreview": true,
-    "coverOf": "5e5a46ac7644dc4b3a3180e3806b06f9c1b126ae542823c8b84c85386fb986ee"
+    "coverOf": "5e5a46ac7644dc4b3a3180e3806b06f9c1b126ae542823c8b84c85386fb986ee",
+    "official": true,
+    "vipOnly": true
 }

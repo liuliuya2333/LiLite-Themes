@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114711-1",
     "name": "Poppin'Party食彩之旅系列",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（popipa食彩之旅、popipa食彩之旅、popipa食彩之旅、popipa食彩之旅）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "8c6ecaddf76991e90cb94da29a37f176786bf606b6b1d393e47c7478d3652dbf",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "8c6ecaddf76991e90cb94da29a37f176786bf606b6b1d393e47c7478d3652dbf"
+    "coverOf": "8c6ecaddf76991e90cb94da29a37f176786bf606b6b1d393e47c7478d3652dbf",
+    "official": true,
+    "vipOnly": true
 }

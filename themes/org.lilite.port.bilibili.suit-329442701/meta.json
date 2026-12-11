@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-329442701",
     "name": "卷卷猫小幽灵",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（卷卷猫小幽灵）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "e785b50e805ff8f61ed22a773ba3a026be0443a8c47e64d38122b975df3fabd0",
@@ -18,5 +18,7 @@
         "dark": "#D4B7F9"
     },
     "hasPreview": true,
-    "coverOf": "e785b50e805ff8f61ed22a773ba3a026be0443a8c47e64d38122b975df3fabd0"
+    "coverOf": "e785b50e805ff8f61ed22a773ba3a026be0443a8c47e64d38122b975df3fabd0",
+    "official": true,
+    "vipOnly": true
 }

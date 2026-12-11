@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-3908",
     "name": "菜菜子",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（菜菜子、菜菜子、菜菜子、菜菜子）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "165fe0135931b8e9cb11fe652bac34fb00adb7802da131205dce92bf9c2db681",
@@ -18,5 +18,7 @@
         "dark": "#F5E984"
     },
     "hasPreview": true,
-    "coverOf": "165fe0135931b8e9cb11fe652bac34fb00adb7802da131205dce92bf9c2db681"
+    "coverOf": "165fe0135931b8e9cb11fe652bac34fb00adb7802da131205dce92bf9c2db681",
+    "official": true,
+    "vipOnly": true
 }

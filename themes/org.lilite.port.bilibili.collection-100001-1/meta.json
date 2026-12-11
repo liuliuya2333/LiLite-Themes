@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-100001-1",
     "name": "穆小泠收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（觉醒穆小泠进度条、觉醒穆小泠加载、觉醒穆小泠点赞、觉醒穆小泠个性主题）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "310599f3fb443c0a134bd36a61755105d6f034b423e9516cd8f00120486a7ed3",
@@ -18,5 +18,7 @@
         "dark": "#F690EE"
     },
     "hasPreview": true,
-    "coverOf": "310599f3fb443c0a134bd36a61755105d6f034b423e9516cd8f00120486a7ed3"
+    "coverOf": "310599f3fb443c0a134bd36a61755105d6f034b423e9516cd8f00120486a7ed3",
+    "official": true,
+    "vipOnly": true
 }

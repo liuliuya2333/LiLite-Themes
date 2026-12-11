@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-229154101",
     "name": "星空下的斑和布布",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（星空下的斑和布布）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "b0f259b850b2ca396a5ac406df1a1b128a66b89d114565b4f188367ef82890c7",
@@ -18,5 +18,7 @@
         "dark": "#FBF4D0"
     },
     "hasPreview": true,
-    "coverOf": "b0f259b850b2ca396a5ac406df1a1b128a66b89d114565b4f188367ef82890c7"
+    "coverOf": "b0f259b850b2ca396a5ac406df1a1b128a66b89d114565b4f188367ef82890c7",
+    "official": true,
+    "vipOnly": true
 }

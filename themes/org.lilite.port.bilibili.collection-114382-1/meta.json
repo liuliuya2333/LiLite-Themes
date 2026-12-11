@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114382-1",
     "name": "黑色四叶草",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（黑色四叶草主题、黑色四叶草动态点赞、黑色四叶草加载动画、黑色四叶草进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1445baa0804d334232316e2e9ca5cc4152d02f344be981d9dc2a9778a56e52fc",
@@ -18,5 +18,7 @@
         "dark": "#EEF584"
     },
     "hasPreview": true,
-    "coverOf": "1445baa0804d334232316e2e9ca5cc4152d02f344be981d9dc2a9778a56e52fc"
+    "coverOf": "1445baa0804d334232316e2e9ca5cc4152d02f344be981d9dc2a9778a56e52fc",
+    "official": true,
+    "vipOnly": true
 }

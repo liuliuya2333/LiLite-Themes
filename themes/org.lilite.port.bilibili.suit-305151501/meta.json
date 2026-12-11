@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-305151501",
     "name": "米雅·小僵尸娘的甜蜜日常",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（米雅·小僵尸的甜蜜日常）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "c536637b838c1bd1f2f52a81c1cb7e7ede3159258e07dd96896f32e1b88dd137",
@@ -18,5 +18,7 @@
         "dark": "#C3FACE"
     },
     "hasPreview": true,
-    "coverOf": "c536637b838c1bd1f2f52a81c1cb7e7ede3159258e07dd96896f32e1b88dd137"
+    "coverOf": "c536637b838c1bd1f2f52a81c1cb7e7ede3159258e07dd96896f32e1b88dd137",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-118531201",
     "name": "行星物语·地球",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（行星物语·地球）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "0ff1b2c4c1d87308f29e56829bae93f348424effe056b7b6747be085db3b8e82",
@@ -18,5 +18,7 @@
         "dark": "#84BBF5"
     },
     "hasPreview": true,
-    "coverOf": "0ff1b2c4c1d87308f29e56829bae93f348424effe056b7b6747be085db3b8e82"
+    "coverOf": "0ff1b2c4c1d87308f29e56829bae93f348424effe056b7b6747be085db3b8e82",
+    "official": true,
+    "vipOnly": true
 }

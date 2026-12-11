@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-104174-1",
     "name": "顾晓Khaos收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（顾晓Khaos·晓梦星尘·动态主题、点赞·晓梦星尘、加载·晓梦星尘、进度条·晓梦星尘）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "5ff3503b6512c287738567e8b61937ae2274ad6e2e3092928cab9ce3d02a45a2",
@@ -18,5 +18,7 @@
         "dark": "#F5D984"
     },
     "hasPreview": true,
-    "coverOf": "5ff3503b6512c287738567e8b61937ae2274ad6e2e3092928cab9ce3d02a45a2"
+    "coverOf": "5ff3503b6512c287738567e8b61937ae2274ad6e2e3092928cab9ce3d02a45a2",
+    "official": true,
+    "vipOnly": true
 }

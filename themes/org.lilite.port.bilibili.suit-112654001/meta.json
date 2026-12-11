@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-112654001",
     "name": "西西大爆炸",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（西西猫）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "7a95ffb0ffaee8ae6d3ae751baa95245b6b9c5c3c4a784cf953c2bdaf2b95293",
@@ -18,5 +18,7 @@
         "dark": "#FFFFFF"
     },
     "hasPreview": true,
-    "coverOf": "7a95ffb0ffaee8ae6d3ae751baa95245b6b9c5c3c4a784cf953c2bdaf2b95293"
+    "coverOf": "7a95ffb0ffaee8ae6d3ae751baa95245b6b9c5c3c4a784cf953c2bdaf2b95293",
+    "official": true,
+    "vipOnly": true
 }

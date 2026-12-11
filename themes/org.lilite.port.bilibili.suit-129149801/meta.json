@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-129149801",
     "name": "精神小火",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（精神小火）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "43f851963af8bc04c20ac7f2f6fc2339c6f7ff2a133607ee15147a05b4a680e3",
@@ -18,5 +18,7 @@
         "dark": "#F58484"
     },
     "hasPreview": true,
-    "coverOf": "43f851963af8bc04c20ac7f2f6fc2339c6f7ff2a133607ee15147a05b4a680e3"
+    "coverOf": "43f851963af8bc04c20ac7f2f6fc2339c6f7ff2a133607ee15147a05b4a680e3",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-110977-1",
     "name": "幻塔纪念收藏集",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（幻塔纪念收藏集、幻塔纪念收藏集、幻塔纪念收藏集、幻塔纪念收藏集）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "788f2427929834cd499d713d6883aad4a9576dac869a4abc9d2d218052903d90",
@@ -18,5 +18,7 @@
         "dark": "#9FBEDB"
     },
     "hasPreview": true,
-    "coverOf": "788f2427929834cd499d713d6883aad4a9576dac869a4abc9d2d218052903d90"
+    "coverOf": "788f2427929834cd499d713d6883aad4a9576dac869a4abc9d2d218052903d90",
+    "official": true,
+    "vipOnly": true
 }

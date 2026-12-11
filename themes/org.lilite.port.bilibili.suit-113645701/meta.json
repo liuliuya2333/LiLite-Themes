@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-113645701",
     "name": "友仔友女",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（坠落）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "d4d70252d686952edac38ad45c1f3af7d51913fc3986c7235cc74d72b1de049b",
@@ -18,5 +18,7 @@
         "dark": "#F5E084"
     },
     "hasPreview": true,
-    "coverOf": "d4d70252d686952edac38ad45c1f3af7d51913fc3986c7235cc74d72b1de049b"
+    "coverOf": "d4d70252d686952edac38ad45c1f3af7d51913fc3986c7235cc74d72b1de049b",
+    "official": true,
+    "vipOnly": true
 }

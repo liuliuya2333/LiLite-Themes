@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-135455001",
     "name": "圣诞大鼻子修狗",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（圣诞大鼻子修狗）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "016ce5be7fd4bd007d790dbf8d2ab5e97b64ec5aa29ebdb4980e117b55cad6cd",
@@ -18,5 +18,7 @@
         "dark": "#E49B95"
     },
     "hasPreview": true,
-    "coverOf": "016ce5be7fd4bd007d790dbf8d2ab5e97b64ec5aa29ebdb4980e117b55cad6cd"
+    "coverOf": "016ce5be7fd4bd007d790dbf8d2ab5e97b64ec5aa29ebdb4980e117b55cad6cd",
+    "official": true,
+    "vipOnly": true
 }

@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-106229801",
     "name": "神经兔夏日序曲",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（神经兔缤纷夏日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "edbb8dca85e94a17abc8fcfaee03e07b0fad6d7ff567d54e1e280da4d91de550",
@@ -18,5 +18,7 @@
         "dark": "#F5BB84"
     },
     "hasPreview": true,
-    "coverOf": "edbb8dca85e94a17abc8fcfaee03e07b0fad6d7ff567d54e1e280da4d91de550"
+    "coverOf": "edbb8dca85e94a17abc8fcfaee03e07b0fad6d7ff567d54e1e280da4d91de550",
+    "official": true,
+    "vipOnly": true
 }

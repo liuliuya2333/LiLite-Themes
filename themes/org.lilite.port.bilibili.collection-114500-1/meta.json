@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.collection-114500-1",
     "name": "蝶太·出逃计划yes",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（蝶太·出逃计划yes、蝶太·出逃计划yes、蝶太·出逃计划yes、出逃计划yes·进度条）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1b111fb3ead833b10dcc94dd5fdfabbca2293108ec36488b8d4eb84ba6580cfa",
@@ -18,5 +18,7 @@
         "dark": "#C3DEEF"
     },
     "hasPreview": true,
-    "coverOf": "1b111fb3ead833b10dcc94dd5fdfabbca2293108ec36488b8d4eb84ba6580cfa"
+    "coverOf": "1b111fb3ead833b10dcc94dd5fdfabbca2293108ec36488b8d4eb84ba6580cfa",
+    "official": true,
+    "vipOnly": true
 }

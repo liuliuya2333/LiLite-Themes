@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-124448701",
     "name": "天使喵童年纪念·村村宇宙原创角色",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（村村宇宙·天使猫猫破蛋日、村村宇宙·天使猫猫破蛋日、天使喵童年纪念·村村宇宙·原创角色、村村宇宙·天使猫猫破蛋日）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "bdb1c19aef9e3b93fde41c383b6c73de8f31e58f21ce66f2b64c1e494c88f6d9",
@@ -18,5 +18,7 @@
         "dark": "#C8B1BA"
     },
     "hasPreview": true,
-    "coverOf": "bdb1c19aef9e3b93fde41c383b6c73de8f31e58f21ce66f2b64c1e494c88f6d9"
+    "coverOf": "bdb1c19aef9e3b93fde41c383b6c73de8f31e58f21ce66f2b64c1e494c88f6d9",
+    "official": true,
+    "vipOnly": true
 }

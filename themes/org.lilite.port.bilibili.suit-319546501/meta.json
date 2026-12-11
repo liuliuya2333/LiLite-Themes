@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-319546501",
     "name": "不秃狐狐·夏日清凉追浪",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（不秃狐狐·夏日清凉追浪）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "1c5c55fa12b2bb48b50a22dd2f7ee461978d32c67713b478263d8c019ee1a272",
@@ -18,5 +18,7 @@
         "dark": "#F5D184"
     },
     "hasPreview": true,
-    "coverOf": "1c5c55fa12b2bb48b50a22dd2f7ee461978d32c67713b478263d8c019ee1a272"
+    "coverOf": "1c5c55fa12b2bb48b50a22dd2f7ee461978d32c67713b478263d8c019ee1a272",
+    "official": true,
+    "vipOnly": true
 }

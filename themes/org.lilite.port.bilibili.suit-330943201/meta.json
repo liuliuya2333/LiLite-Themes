@@ -1,7 +1,7 @@
 {
     "id": "org.lilite.port.bilibili.suit-330943201",
     "name": "Chiikawa",
-    "author": "哔哩哔哩装扮 · 轻哩移植",
+    "author": "哔哩哔哩官方",
     "version": "1.0",
     "description": "移植自哔哩哔哩官方装扮（Chiikawa）。官方装扮只有浅色，深色模式的图由原图压暗得到。素材版权归哔哩哔哩及版权方。",
     "sha256": "a4d9d3882f1c892407bbf2868c037d7bd738b2131d8b8c5e24b4fc9ad228c9e8",
@@ -18,5 +18,7 @@
         "dark": "#BBCCAE"
     },
     "hasPreview": true,
-    "coverOf": "a4d9d3882f1c892407bbf2868c037d7bd738b2131d8b8c5e24b4fc9ad228c9e8"
+    "coverOf": "a4d9d3882f1c892407bbf2868c037d7bd738b2131d8b8c5e24b4fc9ad228c9e8",
+    "official": true,
+    "vipOnly": true
 }
