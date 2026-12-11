@@ -4,10 +4,10 @@
     "author": "西西",
     "version": "1.1",
     "description": "Chiikawa 吉伊卡哇主题移植：浅蓝天空配色、白云头图、绿格子底栏、吉伊卡哇 / 哈奇瓦拉 / 乌萨奇底栏图标（按角色本体裁切，显示更大）、吉伊卡哇加载与刷新动画、吉伊卡哇播放器滑块；我的页背景为三小只叠叠乐原画通栏大图；原版会员购乌萨奇图标改作消息栏图标；动态页底色与主页视频区同色，浅色顶栏跟随主页顶栏浅蓝不再纯白",
-    "sha256": "abfc3a0f32d16733b96fd5c393fb5f3ada8f20fa85f9f6c511ddf6d1d4682633",
-    "size": 1084607,
+    "sha256": "dd7feff8ee68a501c941331a4e07f49102b53870e2c5ccc1d318b82f776a2ee6",
+    "size": 1084896,
     "created": "2026-12-09T16:56:39Z",
-    "updated": "2026-12-09T16:56:39Z",
+    "updated": "2026-12-11T14:11:43Z",
     "uploader": {
         "mid": 504776181,
         "name": "柳柳lalue",
@@ -28,5 +28,5 @@
         "dark": "#1B2A38"
     },
     "hasPreview": true,
-    "coverOf": "abfc3a0f32d16733b96fd5c393fb5f3ada8f20fa85f9f6c511ddf6d1d4682633"
+    "coverOf": "dd7feff8ee68a501c941331a4e07f49102b53870e2c5ccc1d318b82f776a2ee6"
 }
