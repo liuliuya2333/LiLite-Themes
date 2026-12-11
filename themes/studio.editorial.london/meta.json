@@ -1,0 +1,34 @@
+{
+    "id": "studio.editorial.london",
+    "name": "THE EDITORIAL · London Calling",
+    "author": "The Editorial Studio",
+    "version": "2.0",
+    "description": "伦敦街头第二期。Photos: Red Phone Box London — Remidu74 (CC BY-SA 3.0); London Black Cab - April 2007 — DAVID ILIFF (CC BY 2.5). Cropped, resized, monochrome variants. https://creativecommons.org/licenses/by-sa/3.0/ • https://creativecommons.org/licenses/by/2.5/ • commons.wikimedia.org/wiki/File:Red_Phone_Box_London.jpg • commons.wikimedia.org/wiki/File:London_Black_Cab_-_April_2007.jpg",
+    "sha256": "1be3f40f02711ad1355e5ba47054890f6dba7b0a6514e3aa7999593c637a6b4c",
+    "size": 2270106,
+    "created": "2026-12-11T15:14:45Z",
+    "updated": "2026-12-11T15:14:45Z",
+    "uploader": {
+        "mid": 1770916806,
+        "name": "Stillward",
+        "face": "https://i0.hdslb.com/bfs/face/aa3d83552d942fe22033d8029751900a029fd7e6.jpg",
+        "level": 5
+    },
+    "ownerKey": "i98g6knKErcvjc1rzW7GfmhjGzj6Yt5Bflb4590x5s4=",
+    "hidden": false,
+    "layout": {
+        "tabLabels": "shown",
+        "mineHeader": "fullBleed",
+        "cards": "solid",
+        "font": "default"
+    },
+    "accent": {
+        "light": "#BD1027",
+        "dark": "#FF626B"
+    },
+    "page": {
+        "light": "#EAEAF0E6",
+        "dark": "#111114E6"
+    },
+    "hasPreview": true
+}
