@@ -15,6 +15,8 @@
         "level": 0
     },
     "ownerKey": "zRNCEkiKWEOLJkCSUeJPGFO8Sp0qlDYfyJsAcy9+Pqg=",
-    "hidden": false,
+    "hidden": true,
+    "hiddenReason": "多人举报，等待人工审核",
+    "hiddenBy": "reports",
     "hasPreview": true
 }
