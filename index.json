@@ -1,8 +1,45 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T00:11:30Z",
-  "commit": "2e19d7c6bf78f6e6d7d4c0a95f2cd46e7f00d4d5",
+  "generated": "2026-12-12T01:01:34Z",
+  "commit": "e98d291f02ccbd131541ebbfc40e8a8ca57c5b17",
   "themes": [
+    {
+      "id": "studio.editorial.publisher.glass",
+      "name": "THE EDITORIAL · Publisher · Glass",
+      "author": "The Editorial Studio",
+      "version": "5.4",
+      "description": "第 05 期 · 出版人。纸上经线，赤色套印。",
+      "sha256": "f217fffc7294e7910571866c593da62f962795ddfad91c3f845878a51eeb883f",
+      "size": 15935838,
+      "created": "2026-12-12T00:51:29Z",
+      "updated": "2026-12-12T00:51:29Z",
+      "uploader": {
+        "mid": 1770916806,
+        "name": "Stillward",
+        "face": "https://i0.hdslb.com/bfs/face/7aa832af42d06e97870a7cc3dc3ad7733d1d79da.jpg",
+        "level": 5
+      },
+      "hidden": false,
+      "layout": {
+        "tabLabels": "shown",
+        "mineHeader": "fullBleed",
+        "cards": "glass",
+        "font": "serif"
+      },
+      "accent": {
+        "light": "#C51C12",
+        "dark": "#FF5145"
+      },
+      "page": {
+        "light": "#D8D2C436",
+        "dark": "#0B0B0B36"
+      },
+      "hasPreview": true,
+      "pack": "themes/studio.editorial.publisher.glass/pack.lilitetheme",
+      "preview": "themes/studio.editorial.publisher.glass/preview.png",
+      "cover": "themes/studio.editorial.publisher.glass/cover.jpg",
+      "downloads": 0
+    },
     {
       "id": "studio.editorial.press",
       "name": "THE EDITORIAL · Pressroom",
