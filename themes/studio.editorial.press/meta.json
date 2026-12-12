@@ -1,0 +1,34 @@
+{
+    "id": "studio.editorial.press",
+    "name": "THE EDITORIAL · Pressroom",
+    "author": "The Editorial Studio",
+    "version": "4.0",
+    "description": "第 04 期 · 印刷间。纸纹、活字与科学线描。",
+    "sha256": "ce5edc699ff03da366f191efe2c92b75214d963969435396349e8ff95375b47f",
+    "size": 7052767,
+    "created": "2026-12-12T00:04:27Z",
+    "updated": "2026-12-12T00:04:27Z",
+    "uploader": {
+        "mid": 1770916806,
+        "name": "Stillward",
+        "face": "https://i0.hdslb.com/bfs/face/7aa832af42d06e97870a7cc3dc3ad7733d1d79da.jpg",
+        "level": 5
+    },
+    "ownerKey": "i98g6knKErcvjc1rzW7GfmhjGzj6Yt5Bflb4590x5s4=",
+    "hidden": false,
+    "layout": {
+        "tabLabels": "shown",
+        "mineHeader": "fullBleed",
+        "cards": "solid",
+        "font": "serif"
+    },
+    "accent": {
+        "light": "#C51C12",
+        "dark": "#FF5949"
+    },
+    "page": {
+        "light": "#D8D2C474",
+        "dark": "#12121040"
+    },
+    "hasPreview": true
+}
