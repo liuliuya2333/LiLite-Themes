@@ -20,8 +20,7 @@
         "tabLabels": "shown",
         "mineHeader": "fullBleed",
         "cards": "glass",
-        "font": "serif",
-        "largeScreens": "adapted"
+        "font": "serif"
     },
     "accent": {
         "light": "#C51C12",
@@ -31,5 +30,6 @@
         "light": "#D8D2C436",
         "dark": "#0B0B0B36"
     },
-    "hasPreview": true
+    "hasPreview": true,
+    "coverOf": "f217fffc7294e7910571866c593da62f962795ddfad91c3f845878a51eeb883f"
 }
