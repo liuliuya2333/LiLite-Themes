@@ -1,0 +1,20 @@
+{
+    "id": "zcrt2-r2.redteam.example",
+    "name": "zcrt2_redteam_test",
+    "author": "zcrt2",
+    "version": "0.0.1",
+    "description": "authorized red-team test theme (subagent R2), will be deleted",
+    "sha256": "69d071e5dcb04a9a5f484733b8562c9a4bde970d28366f5d4f146ef621fd73ab",
+    "size": 1141,
+    "created": "2026-12-12T02:27:03Z",
+    "updated": "2026-12-12T02:27:03Z",
+    "uploader": {
+        "mid": 9999999999,
+        "name": "zcrt2_redteam",
+        "face": "https://i0.hdslb.com/zcrt2/redteam.jpg",
+        "level": 0
+    },
+    "ownerKey": "zRNCEkiKWEOLJkCSUeJPGFO8Sp0qlDYfyJsAcy9+Pqg=",
+    "hidden": false,
+    "hasPreview": true
+}
