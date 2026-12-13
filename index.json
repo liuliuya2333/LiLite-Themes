@@ -1,8 +1,39 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T01:01:34Z",
-  "commit": "e98d291f02ccbd131541ebbfc40e8a8ca57c5b17",
+  "generated": "2026-12-13T03:15:14Z",
+  "commit": "585e51c50992f496411c658acc4f7fdead291239",
   "themes": [
+    {
+      "id": "com.lumine.qingkong-melody",
+      "name": "青空旋律",
+      "author": "Lumine",
+      "version": "1.0",
+      "description": "青绿主色配暖金点缀，音符与丝带飘过云带",
+      "sha256": "a217704f81cb8fcb257b3caed4d4ad9393c476ab9c6d7860130b3cb6a5b272fa",
+      "size": 109688,
+      "created": "2026-12-13T03:07:48Z",
+      "updated": "2026-12-13T03:07:48Z",
+      "uploader": {
+        "mid": 302402289,
+        "name": "Lumine゛",
+        "face": "https://i0.hdslb.com/bfs/face/02263c9812f1b17221780203ef9067653c28ba6f.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "accent": {
+        "light": "#00796B",
+        "dark": "#5EEAD4"
+      },
+      "page": {
+        "light": "#F0F7F4",
+        "dark": "#0C1A17"
+      },
+      "hasPreview": true,
+      "pack": "themes/com.lumine.qingkong-melody/pack.lilitetheme",
+      "preview": "themes/com.lumine.qingkong-melody/preview.png",
+      "cover": "themes/com.lumine.qingkong-melody/cover.jpg",
+      "downloads": 0
+    },
     {
       "id": "studio.editorial.publisher.glass",
       "name": "THE EDITORIAL · Publisher · Glass",
