@@ -2,12 +2,12 @@
     "id": "lilite.theme.chiikawa.bleedtest",
     "name": "Chiikawa·通顶",
     "author": "西西",
-    "version": "1.1",
-    "description": "Chiikawa 吉伊卡哇主题移植：浅蓝天空配色、白云头图、绿格子底栏、吉伊卡哇 / 哈奇瓦拉 / 乌萨奇底栏图标（按角色本体裁切，显示更大）、吉伊卡哇加载与刷新动画、吉伊卡哇播放器滑块；我的页背景为三小只叠叠乐原画通栏大图；原版会员购乌萨奇图标改作消息栏图标；动态页底色与主页视频区同色，浅色顶栏跟随主页顶栏浅蓝不再纯白",
-    "sha256": "dd7feff8ee68a501c941331a4e07f49102b53870e2c5ccc1d318b82f776a2ee6",
-    "size": 1084896,
+    "version": "1.2",
+    "description": "Chiikawa 吉伊卡哇主题移植：白云头图、绿格子底栏、吉伊卡哇 / 哈奇瓦拉 / 乌萨奇底栏图标（按角色本体裁切，显示更大）、吉伊卡哇加载与刷新动画、吉伊卡哇播放器滑块；我的页背景为三小只叠叠乐原画通栏大图；原版会员购乌萨奇图标改作消息栏图标；不带背景色，页面用轻哩默认底色",
+    "sha256": "46e0b3704877af7fbbb49ea2036f9e77922606635ac3fec88ca58a00434b07cd",
+    "size": 1084490,
     "created": "2026-12-09T16:56:39Z",
-    "updated": "2026-12-11T14:11:43Z",
+    "updated": "2026-12-13T05:38:53Z",
     "uploader": {
         "mid": 504776181,
         "name": "柳柳lalue",
@@ -23,10 +23,5 @@
         "light": "#92AC7C",
         "dark": "#A8C89A"
     },
-    "page": {
-        "light": "#BAE5F4",
-        "dark": "#1B2A38"
-    },
-    "hasPreview": true,
-    "coverOf": "dd7feff8ee68a501c941331a4e07f49102b53870e2c5ccc1d318b82f776a2ee6"
+    "hasPreview": true
 }
