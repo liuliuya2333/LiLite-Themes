@@ -1,0 +1,28 @@
+{
+    "id": "local.agent.t3f201c91-296a-45a3-a463-29e7e4a53a27",
+    "name": "簡約",
+    "author": "轻哩用户",
+    "version": "1.0",
+    "description": "",
+    "sha256": "3b2f88854aaf194f835f22e4c0aab5b49cf658500097ed1aff6564d2463300a1",
+    "size": 620,
+    "created": "2026-12-13T07:08:30Z",
+    "updated": "2026-12-13T07:08:30Z",
+    "uploader": {
+        "mid": 13151223,
+        "name": "Zoe_Hsiao",
+        "face": "https://i0.hdslb.com/bfs/face/bd47c487673dfbcd0c67be7e41508333857ac907.jpg",
+        "level": 3
+    },
+    "ownerKey": "jqhIIkwuqiRUC6Yhk4an/3+qOg9B/7m1F0pQ5naGWcQ=",
+    "hidden": false,
+    "accent": {
+        "light": "#374151",
+        "dark": "#E5E7EB"
+    },
+    "page": {
+        "light": "#F2F2F0",
+        "dark": "#121314"
+    },
+    "hasPreview": false
+}
