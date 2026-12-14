@@ -59,7 +59,7 @@ ORDER = [
     "id", "name", "author", "version", "description", "sha256", "size", "created", "updated",
     "uploader", "ownerKey", "hidden", "hiddenReason", "hiddenBy", "layout", "accent", "page", "hasPreview", "coverOf",
 ]
-LAYOUT_KEYS = ["tabLabels", "mineHeader", "cards", "font"]
+LAYOUT_KEYS = ["tabLabels", "mineHeader", "cards", "font", "largeScreens"]
 OFFICIAL_AUTHOR = "哔哩哔哩官方"
 IN_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
@@ -193,6 +193,10 @@ def derive(pack: str) -> tuple[dict, bytes | None]:
     }
     layout_in = manifest.get("layout") or {}
     layout = {k: layout_in[k] for k in LAYOUT_KEYS if k in layout_in}
+    # `.large` header pictures are drawn on iPad and iPhone Duo whatever largeScreens says: the
+    # store lists such a theme as drawn for wide screens too (适配 iPad 和 Duo).
+    if any(isinstance(k, str) and k.endswith(".large") for k in images):
+        layout["largeScreens"] = "adapted"
     fields["layout"] = layout or None
     for key in ("accent", "page"):
         pair = {}

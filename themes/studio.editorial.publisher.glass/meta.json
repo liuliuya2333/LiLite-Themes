@@ -20,7 +20,8 @@
         "tabLabels": "shown",
         "mineHeader": "fullBleed",
         "cards": "glass",
-        "font": "serif"
+        "font": "serif",
+        "largeScreens": "adapted"
     },
     "accent": {
         "light": "#C51C12",
