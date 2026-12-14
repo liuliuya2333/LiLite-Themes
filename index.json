@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T07:13:34Z",
-  "commit": "55aeacc9832a72e072784384139daa53d7a77a8b",
+  "generated": "2026-12-14T02:58:04Z",
+  "commit": "70e0a6a2983bedb2d56f13814d9022d18092f3c0",
   "themes": [
     {
       "id": "local.agent.t3f201c91-296a-45a3-a463-29e7e4a53a27",
@@ -116,7 +116,8 @@
         "tabLabels": "shown",
         "mineHeader": "fullBleed",
         "cards": "glass",
-        "font": "serif"
+        "font": "serif",
+        "largeScreens": "adapted"
       },
       "accent": {
         "light": "#C51C12",
