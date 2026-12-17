@@ -1,0 +1,28 @@
+{
+    "id": "com.bilibili.garb.creationwings",
+    "name": "创作之翼个性主题",
+    "author": "Bilibili",
+    "version": "1695098318",
+    "description": "深蓝星夜与青色尾标的创作之翼主题：双套完整配色、明暗头图、彩色底栏图标与轻量加载动画。原画：Relia © Crypton Future Media, INC. www.piapro.net",
+    "sha256": "fb2291d1c7b4fb7a22906b786d39da1231d6966aa38f04676e4c884f2f221445",
+    "size": 3362462,
+    "created": "2026-12-17T10:44:44Z",
+    "updated": "2026-12-17T10:44:44Z",
+    "uploader": {
+        "mid": 177800289,
+        "name": "植物大战僵尸旅行",
+        "face": "https://i0.hdslb.com/bfs/face/4a759f152c12f1038696febe73c6403d74ac9c87.jpg",
+        "level": 6
+    },
+    "ownerKey": "d4YCsBh3yj5VB//3er2BBC3+GHnW0QLI1smtE1Tw1Sc=",
+    "hidden": false,
+    "accent": {
+        "light": "#1565C0",
+        "dark": "#1A7BBF"
+    },
+    "page": {
+        "light": "#F2FAFC",
+        "dark": "#0A1622"
+    },
+    "hasPreview": true
+}
