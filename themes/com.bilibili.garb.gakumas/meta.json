@@ -1,0 +1,28 @@
+{
+    "id": "com.bilibili.garb.gakumas",
+    "name": "学园偶像大师甜蜜时光",
+    "author": "Bilibili",
+    "version": "1778316014",
+    "description": "学园偶像大师甜蜜时光：粉彩糖果格纹与学园偶像的甜蜜主题，含完整明暗配色、头图、彩色底栏图标与轻量加载动画。原画版权归原作者所有。",
+    "sha256": "6d1525d518648bec450f7184d3eca295069a536373a7fa5013ccaeb328e06ecc",
+    "size": 3048070,
+    "created": "2026-12-17T13:01:59Z",
+    "updated": "2026-12-17T13:01:59Z",
+    "uploader": {
+        "mid": 177800289,
+        "name": "植物大战僵尸旅行",
+        "face": "https://i0.hdslb.com/bfs/face/4a759f152c12f1038696febe73c6403d74ac9c87.jpg",
+        "level": 6
+    },
+    "ownerKey": "d4YCsBh3yj5VB//3er2BBC3+GHnW0QLI1smtE1Tw1Sc=",
+    "hidden": false,
+    "accent": {
+        "light": "#C2185B",
+        "dark": "#FF8FA8"
+    },
+    "page": {
+        "light": "#FFF1F3",
+        "dark": "#1A0E14"
+    },
+    "hasPreview": true
+}
