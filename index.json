@@ -1,8 +1,45 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T13:07:31Z",
-  "commit": "3e05271af8947f25b3addf37517743541c240255",
+  "generated": "2026-12-18T17:46:45Z",
+  "commit": "7b04c4967a6a6fc03db38acfceab2748cc589d7a",
   "themes": [
+    {
+      "id": "com.poi.shanyue",
+      "name": "山月",
+      "author": "Poi",
+      "version": "1.1",
+      "description": "黛青远山，鎏金满月。浅色是宣纸上的清晨，深色是墨青的夜，朱砂只点一处。",
+      "sha256": "b32415a108c48fbb5b2dbc1e541533146f820e59d55497edfc6a7db4de72167b",
+      "size": 493016,
+      "created": "2026-12-18T17:40:11Z",
+      "updated": "2026-12-18T17:46:03Z",
+      "uploader": {
+        "mid": 160465229,
+        "name": "oiihere",
+        "face": "https://i2.hdslb.com/bfs/face/e393b9e5dfb49e79816f1a28b3f0e681b39775ec.jpg",
+        "level": 6
+      },
+      "hidden": false,
+      "layout": {
+        "tabLabels": "hidden",
+        "mineHeader": "fullBleed",
+        "cards": "glass",
+        "font": "serif"
+      },
+      "accent": {
+        "light": "#1F5C5A",
+        "dark": "#E3C078"
+      },
+      "page": {
+        "light": "#F3EBD8CC",
+        "dark": "#0B1A1CCC"
+      },
+      "hasPreview": true,
+      "pack": "themes/com.poi.shanyue/pack.lilitetheme",
+      "preview": "themes/com.poi.shanyue/preview.png",
+      "cover": "themes/com.poi.shanyue/cover.jpg",
+      "downloads": 0
+    },
     {
       "id": "com.bilibili.garb.gakumas",
       "name": "学园偶像大师甜蜜时光",
