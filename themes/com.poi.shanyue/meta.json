@@ -1,0 +1,34 @@
+{
+    "id": "com.poi.shanyue",
+    "name": "山月",
+    "author": "Poi",
+    "version": "1.0",
+    "description": "黛青远山，鎏金满月。浅色是宣纸上的清晨，深色是墨青的夜，朱砂只点一处。",
+    "sha256": "fecbd969b08cb64793cdbaff6307876b25ead2b98a4b3cf14b19faa813550361",
+    "size": 365636,
+    "created": "2026-12-18T17:40:11Z",
+    "updated": "2026-12-18T17:40:11Z",
+    "uploader": {
+        "mid": 160465229,
+        "name": "oiihere",
+        "face": "https://i2.hdslb.com/bfs/face/e393b9e5dfb49e79816f1a28b3f0e681b39775ec.jpg",
+        "level": 6
+    },
+    "ownerKey": "PKKw64qHcKFmErwIR7fVCyyONMrIiAymBFbfp629l5g=",
+    "hidden": false,
+    "layout": {
+        "tabLabels": "hidden",
+        "mineHeader": "fullBleed",
+        "cards": "glass",
+        "font": "serif"
+    },
+    "accent": {
+        "light": "#1F5C5A",
+        "dark": "#E3C078"
+    },
+    "page": {
+        "light": "#F3EBD8CC",
+        "dark": "#0B1A1CCC"
+    },
+    "hasPreview": true
+}
