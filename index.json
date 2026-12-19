@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T17:52:38Z",
-  "commit": "743f54a19bf34547649a28d3538db297df13be49",
+  "generated": "2026-12-19T09:26:25Z",
+  "commit": "8f7c3888e49345686672dfd8332cafb47ca00ab4",
   "themes": [
     {
       "id": "com.poi.shanyue",
       "name": "山月",
       "author": "Poi",
-      "version": "1.4",
+      "version": "1.5",
       "description": "黛青远山，鎏金满月。浅色是宣纸上的清晨，深色是墨青的夜，朱砂只点一处。",
-      "sha256": "bbf5b10fe4a39a8ec321d4167f34c95d22ea51497b193855c49c245dc52bd760",
-      "size": 536094,
+      "sha256": "f0c349de8f0e6c7ea6e66057b8e847b7a936342fadb0d816f02b581920ce8859",
+      "size": 547319,
       "created": "2026-12-18T17:40:11Z",
-      "updated": "2026-12-18T17:50:44Z",
+      "updated": "2026-12-19T09:21:21Z",
       "uploader": {
         "mid": 160465229,
         "name": "oiihere",
